@@ -17,11 +17,19 @@
     <Compile Include="..\..\Indicators\KaufmanAdaptiveHighest\KaufmanAdaptiveHighest.cs" />
     <Compile Include="..\..\Indicators\KaufmanAdaptiveLowest\KaufmanAdaptiveLowest.cs" />
     <Compile Include="..\..\Indicators\HasActivePositionByName\HasActivePositionByName.cs" />
+    <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
+    <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LinearRegressionEndpoint.cs" />
   </ItemGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="..\..\Indicators\KaufmanLinearRegressionLine\Properties\Resources.resx">
+      <ManifestResourceName>TSLabIndicators.KaufmanLinearRegressionLine.Properties.Resources</ManifestResourceName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\..\Indicators\KaufmanLinearRegressionLine\Properties\Resources.ru.resx">
+      <ManifestResourceName>TSLabIndicators.KaufmanLinearRegressionLine.Properties.Resources.ru</ManifestResourceName>
+    </EmbeddedResource>
     <EmbeddedResource Include="..\..\Indicators\LinearRegressionEndpoint\Properties\Resources.resx">
       <ManifestResourceName>TSLabIndicators.LinearRegressionEndpoint.Properties.Resources</ManifestResourceName>
     </EmbeddedResource>

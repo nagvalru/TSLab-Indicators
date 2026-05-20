@@ -14,6 +14,7 @@ A collection of custom indicators and utility blocks for TSLab.
 - `KaufmanAdaptiveHighest` – adaptive highest high over a variable period.
 - `KaufmanAdaptiveLowest` – adaptive lowest low over a variable period.
 - `HasActivePositionByName` – checks for an active position by entry block name.
+- `KaufmanLinearRegressionLine` – rolling linear regression line used as a trend-direction series for Kaufman strategies.
 - `LinearRegressionEndpoint` – value of the linear regression line at the last point of a moving window.
 
 ## How to load the DLL into TSLab
