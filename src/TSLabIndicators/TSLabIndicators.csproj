@@ -21,6 +21,8 @@
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LinearRegressionEndpoint.cs" />
+    <Compile Include="..\..\Indicators\TSMADOscillator\TSMADOscillator.cs" />
+    <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
   </ItemGroup>
 
   <ItemGroup>
