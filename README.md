@@ -16,6 +16,8 @@
 - `HasActivePositionByName` - проверка активной позиции по имени блока входа.
 - `KaufmanLinearRegressionLine` - линия линейной регрессии по скользящему окну, используемая как ряд направления тренда в стратегиях Kaufman.
 - `LinearRegressionEndpoint` - значение линии линейной регрессии в последней точке скользящего окна.
+- `TSMADOscillator` - осциллятор Kaufman A/D (`DRF`) по `Open`, `High`, `Low`, `Close`.
+- `ExponentialAlphaSmoother` - рекурсивное сглаживание с прямым параметром `alpha`.
 
 ## Как загрузить DLL в TSLab
 

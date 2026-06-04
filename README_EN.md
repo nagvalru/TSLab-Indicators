@@ -16,6 +16,8 @@ A collection of custom indicators and utility blocks for TSLab.
 - `HasActivePositionByName` – checks for an active position by entry block name.
 - `KaufmanLinearRegressionLine` – rolling linear regression line used as a trend-direction series for Kaufman strategies.
 - `LinearRegressionEndpoint` – value of the linear regression line at the last point of a moving window.
+- `TSMADOscillator` – Kaufman A/D oscillator (`DRF`) calculated from `Open`, `High`, `Low`, `Close`.
+- `ExponentialAlphaSmoother` – recursive exponential smoothing with a direct `alpha` parameter.
 
 ## How to load the DLL into TSLab
 
