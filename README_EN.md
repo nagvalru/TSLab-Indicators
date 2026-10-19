@@ -18,6 +18,7 @@ A collection of custom indicators and utility blocks for TSLab.
 - `LinearRegressionEndpoint` – value of the linear regression line at the last point of a moving window.
 - `TSMADOscillator` – Kaufman A/D oscillator (`DRF`) calculated from `Open`, `High`, `Low`, `Close`.
 - `ExponentialAlphaSmoother` – recursive exponential smoothing with a direct `alpha` parameter.
+- [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) — a consecutive-loss counter that resets on each new instrument chart day.
 
 ## How to load the DLL into TSLab
 
@@ -31,7 +32,7 @@ A collection of custom indicators and utility blocks for TSLab.
 
 ## How to build the DLL yourself
 
-The project references TSLab libraries as external dependencies. On a development machine, the default path is pre‑configured:
+The library targets TSLab 3.0 (.NET 10). By default, the project references the libraries in the standard installation directory C:\Program Files\TSLab\TSLab 3.0:
 
 ```powershell
 dotnet build .\src\TSLabIndicators\TSLabIndicators.csproj -c Release

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="DailyLossStreak.Name" xml:space="preserve">
+    <value>Daily consecutive losses</value>
+  </data>
+  <data name="DailyLossStreak.Name.en" xml:space="preserve">
+    <value>Daily consecutive losses</value>
+  </data>
+  <data name="DailyLossStreak.Name.ru" xml:space="preserve">
+    <value>Убытков подряд за 1 день</value>
+  </data>
+  <data name="DailyLossStreak.Description" xml:space="preserve">
+    <value>Counts consecutive closed non-positive-profit positions within the current chart day.</value>
+  </data>
+  <data name="DailyLossStreak.Description.en" xml:space="preserve">
+    <value>Counts consecutive closed non-positive-profit positions within the current chart day.</value>
+  </data>
+  <data name="DailyLossStreak.Description.ru" xml:space="preserve">
+    <value>Считает подряд закрытые убыточные и нулевые позиции за текущий день графика.</value>
+  </data>
+  <data name="DailyLossStreak.Formula" xml:space="preserve">
+    <value>Count the newest closed positions while ExitBar.Date.Date equals Bars[barNum].Date.Date and Profit() &lt;= 0.</value>
+  </data>
+  <data name="DailyLossStreak.Formula.en" xml:space="preserve">
+    <value>Count the newest closed positions while ExitBar.Date.Date equals Bars[barNum].Date.Date and Profit() &lt;= 0.</value>
+  </data>
+  <data name="DailyLossStreak.Formula.ru" xml:space="preserve">
+    <value>Считать последние закрытые позиции, пока дата закрытия совпадает с датой текущей свечи и Profit() &lt;= 0.</value>
+  </data>
+  <data name="DailyLossStreak.Meaning" xml:space="preserve">
+    <value>A positive-profit close or a calendar-date change resets the streak. An overnight position belongs to its closing day.</value>
+  </data>
+  <data name="DailyLossStreak.Meaning.en" xml:space="preserve">
+    <value>A positive-profit close or a calendar-date change resets the streak. An overnight position belongs to its closing day.</value>
+  </data>
+  <data name="DailyLossStreak.Meaning.ru" xml:space="preserve">
+    <value>Прибыльное закрытие и смена календарной даты обнуляют серию. Переходящая позиция относится к дню закрытия.</value>
+  </data>
+  <data name="DailyLossStreak.Plot" xml:space="preserve">
+    <value>Non-negative integer-valued DOUBLE. Use a separate pane when plotting the count.</value>
+  </data>
+  <data name="DailyLossStreak.Plot.en" xml:space="preserve">
+    <value>Non-negative integer-valued DOUBLE. Use a separate pane when plotting the count.</value>
+  </data>
+  <data name="DailyLossStreak.Plot.ru" xml:space="preserve">
+    <value>Неотрицательный целочисленный ряд DOUBLE. При выводе счётчика на график используйте отдельную панель.</value>
+  </data>
+</root>

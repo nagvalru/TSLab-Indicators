@@ -18,6 +18,7 @@
 - `LinearRegressionEndpoint` - значение линии линейной регрессии в последней точке скользящего окна.
 - `TSMADOscillator` - осциллятор Kaufman A/D (`DRF`) по `Open`, `High`, `Low`, `Close`.
 - `ExponentialAlphaSmoother` - рекурсивное сглаживание с прямым параметром `alpha`.
+- [Убытков подряд за 1 день](Indicators/DailyLossStreak/DailyLossStreak.md) — серия убытков с ежедневным сбросом по времени графика инструмента.
 
 ## Как загрузить DLL в TSLab
 
@@ -31,7 +32,7 @@
 
 ## Как собрать DLL самостоятельно
 
-Проект использует библиотеки TSLab как внешние ссылки. На рабочем компьютере путь к ним задан по умолчанию:
+Сборка предназначена для TSLab 3.0 (.NET 10). По умолчанию проект использует библиотеки из стандартной папки установки C:\Program Files\TSLab\TSLab 3.0:
 
 ```powershell
 dotnet build .\src\TSLabIndicators\TSLabIndicators.csproj -c Release

@@ -8,8 +8,8 @@
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
-    <TSLabRefsDir Condition="'$(TSLabRefsDir)' == ''">C:\Users\TSLab\Desktop\ai-agent</TSLabRefsDir>
-    <TSLabHandlersDir Condition="'$(TSLabHandlersDir)' == ''">C:\Users\TSLab\Desktop\ai-agent\tmp\compilecheck\bin\Debug\net10.0</TSLabHandlersDir>
+    <TSLabRefsDir Condition="'$(TSLabRefsDir)' == ''">$(ProgramFiles)\TSLab\TSLab 3.0</TSLabRefsDir>
+    <TSLabHandlersDir Condition="'$(TSLabHandlersDir)' == ''">$(TSLabRefsDir)</TSLabHandlersDir>
   </PropertyGroup>
 
   <ItemGroup>
@@ -23,9 +23,13 @@
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LinearRegressionEndpoint.cs" />
     <Compile Include="..\..\Indicators\TSMADOscillator\TSMADOscillator.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
+    <Compile Include="..\..\Indicators\DailyLossStreak\DailyLossStreak.cs" />
   </ItemGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="..\..\Indicators\DailyLossStreak\Properties\Resources.resx">
+      <ManifestResourceName>TSLabIndicators.Properties.Resources</ManifestResourceName>
+    </EmbeddedResource>
     <EmbeddedResource Include="..\..\Indicators\KaufmanLinearRegressionLine\Properties\Resources.resx">
       <ManifestResourceName>TSLabIndicators.KaufmanLinearRegressionLine.Properties.Resources</ManifestResourceName>
     </EmbeddedResource>
