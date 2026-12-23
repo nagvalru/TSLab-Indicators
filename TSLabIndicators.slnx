@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/TSLabIndicators/TSLabIndicators.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FractalSwing.Tests/FractalSwing.Tests.csproj" />
+  </Folder>
 </Solution>

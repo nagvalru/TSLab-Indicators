@@ -5,6 +5,9 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
+    <FileVersion>1.1.0.0</FileVersion>
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
@@ -23,11 +26,14 @@
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LinearRegressionEndpoint.cs" />
     <Compile Include="..\..\Indicators\TSMADOscillator\TSMADOscillator.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
+    <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />
+    <Compile Include="..\..\Indicators\FractalSwing\FractalSwing.cs" />
+    <Compile Include="..\..\Indicators\FractalSwingShelf\FractalSwingShelf.cs" />
     <Compile Include="..\..\Indicators\DailyLossStreak\DailyLossStreak.cs" />
   </ItemGroup>
 
   <ItemGroup>
-    <EmbeddedResource Include="..\..\Indicators\DailyLossStreak\Properties\Resources.resx">
+    <EmbeddedResource Update="Properties\Resources.resx">
       <ManifestResourceName>TSLabIndicators.Properties.Resources</ManifestResourceName>
     </EmbeddedResource>
     <EmbeddedResource Include="..\..\Indicators\KaufmanLinearRegressionLine\Properties\Resources.resx">

@@ -10,6 +10,8 @@ A collection of custom indicators and utility blocks for TSLab.
 
 ## Indicators
 
+- [FractalSwing](Indicators/FractalSwing/FractalSwing.cs) marks a swing high or low on its original bar after checking the bars to its right.
+- [FractalSwingShelf](Indicators/FractalSwingShelf/FractalSwingShelf.cs) shows the level from the confirmation bar until the next swing is confirmed.
 - `KaufmanAdaptiveSMA` – adaptive simple moving average with a variable period.
 - `KaufmanAdaptiveHighest` – adaptive highest high over a variable period.
 - `KaufmanAdaptiveLowest` – adaptive lowest low over a variable period.
