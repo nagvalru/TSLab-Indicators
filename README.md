@@ -10,8 +10,8 @@
 
 ## Индикаторы
 
-- [FractalSwing](Indicators/FractalSwing/FractalSwing.cs) ставит отметку на баре вершины или впадины после проверки следующих баров.
-- [FractalSwingShelf](Indicators/FractalSwingShelf/FractalSwingShelf.cs) показывает уровень с бара подтверждения и сохраняет его до следующего подтверждения.
+- [Фрактал](Indicators/FractalSwing/FractalSwing.cs) ставит отметку на баре вершины или впадины после проверки следующих баров.
+- [Фрактал с подтверждением](Indicators/FractalSwingShelf/FractalSwingShelf.cs) показывает уровень с бара подтверждения и сохраняет его до следующего подтверждения.
 - `KaufmanAdaptiveSMA` - адаптивная простая скользящая средняя с переменным периодом.
 - `KaufmanAdaptiveHighest` - адаптивный максимум на переменном периоде.
 - `KaufmanAdaptiveLowest` - адаптивный минимум на переменном периоде.

@@ -4,10 +4,11 @@ using TSLab.Script.Handlers.Options;
 namespace TSLabIndicators;
 
 [HandlerCategory("Индикаторы · TT")]
+[LocalizedHandlerName(nameof(FractalSwing), "Фрактал")]
 [HelperName("FractalSwing. Swing points", Language = Constants.En)]
-[HelperName("FractalSwing. Вершины и впадины", Language = Constants.Ru)]
+[HelperName("Фрактал", Language = Constants.Ru)]
 [HelperDescription("Marks a swing on its original bar once the bars to its right are available.", Language = Constants.En)]
-[HelperDescription("Отмечает экстремум на его баре, когда появляются все нужные бары справа.", Language = Constants.Ru)]
+[HelperDescription("Отмечает вершину или впадину на баре, где она возникла, после проверки заданного числа баров справа.", Language = Constants.Ru)]
 [InputsCount(1)]
 [Input(0, TemplateTypes.DOUBLE, false, "Source")]
 [OutputsCount(1)]

@@ -4,10 +4,11 @@ using TSLab.Script.Handlers.Options;
 namespace TSLabIndicators;
 
 [HandlerCategory("Индикаторы · TT")]
+[LocalizedHandlerName(nameof(FractalSwingShelf), "Фрактал с подтверждением")]
 [HelperName("FractalSwingShelf. Confirmed level", Language = Constants.En)]
-[HelperName("FractalSwingShelf. Подтверждённый уровень", Language = Constants.Ru)]
+[HelperName("Фрактал с подтверждением", Language = Constants.Ru)]
 [HelperDescription("Holds the last swing value from the confirmation bar until the next confirmation.", Language = Constants.En)]
-[HelperDescription("Показывает значение экстремума с бара подтверждения до следующего подтверждения.", Language = Constants.Ru)]
+[HelperDescription("Показывает уровень вершины или впадины с бара подтверждения и сохраняет его до следующего подтверждённого фрактала.", Language = Constants.Ru)]
 [InputsCount(1)]
 [Input(0, TemplateTypes.DOUBLE, false, "Source")]
 [OutputsCount(1)]

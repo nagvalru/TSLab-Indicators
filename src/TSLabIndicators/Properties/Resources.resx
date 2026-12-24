@@ -58,7 +58,7 @@
     <value>FractalSwing. Swing points</value>
   </data>
   <data name="FractalSwing.Name.ru" xml:space="preserve">
-    <value>FractalSwing. Вершины и впадины</value>
+    <value>Фрактал</value>
   </data>
   <data name="FractalSwing.Description" xml:space="preserve">
     <value>Marks a swing on its original bar once the bars to its right are available.</value>
@@ -67,7 +67,7 @@
     <value>Marks a swing on its original bar once the bars to its right are available.</value>
   </data>
   <data name="FractalSwing.Description.ru" xml:space="preserve">
-    <value>Отмечает экстремум на его баре, когда появляются все нужные бары справа.</value>
+    <value>Отмечает вершину или впадину на баре, где она возникла, после проверки заданного числа баров справа.</value>
   </data>
   <data name="FractalSwing.Formula" xml:space="preserve">
     <value>A high is at least as large as every value on the left and strictly larger than every value on the right. Reverse the comparisons for a low.</value>
@@ -85,7 +85,7 @@
     <value>The block marks the swing on its original bar only after checking the bars to the right. Use FractalSwingShelf to get the level on the confirmation bar.</value>
   </data>
   <data name="FractalSwing.Meaning.ru" xml:space="preserve">
-    <value>Отметка появляется на баре экстремума только после проверки баров справа. Чтобы получить уровень на баре подтверждения, используйте FractalSwingShelf.</value>
+    <value>По отметкам удобно находить повороты на графике. Чтобы использовать уровень в стратегии, подключите блок «Фрактал с подтверждением».</value>
   </data>
   <data name="FractalSwing.Plot" xml:space="preserve">
     <value>Plot as points on the source scale.</value>
@@ -184,7 +184,7 @@
     <value>FractalSwingShelf. Confirmed level</value>
   </data>
   <data name="FractalSwingShelf.Name.ru" xml:space="preserve">
-    <value>FractalSwingShelf. Подтверждённый уровень</value>
+    <value>Фрактал с подтверждением</value>
   </data>
   <data name="FractalSwingShelf.Description" xml:space="preserve">
     <value>Holds the last swing value from the confirmation bar until the next confirmation.</value>
@@ -193,7 +193,7 @@
     <value>Holds the last swing value from the confirmation bar until the next confirmation.</value>
   </data>
   <data name="FractalSwingShelf.Description.ru" xml:space="preserve">
-    <value>Показывает значение экстремума с бара подтверждения до следующего подтверждения.</value>
+    <value>Показывает уровень вершины или впадины с бара подтверждения и сохраняет его до следующего подтверждённого фрактала.</value>
   </data>
   <data name="FractalSwingShelf.Formula" xml:space="preserve">
     <value>A high is at least as large as every value on the left and strictly larger than every value on the right. Reverse the comparisons for a low.</value>
@@ -211,7 +211,7 @@
     <value>The first level appears on the last bar needed to confirm the swing. The result can change while that bar is forming.</value>
   </data>
   <data name="FractalSwingShelf.Meaning.ru" xml:space="preserve">
-    <value>Первый уровень появляется на последнем из баров справа, которые подтверждают экстремум. Пока этот бар формируется, результат может измениться.</value>
+    <value>Бар подтверждения — последний из баров справа, по которым индикатор проверяет фрактал. Пока этот бар открыт, результат может измениться.</value>
   </data>
   <data name="FractalSwingShelf.Plot" xml:space="preserve">
     <value>Plot as a step line on the source scale.</value>

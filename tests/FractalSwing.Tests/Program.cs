@@ -1,5 +1,7 @@
 using System.Diagnostics;
 using System.Globalization;
+using TSLab.Script.Handlers;
+using TSLab.Script.Handlers.Options;
 using TSLabIndicators;
 
 const double Gap = double.NaN;
@@ -15,6 +17,26 @@ foreach (var type in new[] { typeof(FractalSwing), typeof(FractalSwingShelf) })
 {
     if (type.FullName != "TSLabIndicators." + type.Name || type.Assembly.GetName().Name != "TSLabIndicators")
         throw new Exception($"Unexpected script identity for {type.Name}");
+    // A translated caption must not change the type saved in a .tscript.
+    var expected = type == typeof(FractalSwing)
+        ? (Ru: "Фрактал", En: "FractalSwing. Swing points")
+        : (Ru: "Фрактал с подтверждением", En: "FractalSwingShelf. Confirmed level");
+    var diagramName = type.CustomAttributes.Single(a => a.AttributeType.Name == "LocalizedHandlerNameAttribute");
+    var actualName = type.GetCustomAttributes(diagramName.AttributeType, false).Single();
+    if (!Equals(diagramName.ConstructorArguments[0].Value, type.Name) ||
+        !Equals(diagramName.ConstructorArguments[1].Value, expected.Ru) ||
+        !Equals(diagramName.AttributeType.GetProperty("Name")?.GetValue(actualName),
+            TSLab.Utils.RM.CurrentCulture.TwoLetterISOLanguageName == "ru" ? expected.Ru : type.Name))
+        throw new Exception($"Unexpected diagram caption for {type.Name}");
+    foreach (var (language, locale, caption) in new[] { ("ru", Constants.Ru, expected.Ru), ("en", Constants.En, expected.En) })
+    {
+        var helper = type.CustomAttributes.Single(a => a.AttributeType == typeof(HelperNameAttribute) &&
+            a.NamedArguments.Any(p => p.MemberName == nameof(HelperNameAttribute.Language) &&
+                Equals(p.TypedValue.Value, locale)));
+        if (!Equals(helper.ConstructorArguments[0].Value, caption) ||
+            resources.GetString($"{type.Name}.Name.{language}", CultureInfo.InvariantCulture) != caption)
+            throw new Exception($"Unexpected {language} caption for {type.Name}");
+    }
     var keys = new List<string> { "Name", "Description", "Formula", "Meaning", "Plot" };
     foreach (string param in new[] { "LeftBars", "RightBars", "SwingMode" })
         keys.AddRange(new[] { param + ".Name", param + ".Description", param + ".Effect" });
@@ -75,6 +97,8 @@ Equal(mark.Execute(sample[..4]), [Gap, Gap, Gap, Gap], "early mark");
 Equal(shelf.Execute(sample[..4]), [Gap, Gap, Gap, Gap], "early level");
 Equal(mark.Execute(sample), [Gap, Gap, 5, Gap, Gap], "delayed mark");
 Equal(shelf.Execute(sample), [Gap, Gap, Gap, Gap, 5], "confirmation");
+Equal(mark.Execute([1, 5, 5, 4, 3]), [Gap, Gap, 5, Gap, Gap], "left tie on bar 3");
+Equal(shelf.Execute([1, 5, 5, 4, 3]), [Gap, Gap, Gap, Gap, 5], "left tie confirmed on bar 5");
 sample[4] = 5; // a changing last bar can invalidate a provisional high
 Equal(mark.Execute(sample), [Gap, Gap, Gap, Gap, Gap], "open bar");
 SelectMode(1, 1, "High");
