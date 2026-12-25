@@ -1500,4 +1500,103 @@
   <data name="KaufmanAdaptiveSMA.RoundToEven.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок округляет 2,5 до 3, а при установленном флажке — до 2. В обоих случаях 3,5 округляется до 4.</value>
   </data>
+  <data name="KaufmanEfficiencyRatio.Name" xml:space="preserve">
+    <value>Kaufman efficiency ratio (vvTSLtools)</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Name.en" xml:space="preserve">
+    <value>Kaufman efficiency ratio (vvTSLtools)</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Name.ru" xml:space="preserve">
+    <value>Коэффициент эффективности Кауфмана (vvTSLtools)</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Description" xml:space="preserve">
+    <value>Measures how consistently the price moved in one direction. Without smoothing, the ratio is 1 if the price rose or fell without reversing or stayed flat for the entire period. Compare the first and last prices to determine the direction.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Description.en" xml:space="preserve">
+    <value>Measures how consistently the price moved in one direction. Without smoothing, the ratio is 1 if the price rose or fell without reversing or stayed flat for the entire period. Compare the first and last prices to determine the direction.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Description.ru" xml:space="preserve">
+    <value>Показывает, насколько последовательно цена двигалась в одну сторону. Без сглаживания коэффициент равен единице, если цена весь период росла без откатов, падала без отскоков или не менялась. Чтобы определить направление, сравните цены в начале и конце периода.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Formula" xml:space="preserve">
+    <value>The block divides the absolute difference between the last and first prices by the sum of the absolute changes between consecutive bars. If the numerator is zero, the block replaces it with 10⁻⁹. The same rule applies to the denominator.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Formula.en" xml:space="preserve">
+    <value>The block divides the absolute difference between the last and first prices by the sum of the absolute changes between consecutive bars. If the numerator is zero, the block replaces it with 10⁻⁹. The same rule applies to the denominator.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Formula.ru" xml:space="preserve">
+    <value>Блок делит модуль разности между последней и первой ценой на сумму модулей изменений цены между соседними барами. Если числитель равен нулю, блок заменяет его на 10⁻⁹. То же правило действует для знаменателя.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Meaning" xml:space="preserve">
+    <value>If the price fluctuates and returns to its starting point, the unsmoothed ratio is usually close to zero. For very small fluctuations, replacing zero with 10⁻⁹ can give a result greater than 1.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Meaning.en" xml:space="preserve">
+    <value>If the price fluctuates and returns to its starting point, the unsmoothed ratio is usually close to zero. For very small fluctuations, replacing zero with 10⁻⁹ can give a result greater than 1.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Meaning.ru" xml:space="preserve">
+    <value>Если после колебаний цена вернулась к исходному значению, коэффициент без сглаживания обычно близок к нулю. При очень малых колебаниях замена нуля на 10⁻⁹ может дать результат больше единицы.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Plot" xml:space="preserve">
+    <value>Plot the ratio in a separate pane below the price chart.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Plot.en" xml:space="preserve">
+    <value>Plot the ratio in a separate pane below the price chart.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.Plot.ru" xml:space="preserve">
+    <value>Выведите коэффициент на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Name" xml:space="preserve">
+    <value>ER period</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Name.en" xml:space="preserve">
+    <value>ER period</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Name.ru" xml:space="preserve">
+    <value>Период ER</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Description" xml:space="preserve">
+    <value>The number of price changes between consecutive bars. The default is 10 changes. The block returns zero for the first 10 bars and calculates the first ratio on bar 11.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Description.en" xml:space="preserve">
+    <value>The number of price changes between consecutive bars. The default is 10 changes. The block returns zero for the first 10 bars and calculates the first ratio on bar 11.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Description.ru" xml:space="preserve">
+    <value>Число изменений цены между соседними барами. По умолчанию блок учитывает 10 изменений. На первых 10 барах он выдаёт ноль, а на 11-м впервые рассчитывает коэффициент.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Effect" xml:space="preserve">
+    <value>A longer period includes earlier price moves.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Effect.en" xml:space="preserve">
+    <value>A longer period includes earlier price moves.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.ERperiod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт попадают более ранние движения цены.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Description" xml:space="preserve">
+    <value>At 0 (the default), the block shows the original ratio. A positive value sets the period for JMA smoothing.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Description.en" xml:space="preserve">
+    <value>At 0 (the default), the block shows the original ratio. A positive value sets the period for JMA smoothing.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Description.ru" xml:space="preserve">
+    <value>При нуле (по умолчанию) блок показывает исходный коэффициент. Положительное значение задаёт период сглаживания по алгоритму JMA.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Effect" xml:space="preserve">
+    <value>Smoothing can reduce short-term fluctuations and delay the line’s response. Even if the price stays flat for the entire ER period, the smoothed reading may differ from 1.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Effect.en" xml:space="preserve">
+    <value>Smoothing can reduce short-term fluctuations and delay the line’s response. Even if the price stays flat for the entire ER period, the smoothed reading may differ from 1.</value>
+  </data>
+  <data name="KaufmanEfficiencyRatio.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Сглаживание может уменьшить кратковременные колебания линии и замедлить её реакцию. Даже если цена не менялась весь период ER, сглаженное значение может отличаться от единицы.</value>
+  </data>
 </root>

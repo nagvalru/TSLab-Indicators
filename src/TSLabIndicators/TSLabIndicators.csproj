@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.13.0.0</FileVersion>
-    <Version>1.13.0</Version>
+    <FileVersion>1.14.0.0</FileVersion>
+    <Version>1.14.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -28,6 +28,8 @@
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LinearRegressionEndpoint.cs" />
     <Compile Include="..\..\Indicators\TSMADOscillator\TSMADOscillator.cs" />
+    <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\KaufmanEfficiencyRatio.cs" />
+    <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\FractalSwing.cs" />
