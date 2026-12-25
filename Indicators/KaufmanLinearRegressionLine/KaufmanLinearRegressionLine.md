@@ -40,8 +40,8 @@ The indicator is intended for Kaufman-style systems where the trading signal is 
 
 ## External links
 
-- [BTC trend system on TSVerse](https://www.tsverse.pro/en/showcase/strategies/59)
+- [BTC trend system on TSVerse](https://www.tsverse.pro/en/showcase/strategies/59/?ref=4ab9f2-a1974b)
 
 ## Внешние ссылки
 
-- [BTC трендовая система на TSVerse](https://www.tsverse.pro/ru/showcase/strategies/59)
+- [BTC трендовая система на TSVerse](https://www.tsverse.pro/ru/showcase/strategies/59/?ref=4ab9f2-a1974b)

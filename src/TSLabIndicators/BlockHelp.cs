@@ -40,8 +40,8 @@ internal sealed class BlockHelperDescriptionAttribute(string key, string languag
 [AttributeUsage(AttributeTargets.Class, AllowMultiple = true)]
 internal sealed class TSVerseLinkAttribute(string language) : HelperLinkAttribute(
     language == Constants.Ru
-        ? "https://www.tsverse.pro/ru/showcase/strategies/59"
-        : "https://www.tsverse.pro/en/showcase/strategies/59",
+        ? "https://www.tsverse.pro/ru/showcase/strategies/59/?ref=4ab9f2-a1974b"
+        : "https://www.tsverse.pro/en/showcase/strategies/59/?ref=4ab9f2-a1974b",
     BlockHelp.Read("TSVerse.Name", language), language)
 {
 }

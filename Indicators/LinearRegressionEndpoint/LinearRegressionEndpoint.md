@@ -32,4 +32,4 @@
 
 ## Внешние ссылки
 
-- [BTC трендовая система на TSVerse](https://www.tsverse.pro/ru/showcase/strategies/59)
+- [BTC трендовая система на TSVerse](https://www.tsverse.pro/ru/showcase/strategies/59/?ref=4ab9f2-a1974b)

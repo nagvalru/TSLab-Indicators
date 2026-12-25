@@ -36,7 +36,7 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
         if (links.Count != 2)
             throw new Exception($"Expected exactly one link per language on {type.Name}");
         var link = links.Single(a => a.Language == language);
-        if (link.Link != $"https://www.tsverse.pro/{code}/showcase/strategies/59" ||
+        if (link.Link != $"https://www.tsverse.pro/{code}/showcase/strategies/59/?ref=4ab9f2-a1974b" ||
             link.Name != Read("TSVerse.Name"))
             throw new Exception($"Missing or incorrect {code} TSVerse link on {type.Name}");
     }
