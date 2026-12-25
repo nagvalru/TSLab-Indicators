@@ -2625,4 +2625,103 @@
   <data name="Chinkou.KijunPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше сдвиг, тем дальше влево смещается каждая точка и тем больше нулей в конце ряда.</value>
   </data>
+  <data name="SenkouA.Name" xml:space="preserve">
+    <value>Senkou Span A</value>
+  </data>
+  <data name="SenkouA.Name.en" xml:space="preserve">
+    <value>Senkou Span A</value>
+  </data>
+  <data name="SenkouA.Name.ru" xml:space="preserve">
+    <value>Линия Сенкоу А</value>
+  </data>
+  <data name="SenkouA.Description" xml:space="preserve">
+    <value>Senkou Span A forms one edge of the Ichimoku Cloud, the area between Senkou Span A and Senkou Span B.</value>
+  </data>
+  <data name="SenkouA.Description.en" xml:space="preserve">
+    <value>Senkou Span A forms one edge of the Ichimoku Cloud, the area between Senkou Span A and Senkou Span B.</value>
+  </data>
+  <data name="SenkouA.Description.ru" xml:space="preserve">
+    <value>Линия Сенкоу А образует одну из двух границ облака Ишимоку. Облаком называют область между линиями Сенкоу А и Сенкоу Б.</value>
+  </data>
+  <data name="SenkouA.Formula" xml:space="preserve">
+    <value>For each period, the indicator finds the midpoint between the highest high and the lowest low. The default Tenkan period is 9 bars and the default Kijun period is 26 bars. The indicator averages the two midpoints and shifts the result one Kijun period to the right.</value>
+  </data>
+  <data name="SenkouA.Formula.en" xml:space="preserve">
+    <value>For each period, the indicator finds the midpoint between the highest high and the lowest low. The default Tenkan period is 9 bars and the default Kijun period is 26 bars. The indicator averages the two midpoints and shifts the result one Kijun period to the right.</value>
+  </data>
+  <data name="SenkouA.Formula.ru" xml:space="preserve">
+    <value>Для каждого периода индикатор находит середину между самой высокой и самой низкой ценой. По умолчанию период Тенкан равен 9 барам, а период Киджун — 26. Индикатор усредняет обе середины и сдвигает результат вправо на один период Киджун.</value>
+  </data>
+  <data name="SenkouA.Meaning" xml:space="preserve">
+    <value>With the default settings, the first 52 values are zero. Starting on bar 53, the line shows the level calculated 26 bars earlier. Adding new bars leaves earlier readings unchanged as long as the prices, start of the price history and settings stay the same.</value>
+  </data>
+  <data name="SenkouA.Meaning.en" xml:space="preserve">
+    <value>With the default settings, the first 52 values are zero. Starting on bar 53, the line shows the level calculated 26 bars earlier. Adding new bars leaves earlier readings unchanged as long as the prices, start of the price history and settings stay the same.</value>
+  </data>
+  <data name="SenkouA.Meaning.ru" xml:space="preserve">
+    <value>При стандартных настройках первые 52 значения равны нулю. Начиная с 53-го бара линия показывает уровень, рассчитанный 26 баров назад. Добавление новых баров не меняет прежние показания, если цены, начало истории и настройки остаются теми же.</value>
+  </data>
+  <data name="SenkouA.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the line on the price scale. Choose a line style that hides zeros. The line ends at the instrument’s last bar.</value>
+  </data>
+  <data name="SenkouA.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the line on the price scale. Choose a line style that hides zeros. The line ends at the instrument’s last bar.</value>
+  </data>
+  <data name="SenkouA.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на шкалу цены. Выберите стиль линии, который скрывает нули. Линия заканчивается на последнем баре инструмента.</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Name" xml:space="preserve">
+    <value>Tenkan period</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Name.en" xml:space="preserve">
+    <value>Tenkan period</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Name.ru" xml:space="preserve">
+    <value>Период Тенкан</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to find the midpoint of the first price range. The default is 9.</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the midpoint of the first price range. The default is 9.</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта середины первого ценового диапазона. По умолчанию 9.</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Effect" xml:space="preserve">
+    <value>Increasing the period keeps earlier highs and lows in the calculation longer. The shift stays the same.</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps earlier highs and lows in the calculation longer. The shift stays the same.</value>
+  </data>
+  <data name="SenkouA.TenkanPeriod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода прежние максимумы и минимумы дольше остаются в расчёте. Сдвиг линии не меняется.</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Name" xml:space="preserve">
+    <value>Kijun period</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Name.en" xml:space="preserve">
+    <value>Kijun period</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Name.ru" xml:space="preserve">
+    <value>Период Киджун</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to find the midpoint of the second price range. The indicator shifts the line to the right by the same number of bars. The default is 26.</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the midpoint of the second price range. The indicator shifts the line to the right by the same number of bars. The default is 26.</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта середины второго ценового диапазона. На столько же баров индикатор сдвигает линию вправо. По умолчанию 26.</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Effect" xml:space="preserve">
+    <value>A longer period shifts the line farther to the right. The number of initial zeros is twice the Kijun period. The first calculated level appears on bar 53 for a period of 26 and on bar 101 for a period of 50.</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period shifts the line farther to the right. The number of initial zeros is twice the Kijun period. The first calculated level appears on bar 53 for a period of 26 and on bar 101 for a period of 50.</value>
+  </data>
+  <data name="SenkouA.KijunPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дальше вправо сдвигается линия. Число нулей в начале ряда равно удвоенному периоду Киджун. При периоде 26 первый расчётный уровень появится на 53-м баре, при периоде 50 — на 101-м.</value>
+  </data>
 </root>
