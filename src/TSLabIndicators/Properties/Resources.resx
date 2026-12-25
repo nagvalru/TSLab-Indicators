@@ -1599,4 +1599,103 @@
   <data name="KaufmanEfficiencyRatio.postSmooth.Effect.ru" xml:space="preserve">
     <value>Сглаживание может уменьшить кратковременные колебания линии и замедлить её реакцию. Даже если цена не менялась весь период ER, сглаженное значение может отличаться от единицы.</value>
   </data>
+  <data name="KaufmanVolatility.Name" xml:space="preserve">
+    <value>Kaufman volatility (vvTSLtools)</value>
+  </data>
+  <data name="KaufmanVolatility.Name.en" xml:space="preserve">
+    <value>Kaufman volatility (vvTSLtools)</value>
+  </data>
+  <data name="KaufmanVolatility.Name.ru" xml:space="preserve">
+    <value>Волатильность по Кауфману (vvTSLtools)</value>
+  </data>
+  <data name="KaufmanVolatility.Description" xml:space="preserve">
+    <value>Adds up the absolute price changes between consecutive bars. A rise of three points and a fall of two contribute five points in total. Compare the first and last prices to determine the direction.</value>
+  </data>
+  <data name="KaufmanVolatility.Description.en" xml:space="preserve">
+    <value>Adds up the absolute price changes between consecutive bars. A rise of three points and a fall of two contribute five points in total. Compare the first and last prices to determine the direction.</value>
+  </data>
+  <data name="KaufmanVolatility.Description.ru" xml:space="preserve">
+    <value>Складывает изменения цены между соседними барами без учёта направления. Рост на три пункта и снижение на два дают в сумме пять пунктов. Чтобы узнать направление движения, сравните цены в начале и конце периода.</value>
+  </data>
+  <data name="KaufmanVolatility.Formula" xml:space="preserve">
+    <value>The block adds up the absolute differences between consecutive values over the selected period. If all the values are the same, the sum before smoothing is zero.</value>
+  </data>
+  <data name="KaufmanVolatility.Formula.en" xml:space="preserve">
+    <value>The block adds up the absolute differences between consecutive values over the selected period. If all the values are the same, the sum before smoothing is zero.</value>
+  </data>
+  <data name="KaufmanVolatility.Formula.ru" xml:space="preserve">
+    <value>Блок складывает модули разностей между соседними значениями за выбранный период. Если все значения одинаковы, сумма до сглаживания равна нулю.</value>
+  </data>
+  <data name="KaufmanVolatility.Meaning" xml:space="preserve">
+    <value>The result uses the same units as the input series. For example, closing prices in dollars give a sum in dollars. The block does not convert changes to percentages. The sum can be large even if the price returns to its starting point.</value>
+  </data>
+  <data name="KaufmanVolatility.Meaning.en" xml:space="preserve">
+    <value>The result uses the same units as the input series. For example, closing prices in dollars give a sum in dollars. The block does not convert changes to percentages. The sum can be large even if the price returns to its starting point.</value>
+  </data>
+  <data name="KaufmanVolatility.Meaning.ru" xml:space="preserve">
+    <value>Результат выражен в единицах входного ряда. Например, если цены закрытия заданы в рублях, сумма тоже получится в рублях. Блок не переводит изменения в проценты. Даже если цена вернулась к исходному значению, сумма может быть большой.</value>
+  </data>
+  <data name="KaufmanVolatility.Plot" xml:space="preserve">
+    <value>Plot the sum in a separate pane below the price chart.</value>
+  </data>
+  <data name="KaufmanVolatility.Plot.en" xml:space="preserve">
+    <value>Plot the sum in a separate pane below the price chart.</value>
+  </data>
+  <data name="KaufmanVolatility.Plot.ru" xml:space="preserve">
+    <value>Выведите сумму на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Description" xml:space="preserve">
+    <value>The number of changes to add up. With the default period of 10, the block returns zero for the first 11 bars. On bar 12 it calculates the first sum using the 10 changes between the values on bars 2 through 12.</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Description.en" xml:space="preserve">
+    <value>The number of changes to add up. With the default period of 10, the block returns zero for the first 11 bars. On bar 12 it calculates the first sum using the 10 changes between the values on bars 2 through 12.</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Description.ru" xml:space="preserve">
+    <value>Число изменений, которые блок складывает. При периоде 10 (по умолчанию) на первых 11 барах блок показывает ноль. На 12-м баре он впервые складывает 10 изменений, используя значения со 2-го по 12-й бар.</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Effect" xml:space="preserve">
+    <value>A longer period includes earlier changes in the sum. Use the same period when comparing readings.</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Effect.en" xml:space="preserve">
+    <value>A longer period includes earlier changes in the sum. Use the same period when comparing readings.</value>
+  </data>
+  <data name="KaufmanVolatility.ERperiod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в сумму входят более ранние изменения. Сравнивайте показания при одном и том же периоде.</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Description" xml:space="preserve">
+    <value>At 0 (the default), the block displays the original sum. A positive value sets the period of the Jurik moving average (JMA) used to smooth the sum.</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Description.en" xml:space="preserve">
+    <value>At 0 (the default), the block displays the original sum. A positive value sets the period of the Jurik moving average (JMA) used to smooth the sum.</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Description.ru" xml:space="preserve">
+    <value>При нуле (по умолчанию) блок показывает исходную сумму. Положительное значение задаёт период сглаживания суммы с помощью скользящей средней Юрика (JMA).</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Effect" xml:space="preserve">
+    <value>Smoothing can reduce short-term fluctuations and delay the line’s response to a price jump.</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Effect.en" xml:space="preserve">
+    <value>Smoothing can reduce short-term fluctuations and delay the line’s response to a price jump.</value>
+  </data>
+  <data name="KaufmanVolatility.smooth.Effect.ru" xml:space="preserve">
+    <value>Сглаживание может уменьшить кратковременные колебания линии и задержать её реакцию на скачок цены.</value>
+  </data>
 </root>
