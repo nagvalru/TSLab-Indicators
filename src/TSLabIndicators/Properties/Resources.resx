@@ -2094,4 +2094,184 @@
   <data name="GeometricMean.Period.Effect.ru" xml:space="preserve">
     <value>При периоде 1 блок всегда возвращает входное значение без изменений. Если период больше 1, блок начинает рассчитывать среднее на следующем баре после первого полного периода. При периоде 15 в первый расчёт входят бары со второго по шестнадцатый.</value>
   </data>
+  <data name="KeltnerBands.Name" xml:space="preserve">
+    <value>Keltner Channels</value>
+  </data>
+  <data name="KeltnerBands.Name.en" xml:space="preserve">
+    <value>Keltner Channels</value>
+  </data>
+  <data name="KeltnerBands.Name.ru" xml:space="preserve">
+    <value>Канал Кельтнера</value>
+  </data>
+  <data name="KeltnerBands.Description" xml:space="preserve">
+    <value>The block returns one line of the channel, the upper band by default. Each bar’s typical price is the average of its high, low and close. A moving average of these prices forms the middle line.</value>
+  </data>
+  <data name="KeltnerBands.Description.en" xml:space="preserve">
+    <value>The block returns one line of the channel, the upper band by default. Each bar’s typical price is the average of its high, low and close. A moving average of these prices forms the middle line.</value>
+  </data>
+  <data name="KeltnerBands.Description.ru" xml:space="preserve">
+    <value>Блок выводит одну линию канала Кельтнера. По умолчанию это верхняя граница. Для каждого бара индикатор находит типичную цену — среднее арифметическое максимума, минимума и цены закрытия. Скользящая средняя этих цен образует среднюю линию канала.</value>
+  </data>
+  <data name="KeltnerBands.Formula" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices. These are the current bar’s high and low and the previous bar’s close. The indicator smooths true range to get the average true range (ATR). ATR is zero on the first bar.</value>
+  </data>
+  <data name="KeltnerBands.Formula.en" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices. These are the current bar’s high and low and the previous bar’s close. The indicator smooths true range to get the average true range (ATR). ATR is zero on the first bar.</value>
+  </data>
+  <data name="KeltnerBands.Formula.ru" xml:space="preserve">
+    <value>Истинный диапазон — разность между наибольшей и наименьшей из трёх цен. В расчёт входят максимум и минимум текущего бара и цена закрытия предыдущего. Индикатор сглаживает истинный диапазон и получает средний истинный диапазон (ATR). На первом баре ATR равен нулю.</value>
+  </data>
+  <data name="KeltnerBands.Meaning" xml:space="preserve">
+    <value>The distance from the middle line to each band is ATR times the multiplier. The indicator adds this distance to the middle line for the upper band and subtracts it for the lower band. With the multiplier held constant, the channel widens as ATR increases.</value>
+  </data>
+  <data name="KeltnerBands.Meaning.en" xml:space="preserve">
+    <value>The distance from the middle line to each band is ATR times the multiplier. The indicator adds this distance to the middle line for the upper band and subtracts it for the lower band. With the multiplier held constant, the channel widens as ATR increases.</value>
+  </data>
+  <data name="KeltnerBands.Meaning.ru" xml:space="preserve">
+    <value>Расстояние от средней линии до каждой границы равно произведению ATR и множителя. Для верхней границы индикатор прибавляет это расстояние к значению средней линии, для нижней — вычитает. При постоянном множителе канал расширяется с ростом ATR.</value>
+  </data>
+  <data name="KeltnerBands.Plot" xml:space="preserve">
+    <value>Connect the instrument to three instances of the block. Select a different line for each and plot all three on the candlestick price scale. Keep the other settings the same.</value>
+  </data>
+  <data name="KeltnerBands.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to three instances of the block. Select a different line for each and plot all three on the candlestick price scale. Keep the other settings the same.</value>
+  </data>
+  <data name="KeltnerBands.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к трём экземплярам блока. Выберите для каждого свою линию и выведите их на одну шкалу со свечами. Остальные настройки у всех трёх блоков должны совпадать.</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Description" xml:space="preserve">
+    <value>The multiplier sets the distance from the middle line to each band in units of average true range (ATR). The default is 2.</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Description.en" xml:space="preserve">
+    <value>The multiplier sets the distance from the middle line to each band in units of average true range (ATR). The default is 2.</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Description.ru" xml:space="preserve">
+    <value>Множитель задаёт расстояние от средней линии до каждой границы в единицах среднего истинного диапазона (ATR). По умолчанию множитель равен 2.</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Effect" xml:space="preserve">
+    <value>Doubling the multiplier doubles the distance to each band without moving the middle line.</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Effect.en" xml:space="preserve">
+    <value>Doubling the multiplier doubles the distance to each band without moving the middle line.</value>
+  </data>
+  <data name="KeltnerBands.AtrCoeff.Effect.ru" xml:space="preserve">
+    <value>Если увеличить множитель вдвое, расстояние до каждой границы удвоится. Середина останется на месте.</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Description" xml:space="preserve">
+    <value>The smoothing period for true range, in bars. The default is 10.</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Description.en" xml:space="preserve">
+    <value>The smoothing period for true range, in bars. The default is 10.</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания истинного диапазона в барах. По умолчанию 10.</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Effect" xml:space="preserve">
+    <value>With a longer period, the channel width responds more slowly to a sharp price move.</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Effect.en" xml:space="preserve">
+    <value>With a longer period, the channel width responds more slowly to a sharp price move.</value>
+  </data>
+  <data name="KeltnerBands.AtrPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде ширина канала медленнее меняется после резкого движения цены.</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Description" xml:space="preserve">
+    <value>Select the channel line. Use 0 for the middle line, 1 for the upper band (default) or 2 for the lower band.</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Description.en" xml:space="preserve">
+    <value>Select the channel line. Use 0 for the middle line, 1 for the upper band (default) or 2 for the lower band.</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Description.ru" xml:space="preserve">
+    <value>Выберите линию канала. Введите 0 для средней линии, 1 для верхней границы или 2 для нижней. По умолчанию выбрана верхняя граница.</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Effect" xml:space="preserve">
+    <value>Changing the selected line leaves the position and width of the channel unchanged.</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Effect.en" xml:space="preserve">
+    <value>Changing the selected line leaves the position and width of the channel unchanged.</value>
+  </data>
+  <data name="KeltnerBands.BandMode.Effect.ru" xml:space="preserve">
+    <value>Выбор линии не меняет положение канала и его ширину.</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Name" xml:space="preserve">
+    <value>Average type</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Name.en" xml:space="preserve">
+    <value>Average type</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Name.ru" xml:space="preserve">
+    <value>Метод усреднения</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Description" xml:space="preserve">
+    <value>Choose how to calculate the middle line. Use 0 for a simple moving average, 1 for a simple moving average delayed by half a period, 2 for an exponential moving average (default), 3 for a linearly weighted moving average, 4 for the Jurik moving average (JMA), 5 for the Hull moving average, 6 for an adaptive moving average or 7 for the endpoint of a linear regression line.</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Description.en" xml:space="preserve">
+    <value>Choose how to calculate the middle line. Use 0 for a simple moving average, 1 for a simple moving average delayed by half a period, 2 for an exponential moving average (default), 3 for a linearly weighted moving average, 4 for the Jurik moving average (JMA), 5 for the Hull moving average, 6 for an adaptive moving average or 7 for the endpoint of a linear regression line.</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Description.ru" xml:space="preserve">
+    <value>Выберите способ расчёта средней линии. 0 — простая скользящая средняя, 1 — простая скользящая средняя с задержкой на половину периода, 2 — экспоненциальная средняя (по умолчанию), 3 — линейно-взвешенная средняя, 4 — средняя Юрика (JMA), 5 — средняя Халла, 6 — адаптивная средняя, 7 — конечная точка линии линейной регрессии.</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Effect" xml:space="preserve">
+    <value>In mode 1, the block rounds the delay down to a whole number of bars. In modes 1, 3, 5 and 7, the block returns NaN until enough bars are available. The line does not appear on those bars.</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Effect.en" xml:space="preserve">
+    <value>In mode 1, the block rounds the delay down to a whole number of bars. In modes 1, 3, 5 and 7, the block returns NaN until enough bars are available. The line does not appear on those bars.</value>
+  </data>
+  <data name="KeltnerBands.MaMode.Effect.ru" xml:space="preserve">
+    <value>В режиме 1 блок округляет задержку вниз до целого числа баров. В режимах 1, 3, 5 и 7, пока данных недостаточно, блок возвращает NaN. На этих барах линия не отображается.</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Name" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Name.en" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период средней</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Description" xml:space="preserve">
+    <value>The period used to calculate the middle line, in bars. The default is 20.</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Description.en" xml:space="preserve">
+    <value>The period used to calculate the middle line, in bars. The default is 20.</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Период расчёта средней линии канала в барах. По умолчанию он равен 20.</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Effect" xml:space="preserve">
+    <value>A longer exponential moving average period gives the latest bar less weight. This setting does not affect the channel width.</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer exponential moving average period gives the latest bar less weight. This setting does not affect the channel width.</value>
+  </data>
+  <data name="KeltnerBands.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период экспоненциальной средней, тем меньше влияет на неё последний бар. Ширина канала от этого периода не зависит.</value>
+  </data>
 </root>
