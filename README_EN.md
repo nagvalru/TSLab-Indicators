@@ -22,7 +22,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - `KaufmanAdaptiveLowest` – adaptive lowest low over a variable period.
 - `HasActivePositionByName` – checks for an active position by entry block name.
 - [Kaufman Linear Regression Line](Indicators/KaufmanLinearRegressionLine/KaufmanLinearRegressionLine.cs) fits a straight line to the latest input values once a full period is available. The offset selects a point on the line. The result always stays on the current bar. With zero offset and the same period, the indicator uses the same formula as Linear Regression Endpoint.
-- `LinearRegressionEndpoint` – value of the linear regression line at the last point of a moving window.
+- [Linear Regression Endpoint](Indicators/LinearRegressionEndpoint/LinearRegressionEndpoint.cs) fits a straight line to the input values over the selected period and returns its value at the current bar. Until enough bars are available, the block returns the input unchanged.
 - `TSMADOscillator` – Kaufman A/D oscillator (`DRF`) calculated from `Open`, `High`, `Low`, `Close`.
 - `ExponentialAlphaSmoother` – recursive exponential smoothing with a direct `alpha` parameter.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) — a consecutive-loss counter that resets on each new instrument chart day.

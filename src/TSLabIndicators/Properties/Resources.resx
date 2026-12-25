@@ -808,49 +808,49 @@
     <value>Чем больше период, тем больше прошлых значений учитывает блок. Линия обычно медленнее реагирует на разворот.</value>
   </data>
   <data name="LinearRegressionEndpoint.Name" xml:space="preserve">
-    <value>Linear regression endpoint</value>
+    <value>Linear Regression Endpoint</value>
   </data>
   <data name="LinearRegressionEndpoint.Name.en" xml:space="preserve">
-    <value>Linear regression endpoint</value>
+    <value>Linear Regression Endpoint</value>
   </data>
   <data name="LinearRegressionEndpoint.Name.ru" xml:space="preserve">
     <value>Конечная точка линейной регрессии</value>
   </data>
   <data name="LinearRegressionEndpoint.Description" xml:space="preserve">
-    <value>Fits a regression line to the most recent bars and returns its value on the current bar. Until a full period is available, it returns the input value.</value>
+    <value>Fits a straight line to the input values over the last n bars, where n is the period. The block returns the value of the line at the current bar. On the first n − 1 bars, it returns the input unchanged.</value>
   </data>
   <data name="LinearRegressionEndpoint.Description.en" xml:space="preserve">
-    <value>Fits a regression line to the most recent bars and returns its value on the current bar. Until a full period is available, it returns the input value.</value>
+    <value>Fits a straight line to the input values over the last n bars, where n is the period. The block returns the value of the line at the current bar. On the first n − 1 bars, it returns the input unchanged.</value>
   </data>
   <data name="LinearRegressionEndpoint.Description.ru" xml:space="preserve">
-    <value>Строит прямую линейной регрессии по последним барам и возвращает её значение на текущем баре. Пока баров меньше, чем задано в параметре «Период», блок возвращает исходное значение.</value>
+    <value>Строит прямую по входным значениям за последние n баров, где n — период. Блок показывает значение прямой на текущем баре. На первых n − 1 барах он возвращает входное значение без изменений.</value>
   </data>
   <data name="LinearRegressionEndpoint.Formula" xml:space="preserve">
-    <value>y = a + b × (n − 1), where n is the period and a and b are the least-squares intercept and slope.</value>
+    <value>y = a + b × (n − 1). Here n is the period, a is the value of the fitted line at the first bar of the period, and b is the change along the line per bar.</value>
   </data>
   <data name="LinearRegressionEndpoint.Formula.en" xml:space="preserve">
-    <value>y = a + b × (n − 1), where n is the period and a and b are the least-squares intercept and slope.</value>
+    <value>y = a + b × (n − 1). Here n is the period, a is the value of the fitted line at the first bar of the period, and b is the change along the line per bar.</value>
   </data>
   <data name="LinearRegressionEndpoint.Formula.ru" xml:space="preserve">
-    <value>y = a + b × (n − 1), где n — период, a и b — коэффициенты прямой, рассчитанные методом наименьших квадратов.</value>
+    <value>y = a + b × (n − 1), где n — период, a — значение прямой на первом баре периода, b — изменение значения прямой за один бар.</value>
   </data>
   <data name="LinearRegressionEndpoint.Meaning" xml:space="preserve">
-    <value>Once a full period is available, the block fits a new line on each bar and returns its right endpoint.</value>
+    <value>Once a full period is available, the block fits a new line on each bar. TSLab connects the right endpoints of these lines on the chart. Readings on closed bars stay the same if the input history and settings remain unchanged.</value>
   </data>
   <data name="LinearRegressionEndpoint.Meaning.en" xml:space="preserve">
-    <value>Once a full period is available, the block fits a new line on each bar and returns its right endpoint.</value>
+    <value>Once a full period is available, the block fits a new line on each bar. TSLab connects the right endpoints of these lines on the chart. Readings on closed bars stay the same if the input history and settings remain unchanged.</value>
   </data>
   <data name="LinearRegressionEndpoint.Meaning.ru" xml:space="preserve">
-    <value>Когда баров достаточно для расчёта, блок на каждом баре строит новую прямую и показывает её правую конечную точку.</value>
+    <value>Когда баров достаточно, блок на каждом баре строит новую прямую. TSLab соединяет на графике правые концы этих прямых. Если исходные данные и настройки не меняются, показания на закрытых барах сохраняются.</value>
   </data>
   <data name="LinearRegressionEndpoint.Plot" xml:space="preserve">
-    <value>Plot the line alongside the input series.</value>
+    <value>Plot the result alongside the input series on the same scale.</value>
   </data>
   <data name="LinearRegressionEndpoint.Plot.en" xml:space="preserve">
-    <value>Plot the line alongside the input series.</value>
+    <value>Plot the result alongside the input series on the same scale.</value>
   </data>
   <data name="LinearRegressionEndpoint.Plot.ru" xml:space="preserve">
-    <value>Сравните линию с исходным рядом на одном графике.</value>
+    <value>Выведите результат и исходный ряд на один график с общей шкалой.</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Name" xml:space="preserve">
     <value>Period</value>
@@ -862,22 +862,22 @@
     <value>Период</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Description" xml:space="preserve">
-    <value>Number of bars used to fit the line, including the current bar.</value>
+    <value>Number of bars used to fit each line, including the current bar. Range 2 to 500. Default 14.</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Description.en" xml:space="preserve">
-    <value>Number of bars used to fit the line, including the current bar.</value>
+    <value>Number of bars used to fit each line, including the current bar. Range 2 to 500. Default 14.</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Description.ru" xml:space="preserve">
-    <value>Число баров для расчёта прямой, включая текущий.</value>
+    <value>Число баров для расчёта прямой, включая текущий. От 2 до 500, по умолчанию 14.</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Effect" xml:space="preserve">
-    <value>A longer period includes more past values in the fit.</value>
+    <value>With a period of 2, the line passes through both points, so the result equals the current input value. A longer period gives the latest value less weight.</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Effect.en" xml:space="preserve">
-    <value>A longer period includes more past values in the fit.</value>
+    <value>With a period of 2, the line passes through both points, so the result equals the current input value. A longer period gives the latest value less weight.</value>
   </data>
   <data name="LinearRegressionEndpoint.Period.Effect.ru" xml:space="preserve">
-    <value>Чем больше период, тем больше прошлых значений участвует в расчёте.</value>
+    <value>При периоде 2 прямая проходит через обе точки, поэтому результат совпадает с текущим входным значением. Чем больше период, тем меньше вес последнего значения в расчёте.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Name" xml:space="preserve">
     <value>Offset (bars)</value>
