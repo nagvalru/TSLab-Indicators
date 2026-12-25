@@ -1,10 +1,12 @@
-using System;
-using System.Collections.Generic;
 using TSLab.Script.Handlers;
 using TSLab.Script.Handlers.Options;
 using TSLabIndicators;
 
-[HandlerCategory("KaufmanIndicators")]
+// Keep the original global type and both input names for existing scripts.
+[HandlerCategory("Индикаторы · TT")]
+[LocalizedHandlerName("Variable-period highest value", "Максимум за переменный период")]
+[HelperName("Variable-period highest value", Language = Constants.En)]
+[HelperName("Максимум за переменный период", Language = Constants.Ru)]
 [BlockDescription(nameof(KaufmanAdaptiveHighest))]
 [BlockHelperDescription(nameof(KaufmanAdaptiveHighest), Constants.Ru)]
 [BlockHelperDescription(nameof(KaufmanAdaptiveHighest), Constants.En)]
@@ -13,68 +15,59 @@ using TSLabIndicators;
 [InputsCount(2)]
 [Input(0, TemplateTypes.DOUBLE, false, "source")]
 [Input(1, TemplateTypes.DOUBLE, false, "varPeriod")]
+[OutputsCount(1)]
 [OutputType(TemplateTypes.DOUBLE)]
 public sealed class KaufmanAdaptiveHighest : IStreamHandler
 {
+    [HelperName("Round ties to even", Constants.En)]
+    [HelperName("Половины к чётному", Constants.Ru)]
+    [BlockDescription(nameof(KaufmanAdaptiveHighest) + "." + nameof(RoundToEven))]
+    [BlockHelperDescription(nameof(KaufmanAdaptiveHighest) + "." + nameof(RoundToEven), Constants.Ru)]
+    [BlockHelperDescription(nameof(KaufmanAdaptiveHighest) + "." + nameof(RoundToEven), Constants.En)]
+    [HandlerParameter(true, "false", NotOptimized = true)]
+    public bool RoundToEven { get; set; }
+
     public IList<double> Execute(IList<double> source, IList<double> varPeriod)
     {
-        // Нормализуем входные ссылки заранее, чтобы дальше код работал с гарантированно непустыми коллекциями.
-        var sourceValues = source ?? Array.Empty<double>();
-        var periodValues = varPeriod ?? Array.Empty<double>();
-
-        // Определяем длину общей доступной истории.
-        // Индикатор может считать только там, где одновременно доступны оба входных ряда.
-        var count = Math.Min(sourceValues.Count, periodValues.Count);
-
-        // Если доступной истории нет, возвращаем пустой результат без лишних вычислений.
-        if (count <= 0)
+        int count = Math.Min(source?.Count ?? 0, varPeriod?.Count ?? 0);
+        if (count == 0)
             return Array.Empty<double>();
 
-        // Подготавливаем выходной массив.
-        // В него будем записывать найденный максимум на каждом баре.
         var result = new double[count];
-
-        // Последовательно рассчитываем индикатор слева направо по истории.
-        for (var i = 0; i < count; i++)
+        var candidates = new int[count];
+        int size = 0;
+        var rounding = RoundToEven ? MidpointRounding.ToEven : MidpointRounding.AwayFromZero;
+        for (int i = 0; i < count; ++i)
         {
-            // Текущее значение периода может быть дробным, отрицательным или невалидным.
-            // Приводим его к безопасной длине окна отдельной функцией.
-            var window = ClampPeriod(periodValues[i]);
-
-            // Вычисляем левую границу окна.
-            // Если в начале истории баров еще недостаточно, используем все, что уже есть.
-            var start = Math.Max(0, i - window + 1);
-
-            // Начальное значение берем минимально возможным.
-            // Так первое же значение источника внутри окна гарантированно сможет его заменить.
-            var highest = double.MinValue;
-
-            // Просматриваем все значения source внутри текущего адаптивного окна.
-            for (var j = start; j <= i; j++)
+            // A newer equal or higher value outlives every smaller predecessor.
+            // Keep older peaks even outside today's window. It can expand again.
+            double current = source![i];
+            if (!double.IsNaN(current))
             {
-                // Если очередное значение выше текущего максимума,
-                // обновляем максимум окна.
-                if (sourceValues[j] > highest)
-                    highest = sourceValues[j];
+                while (size > 0 && source[candidates[size - 1]] <= current)
+                    --size;
+                candidates[size++] = i;
             }
 
-            // Сохраняем итоговый максимум окна как значение индикатора на текущем баре.
-            result[i] = highest;
+            // Clamp before casting, even when the period exceeds Int32.MaxValue.
+            double p = varPeriod![i];
+            int length = !double.IsFinite(p) || p <= 1 ? 1
+                : p >= i + 1 ? i + 1 : (int)Math.Round(p, rounding);
+            int start = i + 1 - length;
+
+            // Indices increase, values decrease. The first index in range is
+            // the maximum. A window containing only missing values has no peak.
+            int left = 0, right = size;
+            while (left < right)
+            {
+                int middle = left + ((right - left) >> 1);
+                if (candidates[middle] < start)
+                    left = middle + 1;
+                else
+                    right = middle;
+            }
+            result[i] = left == size ? double.NaN : source[candidates[left]];
         }
-
-        // Возвращаем полностью сформированный ряд адаптивных максимумов.
         return result;
-    }
-
-    private static int ClampPeriod(double value)
-    {
-        // NaN и бесконечность не подходят для периода.
-        // В таких случаях принудительно используем минимальное допустимое окно.
-        if (double.IsNaN(value) || double.IsInfinity(value))
-            return 1;
-
-        // Округляем период по обычному математическому правилу.
-        // После этого страхуемся от нуля и отрицательных значений.
-        return Math.Max(1, (int)Math.Round(value, MidpointRounding.AwayFromZero));
     }
 }

@@ -18,7 +18,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Linear regression channel with estimated volume profile](Indicators/LinearRegressionProfile/LinearRegressionProfile.cs) plots the selected line using the most recent bars. It recalculates the entire line with each new bar, so values on earlier bars can change. The block counts the full volume of a bar in each band where the bar’s low falls below the lower edge and its high rises above the upper edge.
 - [Write to file](Indicators/WriteToFile/WriteToFile.cs) saves closed bars in TSLab text format. If you connect only the instrument, the file has nine standard columns. Each numeric series you connect adds one column after `VOL`.
 - `KaufmanAdaptiveSMA` – adaptive simple moving average with a variable period.
-- `KaufmanAdaptiveHighest` – adaptive highest high over a variable period.
+- [Variable-period highest value](Indicators/KaufmanAdaptiveHighest/KaufmanAdaptiveHighest.cs) finds the highest value in the first series. On each bar, the second series sets how many bars to include, counting the current bar. By default, 2.5 rounds to 3. Select **Round ties to even** to round 2.5 to 2.
 - `KaufmanAdaptiveLowest` – adaptive lowest low over a variable period.
 - `HasActivePositionByName` – checks for an active position by entry block name.
 - [Kaufman Linear Regression Line](Indicators/KaufmanLinearRegressionLine/KaufmanLinearRegressionLine.cs) fits a straight line to the latest input values once a full period is available. The offset selects a point on the line. The result always stays on the current bar. With zero offset and the same period, the indicator uses the same formula as Linear Regression Endpoint.
