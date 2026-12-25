@@ -40,8 +40,8 @@ The indicator is intended for Kaufman-style systems where the trading signal is 
 
 ## External links
 
-- [TrendTeam Traders Club](https://trendteam.pro/club)
+- [BTC trend system on TSVerse](https://www.tsverse.pro/en/showcase/strategies/59)
 
 ## Внешние ссылки
 
-- [Клуб трейдеров TrendTeam](https://trendteam.pro/club)
+- [BTC трендовая система на TSVerse](https://www.tsverse.pro/ru/showcase/strategies/59)

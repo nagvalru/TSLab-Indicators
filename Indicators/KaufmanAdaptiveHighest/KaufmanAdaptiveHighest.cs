@@ -1,23 +1,15 @@
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
 using TSLab.Script.Handlers;
+using TSLab.Script.Handlers.Options;
+using TSLabIndicators;
 
 [HandlerCategory("KaufmanIndicators")]
-[Description(
-    "Блок: KaufmanAdaptiveHighest\r\n\r\n" +
-    "Адаптивный максимум на переменном периоде. Блок берет числовой ряд source, " +
-    "считывает на каждом баре длину окна из ряда varPeriod и возвращает максимум на этом окне.\r\n\r\n" +
-    "Параметры\r\n\r\n" +
-    "Без параметров.\r\n\r\n" +
-    "Входы\r\n\r\n" +
-    "• source - число\r\n" +
-    "• varPeriod - число\r\n\r\n" +
-    "Тип выхода\r\n\r\n" +
-    "• Число\r\n\r\n" +
-    "Внешние ссылки\r\n\r\n" +
-    "• Клуб трейдеров TrendTeam\r\n" +
-    "• https://trendteam.pro/club")]
+[BlockDescription(nameof(KaufmanAdaptiveHighest))]
+[BlockHelperDescription(nameof(KaufmanAdaptiveHighest), Constants.Ru)]
+[BlockHelperDescription(nameof(KaufmanAdaptiveHighest), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
 [InputsCount(2)]
 [Input(0, TemplateTypes.DOUBLE, false, "source")]
 [Input(1, TemplateTypes.DOUBLE, false, "varPeriod")]

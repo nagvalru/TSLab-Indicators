@@ -16,13 +16,13 @@
     <value>Убытков подряд за 1 день</value>
   </data>
   <data name="DailyLossStreak.Description" xml:space="preserve">
-    <value>Counts consecutive closed non-positive-profit positions within the current chart day.</value>
+    <value>Counts consecutive positions that closed at a loss or broke even on the current chart date. The count resets when a position closes at a profit or the date changes.</value>
   </data>
   <data name="DailyLossStreak.Description.en" xml:space="preserve">
-    <value>Counts consecutive closed non-positive-profit positions within the current chart day.</value>
+    <value>Counts consecutive positions that closed at a loss or broke even on the current chart date. The count resets when a position closes at a profit or the date changes.</value>
   </data>
   <data name="DailyLossStreak.Description.ru" xml:space="preserve">
-    <value>Считает подряд закрытые убыточные и нулевые позиции за текущий день графика.</value>
+    <value>Считает, сколько позиций подряд за текущий день закрылись с убытком или с нулевым результатом. Счётчик обнуляется, когда позиция закрывается с прибылью или на графике меняется дата.</value>
   </data>
   <data name="DailyLossStreak.Formula" xml:space="preserve">
     <value>Count the newest closed positions while ExitBar.Date.Date equals Bars[barNum].Date.Date and Profit() &lt;= 0.</value>
@@ -34,22 +34,22 @@
     <value>Считать последние закрытые позиции, пока дата закрытия совпадает с датой текущей свечи и Profit() &lt;= 0.</value>
   </data>
   <data name="DailyLossStreak.Meaning" xml:space="preserve">
-    <value>A positive-profit close or a calendar-date change resets the streak. An overnight position belongs to its closing day.</value>
+    <value>If you opened a position yesterday and closed it today, the block uses it to calculate today’s streak.</value>
   </data>
   <data name="DailyLossStreak.Meaning.en" xml:space="preserve">
-    <value>A positive-profit close or a calendar-date change resets the streak. An overnight position belongs to its closing day.</value>
+    <value>If you opened a position yesterday and closed it today, the block uses it to calculate today’s streak.</value>
   </data>
   <data name="DailyLossStreak.Meaning.ru" xml:space="preserve">
-    <value>Прибыльное закрытие и смена календарной даты обнуляют серию. Переходящая позиция относится к дню закрытия.</value>
+    <value>Если вы открыли позицию вчера, а закрыли сегодня, блок учтёт её при расчёте за сегодняшний день.</value>
   </data>
   <data name="DailyLossStreak.Plot" xml:space="preserve">
-    <value>Non-negative integer-valued DOUBLE. Use a separate pane when plotting the count.</value>
+    <value>Plot the count in a separate pane. The block returns nonnegative whole numbers as DOUBLE values.</value>
   </data>
   <data name="DailyLossStreak.Plot.en" xml:space="preserve">
-    <value>Non-negative integer-valued DOUBLE. Use a separate pane when plotting the count.</value>
+    <value>Plot the count in a separate pane. The block returns nonnegative whole numbers as DOUBLE values.</value>
   </data>
   <data name="DailyLossStreak.Plot.ru" xml:space="preserve">
-    <value>Неотрицательный целочисленный ряд DOUBLE. При выводе счётчика на график используйте отдельную панель.</value>
+    <value>Выведите счётчик на отдельную панель. Блок возвращает целые числа от нуля и выше в формате DOUBLE.</value>
   </data>
   <data name="FractalSwing.Name" xml:space="preserve">
     <value>FractalSwing. Swing points</value>
@@ -61,13 +61,13 @@
     <value>Фрактал</value>
   </data>
   <data name="FractalSwing.Description" xml:space="preserve">
-    <value>Marks a swing on its original bar once the bars to its right are available.</value>
+    <value>Marks swing highs and lows on the bars where they occur. Each mark appears only after TSLab checks the required number of bars to the right.</value>
   </data>
   <data name="FractalSwing.Description.en" xml:space="preserve">
-    <value>Marks a swing on its original bar once the bars to its right are available.</value>
+    <value>Marks swing highs and lows on the bars where they occur. Each mark appears only after TSLab checks the required number of bars to the right.</value>
   </data>
   <data name="FractalSwing.Description.ru" xml:space="preserve">
-    <value>Отмечает вершину или впадину на баре, где она возникла, после проверки заданного числа баров справа.</value>
+    <value>Отмечает вершины и впадины на тех барах, где они возникли. Отметка появляется позже, когда TSLab проверит заданное число баров справа.</value>
   </data>
   <data name="FractalSwing.Formula" xml:space="preserve">
     <value>A high is at least as large as every value on the left and strictly larger than every value on the right. Reverse the comparisons for a low.</value>
@@ -79,13 +79,13 @@
     <value>Вершина не ниже каждого значения слева и строго выше каждого значения справа. Для впадины знаки сравнений меняются на обратные.</value>
   </data>
   <data name="FractalSwing.Meaning" xml:space="preserve">
-    <value>The block marks the swing on its original bar only after checking the bars to the right. Use FractalSwingShelf to get the level on the confirmation bar.</value>
+    <value>To get the level on the confirmation bar, use the “FractalSwingShelf. Confirmed level” block.</value>
   </data>
   <data name="FractalSwing.Meaning.en" xml:space="preserve">
-    <value>The block marks the swing on its original bar only after checking the bars to the right. Use FractalSwingShelf to get the level on the confirmation bar.</value>
+    <value>To get the level on the confirmation bar, use the “FractalSwingShelf. Confirmed level” block.</value>
   </data>
   <data name="FractalSwing.Meaning.ru" xml:space="preserve">
-    <value>По отметкам удобно находить повороты на графике. Чтобы использовать уровень в стратегии, подключите блок «Фрактал с подтверждением».</value>
+    <value>Чтобы получить уровень на баре подтверждения, подключите блок «Фрактал с подтверждением».</value>
   </data>
   <data name="FractalSwing.Plot" xml:space="preserve">
     <value>Plot as points on the source scale.</value>
@@ -106,13 +106,13 @@
     <value>Баров слева</value>
   </data>
   <data name="FractalSwing.LeftBars.Description" xml:space="preserve">
-    <value>Number of preceding bars, from 1 to 50.</value>
+    <value>Number of bars TSLab checks to the left of a potential swing high or low (1 to 50).</value>
   </data>
   <data name="FractalSwing.LeftBars.Description.en" xml:space="preserve">
-    <value>Number of preceding bars, from 1 to 50.</value>
+    <value>Number of bars TSLab checks to the left of a potential swing high or low (1 to 50).</value>
   </data>
   <data name="FractalSwing.LeftBars.Description.ru" xml:space="preserve">
-    <value>Число предыдущих баров от 1 до 50.</value>
+    <value>Сколько баров слева от возможной вершины или впадины проверяет TSLab (от 1 до 50).</value>
   </data>
   <data name="FractalSwing.LeftBars.Effect" xml:space="preserve">
     <value>Checking more bars to the left can reduce the number of confirmed swings.</value>
@@ -121,7 +121,7 @@
     <value>Checking more bars to the left can reduce the number of confirmed swings.</value>
   </data>
   <data name="FractalSwing.LeftBars.Effect.ru" xml:space="preserve">
-    <value>Чем больше баров слева, тем меньше локальных экстремумов может пройти проверку.</value>
+    <value>Если увеличить число баров слева, блок может найти меньше вершин и впадин.</value>
   </data>
   <data name="FractalSwing.RightBars.Name" xml:space="preserve">
     <value>Right bars</value>
@@ -133,13 +133,13 @@
     <value>Баров справа</value>
   </data>
   <data name="FractalSwing.RightBars.Description" xml:space="preserve">
-    <value>Number of following bars, from 1 to 50.</value>
+    <value>Number of bars to the right needed to confirm a swing (1 to 50). With a setting of 2, TSLab marks the original swing bar two bars later.</value>
   </data>
   <data name="FractalSwing.RightBars.Description.en" xml:space="preserve">
-    <value>Number of following bars, from 1 to 50.</value>
+    <value>Number of bars to the right needed to confirm a swing (1 to 50). With a setting of 2, TSLab marks the original swing bar two bars later.</value>
   </data>
   <data name="FractalSwing.RightBars.Description.ru" xml:space="preserve">
-    <value>Число следующих баров от 1 до 50.</value>
+    <value>Число баров справа для подтверждения фрактала (от 1 до 50). При 2 TSLab отметит вершину или впадину через два бара.</value>
   </data>
   <data name="FractalSwing.RightBars.Effect" xml:space="preserve">
     <value>Each additional bar delays confirmation by one bar.</value>
@@ -160,13 +160,13 @@
     <value>Режим</value>
   </data>
   <data name="FractalSwing.SwingMode.Description" xml:space="preserve">
-    <value>High finds highs, Low finds lows, and Auto finds both.</value>
+    <value>High finds only swing highs, Low finds only swing lows, and Auto finds both.</value>
   </data>
   <data name="FractalSwing.SwingMode.Description.en" xml:space="preserve">
-    <value>High finds highs, Low finds lows, and Auto finds both.</value>
+    <value>High finds only swing highs, Low finds only swing lows, and Auto finds both.</value>
   </data>
   <data name="FractalSwing.SwingMode.Description.ru" xml:space="preserve">
-    <value>High ищет вершины, Low ищет впадины, Auto ищет и те и другие.</value>
+    <value>High — только вершины, Low — только впадины, Auto — и вершины, и впадины.</value>
   </data>
   <data name="FractalSwing.SwingMode.Effect" xml:space="preserve">
     <value>All modes use the series connected to Source.</value>
@@ -187,13 +187,13 @@
     <value>Фрактал с подтверждением</value>
   </data>
   <data name="FractalSwingShelf.Description" xml:space="preserve">
-    <value>Holds the last swing value from the confirmation bar until the next confirmation.</value>
+    <value>Shows the level of a swing high or low starting on the last bar TSLab checks to its right. The level stays the same until TSLab confirms the next swing.</value>
   </data>
   <data name="FractalSwingShelf.Description.en" xml:space="preserve">
-    <value>Holds the last swing value from the confirmation bar until the next confirmation.</value>
+    <value>Shows the level of a swing high or low starting on the last bar TSLab checks to its right. The level stays the same until TSLab confirms the next swing.</value>
   </data>
   <data name="FractalSwingShelf.Description.ru" xml:space="preserve">
-    <value>Показывает уровень вершины или впадины с бара подтверждения и сохраняет его до следующего подтверждённого фрактала.</value>
+    <value>Показывает уровень вершины или впадины с того бара, на котором TSLab заканчивает проверку баров справа. Уровень сохраняется до подтверждения следующего фрактала.</value>
   </data>
   <data name="FractalSwingShelf.Formula" xml:space="preserve">
     <value>A high is at least as large as every value on the left and strictly larger than every value on the right. Reverse the comparisons for a low.</value>
@@ -205,13 +205,13 @@
     <value>Вершина не ниже каждого значения слева и строго выше каждого значения справа. Для впадины знаки сравнений меняются на обратные.</value>
   </data>
   <data name="FractalSwingShelf.Meaning" xml:space="preserve">
-    <value>The first level appears on the last bar needed to confirm the swing. The result can change while that bar is forming.</value>
+    <value>The level can change while the confirmation bar is still forming.</value>
   </data>
   <data name="FractalSwingShelf.Meaning.en" xml:space="preserve">
-    <value>The first level appears on the last bar needed to confirm the swing. The result can change while that bar is forming.</value>
+    <value>The level can change while the confirmation bar is still forming.</value>
   </data>
   <data name="FractalSwingShelf.Meaning.ru" xml:space="preserve">
-    <value>Бар подтверждения — последний из баров справа, по которым индикатор проверяет фрактал. Пока этот бар открыт, результат может измениться.</value>
+    <value>Пока бар подтверждения не закрылся, уровень может измениться.</value>
   </data>
   <data name="FractalSwingShelf.Plot" xml:space="preserve">
     <value>Plot as a step line on the source scale.</value>
@@ -232,13 +232,13 @@
     <value>Баров слева</value>
   </data>
   <data name="FractalSwingShelf.LeftBars.Description" xml:space="preserve">
-    <value>Number of preceding bars, from 1 to 50.</value>
+    <value>Number of bars TSLab checks to the left of a potential swing high or low (1 to 50).</value>
   </data>
   <data name="FractalSwingShelf.LeftBars.Description.en" xml:space="preserve">
-    <value>Number of preceding bars, from 1 to 50.</value>
+    <value>Number of bars TSLab checks to the left of a potential swing high or low (1 to 50).</value>
   </data>
   <data name="FractalSwingShelf.LeftBars.Description.ru" xml:space="preserve">
-    <value>Число предыдущих баров от 1 до 50.</value>
+    <value>Сколько баров слева от возможной вершины или впадины проверяет TSLab (от 1 до 50).</value>
   </data>
   <data name="FractalSwingShelf.LeftBars.Effect" xml:space="preserve">
     <value>Checking more bars to the left can reduce the number of confirmed swings.</value>
@@ -247,7 +247,7 @@
     <value>Checking more bars to the left can reduce the number of confirmed swings.</value>
   </data>
   <data name="FractalSwingShelf.LeftBars.Effect.ru" xml:space="preserve">
-    <value>Чем больше баров слева, тем меньше локальных экстремумов может пройти проверку.</value>
+    <value>Если увеличить число баров слева, блок может найти меньше вершин и впадин.</value>
   </data>
   <data name="FractalSwingShelf.RightBars.Name" xml:space="preserve">
     <value>Right bars</value>
@@ -259,13 +259,13 @@
     <value>Баров справа</value>
   </data>
   <data name="FractalSwingShelf.RightBars.Description" xml:space="preserve">
-    <value>Number of following bars, from 1 to 50.</value>
+    <value>Number of bars to the right needed to confirm a swing (1 to 50). With a setting of 2, the level starts two bars after the swing high or low.</value>
   </data>
   <data name="FractalSwingShelf.RightBars.Description.en" xml:space="preserve">
-    <value>Number of following bars, from 1 to 50.</value>
+    <value>Number of bars to the right needed to confirm a swing (1 to 50). With a setting of 2, the level starts two bars after the swing high or low.</value>
   </data>
   <data name="FractalSwingShelf.RightBars.Description.ru" xml:space="preserve">
-    <value>Число следующих баров от 1 до 50.</value>
+    <value>Число баров справа для подтверждения фрактала (от 1 до 50). При 2 уровень появится через два бара после вершины или впадины.</value>
   </data>
   <data name="FractalSwingShelf.RightBars.Effect" xml:space="preserve">
     <value>Each additional bar delays confirmation by one bar.</value>
@@ -286,13 +286,13 @@
     <value>Режим</value>
   </data>
   <data name="FractalSwingShelf.SwingMode.Description" xml:space="preserve">
-    <value>High finds highs, Low finds lows, and Auto finds both.</value>
+    <value>High finds only swing highs, Low finds only swing lows, and Auto finds both.</value>
   </data>
   <data name="FractalSwingShelf.SwingMode.Description.en" xml:space="preserve">
-    <value>High finds highs, Low finds lows, and Auto finds both.</value>
+    <value>High finds only swing highs, Low finds only swing lows, and Auto finds both.</value>
   </data>
   <data name="FractalSwingShelf.SwingMode.Description.ru" xml:space="preserve">
-    <value>High ищет вершины, Low ищет впадины, Auto ищет и те и другие.</value>
+    <value>High — только вершины, Low — только впадины, Auto — и вершины, и впадины.</value>
   </data>
   <data name="FractalSwingShelf.SwingMode.Effect" xml:space="preserve">
     <value>All modes use the series connected to Source.</value>
@@ -302,5 +302,608 @@
   </data>
   <data name="FractalSwingShelf.SwingMode.Effect.ru" xml:space="preserve">
     <value>Во всех режимах блок проверяет ряд, подключённый к входу Source.</value>
+  </data>
+  <data name="TSVerse.Name" xml:space="preserve">
+    <value>BTC trend system on TSVerse</value>
+  </data>
+  <data name="TSVerse.Name.en" xml:space="preserve">
+    <value>BTC trend system on TSVerse</value>
+  </data>
+  <data name="TSVerse.Name.ru" xml:space="preserve">
+    <value>BTC трендовая система на TSVerse</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Name" xml:space="preserve">
+    <value>Variable-period simple moving average</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Name.en" xml:space="preserve">
+    <value>Variable-period simple moving average</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Name.ru" xml:space="preserve">
+    <value>Простая скользящая средняя с переменным периодом</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Description" xml:space="preserve">
+    <value>Calculates the arithmetic mean of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Description.en" xml:space="preserve">
+    <value>Calculates the arithmetic mean of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Description.ru" xml:space="preserve">
+    <value>На каждом баре находит среднее арифметическое значений ряда source за последние несколько баров, включая текущий. Число баров задаёт второй ряд varPeriod.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Formula" xml:space="preserve">
+    <value>mean(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Formula.en" xml:space="preserve">
+    <value>mean(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Formula.ru" xml:space="preserve">
+    <value>mean(source[t − n + 1 … t]), где n — округлённое значение varPeriod, не меньше 1 и не больше числа доступных баров.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Meaning" xml:space="preserve">
+    <value>A longer period includes earlier bars when enough history is available.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Meaning.en" xml:space="preserve">
+    <value>A longer period includes earlier bars when enough history is available.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Meaning.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт входят более ранние бары, если они есть в истории.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Plot" xml:space="preserve">
+    <value>Plot the indicator and the input series on the same chart.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Plot.en" xml:space="preserve">
+    <value>Plot the indicator and the input series on the same chart.</value>
+  </data>
+  <data name="KaufmanAdaptiveSMA.Plot.ru" xml:space="preserve">
+    <value>Сравните линию индикатора с исходным рядом на одном графике.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Name" xml:space="preserve">
+    <value>Variable-period highest value</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Name.en" xml:space="preserve">
+    <value>Variable-period highest value</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Name.ru" xml:space="preserve">
+    <value>Максимум за переменный период</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Description" xml:space="preserve">
+    <value>Calculates the highest value of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Description.en" xml:space="preserve">
+    <value>Calculates the highest value of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Description.ru" xml:space="preserve">
+    <value>На каждом баре находит максимальное значение ряда source за последние несколько баров, включая текущий. Число баров задаёт второй ряд varPeriod.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Formula" xml:space="preserve">
+    <value>max(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Formula.en" xml:space="preserve">
+    <value>max(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Formula.ru" xml:space="preserve">
+    <value>max(source[t − n + 1 … t]), где n — округлённое значение varPeriod, не меньше 1 и не больше числа доступных баров.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Meaning" xml:space="preserve">
+    <value>A longer period includes earlier bars when enough history is available.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Meaning.en" xml:space="preserve">
+    <value>A longer period includes earlier bars when enough history is available.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Meaning.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт входят более ранние бары, если они есть в истории.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Plot" xml:space="preserve">
+    <value>Plot the indicator and the input series on the same chart.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Plot.en" xml:space="preserve">
+    <value>Plot the indicator and the input series on the same chart.</value>
+  </data>
+  <data name="KaufmanAdaptiveHighest.Plot.ru" xml:space="preserve">
+    <value>Сравните линию индикатора с исходным рядом на одном графике.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Name" xml:space="preserve">
+    <value>Variable-period lowest value</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Name.en" xml:space="preserve">
+    <value>Variable-period lowest value</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Name.ru" xml:space="preserve">
+    <value>Минимум за переменный период</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Description" xml:space="preserve">
+    <value>Calculates the lowest value of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Description.en" xml:space="preserve">
+    <value>Calculates the lowest value of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Description.ru" xml:space="preserve">
+    <value>На каждом баре находит минимальное значение ряда source за последние несколько баров, включая текущий. Число баров задаёт второй ряд varPeriod.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Formula" xml:space="preserve">
+    <value>min(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Formula.en" xml:space="preserve">
+    <value>min(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Formula.ru" xml:space="preserve">
+    <value>min(source[t − n + 1 … t]), где n — округлённое значение varPeriod, не меньше 1 и не больше числа доступных баров.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Meaning" xml:space="preserve">
+    <value>A longer period includes earlier bars when enough history is available.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Meaning.en" xml:space="preserve">
+    <value>A longer period includes earlier bars when enough history is available.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Meaning.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт входят более ранние бары, если они есть в истории.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Plot" xml:space="preserve">
+    <value>Plot the indicator and the input series on the same chart.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Plot.en" xml:space="preserve">
+    <value>Plot the indicator and the input series on the same chart.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.Plot.ru" xml:space="preserve">
+    <value>Сравните линию индикатора с исходным рядом на одном графике.</value>
+  </data>
+  <data name="HasActivePositionByName.Name" xml:space="preserve">
+    <value>Has active position by name</value>
+  </data>
+  <data name="HasActivePositionByName.Name.en" xml:space="preserve">
+    <value>Has active position by name</value>
+  </data>
+  <data name="HasActivePositionByName.Name.ru" xml:space="preserve">
+    <value>Есть активная позиция по имени</value>
+  </data>
+  <data name="HasActivePositionByName.Description" xml:space="preserve">
+    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+  </data>
+  <data name="HasActivePositionByName.Description.en" xml:space="preserve">
+    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+  </data>
+  <data name="HasActivePositionByName.Description.ru" xml:space="preserve">
+    <value>Возвращает true, если на текущем баре активна позиция, которую открыл блок с указанным именем. В остальных случаях возвращает false.</value>
+  </data>
+  <data name="HasActivePositionByName.Formula" xml:space="preserve">
+    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+  </data>
+  <data name="HasActivePositionByName.Formula.en" xml:space="preserve">
+    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+  </data>
+  <data name="HasActivePositionByName.Formula.ru" xml:space="preserve">
+    <value>У позиции совпадает имя сигнала входа, и позиция активна на проверяемом баре.</value>
+  </data>
+  <data name="HasActivePositionByName.Meaning" xml:space="preserve">
+    <value>Use this block to check positions for a specific entry signal.</value>
+  </data>
+  <data name="HasActivePositionByName.Meaning.en" xml:space="preserve">
+    <value>Use this block to check positions for a specific entry signal.</value>
+  </data>
+  <data name="HasActivePositionByName.Meaning.ru" xml:space="preserve">
+    <value>Используйте блок, чтобы проверять позиции по отдельному сигналу входа.</value>
+  </data>
+  <data name="HasActivePositionByName.Plot" xml:space="preserve">
+    <value>Plot the Boolean series in a separate pane.</value>
+  </data>
+  <data name="HasActivePositionByName.Plot.en" xml:space="preserve">
+    <value>Plot the Boolean series in a separate pane.</value>
+  </data>
+  <data name="HasActivePositionByName.Plot.ru" xml:space="preserve">
+    <value>Выведите логический ряд на отдельную панель.</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Name" xml:space="preserve">
+    <value>Entry block name</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Name.en" xml:space="preserve">
+    <value>Entry block name</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Name.ru" xml:space="preserve">
+    <value>Имя блока открытия</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Description" xml:space="preserve">
+    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Description.en" xml:space="preserve">
+    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Description.ru" xml:space="preserve">
+    <value>Укажите точное имя блока, который открывает позицию, например openLong.</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Effect" xml:space="preserve">
+    <value>Only positions with this entry signal name count.</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Effect.en" xml:space="preserve">
+    <value>Only positions with this entry signal name count.</value>
+  </data>
+  <data name="HasActivePositionByName.EntryBlockName.Effect.ru" xml:space="preserve">
+    <value>Блок учитывает только позиции с этим именем сигнала входа.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Name" xml:space="preserve">
+    <value>Has active position by name</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Name.en" xml:space="preserve">
+    <value>Has active position by name</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Name.ru" xml:space="preserve">
+    <value>Есть активная позиция по имени</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Description" xml:space="preserve">
+    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Description.en" xml:space="preserve">
+    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Description.ru" xml:space="preserve">
+    <value>Возвращает true, если на текущем баре активна позиция, которую открыл блок с указанным именем. В остальных случаях возвращает false.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Formula" xml:space="preserve">
+    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Formula.en" xml:space="preserve">
+    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Formula.ru" xml:space="preserve">
+    <value>У позиции совпадает имя сигнала входа, и позиция активна на проверяемом баре.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Meaning" xml:space="preserve">
+    <value>Use this block to check positions for a specific entry signal.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Meaning.en" xml:space="preserve">
+    <value>Use this block to check positions for a specific entry signal.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Meaning.ru" xml:space="preserve">
+    <value>Используйте блок, чтобы проверять позиции по отдельному сигналу входа.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Plot" xml:space="preserve">
+    <value>Plot the Boolean series in a separate pane.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Plot.en" xml:space="preserve">
+    <value>Plot the Boolean series in a separate pane.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.Plot.ru" xml:space="preserve">
+    <value>Выведите логический ряд на отдельную панель.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Name" xml:space="preserve">
+    <value>Entry block name</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Name.en" xml:space="preserve">
+    <value>Entry block name</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Name.ru" xml:space="preserve">
+    <value>Имя блока открытия</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Description" xml:space="preserve">
+    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Description.en" xml:space="preserve">
+    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Description.ru" xml:space="preserve">
+    <value>Укажите точное имя блока, который открывает позицию, например openLong.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Effect" xml:space="preserve">
+    <value>Only positions with this entry signal name count.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Effect.en" xml:space="preserve">
+    <value>Only positions with this entry signal name count.</value>
+  </data>
+  <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Effect.ru" xml:space="preserve">
+    <value>Блок учитывает только позиции с этим именем сигнала входа.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Name" xml:space="preserve">
+    <value>Exponential smoothing</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Name.en" xml:space="preserve">
+    <value>Exponential smoothing</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Name.ru" xml:space="preserve">
+    <value>Экспоненциальное сглаживание</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Description" xml:space="preserve">
+    <value>Smooths a numeric series. A higher Alpha makes the line respond faster to changes in the input. At Alpha = 1, the line matches the input series.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Description.en" xml:space="preserve">
+    <value>Smooths a numeric series. A higher Alpha makes the line respond faster to changes in the input. At Alpha = 1, the line matches the input series.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Description.ru" xml:space="preserve">
+    <value>Сглаживает числовой ряд. Чем больше Alpha, тем быстрее линия реагирует на изменение исходного значения. При Alpha = 1 линия совпадает с исходным рядом.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Formula" xml:space="preserve">
+    <value>y[t] = y[t − 1] + Alpha × (x[t] − y[t − 1]). On the first bar, y = x.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Formula.en" xml:space="preserve">
+    <value>y[t] = y[t − 1] + Alpha × (x[t] − y[t − 1]). On the first bar, y = x.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Formula.ru" xml:space="preserve">
+    <value>y[t] = y[t − 1] + Alpha × (x[t] − y[t − 1]). На первом баре y = x.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Meaning" xml:space="preserve">
+    <value>Lower Alpha values smooth out more fluctuations.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Meaning.en" xml:space="preserve">
+    <value>Lower Alpha values smooth out more fluctuations.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Meaning.ru" xml:space="preserve">
+    <value>Меньшие значения Alpha сильнее сглаживают колебания.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Plot" xml:space="preserve">
+    <value>Plot the smoothed series alongside the input.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Plot.en" xml:space="preserve">
+    <value>Plot the smoothed series alongside the input.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Plot.ru" xml:space="preserve">
+    <value>Сравните сглаженный ряд с исходным на одном графике.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Name" xml:space="preserve">
+    <value>Smoothing factor</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Name.en" xml:space="preserve">
+    <value>Smoothing factor</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Name.ru" xml:space="preserve">
+    <value>Коэффициент сглаживания</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Description" xml:space="preserve">
+    <value>Weight of the current input. At Alpha = 0.3, the current input contributes 30% and the previous result contributes 70%.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Description.en" xml:space="preserve">
+    <value>Weight of the current input. At Alpha = 0.3, the current input contributes 30% and the previous result contributes 70%.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Description.ru" xml:space="preserve">
+    <value>Вес текущего значения. При Alpha = 0,3 на него приходится 30 %, на предыдущий результат — 70 %.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Effect" xml:space="preserve">
+    <value>Increasing Alpha makes the line follow the input more closely.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Effect.en" xml:space="preserve">
+    <value>Increasing Alpha makes the line follow the input more closely.</value>
+  </data>
+  <data name="ExponentialAlphaSmoother.Alpha.Effect.ru" xml:space="preserve">
+    <value>При увеличении Alpha линия быстрее следует за исходным рядом.</value>
+  </data>
+  <data name="TSMADOscillator.Name" xml:space="preserve">
+    <value>TSMAD oscillator</value>
+  </data>
+  <data name="TSMADOscillator.Name.en" xml:space="preserve">
+    <value>TSMAD oscillator</value>
+  </data>
+  <data name="TSMADOscillator.Name.ru" xml:space="preserve">
+    <value>Осциллятор TSMAD</value>
+  </data>
+  <data name="TSMADOscillator.Description" xml:space="preserve">
+    <value>Measures the change from open to close relative to the bar’s range. Values above 0.5 indicate a rise, values below 0.5 indicate a decline, and 0.5 means the open and close are equal.</value>
+  </data>
+  <data name="TSMADOscillator.Description.en" xml:space="preserve">
+    <value>Measures the change from open to close relative to the bar’s range. Values above 0.5 indicate a rise, values below 0.5 indicate a decline, and 0.5 means the open and close are equal.</value>
+  </data>
+  <data name="TSMADOscillator.Description.ru" xml:space="preserve">
+    <value>Показывает, как изменилась цена от открытия до закрытия бара относительно его диапазона. При росте значение выше 0,5, при снижении — ниже 0,5. Если цены открытия и закрытия совпадают, результат равен 0,5.</value>
+  </data>
+  <data name="TSMADOscillator.Formula" xml:space="preserve">
+    <value>0.5 + (Close − Open) / (2 × (High − Low)). A zero range gives 0.5.</value>
+  </data>
+  <data name="TSMADOscillator.Formula.en" xml:space="preserve">
+    <value>0.5 + (Close − Open) / (2 × (High − Low)). A zero range gives 0.5.</value>
+  </data>
+  <data name="TSMADOscillator.Formula.ru" xml:space="preserve">
+    <value>0,5 + (Close − Open) / (2 × (High − Low)). При нулевом диапазоне результат равен 0,5.</value>
+  </data>
+  <data name="TSMADOscillator.Meaning" xml:space="preserve">
+    <value>The farther the value is from 0.5, the larger the candle body is relative to the range used in the calculation. When Combine = 1, the previous close replaces High if it is higher or Low if it is lower.</value>
+  </data>
+  <data name="TSMADOscillator.Meaning.en" xml:space="preserve">
+    <value>The farther the value is from 0.5, the larger the candle body is relative to the range used in the calculation. When Combine = 1, the previous close replaces High if it is higher or Low if it is lower.</value>
+  </data>
+  <data name="TSMADOscillator.Meaning.ru" xml:space="preserve">
+    <value>Чем дальше значение от 0,5, тем большую долю расчётного диапазона занимает тело свечи. При Combine = 1 блок подставляет в формулу цену закрытия предыдущего бара вместо High, если она выше High, или вместо Low, если она ниже Low.</value>
+  </data>
+  <data name="TSMADOscillator.Plot" xml:space="preserve">
+    <value>Plot the oscillator in a separate pane with a reference line at 0.5.</value>
+  </data>
+  <data name="TSMADOscillator.Plot.en" xml:space="preserve">
+    <value>Plot the oscillator in a separate pane with a reference line at 0.5.</value>
+  </data>
+  <data name="TSMADOscillator.Plot.ru" xml:space="preserve">
+    <value>Выведите осциллятор на отдельную панель и добавьте уровень 0,5.</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Name" xml:space="preserve">
+    <value>Include previous close</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Name.en" xml:space="preserve">
+    <value>Include previous close</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Name.ru" xml:space="preserve">
+    <value>Учёт предыдущего закрытия</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Description" xml:space="preserve">
+    <value>Set to 1 to extend the range to the previous close if it falls outside the current bar’s range. Set to 0 to use only the current high and low.</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Description.en" xml:space="preserve">
+    <value>Set to 1 to extend the range to the previous close if it falls outside the current bar’s range. Set to 0 to use only the current high and low.</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Description.ru" xml:space="preserve">
+    <value>При 1 блок расширяет диапазон до цены закрытия предыдущего бара, если она выше текущего максимума или ниже текущего минимума. При 0 блок берёт диапазон текущего бара.</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Effect" xml:space="preserve">
+    <value>Extending the range brings the value closer to 0.5 when the open and close differ.</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Effect.en" xml:space="preserve">
+    <value>Extending the range brings the value closer to 0.5 when the open and close differ.</value>
+  </data>
+  <data name="TSMADOscillator.Combine.Effect.ru" xml:space="preserve">
+    <value>При расширении диапазона значение приближается к 0,5, если цены открытия и закрытия различаются.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Name" xml:space="preserve">
+    <value>Kaufman linear regression line</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Name.en" xml:space="preserve">
+    <value>Kaufman linear regression line</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Name.ru" xml:space="preserve">
+    <value>Линия линейной регрессии Кауфмана</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Description" xml:space="preserve">
+    <value>Fits a regression line to the most recent bars and returns its value at a specified offset from the current bar. Until a full period is available, it returns the input value.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Description.en" xml:space="preserve">
+    <value>Fits a regression line to the most recent bars and returns its value at a specified offset from the current bar. Until a full period is available, it returns the input value.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Description.ru" xml:space="preserve">
+    <value>Строит прямую линейной регрессии по последним барам и возвращает её значение со смещением на заданное число баров от текущего. Пока баров меньше, чем задано в параметре «Период», блок возвращает исходное значение.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Formula" xml:space="preserve">
+    <value>y = a + b × (n − 1 + _forecastBar), where n is the period and a and b are the least-squares intercept and slope.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Formula.en" xml:space="preserve">
+    <value>y = a + b × (n − 1 + _forecastBar), where n is the period and a and b are the least-squares intercept and slope.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Formula.ru" xml:space="preserve">
+    <value>y = a + b × (n − 1 + _forecastBar), где n — период, a и b — коэффициенты прямой, рассчитанные методом наименьших квадратов.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Meaning" xml:space="preserve">
+    <value>A positive offset extends the line using only data already available.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Meaning.en" xml:space="preserve">
+    <value>A positive offset extends the line using only data already available.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Meaning.ru" xml:space="preserve">
+    <value>При сдвиге вправо блок продолжает прямую по уже известным значениям.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Plot" xml:space="preserve">
+    <value>Plot the line alongside the input series.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Plot.en" xml:space="preserve">
+    <value>Plot the line alongside the input series.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine.Plot.ru" xml:space="preserve">
+    <value>Сравните линию с исходным рядом на одном графике.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Description" xml:space="preserve">
+    <value>Number of bars used to fit the line, including the current bar.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Description.en" xml:space="preserve">
+    <value>Number of bars used to fit the line, including the current bar.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта прямой, включая текущий.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Effect" xml:space="preserve">
+    <value>A longer period includes more past values in the fit.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Effect.en" xml:space="preserve">
+    <value>A longer period includes more past values in the fit.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше прошлых значений участвует в расчёте.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Name" xml:space="preserve">
+    <value>Linear regression endpoint</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Name.en" xml:space="preserve">
+    <value>Linear regression endpoint</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Name.ru" xml:space="preserve">
+    <value>Конечная точка линейной регрессии</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Description" xml:space="preserve">
+    <value>Fits a regression line to the most recent bars and returns its value on the current bar. Until a full period is available, it returns the input value.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Description.en" xml:space="preserve">
+    <value>Fits a regression line to the most recent bars and returns its value on the current bar. Until a full period is available, it returns the input value.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Description.ru" xml:space="preserve">
+    <value>Строит прямую линейной регрессии по последним барам и возвращает её значение на текущем баре. Пока баров меньше, чем задано в параметре «Период», блок возвращает исходное значение.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Formula" xml:space="preserve">
+    <value>y = a + b × (n − 1), where n is the period and a and b are the least-squares intercept and slope.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Formula.en" xml:space="preserve">
+    <value>y = a + b × (n − 1), where n is the period and a and b are the least-squares intercept and slope.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Formula.ru" xml:space="preserve">
+    <value>y = a + b × (n − 1), где n — период, a и b — коэффициенты прямой, рассчитанные методом наименьших квадратов.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Meaning" xml:space="preserve">
+    <value>Once a full period is available, the block fits a new line on each bar and returns its right endpoint.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Meaning.en" xml:space="preserve">
+    <value>Once a full period is available, the block fits a new line on each bar and returns its right endpoint.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Meaning.ru" xml:space="preserve">
+    <value>Когда баров достаточно для расчёта, блок на каждом баре строит новую прямую и показывает её правую конечную точку.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Plot" xml:space="preserve">
+    <value>Plot the line alongside the input series.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Plot.en" xml:space="preserve">
+    <value>Plot the line alongside the input series.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Plot.ru" xml:space="preserve">
+    <value>Сравните линию с исходным рядом на одном графике.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Description" xml:space="preserve">
+    <value>Number of bars used to fit the line, including the current bar.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to fit the line, including the current bar.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта прямой, включая текущий.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Effect" xml:space="preserve">
+    <value>A longer period includes more past values in the fit.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Effect.en" xml:space="preserve">
+    <value>A longer period includes more past values in the fit.</value>
+  </data>
+  <data name="LinearRegressionEndpoint.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше прошлых значений участвует в расчёте.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Name" xml:space="preserve">
+    <value>Offset in bars</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Name.en" xml:space="preserve">
+    <value>Offset in bars</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Name.ru" xml:space="preserve">
+    <value>Смещение в барах</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Description" xml:space="preserve">
+    <value>Use 0 for the value on the current bar, 1 for one bar to the right, or −1 for one bar to the left.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Description.en" xml:space="preserve">
+    <value>Use 0 for the value on the current bar, 1 for one bar to the right, or −1 for one bar to the left.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Description.ru" xml:space="preserve">
+    <value>При 0 блок берёт значение прямой на текущем баре, при 1 — на один бар правее, при −1 — на один бар левее.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Effect" xml:space="preserve">
+    <value>The offset changes where the line is evaluated. The bars used to fit it stay the same.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Effect.en" xml:space="preserve">
+    <value>The offset changes where the line is evaluated. The bars used to fit it stay the same.</value>
+  </data>
+  <data name="KaufmanLinearRegressionLine._forecastBar.Effect.ru" xml:space="preserve">
+    <value>Смещение меняет точку на прямой. Набор баров для расчёта остаётся прежним.</value>
   </data>
 </root>

@@ -54,4 +54,4 @@ dist/TSLabIndicators.dll
 
 ## External links
 
-- [TrendTeam Traders Club](https://trendteam.pro/club)
+- [BTC trend system on TSVerse](https://www.tsverse.pro/en/showcase/strategies/59)

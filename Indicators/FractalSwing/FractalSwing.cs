@@ -7,8 +7,11 @@ namespace TSLabIndicators;
 [LocalizedHandlerName(nameof(FractalSwing), "Фрактал")]
 [HelperName("FractalSwing. Swing points", Language = Constants.En)]
 [HelperName("Фрактал", Language = Constants.Ru)]
-[HelperDescription("Marks a swing on its original bar once the bars to its right are available.", Language = Constants.En)]
-[HelperDescription("Отмечает вершину или впадину на баре, где она возникла, после проверки заданного числа баров справа.", Language = Constants.Ru)]
+[BlockDescription(nameof(FractalSwing))]
+[BlockHelperDescription(nameof(FractalSwing), Constants.Ru)]
+[BlockHelperDescription(nameof(FractalSwing), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
 [InputsCount(1)]
 [Input(0, TemplateTypes.DOUBLE, false, "Source")]
 [OutputsCount(1)]
@@ -17,16 +20,25 @@ public sealed class FractalSwing : IStreamHandler
 {
     [HelperName("Left bars", Constants.En)]
     [HelperName("Баров слева", Constants.Ru)]
+    [BlockDescription(nameof(FractalSwing) + "." + nameof(LeftBars))]
+    [BlockHelperDescription(nameof(FractalSwing) + "." + nameof(LeftBars), Constants.Ru)]
+    [BlockHelperDescription(nameof(FractalSwing) + "." + nameof(LeftBars), Constants.En)]
     [HandlerParameter(true, "2", Min = "1", Max = "50", EditorMin = "1", EditorMax = "50", Step = "1", Name = "LeftBars")]
     public int LeftBars { get; set; } = 2;
 
     [HelperName("Right bars", Constants.En)]
     [HelperName("Баров справа", Constants.Ru)]
+    [BlockDescription(nameof(FractalSwing) + "." + nameof(RightBars))]
+    [BlockHelperDescription(nameof(FractalSwing) + "." + nameof(RightBars), Constants.Ru)]
+    [BlockHelperDescription(nameof(FractalSwing) + "." + nameof(RightBars), Constants.En)]
     [HandlerParameter(true, "2", Min = "1", Max = "50", EditorMin = "1", EditorMax = "50", Step = "1", Name = "RightBars")]
     public int RightBars { get; set; } = 2;
 
     [HelperName("Mode", Constants.En)]
     [HelperName("Режим", Constants.Ru)]
+    [BlockDescription(nameof(FractalSwing) + "." + nameof(SwingMode))]
+    [BlockHelperDescription(nameof(FractalSwing) + "." + nameof(SwingMode), Constants.Ru)]
+    [BlockHelperDescription(nameof(FractalSwing) + "." + nameof(SwingMode), Constants.En)]
     [HandlerParameter(true, "Auto", Name = "SwingMode", NotOptimized = true)]
     public string SwingMode { get; set; } = "Auto";
 

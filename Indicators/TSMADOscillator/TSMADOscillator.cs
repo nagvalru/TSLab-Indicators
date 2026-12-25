@@ -1,8 +1,15 @@
 using System;
 using System.Collections.Generic;
 using TSLab.Script.Handlers;
+using TSLab.Script.Handlers.Options;
+using TSLabIndicators;
 
 [HandlerCategory("KaufmanIndicators")]
+[BlockDescription(nameof(TSMADOscillator))]
+[BlockHelperDescription(nameof(TSMADOscillator), Constants.Ru)]
+[BlockHelperDescription(nameof(TSMADOscillator), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
 [InputsCount(4)]
 [Input(0, TemplateTypes.DOUBLE, false, "Open")]
 [Input(1, TemplateTypes.DOUBLE, false, "High")]
@@ -11,6 +18,9 @@ using TSLab.Script.Handlers;
 [OutputType(TemplateTypes.DOUBLE)]
 public sealed class TSMADOscillator : IHandler, IStreamHandler
 {
+    [BlockDescription(nameof(TSMADOscillator) + "." + nameof(Combine))]
+    [BlockHelperDescription(nameof(TSMADOscillator) + "." + nameof(Combine), Constants.Ru)]
+    [BlockHelperDescription(nameof(TSMADOscillator) + "." + nameof(Combine), Constants.En)]
     [HandlerParameter(true, "1", Min = "0", Max = "1", Step = "1")]
     public int Combine { get; set; } = 1;
 

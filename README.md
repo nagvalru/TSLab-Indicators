@@ -54,4 +54,4 @@ dist/TSLabIndicators.dll
 
 ## Внешние ссылки
 
-- [Клуб трейдеров TrendTeam](https://trendteam.pro/club)
+- [BTC трендовая система на TSVerse](https://www.tsverse.pro/ru/showcase/strategies/59)

@@ -1,4 +1,3 @@
-using System.ComponentModel;
 using TSLab.Script.Handlers;
 using TSLab.Script.Handlers.Options;
 
@@ -7,11 +6,11 @@ namespace TSLabIndicators.LinearRegressionEndpoint;
 [HandlerCategory(HandlerCategories.Indicators)]
 [HelperName("Linear Regression Endpoint", Language = Constants.En)]
 [HelperName("Конечная точка линейной регрессии", Language = Constants.Ru)]
-[LocalizedDescription("IndicatorDescription")]
-[HelperDescription("Returns the fitted linear regression value at the last bar of each rolling window.", Language = Constants.En)]
-[HelperDescription("Возвращает значение линии линейной регрессии в последней точке каждого скользящего окна.", Language = Constants.Ru)]
-[HelperLink("https://trendteam.pro/club", Name = "TrendTeam Traders Club", Language = Constants.En)]
-[HelperLink("https://trendteam.pro/club", Name = "Клуб трейдеров TrendTeam", Language = Constants.Ru)]
+[BlockDescription(nameof(LinearRegressionEndpoint))]
+[BlockHelperDescription(nameof(LinearRegressionEndpoint), Constants.Ru)]
+[BlockHelperDescription(nameof(LinearRegressionEndpoint), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
 [InputsCount(1)]
 [Input(0, TemplateTypes.DOUBLE, false, "Source")]
 [OutputsCount(1)]
@@ -22,9 +21,9 @@ public sealed class LinearRegressionEndpoint : IStreamHandler
 
     [HelperName("Period", Constants.En)]
     [HelperName("Период", Constants.Ru)]
-    [LocalizedDescription("PeriodDescription")]
-    [HelperDescription("Period of the rolling linear regression window.", Constants.En)]
-    [HelperDescription("Период скользящего окна линейной регрессии.", Constants.Ru)]
+    [BlockDescription(nameof(LinearRegressionEndpoint) + "." + nameof(Period))]
+    [BlockHelperDescription(nameof(LinearRegressionEndpoint) + "." + nameof(Period), Constants.Ru)]
+    [BlockHelperDescription(nameof(LinearRegressionEndpoint) + "." + nameof(Period), Constants.En)]
     [HandlerParameter(true, "14", Min = "2", Max = "500", Step = "1", Name = "Period", NotOptimized = false)]
     public int Period { get; set; } = 14;
 

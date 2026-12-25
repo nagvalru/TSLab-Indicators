@@ -1,0 +1,63 @@
+using System.ComponentModel;
+using System.Globalization;
+using System.Reflection;
+using System.Resources;
+using TSLab.Script.Handlers;
+using TSLab.Script.Handlers.Options;
+using TSLabIndicators;
+
+var assembly = typeof(FractalSwing).Assembly;
+var resources = new ResourceManager("TSLabIndicators.Properties.Resources", assembly);
+var handlers = assembly.GetExportedTypes()
+    .Where(t => !t.IsAbstract && typeof(IHandler).IsAssignableFrom(t)).ToArray();
+if (handlers.Length < 12)
+    throw new Exception($"Missing handlers, found {handlers.Length}");
+
+foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en-US", "en-us", "en") })
+{
+    CultureInfo.CurrentCulture = CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo(culture);
+    int parameters = 0;
+    foreach (var type in handlers)
+    {
+        CheckDescription(type, type.Name);
+        foreach (var field in new[] { "Name", "Formula", "Meaning", "Plot" })
+            Read(type.Name + "." + field);
+        foreach (var p in type.GetProperties().Where(p => p.IsDefined(typeof(HandlerParameter))))
+        {
+            string key = type.Name + "." + p.Name;
+            CheckDescription(p, key);
+            Read(key + ".Name");
+            Read(key + ".Effect");
+            parameters++;
+        }
+
+        // Details filters the native link attributes by the full lower-case locale.
+        var links = type.GetCustomAttributes<HelperLinkAttribute>(false).ToList();
+        if (links.Count != 2)
+            throw new Exception($"Expected exactly one link per language on {type.Name}");
+        var link = links.Single(a => a.Language == language);
+        if (link.Link != $"https://www.tsverse.pro/{code}/showcase/strategies/59" ||
+            link.Name != Read("TSVerse.Name"))
+            throw new Exception($"Missing or incorrect {code} TSVerse link on {type.Name}");
+    }
+    Console.WriteLine($"{culture}: {handlers.Length} handlers, {parameters} parameters, {handlers.Length} TSVerse links OK");
+
+    void CheckDescription(MemberInfo member, string key)
+    {
+        var expected = Read(key + ".Description");
+        var desktop = member.GetCustomAttribute<DescriptionAttribute>()?.Description;
+        var api = member.GetCustomAttributes<HelperDescriptionAttribute>().Single(a => a.Language == language);
+        if (desktop != expected || api.Description != expected ||
+            expected.Any(c => c is >= 'А' and <= 'я') != (code == "ru"))
+            throw new Exception($"Incorrect {code} description for {key}: {desktop}");
+    }
+
+    string Read(string key)
+    {
+        string? Value(string suffix) => resources.GetString(key + suffix, CultureInfo.InvariantCulture);
+        var localized = Value("." + code);
+        if (string.IsNullOrWhiteSpace(localized) || Value("") != Value(".en"))
+            throw new Exception($"Missing {code} text or inconsistent fallback for {key}");
+        return localized;
+    }
+}

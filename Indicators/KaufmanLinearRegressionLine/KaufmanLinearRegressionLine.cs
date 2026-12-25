@@ -1,4 +1,3 @@
-using System.ComponentModel;
 using TSLab.Script.Handlers;
 using TSLab.Script.Handlers.Options;
 
@@ -7,11 +6,11 @@ namespace TSLabIndicators.KaufmanLinearRegressionLine;
 [HandlerCategory(HandlerCategories.Indicators)]
 [HelperName("Kaufman Linear Regression Line", Language = Constants.En)]
 [HelperName("Линия линейной регрессии Kaufman", Language = Constants.Ru)]
-[LocalizedDescription("IndicatorDescription")]
-[HelperDescription("Rolling linear regression line used as a trend-direction series for Kaufman strategies.", Language = Constants.En)]
-[HelperDescription("Линия линейной регрессии по скользящему окну, используемая как ряд направления тренда в стратегиях Kaufman.", Language = Constants.Ru)]
-[HelperLink("https://trendteam.pro/club", Name = "TrendTeam Traders Club", Language = Constants.En)]
-[HelperLink("https://trendteam.pro/club", Name = "Клуб трейдеров TrendTeam", Language = Constants.Ru)]
+[BlockDescription(nameof(KaufmanLinearRegressionLine))]
+[BlockHelperDescription(nameof(KaufmanLinearRegressionLine), Constants.Ru)]
+[BlockHelperDescription(nameof(KaufmanLinearRegressionLine), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
 [InputsCount(1)]
 [Input(0, TemplateTypes.DOUBLE, false, "Source")]
 [OutputsCount(1)]
@@ -22,17 +21,17 @@ public sealed class KaufmanLinearRegressionLine : IStreamHandler
 
     [HelperName("Period", Constants.En)]
     [HelperName("Период", Constants.Ru)]
-    [LocalizedDescription("PeriodDescription")]
-    [HelperDescription("Number of bars in the regression window.", Constants.En)]
-    [HelperDescription("Количество баров в окне регрессии.", Constants.Ru)]
+    [BlockDescription(nameof(KaufmanLinearRegressionLine) + "." + nameof(_period))]
+    [BlockHelperDescription(nameof(KaufmanLinearRegressionLine) + "." + nameof(_period), Constants.Ru)]
+    [BlockHelperDescription(nameof(KaufmanLinearRegressionLine) + "." + nameof(_period), Constants.En)]
     [HandlerParameter(true, "14", Min = "2", Max = "5000", Step = "1", Name = "_period", NotOptimized = false)]
     public int _period { get; set; } = 14;
 
     [HelperName("Forecast Bar", Constants.En)]
     [HelperName("Бар прогноза", Constants.Ru)]
-    [LocalizedDescription("ForecastBarDescription")]
-    [HelperDescription("Horizontal shift of the evaluation point relative to the last bar in the window.", Constants.En)]
-    [HelperDescription("Горизонтальное смещение точки оценки относительно последнего бара окна.", Constants.Ru)]
+    [BlockDescription(nameof(KaufmanLinearRegressionLine) + "." + nameof(_forecastBar))]
+    [BlockHelperDescription(nameof(KaufmanLinearRegressionLine) + "." + nameof(_forecastBar), Constants.Ru)]
+    [BlockHelperDescription(nameof(KaufmanLinearRegressionLine) + "." + nameof(_forecastBar), Constants.En)]
     [HandlerParameter(true, "0", Min = "-1000", Max = "1000", Step = "1", Name = "_forecastBar", NotOptimized = false)]
     public int _forecastBar { get; set; }
 
