@@ -14,6 +14,7 @@ A collection of custom indicators and utility blocks for TSLab.
 - [FractalSwingShelf](Indicators/FractalSwingShelf/FractalSwingShelf.cs) shows the level from the confirmation bar until the next swing is confirmed.
 - [KAMA](Indicators/KaufmanAdaptiveAverage/KaufmanAdaptiveAverage.cs) smooths a selected price or a numeric series. It responds faster when the input moves consistently in one direction.
 - [Linear regression channel with estimated volume profile](Indicators/LinearRegressionProfile/LinearRegressionProfile.cs) plots the selected line using the most recent bars. It recalculates the entire line with each new bar, so values on earlier bars can change. The block counts the full volume of a bar in each band where the bar’s low falls below the lower edge and its high rises above the upper edge.
+- [Write to file](Indicators/WriteToFile/WriteToFile.cs) saves closed bars in TSLab text format. If you connect only the instrument, the file has nine standard columns. Each numeric series you connect adds one column after `VOL`.
 - `KaufmanAdaptiveSMA` – adaptive simple moving average with a variable period.
 - `KaufmanAdaptiveHighest` – adaptive highest high over a variable period.
 - `KaufmanAdaptiveLowest` – adaptive lowest low over a variable period.

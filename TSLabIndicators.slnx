@@ -3,6 +3,7 @@
     <Project Path="src/TSLabIndicators/TSLabIndicators.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/WriteToFile.Tests/WriteToFile.Tests.csproj" />
     <Project Path="tests/LinearRegressionProfile.Tests/LinearRegressionProfile.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveAverage.Tests/KaufmanAdaptiveAverage.Tests.csproj" />
     <Project Path="tests/FractalSwing.Tests/FractalSwing.Tests.csproj" />

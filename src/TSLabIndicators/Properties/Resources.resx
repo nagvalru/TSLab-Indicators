@@ -1266,4 +1266,157 @@
   <data name="LinearRegressionProfile.RowIndex.Effect.ru" xml:space="preserve">
     <value>Блок равномерно распределяет 20 номеров между нижней и верхней полосами включительно и для каждого номера выбирает ближайшую полосу. На остальные линии номер не влияет.</value>
   </data>
+  <data name="WriteToFile.Name" xml:space="preserve">
+    <value>Write to file</value>
+  </data>
+  <data name="WriteToFile.Name.en" xml:space="preserve">
+    <value>Write to file</value>
+  </data>
+  <data name="WriteToFile.Name.ru" xml:space="preserve">
+    <value>Запись в файл</value>
+  </data>
+  <data name="WriteToFile.Description" xml:space="preserve">
+    <value>Saves closed bars to a text file. If you connect only the instrument, the file has nine standard columns. Each numeric series you connect adds one column after VOL.</value>
+  </data>
+  <data name="WriteToFile.Description.en" xml:space="preserve">
+    <value>Saves closed bars to a text file. If you connect only the instrument, the file has nine standard columns. Each numeric series you connect adds one column after VOL.</value>
+  </data>
+  <data name="WriteToFile.Description.ru" xml:space="preserve">
+    <value>Сохраняет закрытые бары в текстовый файл. Если подключить только инструмент, в файле будет девять стандартных столбцов. Каждый подключённый числовой ряд добавляет один столбец после VOL.</value>
+  </data>
+  <data name="WriteToFile.Formula" xml:space="preserve">
+    <value>The first row contains the column names. Each subsequent row contains the ticker, interval, date, time, open, high, low, close, and volume for one closed bar, followed by the values of any additional series in input order.</value>
+  </data>
+  <data name="WriteToFile.Formula.en" xml:space="preserve">
+    <value>The first row contains the column names. Each subsequent row contains the ticker, interval, date, time, open, high, low, close, and volume for one closed bar, followed by the values of any additional series in input order.</value>
+  </data>
+  <data name="WriteToFile.Formula.ru" xml:space="preserve">
+    <value>В первой строке блок записывает имена столбцов, затем отводит по строке на каждый закрытый бар. Сначала идут тикер, интервал, дата, время, цена открытия, максимум, минимум, цена закрытия и объём. Затем идут значения дополнительных рядов в порядке подключения.</value>
+  </data>
+  <data name="WriteToFile.Meaning" xml:space="preserve">
+    <value>Each calculation replaces the previous file for that ticker and interval in the selected folder.</value>
+  </data>
+  <data name="WriteToFile.Meaning.en" xml:space="preserve">
+    <value>Each calculation replaces the previous file for that ticker and interval in the selected folder.</value>
+  </data>
+  <data name="WriteToFile.Meaning.ru" xml:space="preserve">
+    <value>При каждом расчёте блок заменяет в выбранной папке файл для того же тикера и интервала.</value>
+  </data>
+  <data name="WriteToFile.Plot" xml:space="preserve">
+    <value>Open the file to check the data. The numeric output always returns zero.</value>
+  </data>
+  <data name="WriteToFile.Plot.en" xml:space="preserve">
+    <value>Open the file to check the data. The numeric output always returns zero.</value>
+  </data>
+  <data name="WriteToFile.Plot.ru" xml:space="preserve">
+    <value>Проверьте данные в файле. На числовом выходе блока всегда ноль.</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Name" xml:space="preserve">
+    <value>Delimiter</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Name.en" xml:space="preserve">
+    <value>Delimiter</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Name.ru" xml:space="preserve">
+    <value>Разделитель</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Description" xml:space="preserve">
+    <value>Separates fields in each row. The default is a comma.</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Description.en" xml:space="preserve">
+    <value>Separates fields in each row. The default is a comma.</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Description.ru" xml:space="preserve">
+    <value>Отделяет поля друг от друга в каждой строке. По умолчанию используется запятая.</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Effect" xml:space="preserve">
+    <value>Use the same delimiter between column names in Header.</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Effect.en" xml:space="preserve">
+    <value>Use the same delimiter between column names in Header.</value>
+  </data>
+  <data name="WriteToFile.Delimeter.Effect.ru" xml:space="preserve">
+    <value>Между именами столбцов в поле «Заголовок» поставьте тот же разделитель.</value>
+  </data>
+  <data name="WriteToFile.DirPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="WriteToFile.DirPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="WriteToFile.DirPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="WriteToFile.DirPath.Description" xml:space="preserve">
+    <value>Choose a folder for the text file. The default is the Windows temporary folder (%temp%).</value>
+  </data>
+  <data name="WriteToFile.DirPath.Description.en" xml:space="preserve">
+    <value>Choose a folder for the text file. The default is the Windows temporary folder (%temp%).</value>
+  </data>
+  <data name="WriteToFile.DirPath.Description.ru" xml:space="preserve">
+    <value>Укажите папку для файла. По умолчанию блок использует папку временных файлов Windows (%temp%).</value>
+  </data>
+  <data name="WriteToFile.DirPath.Effect" xml:space="preserve">
+    <value>To keep the previous file for the same ticker and interval, choose a different folder before recalculating.</value>
+  </data>
+  <data name="WriteToFile.DirPath.Effect.en" xml:space="preserve">
+    <value>To keep the previous file for the same ticker and interval, choose a different folder before recalculating.</value>
+  </data>
+  <data name="WriteToFile.DirPath.Effect.ru" xml:space="preserve">
+    <value>Чтобы сохранить предыдущий файл для того же тикера и интервала, перед пересчётом выберите другую папку.</value>
+  </data>
+  <data name="WriteToFile.Header.Name" xml:space="preserve">
+    <value>Header</value>
+  </data>
+  <data name="WriteToFile.Header.Name.en" xml:space="preserve">
+    <value>Header</value>
+  </data>
+  <data name="WriteToFile.Header.Name.ru" xml:space="preserve">
+    <value>Заголовок</value>
+  </data>
+  <data name="WriteToFile.Header.Description" xml:space="preserve">
+    <value>Names the extra columns in input order. With only the instrument connected, this setting has no effect.</value>
+  </data>
+  <data name="WriteToFile.Header.Description.en" xml:space="preserve">
+    <value>Names the extra columns in input order. With only the instrument connected, this setting has no effect.</value>
+  </data>
+  <data name="WriteToFile.Header.Description.ru" xml:space="preserve">
+    <value>Задаёт имена дополнительных столбцов в порядке подключения рядов. Если подключён только инструмент, блок игнорирует это поле.</value>
+  </data>
+  <data name="WriteToFile.Header.Effect" xml:space="preserve">
+    <value>If you omit a name, the block uses the position of the series to name the column (DATA0 for the first series, DATA1 for the second, and so on). Extra names do not add columns.</value>
+  </data>
+  <data name="WriteToFile.Header.Effect.en" xml:space="preserve">
+    <value>If you omit a name, the block uses the position of the series to name the column (DATA0 for the first series, DATA1 for the second, and so on). Extra names do not add columns.</value>
+  </data>
+  <data name="WriteToFile.Header.Effect.ru" xml:space="preserve">
+    <value>Если вы пропустите имя столбца, блок определит его по номеру ряда (DATA0 для первого ряда, DATA1 для второго и так далее). Лишние имена не добавляют столбцов.</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Name" xml:space="preserve">
+    <value>Number format</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Name.en" xml:space="preserve">
+    <value>Number format</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Name.ru" xml:space="preserve">
+    <value>Формат числа</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Description" xml:space="preserve">
+    <value>Sets the number format for prices, volume and extra series. The default is 0.000000.</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Description.en" xml:space="preserve">
+    <value>Sets the number format for prices, volume and extra series. The default is 0.000000.</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Description.ru" xml:space="preserve">
+    <value>Задаёт формат записи цен, объёма и дополнительных рядов. По умолчанию используется 0.000000.</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Effect" xml:space="preserve">
+    <value>For example, 0.00 rounds the exported values to two decimal places.</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Effect.en" xml:space="preserve">
+    <value>For example, 0.00 rounds the exported values to two decimal places.</value>
+  </data>
+  <data name="WriteToFile.RealFormat.Effect.ru" xml:space="preserve">
+    <value>Например, при формате 0.00 блок округлит значения в файле до двух знаков после точки.</value>
+  </data>
 </root>

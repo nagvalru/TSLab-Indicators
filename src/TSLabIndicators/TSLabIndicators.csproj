@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.3.0.0</FileVersion>
-    <Version>1.3.0</Version>
+    <FileVersion>1.4.0.0</FileVersion>
+    <Version>1.4.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -16,6 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Include="..\..\Indicators\WriteToFile\WriteToFile.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionProfile\LinearRegressionProfile.cs" />
     <Compile Include="..\..\Indicators\KaufmanAdaptiveAverage\KaufmanAdaptiveAverage.cs" />
     <Compile Include="..\..\Indicators\KaufmanAdaptiveSMA\KaufmanAdaptiveSMA.cs" />
