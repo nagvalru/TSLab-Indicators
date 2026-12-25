@@ -1,6 +1,8 @@
 **TSLab Indicators**
 
-A collection of custom indicators and utility blocks for TSLab.
+All TSLab indicators and utility blocks in this repository are free to use. No subscription is required.
+
+[Русский](README.md) · 💜 [Support the project](#support-the-project)
 
 ## What is in the repository
 
@@ -54,6 +56,12 @@ After the build, the resulting file is located at:
 ```text
 dist/TSLabIndicators.dll
 ```
+
+## Support the project
+
+If you find these indicators useful, you can [subscribe to Pro on trend-team.ru](https://trend-team.ru/pricing?focus=pro) for **200 RUB per month**. Your subscription helps me develop the site, maintain the indicators and add new ones.
+
+Pro lets you save your results in the Lab and access lessons 5–18 of the TSLab course. You can turn off automatic renewal in your account settings.
 
 ## External links
 
