@@ -2022,4 +2022,76 @@
   <data name="MovingMedian.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем позже появится первая медиана. До этого блок выдаёт входное значение каждого бара без изменений.</value>
   </data>
+  <data name="GeometricMean.Name" xml:space="preserve">
+    <value>Geometric Mean</value>
+  </data>
+  <data name="GeometricMean.Name.en" xml:space="preserve">
+    <value>Geometric Mean</value>
+  </data>
+  <data name="GeometricMean.Name.ru" xml:space="preserve">
+    <value>Геометрическое среднее</value>
+  </data>
+  <data name="GeometricMean.Description" xml:space="preserve">
+    <value>The block calculates the geometric mean of the most recent input values. With the default period of 15, it returns the first 15 input values unchanged. It calculates the first mean on bar 16.</value>
+  </data>
+  <data name="GeometricMean.Description.en" xml:space="preserve">
+    <value>The block calculates the geometric mean of the most recent input values. With the default period of 15, it returns the first 15 input values unchanged. It calculates the first mean on bar 16.</value>
+  </data>
+  <data name="GeometricMean.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает геометрическое среднее последних значений ряда. При стандартном периоде 15 он возвращает первые 15 входных значений без изменений. На 16-м баре блок впервые рассчитывает среднее.</value>
+  </data>
+  <data name="GeometricMean.Formula" xml:space="preserve">
+    <value>The geometric mean of two positive numbers is the square root of their product. For 15 positive numbers, it is the 15th root of their product.</value>
+  </data>
+  <data name="GeometricMean.Formula.en" xml:space="preserve">
+    <value>The geometric mean of two positive numbers is the square root of their product. For 15 positive numbers, it is the 15th root of their product.</value>
+  </data>
+  <data name="GeometricMean.Formula.ru" xml:space="preserve">
+    <value>Геометрическое среднее двух положительных чисел равно квадратному корню из их произведения. Для 15 положительных чисел нужен корень пятнадцатой степени из их произведения.</value>
+  </data>
+  <data name="GeometricMean.Meaning" xml:space="preserve">
+    <value>For periods greater than 1, the mean is zero if one input is zero and the rest are positive. If a negative number or a missing value (NaN) enters the calculation, the block returns NaN until that value drops out.</value>
+  </data>
+  <data name="GeometricMean.Meaning.en" xml:space="preserve">
+    <value>For periods greater than 1, the mean is zero if one input is zero and the rest are positive. If a negative number or a missing value (NaN) enters the calculation, the block returns NaN until that value drops out.</value>
+  </data>
+  <data name="GeometricMean.Meaning.ru" xml:space="preserve">
+    <value>Если период больше 1, при расчёте среднего один ноль среди положительных чисел даёт ноль. Если в расчёт попадает отрицательное число или пропуск (NaN), блок возвращает NaN, пока это значение участвует в расчёте.</value>
+  </data>
+  <data name="GeometricMean.Plot" xml:space="preserve">
+    <value>Connect closing prices or trading volume. To compare the result with a simple moving average, connect the same series to SMA and set both blocks to the same period.</value>
+  </data>
+  <data name="GeometricMean.Plot.en" xml:space="preserve">
+    <value>Connect closing prices or trading volume. To compare the result with a simple moving average, connect the same series to SMA and set both blocks to the same period.</value>
+  </data>
+  <data name="GeometricMean.Plot.ru" xml:space="preserve">
+    <value>Подключите цены закрытия или объём торгов. Чтобы сравнить результат с простой скользящей средней, подключите тот же ряд к SMA и задайте обоим блокам одинаковый период.</value>
+  </data>
+  <data name="GeometricMean.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="GeometricMean.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="GeometricMean.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="GeometricMean.Period.Description" xml:space="preserve">
+    <value>The number of bars in the calculation, including the current bar. The default is 15.</value>
+  </data>
+  <data name="GeometricMean.Period.Description.en" xml:space="preserve">
+    <value>The number of bars in the calculation, including the current bar. The default is 15.</value>
+  </data>
+  <data name="GeometricMean.Period.Description.ru" xml:space="preserve">
+    <value>Число последних баров для расчёта среднего, включая текущий. По умолчанию 15.</value>
+  </data>
+  <data name="GeometricMean.Period.Effect" xml:space="preserve">
+    <value>With a period of 1, the block always returns the input unchanged. For longer periods, it starts calculating the mean one bar after the first full period. With a period of 15, the first calculation uses bars 2 through 16.</value>
+  </data>
+  <data name="GeometricMean.Period.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the block always returns the input unchanged. For longer periods, it starts calculating the mean one bar after the first full period. With a period of 15, the first calculation uses bars 2 through 16.</value>
+  </data>
+  <data name="GeometricMean.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок всегда возвращает входное значение без изменений. Если период больше 1, блок начинает рассчитывать среднее на следующем баре после первого полного периода. При периоде 15 в первый расчёт входят бары со второго по шестнадцатый.</value>
+  </data>
 </root>
