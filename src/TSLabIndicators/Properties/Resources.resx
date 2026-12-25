@@ -1059,4 +1059,211 @@
   <data name="KaufmanAdaptiveAverage.Source.Effect.ru" xml:space="preserve">
     <value>Если поле пусто или название не распознано, индикатор использует цену закрытия.</value>
   </data>
+  <data name="LinearRegressionProfile.Name" xml:space="preserve">
+    <value>Linear regression channel with estimated volume profile</value>
+  </data>
+  <data name="LinearRegressionProfile.Name.en" xml:space="preserve">
+    <value>Linear regression channel with estimated volume profile</value>
+  </data>
+  <data name="LinearRegressionProfile.Name.ru" xml:space="preserve">
+    <value>Канал линейной регрессии с оценкой распределения объёма</value>
+  </data>
+  <data name="LinearRegressionProfile.Description" xml:space="preserve">
+    <value>The block plots the selected line using the most recent bars. It recalculates the entire line with each new bar, so values on earlier bars can change.</value>
+  </data>
+  <data name="LinearRegressionProfile.Description.en" xml:space="preserve">
+    <value>The block plots the selected line using the most recent bars. It recalculates the entire line with each new bar, so values on earlier bars can change.</value>
+  </data>
+  <data name="LinearRegressionProfile.Description.ru" xml:space="preserve">
+    <value>Блок строит выбранную линию по последним барам. С каждым новым баром блок пересчитывает всю линию, поэтому её значения на предыдущих барах могут измениться.</value>
+  </data>
+  <data name="LinearRegressionProfile.Formula" xml:space="preserve">
+    <value>The regression line runs through the center of the channel. The block counts the full volume of a bar in each band where the bar’s low falls below the lower edge and its high rises above the upper edge. POC marks the center of the band with the largest volume total. If several bands tie for the largest total, the block selects the lowest one.</value>
+  </data>
+  <data name="LinearRegressionProfile.Formula.en" xml:space="preserve">
+    <value>The regression line runs through the center of the channel. The block counts the full volume of a bar in each band where the bar’s low falls below the lower edge and its high rises above the upper edge. POC marks the center of the band with the largest volume total. If several bands tie for the largest total, the block selects the lowest one.</value>
+  </data>
+  <data name="LinearRegressionProfile.Formula.ru" xml:space="preserve">
+    <value>Середина канала проходит по прямой линейной регрессии. Блок учитывает весь объём бара в каждой полосе, если минимум бара ниже её нижней границы, а максимум выше верхней. Линия POC проходит по середине полосы с наибольшей суммой объёмов. При равенстве наибольших сумм блок выбирает нижнюю из этих полос.</value>
+  </data>
+  <data name="LinearRegressionProfile.Meaning" xml:space="preserve">
+    <value>Values for the entire window are available only on its last bar. A single bar can contribute its full volume to several bands, so the totals cannot tell you how much volume traded at each price.</value>
+  </data>
+  <data name="LinearRegressionProfile.Meaning.en" xml:space="preserve">
+    <value>Values for the entire window are available only on its last bar. A single bar can contribute its full volume to several bands, so the totals cannot tell you how much volume traded at each price.</value>
+  </data>
+  <data name="LinearRegressionProfile.Meaning.ru" xml:space="preserve">
+    <value>Значения линии для всего окна известны только на его последнем баре. Объём одного бара может попасть сразу в несколько полос, поэтому по суммам нельзя определить объём сделок по отдельным ценам.</value>
+  </data>
+  <data name="LinearRegressionProfile.Plot" xml:space="preserve">
+    <value>Plot the line on the same axis as the price. To add another line, copy the block and change the Line setting. The block returns no values outside the plotted segment.</value>
+  </data>
+  <data name="LinearRegressionProfile.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same axis as the price. To add another line, copy the block and change the Line setting. The block returns no values outside the plotted segment.</value>
+  </data>
+  <data name="LinearRegressionProfile.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на ту же шкалу, что и цену. Чтобы добавить другую линию, скопируйте блок и измените параметр «Линия». За пределами отрезка блок не выдаёт значений.</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Name" xml:space="preserve">
+    <value>Window length</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Name.en" xml:space="preserve">
+    <value>Window length</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Name.ru" xml:space="preserve">
+    <value>Длина окна</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Description" xml:space="preserve">
+    <value>Number of recent bars used to fit the channel.</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Description.en" xml:space="preserve">
+    <value>Number of recent bars used to fit the channel.</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Description.ru" xml:space="preserve">
+    <value>Сколько последних баров использовать для построения канала.</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Effect" xml:space="preserve">
+    <value>If fewer bars are available, the block uses all of them. The calculation requires at least two bars.</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Effect.en" xml:space="preserve">
+    <value>If fewer bars are available, the block uses all of them. The calculation requires at least two bars.</value>
+  </data>
+  <data name="LinearRegressionProfile.Length.Effect.ru" xml:space="preserve">
+    <value>Если баров меньше, блок возьмёт все доступные. Для расчёта нужны хотя бы два бара.</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Name" xml:space="preserve">
+    <value>Deviation multiplier</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Name.en" xml:space="preserve">
+    <value>Deviation multiplier</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Name.ru" xml:space="preserve">
+    <value>Множитель отклонения</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Description" xml:space="preserve">
+    <value>The block multiplies the root mean square deviation of prices from the regression line by this value to set the distance from the center line to each channel boundary.</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Description.en" xml:space="preserve">
+    <value>The block multiplies the root mean square deviation of prices from the regression line by this value to set the distance from the center line to each channel boundary.</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Description.ru" xml:space="preserve">
+    <value>Чтобы определить расстояние от середины канала до каждой границы, блок умножает среднеквадратическое отклонение цены от прямой регрессии на заданное число.</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Effect" xml:space="preserve">
+    <value>A larger multiplier widens the channel and its bands. If the deviation is zero, the distance to each boundary stays at 0.000000001.</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Effect.en" xml:space="preserve">
+    <value>A larger multiplier widens the channel and its bands. If the deviation is zero, the distance to each boundary stays at 0.000000001.</value>
+  </data>
+  <data name="LinearRegressionProfile.Deviation.Effect.ru" xml:space="preserve">
+    <value>Чем больше множитель, тем шире канал и его полосы. При нулевом отклонении расстояние до каждой границы всегда равно 0,000000001.</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Name" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Name.en" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Name.ru" xml:space="preserve">
+    <value>Число полос</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Description" xml:space="preserve">
+    <value>Number of equal bands used to estimate the volume distribution.</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Description.en" xml:space="preserve">
+    <value>Number of equal bands used to estimate the volume distribution.</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Description.ru" xml:space="preserve">
+    <value>На сколько равных полос разделить канал для оценки распределения объёма.</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Effect" xml:space="preserve">
+    <value>More rows make the bands narrower. One bar can cross several bands.</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Effect.en" xml:space="preserve">
+    <value>More rows make the bands narrower. One bar can cross several bands.</value>
+  </data>
+  <data name="LinearRegressionProfile.Rows.Effect.ru" xml:space="preserve">
+    <value>Чем больше полос, тем они уже. Один бар может пересечь несколько полос.</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Name" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Name.en" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Name.ru" xml:space="preserve">
+    <value>Цена</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Description" xml:space="preserve">
+    <value>Price used to fit the line. Choose Close, Open, High, Low, HL2, HLC3, or OHLC4.</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Description.en" xml:space="preserve">
+    <value>Price used to fit the line. Choose Close, Open, High, Low, HL2, HLC3, or OHLC4.</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Description.ru" xml:space="preserve">
+    <value>Цена для расчёта прямой. Доступны Close, Open, High, Low, HL2, HLC3 и OHLC4.</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Effect" xml:space="preserve">
+    <value>If the block does not recognize the name, it uses the closing price. It always checks for crossings using the high and low of each bar.</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Effect.en" xml:space="preserve">
+    <value>If the block does not recognize the name, it uses the closing price. It always checks for crossings using the high and low of each bar.</value>
+  </data>
+  <data name="LinearRegressionProfile.Source.Effect.ru" xml:space="preserve">
+    <value>Если блок не распознаёт название, он использует цену закрытия. Для проверки пересечений он всегда берёт максимум и минимум бара.</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Description" xml:space="preserve">
+    <value>MiddleChannel plots the center line. UpperChannel and LowerChannel plot the upper and lower channel boundaries. POC marks the center of the band with the largest volume total. ProfileLower and ProfileUpper plot the lower and upper edges of the selected band from the start of the window. The segment length depends on the band’s volume relative to the largest total.</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Description.en" xml:space="preserve">
+    <value>MiddleChannel plots the center line. UpperChannel and LowerChannel plot the upper and lower channel boundaries. POC marks the center of the band with the largest volume total. ProfileLower and ProfileUpper plot the lower and upper edges of the selected band from the start of the window. The segment length depends on the band’s volume relative to the largest total.</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Description.ru" xml:space="preserve">
+    <value>MiddleChannel показывает середину канала, UpperChannel и LowerChannel — его верхнюю и нижнюю границы. POC показывает середину полосы с наибольшей суммой объёмов. ProfileLower и ProfileUpper показывают нижнюю и верхнюю границы выбранной полосы от начала окна. Длина отрезка зависит от отношения суммы объёмов в полосе к наибольшей сумме.</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Effect" xml:space="preserve">
+    <value>If the block does not recognize the name, it selects POC. If no band has a positive volume total, the block returns no values for POC, ProfileLower, or ProfileUpper.</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Effect.en" xml:space="preserve">
+    <value>If the block does not recognize the name, it selects POC. If no band has a positive volume total, the block returns no values for POC, ProfileLower, or ProfileUpper.</value>
+  </data>
+  <data name="LinearRegressionProfile.OutputMode.Effect.ru" xml:space="preserve">
+    <value>Если блок не распознаёт название, он выбирает POC. Если ни в одной полосе сумма объёмов не превышает нуля, блок не выдаёт значений для POC, ProfileLower и ProfileUpper.</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Name" xml:space="preserve">
+    <value>Row index</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Name.en" xml:space="preserve">
+    <value>Row index</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Name.ru" xml:space="preserve">
+    <value>Номер строки</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Description" xml:space="preserve">
+    <value>Display row for ProfileLower and ProfileUpper. Use 0 for the bottom band and 19 for the top band.</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Description.en" xml:space="preserve">
+    <value>Display row for ProfileLower and ProfileUpper. Use 0 for the bottom band and 19 for the top band.</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Description.ru" xml:space="preserve">
+    <value>Строка для ProfileLower и ProfileUpper. Значение 0 соответствует нижней полосе, 19 — верхней.</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Effect" xml:space="preserve">
+    <value>The block maps row numbers 0 through 19 evenly from the bottom band to the top band and rounds to the nearest band. The index has no effect on other lines.</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Effect.en" xml:space="preserve">
+    <value>The block maps row numbers 0 through 19 evenly from the bottom band to the top band and rounds to the nearest band. The index has no effect on other lines.</value>
+  </data>
+  <data name="LinearRegressionProfile.RowIndex.Effect.ru" xml:space="preserve">
+    <value>Блок равномерно распределяет 20 номеров между нижней и верхней полосами включительно и для каждого номера выбирает ближайшую полосу. На остальные линии номер не влияет.</value>
+  </data>
 </root>
