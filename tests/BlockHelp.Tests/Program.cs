@@ -10,7 +10,7 @@ var assembly = typeof(FractalSwing).Assembly;
 var resources = new ResourceManager("TSLabIndicators.Properties.Resources", assembly);
 var handlers = assembly.GetExportedTypes()
     .Where(t => !t.IsAbstract && typeof(IHandler).IsAssignableFrom(t)).ToArray();
-if (handlers.Length < 19 || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
+if (handlers.Length < 20 || !handlers.Contains(typeof(MovingMedian)) || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
     throw new Exception($"Missing handlers, found {handlers.Length}");
 
 foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en-US", "en-us", "en") })
@@ -25,6 +25,7 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
             nameof(KaufmanEfficiencyRatio) => code == "ru" ? "Коэффициент эффективности Кауфмана" : "Kaufman efficiency ratio",
             nameof(KaufmanVolatility) => code == "ru" ? "Волатильность по Кауфману" : "Kaufman volatility",
             nameof(ALMA) => "ALMA",
+            nameof(MovingMedian) => code == "ru" ? "Скользящая медиана" : "Moving Median",
             nameof(HullMA) => code == "ru" ? "Средняя Халла" : "Hull Moving Average",
             _ => null
         };
@@ -38,12 +39,12 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
                 !Equals(helper.ConstructorArguments[0].Value, caption) || Read(type.Name + ".Name") != caption)
                 throw new Exception($"Incorrect {code} caption for {type.Name}");
         }
-        if (type == typeof(HullMA))
+        if (type == typeof(HullMA) || type == typeof(MovingMedian))
         {
             foreach (System.Collections.DictionaryEntry entry in resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!)
             {
                 string item = (string)entry.Key;
-                if (!item.StartsWith("HullMA.", StringComparison.Ordinal)) continue;
+                if (!item.StartsWith(type.Name + ".", StringComparison.Ordinal)) continue;
                 string value = resources.GetString(item, CultureInfo.InvariantCulture)!;
                 bool cyrillic = value.Any(ch => ch is >= 'А' and <= 'я' or 'ё' or 'Ё');
                 if (cyrillic != item.EndsWith(".ru", StringComparison.Ordinal))

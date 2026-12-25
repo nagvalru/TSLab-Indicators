@@ -1950,4 +1950,76 @@
   <data name="HullMA.Zerolag.Effect.ru" xml:space="preserve">
     <value>Линия может повернуть раньше и сильнее отклониться от цены. При периоде 10 и скорости 2 первое значение появится на 13-м баре со снятым флажком и на 24-м баре с установленным.</value>
   </data>
+  <data name="MovingMedian.Name" xml:space="preserve">
+    <value>Moving Median</value>
+  </data>
+  <data name="MovingMedian.Name.en" xml:space="preserve">
+    <value>Moving Median</value>
+  </data>
+  <data name="MovingMedian.Name.ru" xml:space="preserve">
+    <value>Скользящая медиана</value>
+  </data>
+  <data name="MovingMedian.Description" xml:space="preserve">
+    <value>The moving median shows the center of the sorted values for the selected period. By default, the block returns each input value unchanged for the first 15 bars. It calculates the first median on bar 16.</value>
+  </data>
+  <data name="MovingMedian.Description.en" xml:space="preserve">
+    <value>The moving median shows the center of the sorted values for the selected period. By default, the block returns each input value unchanged for the first 15 bars. It calculates the first median on bar 16.</value>
+  </data>
+  <data name="MovingMedian.Description.ru" xml:space="preserve">
+    <value>Скользящая медиана показывает середину ряда, в котором значения за выбранный период расположены по возрастанию. По умолчанию на каждом из первых 15 баров блок возвращает входное значение без изменений. Первую медиану он рассчитывает на 16-м баре.</value>
+  </data>
+  <data name="MovingMedian.Formula" xml:space="preserve">
+    <value>For an odd period, the block selects the middle value. For an even period, it averages the two middle values.</value>
+  </data>
+  <data name="MovingMedian.Formula.en" xml:space="preserve">
+    <value>For an odd period, the block selects the middle value. For an even period, it averages the two middle values.</value>
+  </data>
+  <data name="MovingMedian.Formula.ru" xml:space="preserve">
+    <value>При нечётном периоде блок выбирает центральное значение. При чётном он находит среднее арифметическое двух центральных значений.</value>
+  </data>
+  <data name="MovingMedian.Meaning" xml:space="preserve">
+    <value>With a period of 15, a single price spike on bar 15 shows up on the indicator line. If the spike occurs on bar 16 and the previous 14 bars all closed at the same price, the median stays at that price.</value>
+  </data>
+  <data name="MovingMedian.Meaning.en" xml:space="preserve">
+    <value>With a period of 15, a single price spike on bar 15 shows up on the indicator line. If the spike occurs on bar 16 and the previous 14 bars all closed at the same price, the median stays at that price.</value>
+  </data>
+  <data name="MovingMedian.Meaning.ru" xml:space="preserve">
+    <value>При периоде 15 одиночный скачок цены на 15-м баре виден на линии индикатора. Если скачок произойдёт на 16-м баре, а предыдущие 14 баров закроются по одной цене, медиана останется на уровне этой цены.</value>
+  </data>
+  <data name="MovingMedian.Plot" xml:space="preserve">
+    <value>Connect Close and plot the median on the price scale. You can connect any other numeric series to the same input.</value>
+  </data>
+  <data name="MovingMedian.Plot.en" xml:space="preserve">
+    <value>Connect Close and plot the median on the price scale. You can connect any other numeric series to the same input.</value>
+  </data>
+  <data name="MovingMedian.Plot.ru" xml:space="preserve">
+    <value>Подключите блок «Закрытие» и выведите медиану на шкалу цены. Для другого числового ряда используйте тот же вход.</value>
+  </data>
+  <data name="MovingMedian.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MovingMedian.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MovingMedian.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="MovingMedian.Period.Description" xml:space="preserve">
+    <value>The period sets how many bars to include in the median, counting the current bar. The default is 15. With this setting, the first calculation uses bars 2 through 16.</value>
+  </data>
+  <data name="MovingMedian.Period.Description.en" xml:space="preserve">
+    <value>The period sets how many bars to include in the median, counting the current bar. The default is 15. With this setting, the first calculation uses bars 2 through 16.</value>
+  </data>
+  <data name="MovingMedian.Period.Description.ru" xml:space="preserve">
+    <value>Период задаёт число последних баров для расчёта медианы, включая текущий. По умолчанию блок берёт 15 баров. В первый расчёт входят бары со второго по шестнадцатый.</value>
+  </data>
+  <data name="MovingMedian.Period.Effect" xml:space="preserve">
+    <value>A longer period delays the first median. Until then, the block returns each input value unchanged.</value>
+  </data>
+  <data name="MovingMedian.Period.Effect.en" xml:space="preserve">
+    <value>A longer period delays the first median. Until then, the block returns each input value unchanged.</value>
+  </data>
+  <data name="MovingMedian.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем позже появится первая медиана. До этого блок выдаёт входное значение каждого бара без изменений.</value>
+  </data>
 </root>
