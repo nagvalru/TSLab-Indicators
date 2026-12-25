@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.21.0.0</FileVersion>
-    <Version>1.21.0</Version>
+    <FileVersion>1.22.0.0</FileVersion>
+    <Version>1.22.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -36,6 +36,7 @@
     <Compile Include="..\..\Indicators\GeometricMean\GeometricMean.cs" />
     <Compile Include="..\..\Indicators\KeltnerBands\KeltnerBands.cs" />
     <Compile Include="..\..\Indicators\KBWidth\KBWidth.cs" />
+    <Compile Include="..\..\Indicators\SuperTrend\SuperTrend.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />

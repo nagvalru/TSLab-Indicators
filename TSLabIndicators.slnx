@@ -14,6 +14,7 @@
     <Project Path="tests/GeometricMean.Tests/GeometricMean.Tests.csproj" />
     <Project Path="tests/KeltnerBands.Tests/KeltnerBands.Tests.csproj" />
     <Project Path="tests/KBWidth.Tests/KBWidth.Tests.csproj" />
+    <Project Path="tests/SuperTrend.Tests/SuperTrend.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />

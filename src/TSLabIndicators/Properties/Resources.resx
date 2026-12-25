@@ -2454,4 +2454,103 @@
   <data name="KBWidth.Smooth.Effect.ru" xml:space="preserve">
     <value>При периоде сглаживания 10 блок оставляет первые 70 значений без изменений. С 71-го бара сглаженная линия может опускаться ниже 0 или подниматься выше 1 даже при включённом нормировании.</value>
   </data>
+  <data name="SuperTrend.Name" xml:space="preserve">
+    <value>Supertrend with Weighted ATR</value>
+  </data>
+  <data name="SuperTrend.Name.en" xml:space="preserve">
+    <value>Supertrend with Weighted ATR</value>
+  </data>
+  <data name="SuperTrend.Name.ru" xml:space="preserve">
+    <value>Супертренд со взвешенным ATR</value>
+  </data>
+  <data name="SuperTrend.Description" xml:space="preserve">
+    <value>The indicator line helps you spot a possible change in price direction. The first two readings are zero. Starting on bar 3, compare both the previous and current closes with the line’s value on the previous bar.</value>
+  </data>
+  <data name="SuperTrend.Description.en" xml:space="preserve">
+    <value>The indicator line helps you spot a possible change in price direction. The first two readings are zero. Starting on bar 3, compare both the previous and current closes with the line’s value on the previous bar.</value>
+  </data>
+  <data name="SuperTrend.Description.ru" xml:space="preserve">
+    <value>Линия индикатора помогает заметить возможную смену направления цены. Первые два значения линии равны нулю. С третьего бара сравнивайте предыдущую и текущую цены закрытия с одним уровнем — значением линии на предыдущем баре.</value>
+  </data>
+  <data name="SuperTrend.Formula" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices. These are the current bar’s high and low and the previous close. The block calculates average true range (ATR), giving recent bars more weight. It multiplies ATR by the chosen factor to get the offset from the midpoint of the current bar’s high and low.</value>
+  </data>
+  <data name="SuperTrend.Formula.en" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices. These are the current bar’s high and low and the previous close. The block calculates average true range (ATR), giving recent bars more weight. It multiplies ATR by the chosen factor to get the offset from the midpoint of the current bar’s high and low.</value>
+  </data>
+  <data name="SuperTrend.Formula.ru" xml:space="preserve">
+    <value>Истинный диапазон — разность между наибольшей и наименьшей из трёх цен. Это максимум и минимум бара и цена закрытия предыдущего бара. Блок вычисляет средний истинный диапазон (ATR), придавая больший вес недавним барам. Умножив ATR на заданный коэффициент, блок получает отступ от середины между максимумом и минимумом текущего бара.</value>
+  </data>
+  <data name="SuperTrend.Meaning" xml:space="preserve">
+    <value>If the previous close was below the previous line value and the current close is at or above it, the block subtracts the offset from the midpoint. If the previous close was above that level and the current close is strictly below it, the block adds the offset. If the previous close was exactly on the line, neither crossing condition is met.</value>
+  </data>
+  <data name="SuperTrend.Meaning.en" xml:space="preserve">
+    <value>If the previous close was below the previous line value and the current close is at or above it, the block subtracts the offset from the midpoint. If the previous close was above that level and the current close is strictly below it, the block adds the offset. If the previous close was exactly on the line, neither crossing condition is met.</value>
+  </data>
+  <data name="SuperTrend.Meaning.ru" xml:space="preserve">
+    <value>Если предыдущая свеча закрылась ниже линии, а текущая — на прежнем уровне линии или выше, блок вычитает отступ из средней цены между максимумом и минимумом текущего бара. Если предыдущая свеча закрылась выше линии, а текущая — строго ниже прежнего уровня, блок прибавляет отступ к этой средней цене. Если предыдущая свеча закрылась на линии, перехода нет.</value>
+  </data>
+  <data name="SuperTrend.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the line on the price scale. Wait for the bar to close. Until then, price can cross the line and move back.</value>
+  </data>
+  <data name="SuperTrend.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the line on the price scale. Wait for the bar to close. Until then, price can cross the line and move back.</value>
+  </data>
+  <data name="SuperTrend.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на шкалу цены. Дождитесь закрытия бара. До этого цена может пересечь линию и вернуться обратно.</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Description" xml:space="preserve">
+    <value>The block multiplies the weighted average true range (ATR) by this factor to get the offset. The default is 2.</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Description.en" xml:space="preserve">
+    <value>The block multiplies the weighted average true range (ATR) by this factor to get the offset. The default is 2.</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Description.ru" xml:space="preserve">
+    <value>Блок умножает взвешенный средний истинный диапазон (ATR) на этот коэффициент, чтобы получить отступ. По умолчанию коэффициент равен 2.</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Effect" xml:space="preserve">
+    <value>A larger multiplier widens the offset. Price usually has to travel farther to cross the line.</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Effect.en" xml:space="preserve">
+    <value>A larger multiplier widens the offset. Price usually has to travel farther to cross the line.</value>
+  </data>
+  <data name="SuperTrend.ATRmultiplier.Effect.ru" xml:space="preserve">
+    <value>При большем множителе отступ шире. Чтобы пересечь линию, цене обычно приходится пройти большее расстояние.</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to calculate the weighted average true range. The default is 7.</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate the weighted average true range. The default is 7.</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта взвешенного среднего истинного диапазона. По умолчанию 7.</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Effect" xml:space="preserve">
+    <value>With a period of 7, the offset stays at zero through bar 7. On bar 8, the block calculates the first offset using the true ranges of bars 2 through 8, with weights increasing from 1 to 7.</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 7, the offset stays at zero through bar 7. On bar 8, the block calculates the first offset using the true ranges of bars 2 through 8, with weights increasing from 1 to 7.</value>
+  </data>
+  <data name="SuperTrend.ATRPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 7 до конца седьмого бара отступ равен нулю. На восьмом баре блок впервые рассчитывает отступ по истинным диапазонам со второго по восьмой бар. Их веса растут от 1 до 7.</value>
+  </data>
 </root>
