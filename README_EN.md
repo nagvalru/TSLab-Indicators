@@ -59,9 +59,11 @@ dist/TSLabIndicators.dll
 
 ## Support the project
 
-If you find these indicators useful, you can [subscribe to Pro on trend-team.ru](https://trend-team.ru/pricing?focus=pro) for **200 RUB per month**. Your subscription helps me develop the site, maintain the indicators and add new ones.
+If you find these indicators useful, you can help me improve the site, maintain the indicators and add new ones.
 
-Pro lets you save your results in the Lab and access lessons 5–18 of the TSLab course. You can turn off automatic renewal in your account settings.
+💜 **[Send a one-time tip](https://qr.nspk.ru/AS2A0024APNUQRTD8GMAC12MED4H9J7E)** through Russia’s Faster Payments System (SBP). You choose the amount. There’s no subscription or automatic renewal. If you open the link on a computer, scan the QR code with your banking app.
+
+**[Subscribe to Pro on trend-team.ru](https://trend-team.ru/pricing?focus=pro) for 200 RUB per month.** Pro lets you save your results in the Lab and access lessons 5–18 of the TSLab course. You can turn off automatic renewal in your account settings.
 
 ## External links
 
