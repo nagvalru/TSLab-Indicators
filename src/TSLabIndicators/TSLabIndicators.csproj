@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.12.0.0</FileVersion>
-    <Version>1.12.0</Version>
+    <FileVersion>1.13.0.0</FileVersion>
+    <Version>1.13.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>

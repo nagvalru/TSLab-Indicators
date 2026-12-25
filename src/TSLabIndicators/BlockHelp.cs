@@ -22,6 +22,14 @@ internal static class BlockHelp
     }
 }
 
+// The desktop property grid reads DisplayName, independently of HelperName.
+[AttributeUsage(AttributeTargets.Property)]
+internal sealed class BlockParameterNameAttribute(string key) : DisplayNameAttribute
+{
+    public override string DisplayName => BlockHelp.Read(key + ".Name",
+        RM.CurrentCulture.TwoLetterISOLanguageName == "ru" ? Constants.Ru : Constants.En);
+}
+
 // The Details tab asks for DescriptionAttribute on both classes and properties.
 [AttributeUsage(AttributeTargets.Class | AttributeTargets.Property)]
 internal sealed class BlockDescriptionAttribute(string key) : DescriptionAttribute

@@ -1,13 +1,12 @@
-using System.ComponentModel;
 using TSLab.Script;
 using TSLab.Script.Handlers;
 using TSLab.Script.Handlers.Options;
 using TSLabIndicators;
 
-[HandlerCategory("Position")]
-[DisplayName("Есть активная позиция по имени")]
-[HelperName("Has active position by name", Language = "en-us")]
-[HelperName("Есть активная позиция по имени", Language = "ru-ru")]
+[HandlerCategory("Позиция · TT")]
+[LocalizedHandlerName("Has active position by name", "Есть активная позиция по имени")]
+[HelperName("Has active position by name", Language = Constants.En)]
+[HelperName("Есть активная позиция по имени", Language = Constants.Ru)]
 [BlockDescription(nameof(HasActivePositionByName))]
 [BlockHelperDescription(nameof(HasActivePositionByName), Constants.Ru)]
 [BlockHelperDescription(nameof(HasActivePositionByName), Constants.En)]
@@ -19,9 +18,9 @@ using TSLabIndicators;
 [OutputType(TemplateTypes.BOOL)]
 public sealed class HasActivePositionByName : IBar2BoolHandler
 {
-    [DisplayName("Имя блока открытия")]
-    [HelperName("Entry block name", "en-us")]
-    [HelperName("Имя блока открытия", "ru-ru")]
+    [BlockParameterName(nameof(HasActivePositionByName) + "." + nameof(EntryBlockName))]
+    [HelperName("Entry block name", Constants.En)]
+    [HelperName("Имя блока открытия", Constants.Ru)]
     [BlockDescription(nameof(HasActivePositionByName) + "." + nameof(EntryBlockName))]
     [BlockHelperDescription(nameof(HasActivePositionByName) + "." + nameof(EntryBlockName), Constants.Ru)]
     [BlockHelperDescription(nameof(HasActivePositionByName) + "." + nameof(EntryBlockName), Constants.En)]
@@ -34,10 +33,12 @@ public sealed class HasActivePositionByName : IBar2BoolHandler
     }
 }
 
-[HandlerCategory("Position")]
-[DisplayName("Есть активная позиция по имени")]
-[HelperName("Has active position by name", Language = "en-us")]
-[HelperName("Есть активная позиция по имени", Language = "ru-ru")]
+// Keep the serialized Cyrillic type for existing scripts. Offer one block in the toolbox.
+[HandlerInvisible]
+[HandlerCategory("Позиция · TT")]
+[LocalizedHandlerName("Has active position by name", "Есть активная позиция по имени")]
+[HelperName("Has active position by name", Language = Constants.En)]
+[HelperName("Есть активная позиция по имени", Language = Constants.Ru)]
 [BlockDescription(nameof(ЕстьАктивнаяПозицияПоИмени))]
 [BlockHelperDescription(nameof(ЕстьАктивнаяПозицияПоИмени), Constants.Ru)]
 [BlockHelperDescription(nameof(ЕстьАктивнаяПозицияПоИмени), Constants.En)]
@@ -49,9 +50,9 @@ public sealed class HasActivePositionByName : IBar2BoolHandler
 [OutputType(TemplateTypes.BOOL)]
 public sealed class ЕстьАктивнаяПозицияПоИмени : IBar2BoolHandler
 {
-    [DisplayName("Имя блока открытия")]
-    [HelperName("Entry block name", "en-us")]
-    [HelperName("Имя блока открытия", "ru-ru")]
+    [BlockParameterName(nameof(ЕстьАктивнаяПозицияПоИмени) + "." + nameof(EntryBlockName))]
+    [HelperName("Entry block name", Constants.En)]
+    [HelperName("Имя блока открытия", Constants.Ru)]
     [BlockDescription(nameof(ЕстьАктивнаяПозицияПоИмени) + "." + nameof(EntryBlockName))]
     [BlockHelperDescription(nameof(ЕстьАктивнаяПозицияПоИмени) + "." + nameof(EntryBlockName), Constants.Ru)]
     [BlockHelperDescription(nameof(ЕстьАктивнаяПозицияПоИмени) + "." + nameof(EntryBlockName), Constants.En)]
@@ -69,10 +70,10 @@ internal static class ActivePositionByNameCore
     public static bool Execute(ISecurity source, int barNum, string entryBlockName)
     {
         var signalName = entryBlockName?.Trim();
-        if (source?.Positions is null || string.IsNullOrEmpty(signalName))
+        if (barNum < 0 || string.IsNullOrEmpty(signalName) || source?.Positions is not { } positions)
             return false;
 
-        var positions = source.Positions;
+        // Query the signal on this bar, not the most recent position for the whole chart.
         var activePosition = positions.GetLastActiveForSignal(signalName, barNum);
         if (activePosition is not null)
             return true;
@@ -80,6 +81,7 @@ internal static class ActivePositionByNameCore
         if (!source.IsRealtime || source.SimulatePositionOrdering)
             return false;
 
+        // Preserve the live non-simulated fallback and check activity at the requested bar.
         var lastForSignal = positions.GetLastForSignal(signalName, positions.BarsCount);
         return lastForSignal?.IsActiveForBar(barNum) == true;
     }

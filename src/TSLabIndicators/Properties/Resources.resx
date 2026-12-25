@@ -457,40 +457,40 @@
     <value>Есть активная позиция по имени</value>
   </data>
   <data name="HasActivePositionByName.Description" xml:space="preserve">
-    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+    <value>Returns true while the script has at least one open position for the specified entry signal on this instrument. Otherwise, it returns false.</value>
   </data>
   <data name="HasActivePositionByName.Description.en" xml:space="preserve">
-    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+    <value>Returns true while the script has at least one open position for the specified entry signal on this instrument. Otherwise, it returns false.</value>
   </data>
   <data name="HasActivePositionByName.Description.ru" xml:space="preserve">
-    <value>Возвращает true, если на текущем баре активна позиция, которую открыл блок с указанным именем. В остальных случаях возвращает false.</value>
+    <value>Возвращает true, пока у скрипта по этому инструменту открыта хотя бы одна позиция с указанным именем сигнала входа. В остальных случаях возвращает false.</value>
   </data>
   <data name="HasActivePositionByName.Formula" xml:space="preserve">
-    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+    <value>The result is true on the entry bar. It becomes false on the exit bar if no other position for the same signal remains open.</value>
   </data>
   <data name="HasActivePositionByName.Formula.en" xml:space="preserve">
-    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+    <value>The result is true on the entry bar. It becomes false on the exit bar if no other position for the same signal remains open.</value>
   </data>
   <data name="HasActivePositionByName.Formula.ru" xml:space="preserve">
-    <value>У позиции совпадает имя сигнала входа, и позиция активна на проверяемом баре.</value>
+    <value>На баре открытия результат уже равен true. На баре закрытия он станет false, если по тому же сигналу не осталось других открытых позиций.</value>
   </data>
   <data name="HasActivePositionByName.Meaning" xml:space="preserve">
-    <value>Use this block to check positions for a specific entry signal.</value>
+    <value>A position opened by another signal may still be open when the block returns false.</value>
   </data>
   <data name="HasActivePositionByName.Meaning.en" xml:space="preserve">
-    <value>Use this block to check positions for a specific entry signal.</value>
+    <value>A position opened by another signal may still be open when the block returns false.</value>
   </data>
   <data name="HasActivePositionByName.Meaning.ru" xml:space="preserve">
-    <value>Используйте блок, чтобы проверять позиции по отдельному сигналу входа.</value>
+    <value>Позиция по другому сигналу может оставаться открытой, даже когда блок возвращает false.</value>
   </data>
   <data name="HasActivePositionByName.Plot" xml:space="preserve">
-    <value>Plot the Boolean series in a separate pane.</value>
+    <value>To plot the result, use a Formula block to convert true to 1 and false to 0.</value>
   </data>
   <data name="HasActivePositionByName.Plot.en" xml:space="preserve">
-    <value>Plot the Boolean series in a separate pane.</value>
+    <value>To plot the result, use a Formula block to convert true to 1 and false to 0.</value>
   </data>
   <data name="HasActivePositionByName.Plot.ru" xml:space="preserve">
-    <value>Выведите логический ряд на отдельную панель.</value>
+    <value>Для графика преобразуйте true в 1, а false в 0 с помощью блока «Формула».</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Name" xml:space="preserve">
     <value>Entry block name</value>
@@ -502,22 +502,22 @@
     <value>Имя блока открытия</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Description" xml:space="preserve">
-    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+    <value>Enter the entry signal name from the list of positions. The label on the diagram may differ. The default is openLong. Names are case-sensitive. The block ignores leading and trailing spaces.</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Description.en" xml:space="preserve">
-    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+    <value>Enter the entry signal name from the list of positions. The label on the diagram may differ. The default is openLong. Names are case-sensitive. The block ignores leading and trailing spaces.</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Description.ru" xml:space="preserve">
-    <value>Укажите точное имя блока, который открывает позицию, например openLong.</value>
+    <value>Укажите имя сигнала входа из списка позиций. Подпись блока на схеме может отличаться. По умолчанию задано openLong. Регистр букв важен. Пробелы в начале и конце имени блок отбрасывает.</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Effect" xml:space="preserve">
-    <value>Only positions with this entry signal name count.</value>
+    <value>If the name is blank or no signal matches, the block returns false.</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Effect.en" xml:space="preserve">
-    <value>Only positions with this entry signal name count.</value>
+    <value>If the name is blank or no signal matches, the block returns false.</value>
   </data>
   <data name="HasActivePositionByName.EntryBlockName.Effect.ru" xml:space="preserve">
-    <value>Блок учитывает только позиции с этим именем сигнала входа.</value>
+    <value>Если имя пустое или такого сигнала нет, блок вернёт false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Name" xml:space="preserve">
     <value>Has active position by name</value>
@@ -529,40 +529,40 @@
     <value>Есть активная позиция по имени</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Description" xml:space="preserve">
-    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+    <value>Returns true while the script has at least one open position for the specified entry signal on this instrument. Otherwise, it returns false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Description.en" xml:space="preserve">
-    <value>Returns true if a position opened by the specified entry block is active on the current bar. Otherwise, it returns false.</value>
+    <value>Returns true while the script has at least one open position for the specified entry signal on this instrument. Otherwise, it returns false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Description.ru" xml:space="preserve">
-    <value>Возвращает true, если на текущем баре активна позиция, которую открыл блок с указанным именем. В остальных случаях возвращает false.</value>
+    <value>Возвращает true, пока у скрипта по этому инструменту открыта хотя бы одна позиция с указанным именем сигнала входа. В остальных случаях возвращает false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Formula" xml:space="preserve">
-    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+    <value>The result is true on the entry bar. It becomes false on the exit bar if no other position for the same signal remains open.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Formula.en" xml:space="preserve">
-    <value>The entry signal name must match and the position must be active on the bar being checked.</value>
+    <value>The result is true on the entry bar. It becomes false on the exit bar if no other position for the same signal remains open.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Formula.ru" xml:space="preserve">
-    <value>У позиции совпадает имя сигнала входа, и позиция активна на проверяемом баре.</value>
+    <value>На баре открытия результат уже равен true. На баре закрытия он станет false, если по тому же сигналу не осталось других открытых позиций.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Meaning" xml:space="preserve">
-    <value>Use this block to check positions for a specific entry signal.</value>
+    <value>A position opened by another signal may still be open when the block returns false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Meaning.en" xml:space="preserve">
-    <value>Use this block to check positions for a specific entry signal.</value>
+    <value>A position opened by another signal may still be open when the block returns false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Meaning.ru" xml:space="preserve">
-    <value>Используйте блок, чтобы проверять позиции по отдельному сигналу входа.</value>
+    <value>Позиция по другому сигналу может оставаться открытой, даже когда блок возвращает false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Plot" xml:space="preserve">
-    <value>Plot the Boolean series in a separate pane.</value>
+    <value>To plot the result, use a Formula block to convert true to 1 and false to 0.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Plot.en" xml:space="preserve">
-    <value>Plot the Boolean series in a separate pane.</value>
+    <value>To plot the result, use a Formula block to convert true to 1 and false to 0.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.Plot.ru" xml:space="preserve">
-    <value>Выведите логический ряд на отдельную панель.</value>
+    <value>Для графика преобразуйте true в 1, а false в 0 с помощью блока «Формула».</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Name" xml:space="preserve">
     <value>Entry block name</value>
@@ -574,22 +574,22 @@
     <value>Имя блока открытия</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Description" xml:space="preserve">
-    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+    <value>Enter the entry signal name from the list of positions. The label on the diagram may differ. The default is openLong. Names are case-sensitive. The block ignores leading and trailing spaces.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Description.en" xml:space="preserve">
-    <value>Enter the exact name of the block that opens the position, for example openLong.</value>
+    <value>Enter the entry signal name from the list of positions. The label on the diagram may differ. The default is openLong. Names are case-sensitive. The block ignores leading and trailing spaces.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Description.ru" xml:space="preserve">
-    <value>Укажите точное имя блока, который открывает позицию, например openLong.</value>
+    <value>Укажите имя сигнала входа из списка позиций. Подпись блока на схеме может отличаться. По умолчанию задано openLong. Регистр букв важен. Пробелы в начале и конце имени блок отбрасывает.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Effect" xml:space="preserve">
-    <value>Only positions with this entry signal name count.</value>
+    <value>If the name is blank or no signal matches, the block returns false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Effect.en" xml:space="preserve">
-    <value>Only positions with this entry signal name count.</value>
+    <value>If the name is blank or no signal matches, the block returns false.</value>
   </data>
   <data name="ЕстьАктивнаяПозицияПоИмени.EntryBlockName.Effect.ru" xml:space="preserve">
-    <value>Блок учитывает только позиции с этим именем сигнала входа.</value>
+    <value>Если имя пустое или такого сигнала нет, блок вернёт false.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Name" xml:space="preserve">
     <value>Exponential Smoothing</value>

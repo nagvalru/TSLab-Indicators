@@ -3,6 +3,7 @@
     <Project Path="src/TSLabIndicators/TSLabIndicators.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/HasActivePositionByName.Tests/HasActivePositionByName.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
