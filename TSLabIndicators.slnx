@@ -18,6 +18,7 @@
     <Project Path="tests/Chinkou.Tests/Chinkou.Tests.csproj" />
     <Project Path="tests/SenkouA.Tests/SenkouA.Tests.csproj" />
     <Project Path="tests/SenkouB.Tests/SenkouB.Tests.csproj" />
+    <Project Path="tests/CloudUp.Tests/CloudUp.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />

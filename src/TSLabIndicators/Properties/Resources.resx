@@ -2823,4 +2823,49 @@
   <data name="SenkouB.MaxPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше прежние максимумы и минимумы участвуют в расчёте. Сдвиг линии не меняется.</value>
   </data>
+  <data name="CloudUp.Name" xml:space="preserve">
+    <value>Ichimoku Cloud when A ≥ B</value>
+  </data>
+  <data name="CloudUp.Name.en" xml:space="preserve">
+    <value>Ichimoku Cloud when A ≥ B</value>
+  </data>
+  <data name="CloudUp.Name.ru" xml:space="preserve">
+    <value>Облако Ишимоку при А ≥ Б</value>
+  </data>
+  <data name="CloudUp.Description" xml:space="preserve">
+    <value>The indicator highlights parts of the Ichimoku Cloud where Senkou Span A is at or above Senkou Span B.</value>
+  </data>
+  <data name="CloudUp.Description.en" xml:space="preserve">
+    <value>The indicator highlights parts of the Ichimoku Cloud where Senkou Span A is at or above Senkou Span B.</value>
+  </data>
+  <data name="CloudUp.Description.ru" xml:space="preserve">
+    <value>Индикатор выделяет участки облака Ишимоку, где линия Сенкоу А проходит выше Сенкоу Б или совпадает с ней.</value>
+  </data>
+  <data name="CloudUp.Formula" xml:space="preserve">
+    <value>When A is at or above B, the indicator returns B on odd-numbered bars and A on even-numbered bars. The first bar in the input series is bar 1. When A is below B, the output is zero, but the count continues.</value>
+  </data>
+  <data name="CloudUp.Formula.en" xml:space="preserve">
+    <value>When A is at or above B, the indicator returns B on odd-numbered bars and A on even-numbered bars. The first bar in the input series is bar 1. When A is below B, the output is zero, but the count continues.</value>
+  </data>
+  <data name="CloudUp.Formula.ru" xml:space="preserve">
+    <value>Если А не ниже Б, индикатор показывает Б на нечётных барах и А на чётных. Первый бар входных рядов имеет номер 1. Если А ниже Б, результат равен нулю, но нумерация продолжается.</value>
+  </data>
+  <data name="CloudUp.Meaning" xml:space="preserve">
+    <value>Adding bars leaves earlier readings unchanged if the start of the history and the earlier input values stay the same. Moving the start by one bar makes odd-numbered bars even and vice versa. For the upper edge of the cloud, use the larger of A and B on each bar.</value>
+  </data>
+  <data name="CloudUp.Meaning.en" xml:space="preserve">
+    <value>Adding bars leaves earlier readings unchanged if the start of the history and the earlier input values stay the same. Moving the start by one bar makes odd-numbered bars even and vice versa. For the upper edge of the cloud, use the larger of A and B on each bar.</value>
+  </data>
+  <data name="CloudUp.Meaning.ru" xml:space="preserve">
+    <value>Когда вы добавляете новые бары в конец истории, прежние показания сохраняются, если начало истории и входные данные остались прежними. При сдвиге начала истории на один бар чётные номера становятся нечётными и наоборот. Чтобы получить верхнюю границу облака, подключите обе линии к блоку «Наибольшее».</value>
+  </data>
+  <data name="CloudUp.Plot" xml:space="preserve">
+    <value>Connect Senkou Span A to the first input and Senkou Span B to the second. Plot the result on the price scale and choose a line style that hides zeros. Wait until both spans have calculated values. Until then, the comparison includes any initial zeros from either input.</value>
+  </data>
+  <data name="CloudUp.Plot.en" xml:space="preserve">
+    <value>Connect Senkou Span A to the first input and Senkou Span B to the second. Plot the result on the price scale and choose a line style that hides zeros. Wait until both spans have calculated values. Until then, the comparison includes any initial zeros from either input.</value>
+  </data>
+  <data name="CloudUp.Plot.ru" xml:space="preserve">
+    <value>Подключите Сенкоу А к первому входу, а Сенкоу Б — ко второму. Выведите результат на шкалу цены и выберите стиль линии, который скрывает нули. Дождитесь, пока обе линии будут рассчитаны. До этого блок учитывает при сравнении и начальные нули на входах.</value>
+  </data>
 </root>
