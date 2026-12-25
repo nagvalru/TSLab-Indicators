@@ -2868,4 +2868,49 @@
   <data name="CloudUp.Plot.ru" xml:space="preserve">
     <value>Подключите Сенкоу А к первому входу, а Сенкоу Б — ко второму. Выведите результат на шкалу цены и выберите стиль линии, который скрывает нули. Дождитесь, пока обе линии будут рассчитаны. До этого блок учитывает при сравнении и начальные нули на входах.</value>
   </data>
+  <data name="CloudDn.Name" xml:space="preserve">
+    <value>Ichimoku Cloud when A &lt; B</value>
+  </data>
+  <data name="CloudDn.Name.en" xml:space="preserve">
+    <value>Ichimoku Cloud when A &lt; B</value>
+  </data>
+  <data name="CloudDn.Name.ru" xml:space="preserve">
+    <value>Облако Ишимоку при А &lt; Б</value>
+  </data>
+  <data name="CloudDn.Description" xml:space="preserve">
+    <value>The indicator highlights stretches of the Ichimoku Cloud where Senkou Span A is below Senkou Span B.</value>
+  </data>
+  <data name="CloudDn.Description.en" xml:space="preserve">
+    <value>The indicator highlights stretches of the Ichimoku Cloud where Senkou Span A is below Senkou Span B.</value>
+  </data>
+  <data name="CloudDn.Description.ru" xml:space="preserve">
+    <value>Индикатор выделяет участки облака Ишимоку, где линия Сенкоу А проходит ниже Сенкоу Б.</value>
+  </data>
+  <data name="CloudDn.Formula" xml:space="preserve">
+    <value>When A is below B, the block returns B on odd bars and A on even bars. When A is at or above B, it returns zero. The first bar is bar 1. The count continues even when the output is zero.</value>
+  </data>
+  <data name="CloudDn.Formula.en" xml:space="preserve">
+    <value>When A is below B, the block returns B on odd bars and A on even bars. When A is at or above B, it returns zero. The first bar is bar 1. The count continues even when the output is zero.</value>
+  </data>
+  <data name="CloudDn.Formula.ru" xml:space="preserve">
+    <value>Если А ниже Б, блок показывает Б на нечётных барах и А на чётных. Если А выше Б или линии совпадают, результат равен нулю. Бары нумеруются с единицы от начала истории, в том числе на участках с нулевым результатом.</value>
+  </data>
+  <data name="CloudDn.Meaning" xml:space="preserve">
+    <value>Adding bars at the end leaves earlier readings unchanged if the start of the history and the input values stay the same. Moving the start by one bar makes odd-numbered bars even and vice versa. To get the lower edge of the cloud, connect both spans to the Min block.</value>
+  </data>
+  <data name="CloudDn.Meaning.en" xml:space="preserve">
+    <value>Adding bars at the end leaves earlier readings unchanged if the start of the history and the input values stay the same. Moving the start by one bar makes odd-numbered bars even and vice versa. To get the lower edge of the cloud, connect both spans to the Min block.</value>
+  </data>
+  <data name="CloudDn.Meaning.ru" xml:space="preserve">
+    <value>При добавлении новых баров в конец истории показания на прежних барах сохраняются, если начало истории и входные данные не изменились. При сдвиге начала истории на один бар чётные номера становятся нечётными и наоборот. Чтобы получить нижнюю границу облака, подключите обе линии к блоку «Наименьшее».</value>
+  </data>
+  <data name="CloudDn.Plot" xml:space="preserve">
+    <value>Connect Senkou Span A to the first input and Senkou Span B to the second. Plot the result on the price scale and choose a line style that hides zeros. Wait until both spans have calculated values. Until then, the comparison includes any initial zeros from either input.</value>
+  </data>
+  <data name="CloudDn.Plot.en" xml:space="preserve">
+    <value>Connect Senkou Span A to the first input and Senkou Span B to the second. Plot the result on the price scale and choose a line style that hides zeros. Wait until both spans have calculated values. Until then, the comparison includes any initial zeros from either input.</value>
+  </data>
+  <data name="CloudDn.Plot.ru" xml:space="preserve">
+    <value>Подключите Сенкоу А к первому входу, а Сенкоу Б — ко второму. Выведите результат на шкалу цены и выберите стиль линии, который скрывает нули. Дождитесь расчёта обеих линий. До этого блок учитывает при сравнении и начальные нули на входах.</value>
+  </data>
 </root>
