@@ -1824,4 +1824,130 @@
   <data name="ALMA.Sigma.Effect.ru" xml:space="preserve">
     <value>Чем больше значение параметра, тем быстрее убывают веса соседних баров. При смещении 1 увеличение сигмы ускоряет реакцию средней на изменения цены.</value>
   </data>
+  <data name="HullMA.Name" xml:space="preserve">
+    <value>Hull Moving Average (vvTSLtools)</value>
+  </data>
+  <data name="HullMA.Name.en" xml:space="preserve">
+    <value>Hull Moving Average (vvTSLtools)</value>
+  </data>
+  <data name="HullMA.Name.ru" xml:space="preserve">
+    <value>Средняя Халла (vvTSLtools)</value>
+  </data>
+  <data name="HullMA.Description" xml:space="preserve">
+    <value>The Hull moving average smooths the input series to show its direction. The block skips the first bar. With the default settings, the first value appears on bar 13.</value>
+  </data>
+  <data name="HullMA.Description.en" xml:space="preserve">
+    <value>The Hull moving average smooths the input series to show its direction. The block skips the first bar. With the default settings, the first value appears on bar 13.</value>
+  </data>
+  <data name="HullMA.Description.ru" xml:space="preserve">
+    <value>Средняя Халла сглаживает входной ряд и помогает увидеть направление его движения. Блок пропускает первый бар. При стандартных настройках первое значение появляется на 13-м баре.</value>
+  </data>
+  <data name="HullMA.Formula" xml:space="preserve">
+    <value>By default, the block doubles the 5-bar weighted average, subtracts the 10-bar weighted average and takes a 3-bar weighted average of the difference.</value>
+  </data>
+  <data name="HullMA.Formula.en" xml:space="preserve">
+    <value>By default, the block doubles the 5-bar weighted average, subtracts the 10-bar weighted average and takes a 3-bar weighted average of the difference.</value>
+  </data>
+  <data name="HullMA.Formula.ru" xml:space="preserve">
+    <value>По умолчанию блок удваивает значение взвешенной скользящей средней за 5 баров и вычитает из него значение взвешенной скользящей средней за 10 баров. Затем блок рассчитывает взвешенную скользящую среднюю полученной разности за 3 бара.</value>
+  </data>
+  <data name="HullMA.Meaning" xml:space="preserve">
+    <value>When the input rises, the line can overshoot it. A closed bar retains its reading as long as the data and settings stay the same.</value>
+  </data>
+  <data name="HullMA.Meaning.en" xml:space="preserve">
+    <value>When the input rises, the line can overshoot it. A closed bar retains its reading as long as the data and settings stay the same.</value>
+  </data>
+  <data name="HullMA.Meaning.ru" xml:space="preserve">
+    <value>При росте входных значений линия может подняться выше них. После закрытия бара показание сохраняется, пока данные и настройки остаются прежними.</value>
+  </data>
+  <data name="HullMA.Plot" xml:space="preserve">
+    <value>To compare the indicator with price, connect Close to its input and plot the line on the same scale as the candlesticks. The line starts once enough data is available.</value>
+  </data>
+  <data name="HullMA.Plot.en" xml:space="preserve">
+    <value>To compare the indicator with price, connect Close to its input and plot the line on the same scale as the candlesticks. The line starts once enough data is available.</value>
+  </data>
+  <data name="HullMA.Plot.ru" xml:space="preserve">
+    <value>Чтобы сравнить линию индикатора с ценой, подключите к его входу блок «Закрытие» и выведите линию на одну шкалу со свечами. Пока данных недостаточно, на графике нет линии.</value>
+  </data>
+  <data name="HullMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="HullMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="HullMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="HullMA.Period.Description" xml:space="preserve">
+    <value>The number of bars in the main weighted average. The default is 10.</value>
+  </data>
+  <data name="HullMA.Period.Description.en" xml:space="preserve">
+    <value>The number of bars in the main weighted average. The default is 10.</value>
+  </data>
+  <data name="HullMA.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта основной взвешенной скользящей средней. По умолчанию блок берёт 10 баров.</value>
+  </data>
+  <data name="HullMA.Period.Effect" xml:space="preserve">
+    <value>A longer period delays the first reading. For the final smoothing step, the block takes the square root of the period and rounds it to the nearest integer. A period of 10 gives a smoothing period of 3 bars.</value>
+  </data>
+  <data name="HullMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period delays the first reading. For the final smoothing step, the block takes the square root of the period and rounds it to the nearest integer. A period of 10 gives a smoothing period of 3 bars.</value>
+  </data>
+  <data name="HullMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем позже появляется первое значение. Для последнего этапа сглаживания блок берёт квадратный корень из периода и округляет его до ближайшего целого числа. Например, при периоде 10 для сглаживания нужны 3 бара.</value>
+  </data>
+  <data name="HullMA.Speed.Name" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="HullMA.Speed.Name.en" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="HullMA.Speed.Name.ru" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="HullMA.Speed.Description" xml:space="preserve">
+    <value>The block divides Period by Speed and rounds to the nearest integer, choosing the even number in a tie. With a period of 10 and a speed of 2, the block doubles the 5-bar weighted average.</value>
+  </data>
+  <data name="HullMA.Speed.Description.en" xml:space="preserve">
+    <value>The block divides Period by Speed and rounds to the nearest integer, choosing the even number in a tie. With a period of 10 and a speed of 2, the block doubles the 5-bar weighted average.</value>
+  </data>
+  <data name="HullMA.Speed.Description.ru" xml:space="preserve">
+    <value>Блок делит период на скорость и округляет результат до ближайшего целого числа. Если результат ровно посередине, блок выбирает чётное число. При периоде 10 и скорости 2 блок удваивает значение взвешенной скользящей средней за 5 баров.</value>
+  </data>
+  <data name="HullMA.Speed.Effect" xml:space="preserve">
+    <value>A shorter calculated period makes the line more responsive to changes in the input. If Speed is zero or the calculated period rounds to zero, the block returns no readings.</value>
+  </data>
+  <data name="HullMA.Speed.Effect.en" xml:space="preserve">
+    <value>A shorter calculated period makes the line more responsive to changes in the input. If Speed is zero or the calculated period rounds to zero, the block returns no readings.</value>
+  </data>
+  <data name="HullMA.Speed.Effect.ru" xml:space="preserve">
+    <value>Чем короче полученный период, тем быстрее линия реагирует на изменения входного ряда. Если скорость равна нулю или период после округления равен нулю, блок не выдаёт значений.</value>
+  </data>
+  <data name="HullMA.Zerolag.Name" xml:space="preserve">
+    <value>Reduce lag</value>
+  </data>
+  <data name="HullMA.Zerolag.Name.en" xml:space="preserve">
+    <value>Reduce lag</value>
+  </data>
+  <data name="HullMA.Zerolag.Name.ru" xml:space="preserve">
+    <value>Сократить запаздывание</value>
+  </data>
+  <data name="HullMA.Zerolag.Description" xml:space="preserve">
+    <value>The block applies the Hull moving average to its own output and subtracts the result from twice the first average. Off by default.</value>
+  </data>
+  <data name="HullMA.Zerolag.Description.en" xml:space="preserve">
+    <value>The block applies the Hull moving average to its own output and subtracts the result from twice the first average. Off by default.</value>
+  </data>
+  <data name="HullMA.Zerolag.Description.ru" xml:space="preserve">
+    <value>Если вы установите флажок, блок повторит расчёт средней Халла по результатам первого расчёта. На каждом баре блок удвоит первое значение и вычтет из него второе. По умолчанию флажок снят.</value>
+  </data>
+  <data name="HullMA.Zerolag.Effect" xml:space="preserve">
+    <value>The line can turn earlier and move farther away from price. With a period of 10 and a speed of 2, the first value appears on bar 13 with Reduce lag off and on bar 24 with it on.</value>
+  </data>
+  <data name="HullMA.Zerolag.Effect.en" xml:space="preserve">
+    <value>The line can turn earlier and move farther away from price. With a period of 10 and a speed of 2, the first value appears on bar 13 with Reduce lag off and on bar 24 with it on.</value>
+  </data>
+  <data name="HullMA.Zerolag.Effect.ru" xml:space="preserve">
+    <value>Линия может повернуть раньше и сильнее отклониться от цены. При периоде 10 и скорости 2 первое значение появится на 13-м баре со снятым флажком и на 24-м баре с установленным.</value>
+  </data>
 </root>

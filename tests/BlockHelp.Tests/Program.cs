@@ -10,7 +10,7 @@ var assembly = typeof(FractalSwing).Assembly;
 var resources = new ResourceManager("TSLabIndicators.Properties.Resources", assembly);
 var handlers = assembly.GetExportedTypes()
     .Where(t => !t.IsAbstract && typeof(IHandler).IsAssignableFrom(t)).ToArray();
-if (handlers.Length < 18 || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
+if (handlers.Length < 19 || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
     throw new Exception($"Missing handlers, found {handlers.Length}");
 
 foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en-US", "en-us", "en") })
@@ -20,6 +20,18 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
     foreach (var type in handlers)
     {
         CheckDescription(type, type.Name);
+        if (type == typeof(HullMA))
+        {
+            foreach (System.Collections.DictionaryEntry entry in resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!)
+            {
+                string item = (string)entry.Key;
+                if (!item.StartsWith("HullMA.", StringComparison.Ordinal)) continue;
+                string value = resources.GetString(item, CultureInfo.InvariantCulture)!;
+                bool cyrillic = value.Any(ch => ch is >= 'А' and <= 'я' or 'ё' or 'Ё');
+                if (cyrillic != item.EndsWith(".ru", StringComparison.Ordinal))
+                    throw new Exception($"Unexpected language in {item}");
+            }
+        }
         foreach (var field in new[] { "Name", "Formula", "Meaning", "Plot" })
             Read(type.Name + "." + field);
         foreach (var p in type.GetProperties().Where(p => p.IsDefined(typeof(HandlerParameter))))
