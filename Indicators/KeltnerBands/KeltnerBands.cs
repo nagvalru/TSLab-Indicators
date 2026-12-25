@@ -86,13 +86,17 @@ public sealed class KeltnerBands : IStreamHandler
         for (int i = 1; i < price.Length; ++i)
         {
             var b = bars[i];
-            double close = bars[i - 1].Close;
-            double range = Math.Max(b.High, close) - Math.Min(b.Low, close);
-            double weight = i <= period ? i + 1.0 : period;
-            atr = (atr * (weight - 1) + range) / weight;
+            atr = NextAtr(i, period, atr, b.High, b.Low, bars[i - 1].Close);
             result[i] += scale * atr;
         }
         return result;
+    }
+
+    internal static double NextAtr(int i, int period, double atr, double high, double low, double close)
+    {
+        double range = Math.Max(high, close) - Math.Min(low, close);
+        double weight = i <= period ? i + 1.0 : period;
+        return (atr * (weight - 1) + range) / weight;
     }
 
     private static IList<double> Middle(double[] x, int n, int mode)
@@ -147,7 +151,8 @@ public sealed class KeltnerBands : IStreamHandler
 
     // Reproduce the JMA branch used by this channel, including the original
     // initial envelope at zero, two 30-bar stages and integer phase 1 / 100.
-    private static double[] Jurik(double[] x, int n)
+    // KBWidth uses phase 0, equivalent to phase 1 after integer division.
+    internal static double[] Jurik(double[] x, int n)
     {
         if (x.Length <= n + 60L) return x;
         double half = Math.Max(1e-10, (n - 1) / 2.0);

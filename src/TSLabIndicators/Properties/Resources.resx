@@ -2274,4 +2274,184 @@
   <data name="KeltnerBands.MaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период экспоненциальной средней, тем меньше влияет на неё последний бар. Ширина канала от этого периода не зависит.</value>
   </data>
+  <data name="KBWidth.Name" xml:space="preserve">
+    <value>Keltner Channel Width</value>
+  </data>
+  <data name="KBWidth.Name.en" xml:space="preserve">
+    <value>Keltner Channel Width</value>
+  </data>
+  <data name="KBWidth.Name.ru" xml:space="preserve">
+    <value>Ширина канала Кельтнера</value>
+  </data>
+  <data name="KBWidth.Description" xml:space="preserve">
+    <value>By default, the indicator shows the distance between the Keltner Channel bands as a percentage of the middle line’s value. The bands coincide on the first bar, so the width is zero if the middle line is nonzero. If the middle line’s value is zero, the percentage is undefined and the block returns NaN.</value>
+  </data>
+  <data name="KBWidth.Description.en" xml:space="preserve">
+    <value>By default, the indicator shows the distance between the Keltner Channel bands as a percentage of the middle line’s value. The bands coincide on the first bar, so the width is zero if the middle line is nonzero. If the middle line’s value is zero, the percentage is undefined and the block returns NaN.</value>
+  </data>
+  <data name="KBWidth.Description.ru" xml:space="preserve">
+    <value>По умолчанию индикатор показывает расстояние между границами канала Кельтнера в процентах от значения средней линии. На первом баре границы совпадают, поэтому при ненулевой средней цене ширина равна нулю. Если значение средней линии равно нулю, процент определить нельзя и блок возвращает NaN.</value>
+  </data>
+  <data name="KBWidth.Formula" xml:space="preserve">
+    <value>The indicator subtracts the lower band from the upper band, divides the difference by the middle line’s value and multiplies by 100. The middle line is an exponential moving average of typical price. Each bar’s typical price is the average of its high, low and close.</value>
+  </data>
+  <data name="KBWidth.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the lower band from the upper band, divides the difference by the middle line’s value and multiplies by 100. The middle line is an exponential moving average of typical price. Each bar’s typical price is the average of its high, low and close.</value>
+  </data>
+  <data name="KBWidth.Formula.ru" xml:space="preserve">
+    <value>Индикатор вычитает значение нижней границы из значения верхней, делит разность на значение средней линии и умножает на 100. Средняя линия — экспоненциальная скользящая средняя типичных цен. Типичная цена бара равна среднему арифметическому его максимума, минимума и цены закрытия.</value>
+  </data>
+  <data name="KBWidth.Meaning" xml:space="preserve">
+    <value>With positive prices, a rise in percentage width means the channel is widening relative to the average price. The price itself may rise or fall. Normalization shows how close the width is to its recent low or high.</value>
+  </data>
+  <data name="KBWidth.Meaning.en" xml:space="preserve">
+    <value>With positive prices, a rise in percentage width means the channel is widening relative to the average price. The price itself may rise or fall. Normalization shows how close the width is to its recent low or high.</value>
+  </data>
+  <data name="KBWidth.Meaning.ru" xml:space="preserve">
+    <value>При положительных ценах рост ширины в процентах означает, что канал расширяется относительно средней цены. Сама цена при этом может расти или падать. Нормирование показывает, насколько ширина близка к недавнему минимуму или максимуму.</value>
+  </data>
+  <data name="KBWidth.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result below the price chart. To check the percentage width, turn off normalization and smoothing. In Keltner Channels, select the exponential moving average and use the same periods and multiplier.</value>
+  </data>
+  <data name="KBWidth.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result below the price chart. To check the percentage width, turn off normalization and smoothing. In Keltner Channels, select the exponential moving average and use the same periods and multiplier.</value>
+  </data>
+  <data name="KBWidth.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат под графиком цены. Чтобы проверить ширину в процентах, отключите нормирование и сглаживание. В блоке «Канал Кельтнера» выберите экспоненциальную среднюю и задайте те же периоды и множитель.</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Description" xml:space="preserve">
+    <value>The period in bars for average true range (ATR). True range spans the high and low of the bar and the previous close. The default is 10.</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Description.en" xml:space="preserve">
+    <value>The period in bars for average true range (ATR). True range spans the high and low of the bar and the previous close. The default is 10.</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Description.ru" xml:space="preserve">
+    <value>Период расчёта среднего истинного диапазона (ATR) в барах. Истинный диапазон охватывает максимум и минимум бара и предыдущее закрытие. По умолчанию 10.</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Effect" xml:space="preserve">
+    <value>A longer period makes the channel width respond more slowly to a sharp price move.</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period makes the channel width respond more slowly to a sharp price move.</value>
+  </data>
+  <data name="KBWidth.AtrPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде ширина канала медленнее реагирует на резкое движение цены.</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Description" xml:space="preserve">
+    <value>The distance from the middle line to each band in units of ATR. The default is 2.</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Description.en" xml:space="preserve">
+    <value>The distance from the middle line to each band in units of ATR. The default is 2.</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Description.ru" xml:space="preserve">
+    <value>Расстояние от средней линии до каждой границы в единицах ATR. По умолчанию 2.</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Effect" xml:space="preserve">
+    <value>Doubling the multiplier doubles the percentage width. A positive multiplier cancels out in the normalization formula.</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Effect.en" xml:space="preserve">
+    <value>Doubling the multiplier doubles the percentage width. A positive multiplier cancels out in the normalization formula.</value>
+  </data>
+  <data name="KBWidth.BandsMultiplier.Effect.ru" xml:space="preserve">
+    <value>Если удвоить множитель, ширина в процентах удвоится. В формуле нормирования положительный множитель сокращается.</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Name" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Name.en" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Name.ru" xml:space="preserve">
+    <value>Период средней</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Description" xml:space="preserve">
+    <value>The period in bars for the exponential moving average of typical price. The default is 20.</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Description.en" xml:space="preserve">
+    <value>The period in bars for the exponential moving average of typical price. The default is 20.</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней типичной цены в барах. По умолчанию 20.</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Effect" xml:space="preserve">
+    <value>The middle line reacts more slowly with a longer period. Its value determines how large the distance between the bands is in percentage terms.</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Effect.en" xml:space="preserve">
+    <value>The middle line reacts more slowly with a longer period. Its value determines how large the distance between the bands is in percentage terms.</value>
+  </data>
+  <data name="KBWidth.BandsPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде средняя линия меняется медленнее. От её значения зависит, какой процент составляет расстояние между границами.</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Name" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Name.en" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Name.ru" xml:space="preserve">
+    <value>Период нормирования</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Description" xml:space="preserve">
+    <value>The number of recent bars, including the current bar, used to find the lowest and highest widths. At the start of the series, the block uses all available bars. The default of 0 turns off normalization and shows the width as a percentage.</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Description.en" xml:space="preserve">
+    <value>The number of recent bars, including the current bar, used to find the lowest and highest widths. At the start of the series, the block uses all available bars. The default of 0 turns off normalization and shows the width as a percentage.</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних баров, включая текущий, за которые блок ищет минимум и максимум ширины. В начале истории блок использует все доступные бары. По умолчанию период равен 0, нормирование отключено и ширина выражена в процентах.</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Effect" xml:space="preserve">
+    <value>Before smoothing, the lowest width maps to 0 and the highest to 1. If all widths are equal, the result is 0. A missing value (NaN) anywhere in the period makes the normalized result NaN.</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Effect.en" xml:space="preserve">
+    <value>Before smoothing, the lowest width maps to 0 and the highest to 1. If all widths are equal, the result is 0. A missing value (NaN) anywhere in the period makes the normalized result NaN.</value>
+  </data>
+  <data name="KBWidth.NormPeriod.Effect.ru" xml:space="preserve">
+    <value>До сглаживания минимуму ширины соответствует 0, максимуму — 1. Если все значения одинаковы, результат равен 0. Если за период есть пропуск (NaN), нормированное значение тоже равно NaN.</value>
+  </data>
+  <data name="KBWidth.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="KBWidth.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="KBWidth.Smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="KBWidth.Smooth.Description" xml:space="preserve">
+    <value>The period of the Jurik moving average (JMA) in bars. The default of 0 turns smoothing off. If both options are on, the block normalizes the width before smoothing it.</value>
+  </data>
+  <data name="KBWidth.Smooth.Description.en" xml:space="preserve">
+    <value>The period of the Jurik moving average (JMA) in bars. The default of 0 turns smoothing off. If both options are on, the block normalizes the width before smoothing it.</value>
+  </data>
+  <data name="KBWidth.Smooth.Description.ru" xml:space="preserve">
+    <value>Период скользящей средней Юрика (JMA) в барах. По умолчанию период равен 0 и сглаживание отключено. Если включены обе настройки, блок сначала нормирует ширину, затем сглаживает результат.</value>
+  </data>
+  <data name="KBWidth.Smooth.Effect" xml:space="preserve">
+    <value>With a smoothing period of 10, the block leaves the first 70 readings unchanged. Starting on bar 71, the smoothed line can fall below 0 or rise above 1 even with normalization on.</value>
+  </data>
+  <data name="KBWidth.Smooth.Effect.en" xml:space="preserve">
+    <value>With a smoothing period of 10, the block leaves the first 70 readings unchanged. Starting on bar 71, the smoothed line can fall below 0 or rise above 1 even with normalization on.</value>
+  </data>
+  <data name="KBWidth.Smooth.Effect.ru" xml:space="preserve">
+    <value>При периоде сглаживания 10 блок оставляет первые 70 значений без изменений. С 71-го бара сглаженная линия может опускаться ниже 0 или подниматься выше 1 даже при включённом нормировании.</value>
+  </data>
 </root>
