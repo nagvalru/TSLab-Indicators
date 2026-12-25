@@ -2724,4 +2724,103 @@
   <data name="SenkouA.KijunPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дальше вправо сдвигается линия. Число нулей в начале ряда равно удвоенному периоду Киджун. При периоде 26 первый расчётный уровень появится на 53-м баре, при периоде 50 — на 101-м.</value>
   </data>
+  <data name="SenkouB.Name" xml:space="preserve">
+    <value>Senkou Span B</value>
+  </data>
+  <data name="SenkouB.Name.en" xml:space="preserve">
+    <value>Senkou Span B</value>
+  </data>
+  <data name="SenkouB.Name.ru" xml:space="preserve">
+    <value>Линия Сенкоу Б</value>
+  </data>
+  <data name="SenkouB.Description" xml:space="preserve">
+    <value>Senkou Span B shows the midpoint of the price range over the selected period. It forms one edge of the Ichimoku Cloud. Senkou Span A forms the other.</value>
+  </data>
+  <data name="SenkouB.Description.en" xml:space="preserve">
+    <value>Senkou Span B shows the midpoint of the price range over the selected period. It forms one edge of the Ichimoku Cloud. Senkou Span A forms the other.</value>
+  </data>
+  <data name="SenkouB.Description.ru" xml:space="preserve">
+    <value>Линия Сенкоу Б показывает середину ценового диапазона за выбранный период. Вместе с линией Сенкоу А она образует границы облака Ишимоку.</value>
+  </data>
+  <data name="SenkouB.Formula" xml:space="preserve">
+    <value>By default, the indicator averages the highest high and the lowest low over 52 bars and plots the result 26 bars to the right. The first 78 values are zero. Bar 79 shows the midpoint for bars 2 through 53.</value>
+  </data>
+  <data name="SenkouB.Formula.en" xml:space="preserve">
+    <value>By default, the indicator averages the highest high and the lowest low over 52 bars and plots the result 26 bars to the right. The first 78 values are zero. Bar 79 shows the midpoint for bars 2 through 53.</value>
+  </data>
+  <data name="SenkouB.Formula.ru" xml:space="preserve">
+    <value>По умолчанию индикатор складывает максимум и минимум за 52 бара, делит сумму на два и сдвигает результат на 26 баров вправо. Первые 78 значений равны нулю. На 79-м баре видна середина диапазона цен со 2-го по 53-й бар.</value>
+  </data>
+  <data name="SenkouB.Meaning" xml:space="preserve">
+    <value>With the default settings, the line shows the level calculated 26 bars earlier, starting on bar 79. Adding new bars leaves readings on closed bars unchanged as long as the prices, start of the price history and settings stay the same.</value>
+  </data>
+  <data name="SenkouB.Meaning.en" xml:space="preserve">
+    <value>With the default settings, the line shows the level calculated 26 bars earlier, starting on bar 79. Adding new bars leaves readings on closed bars unchanged as long as the prices, start of the price history and settings stay the same.</value>
+  </data>
+  <data name="SenkouB.Meaning.ru" xml:space="preserve">
+    <value>При стандартных настройках с 79-го бара линия показывает уровень, рассчитанный 26 баров назад. При добавлении новых баров показания на закрытых барах сохраняются, если начало истории, цены и настройки остаются прежними.</value>
+  </data>
+  <data name="SenkouB.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the line on the price scale. Choose a line style that hides zeros. To compare the two spans, connect Senkou Span A to the same instrument. Set the same Kijun period for both blocks and plot both lines on the same chart.</value>
+  </data>
+  <data name="SenkouB.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the line on the price scale. Choose a line style that hides zeros. To compare the two spans, connect Senkou Span A to the same instrument. Set the same Kijun period for both blocks and plot both lines on the same chart.</value>
+  </data>
+  <data name="SenkouB.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на шкалу цены. Выберите стиль линии, который скрывает нули. Для сравнения подключите к тому же инструменту блок «Линия Сенкоу А». Задайте обоим блокам одинаковый период Киджун и выведите обе линии на один график.</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Name" xml:space="preserve">
+    <value>Kijun period</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Name.en" xml:space="preserve">
+    <value>Kijun period</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Name.ru" xml:space="preserve">
+    <value>Период Киджун</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Description" xml:space="preserve">
+    <value>The number of bars to shift the line to the right. The default is 26.</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars to shift the line to the right. The default is 26.</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Description.ru" xml:space="preserve">
+    <value>На сколько баров вправо сдвигается линия. По умолчанию 26.</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Effect" xml:space="preserve">
+    <value>Increasing the period from 26 to 50 moves the same level 24 bars to the right. The number of bars in the price range stays the same.</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period from 26 to 50 moves the same level 24 bars to the right. The number of bars in the price range stays the same.</value>
+  </data>
+  <data name="SenkouB.KijunPeriod.Effect.ru" xml:space="preserve">
+    <value>Если увеличить период с 26 до 50, тот же уровень появится на 24 бара правее. Число баров для расчёта максимума и минимума останется прежним.</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Name" xml:space="preserve">
+    <value>Senkou Span B period</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Name.en" xml:space="preserve">
+    <value>Senkou Span B period</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Name.ru" xml:space="preserve">
+    <value>Период Сенкоу Б</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to find the highest high and the lowest low. The default is 52.</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the highest high and the lowest low. The default is 52.</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров, за которые индикатор определяет максимум и минимум цены. По умолчанию 52.</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows remain in the calculation longer. The shift stays the same.</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows remain in the calculation longer. The shift stays the same.</value>
+  </data>
+  <data name="SenkouB.MaxPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние максимумы и минимумы участвуют в расчёте. Сдвиг линии не меняется.</value>
+  </data>
 </root>
