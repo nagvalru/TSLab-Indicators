@@ -906,4 +906,157 @@
   <data name="KaufmanLinearRegressionLine._forecastBar.Effect.ru" xml:space="preserve">
     <value>Смещение меняет точку на прямой. Набор баров для расчёта остаётся прежним.</value>
   </data>
+  <data name="KaufmanAdaptiveAverage.Name" xml:space="preserve">
+    <value>KAMA</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Name.en" xml:space="preserve">
+    <value>KAMA</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Name.ru" xml:space="preserve">
+    <value>Адаптивная средняя Кауфмана</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Description" xml:space="preserve">
+    <value>KAMA smooths a price or a numeric series. The first N values match the input, where N is the efficiency period.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Description.en" xml:space="preserve">
+    <value>KAMA smooths a price or a numeric series. The first N values match the input, where N is the efficiency period.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Description.ru" xml:space="preserve">
+    <value>Индикатор сглаживает цену или числовой ряд. Первые N значений он возвращает без изменений. N — период эффективности.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Formula" xml:space="preserve">
+    <value>ER = |current input − input N bars ago| / sum of the last N absolute changes. If the sum is zero, ER = 0. KAMA = previous KAMA + (2/(S+1) + ER × (2/(F+1) − 2/(S+1)))² × (input − previous KAMA). F and S are the fast and slow periods.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Formula.en" xml:space="preserve">
+    <value>ER = |current input − input N bars ago| / sum of the last N absolute changes. If the sum is zero, ER = 0. KAMA = previous KAMA + (2/(S+1) + ER × (2/(F+1) − 2/(S+1)))² × (input − previous KAMA). F and S are the fast and slow periods.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Formula.ru" xml:space="preserve">
+    <value>ER = |текущее значение − значение N баров назад| / сумма модулей последних N изменений. Если сумма равна нулю, ER = 0. KAMA = предыдущая KAMA + (2/(S+1) + ER × (2/(F+1) − 2/(S+1)))² × (входное значение − предыдущая KAMA). F и S — быстрый и медленный периоды.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Meaning" xml:space="preserve">
+    <value>KAMA responds faster when the input moves in one direction. After a NaN or infinite input, KAMA skips smoothing for the next N values.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Meaning.en" xml:space="preserve">
+    <value>KAMA responds faster when the input moves in one direction. After a NaN or infinite input, KAMA skips smoothing for the next N values.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Meaning.ru" xml:space="preserve">
+    <value>При движении в одном направлении индикатор быстрее реагирует на изменения. После NaN или бесконечности он снова выдаёт первые N значений без сглаживания.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Plot" xml:space="preserve">
+    <value>Plot KAMA and its input on the same scale.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Plot.en" xml:space="preserve">
+    <value>Plot KAMA and its input on the same scale.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Plot.ru" xml:space="preserve">
+    <value>Выведите линию индикатора и исходный ряд на одну шкалу.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Name" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Name.en" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Name.ru" xml:space="preserve">
+    <value>Период эффективности</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Description" xml:space="preserve">
+    <value>KAMA uses the last N changes between bars to calculate the efficiency ratio (ER).</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Description.en" xml:space="preserve">
+    <value>KAMA uses the last N changes between bars to calculate the efficiency ratio (ER).</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает коэффициент эффективности (ER) по последним N изменениям между барами.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Effect" xml:space="preserve">
+    <value>Smoothing starts on bar N + 1. A longer period delays the start.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Effect.en" xml:space="preserve">
+    <value>Smoothing starts on bar N + 1. A longer period delays the start.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.EfficiencyPeriod.Effect.ru" xml:space="preserve">
+    <value>Сглаживание начинается на баре N + 1. Чем больше период, тем позже оно начнётся.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Description" xml:space="preserve">
+    <value>Sets how fast KAMA responds when the input moves in one direction (ER = 1).</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Description.en" xml:space="preserve">
+    <value>Sets how fast KAMA responds when the input moves in one direction (ER = 1).</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Description.ru" xml:space="preserve">
+    <value>Задаёт скорость реакции индикатора при движении в одном направлении (ER = 1).</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Effect" xml:space="preserve">
+    <value>A shorter fast period lets KAMA follow a steady move more closely.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter fast period lets KAMA follow a steady move more closely.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.FastPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче быстрый период, тем точнее линия индикатора повторяет устойчивое движение ряда.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Description" xml:space="preserve">
+    <value>Sets how fast KAMA responds when ER = 0. If the slow period is at or below the fast period, KAMA uses the fast period plus one bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Description.en" xml:space="preserve">
+    <value>Sets how fast KAMA responds when ER = 0. If the slow period is at or below the fast period, KAMA uses the fast period plus one bar.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Description.ru" xml:space="preserve">
+    <value>Задаёт скорость реакции при ER = 0. Если медленный период не превышает быстрый, блок берёт для расчёта быстрый период плюс один бар.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Effect" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth moves.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Effect.en" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth moves.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.SlowPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее медленный период, тем слабее индикатор реагирует на колебания без общего направления.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Name" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Name.en" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Name.ru" xml:space="preserve">
+    <value>Цена</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Description" xml:space="preserve">
+    <value>For an instrument, enter Close, Open, High, Low, HL2, HLC3, or OHLC4. KAMA ignores this setting for numeric input.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Description.en" xml:space="preserve">
+    <value>For an instrument, enter Close, Open, High, Low, HL2, HLC3, or OHLC4. KAMA ignores this setting for numeric input.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Description.ru" xml:space="preserve">
+    <value>Для инструмента укажите Close, Open, High, Low, HL2, HLC3 или OHLC4. Если вы подключили числовой ряд, параметр не влияет на расчёт.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Effect" xml:space="preserve">
+    <value>An empty or unrecognized value selects the closing price.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Effect.en" xml:space="preserve">
+    <value>An empty or unrecognized value selects the closing price.</value>
+  </data>
+  <data name="KaufmanAdaptiveAverage.Source.Effect.ru" xml:space="preserve">
+    <value>Если поле пусто или название не распознано, индикатор использует цену закрытия.</value>
+  </data>
 </root>
