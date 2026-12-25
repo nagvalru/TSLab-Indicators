@@ -1,6 +1,6 @@
 namespace TSLabIndicators;
 
-// Internal post-filter for the vvTSLtools ratio. Phase is fixed at +100.
+// Post-filter for the efficiency ratio and volatility. Phase is fixed at +100.
 // All state is per calculation. A gap must not contaminate the rest of the chart.
 internal static class EfficiencySmoothing
 {

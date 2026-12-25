@@ -50,7 +50,7 @@ foreach (int p in new[] {5, 10, 50, 100, 200})
         Near(y[i], changes.Skip(i-p).Take(p).Sum(), $"raw {p}/{i}");
 }
 
-// Test the fixed-phase filter against vvTSLtools.KaufmanVolty at start-up
+// Check the fixed-phase filter against reference values at start-up
 // and after the internal volatility buffer fills.
 foreach (var (n, expected) in new (int, double[])[] {
     (3, [11.996999147571067, 14.310655486891042, 13.793345925383793, 11.778429463918744, 15.565264341812421, 15.292777680575485, 12.603356925155458]),

@@ -4,9 +4,9 @@ using TSLab.Script.Handlers.Options;
 namespace TSLabIndicators;
 
 [HandlerCategory("Индикаторы · TT")]
-[LocalizedHandlerName("Hull Moving Average (vvTSLtools)", "Средняя Халла (vvTSLtools)")]
-[HelperName("Hull Moving Average (vvTSLtools)", Language = Constants.En)]
-[HelperName("Средняя Халла (vvTSLtools)", Language = Constants.Ru)]
+[LocalizedHandlerName("Hull Moving Average", "Средняя Халла")]
+[HelperName("Hull Moving Average", Language = Constants.En)]
+[HelperName("Средняя Халла", Language = Constants.Ru)]
 [BlockDescription(nameof(HullMA))]
 [BlockHelperDescription(nameof(HullMA), Constants.Ru)]
 [BlockHelperDescription(nameof(HullMA), Constants.En)]
@@ -52,7 +52,7 @@ public sealed class HullMA : IStreamHandler
         int n = Period;
         double speed = Speed;
         if (n <= 0 || n >= count || speed <= 0 || !double.IsFinite(speed)) return result;
-        // vvTSLtools rounds halfway cases to even. Check before narrowing a huge ratio.
+        // Round halfway cases to even. Check before narrowing a huge ratio.
         double length = Math.Round(n / speed, MidpointRounding.ToEven);
         if (length < 1 || length >= count) return result;
         int fast = (int)length;

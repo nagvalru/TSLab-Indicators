@@ -1501,13 +1501,13 @@
     <value>По умолчанию блок округляет 2,5 до 3, а при установленном флажке — до 2. В обоих случаях 3,5 округляется до 4.</value>
   </data>
   <data name="KaufmanEfficiencyRatio.Name" xml:space="preserve">
-    <value>Kaufman efficiency ratio (vvTSLtools)</value>
+    <value>Kaufman efficiency ratio</value>
   </data>
   <data name="KaufmanEfficiencyRatio.Name.en" xml:space="preserve">
-    <value>Kaufman efficiency ratio (vvTSLtools)</value>
+    <value>Kaufman efficiency ratio</value>
   </data>
   <data name="KaufmanEfficiencyRatio.Name.ru" xml:space="preserve">
-    <value>Коэффициент эффективности Кауфмана (vvTSLtools)</value>
+    <value>Коэффициент эффективности Кауфмана</value>
   </data>
   <data name="KaufmanEfficiencyRatio.Description" xml:space="preserve">
     <value>Measures how consistently the price moved in one direction. Without smoothing, the ratio is 1 if the price rose or fell without reversing or stayed flat for the entire period. Compare the first and last prices to determine the direction.</value>
@@ -1600,13 +1600,13 @@
     <value>Сглаживание может уменьшить кратковременные колебания линии и замедлить её реакцию. Даже если цена не менялась весь период ER, сглаженное значение может отличаться от единицы.</value>
   </data>
   <data name="KaufmanVolatility.Name" xml:space="preserve">
-    <value>Kaufman volatility (vvTSLtools)</value>
+    <value>Kaufman volatility</value>
   </data>
   <data name="KaufmanVolatility.Name.en" xml:space="preserve">
-    <value>Kaufman volatility (vvTSLtools)</value>
+    <value>Kaufman volatility</value>
   </data>
   <data name="KaufmanVolatility.Name.ru" xml:space="preserve">
-    <value>Волатильность по Кауфману (vvTSLtools)</value>
+    <value>Волатильность по Кауфману</value>
   </data>
   <data name="KaufmanVolatility.Description" xml:space="preserve">
     <value>Adds up the absolute price changes between consecutive bars. A rise of three points and a fall of two contribute five points in total. Compare the first and last prices to determine the direction.</value>
@@ -1699,13 +1699,13 @@
     <value>Сглаживание может уменьшить кратковременные колебания линии и задержать её реакцию на скачок цены.</value>
   </data>
   <data name="ALMA.Name" xml:space="preserve">
-    <value>ALMA (vvTSLtools)</value>
+    <value>ALMA</value>
   </data>
   <data name="ALMA.Name.en" xml:space="preserve">
-    <value>ALMA (vvTSLtools)</value>
+    <value>ALMA</value>
   </data>
   <data name="ALMA.Name.ru" xml:space="preserve">
-    <value>ALMA (vvTSLtools)</value>
+    <value>ALMA</value>
   </data>
   <data name="ALMA.Description" xml:space="preserve">
     <value>Calculates the Arnaud Legoux moving average. Each bar contributes to the average according to its weight. By default the latest bar has the most weight.</value>
@@ -1825,13 +1825,13 @@
     <value>Чем больше значение параметра, тем быстрее убывают веса соседних баров. При смещении 1 увеличение сигмы ускоряет реакцию средней на изменения цены.</value>
   </data>
   <data name="HullMA.Name" xml:space="preserve">
-    <value>Hull Moving Average (vvTSLtools)</value>
+    <value>Hull Moving Average</value>
   </data>
   <data name="HullMA.Name.en" xml:space="preserve">
-    <value>Hull Moving Average (vvTSLtools)</value>
+    <value>Hull Moving Average</value>
   </data>
   <data name="HullMA.Name.ru" xml:space="preserve">
-    <value>Средняя Халла (vvTSLtools)</value>
+    <value>Средняя Халла</value>
   </data>
   <data name="HullMA.Description" xml:space="preserve">
     <value>The Hull moving average smooths the input series to show its direction. The block skips the first bar. With the default settings, the first value appears on bar 13.</value>

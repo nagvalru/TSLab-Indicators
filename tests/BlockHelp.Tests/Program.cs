@@ -20,6 +20,24 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
     foreach (var type in handlers)
     {
         CheckDescription(type, type.Name);
+        string? caption = type.Name switch
+        {
+            nameof(KaufmanEfficiencyRatio) => code == "ru" ? "Коэффициент эффективности Кауфмана" : "Kaufman efficiency ratio",
+            nameof(KaufmanVolatility) => code == "ru" ? "Волатильность по Кауфману" : "Kaufman volatility",
+            nameof(ALMA) => "ALMA",
+            nameof(HullMA) => code == "ru" ? "Средняя Халла" : "Hull Moving Average",
+            _ => null
+        };
+        if (caption is not null)
+        {
+            var diagram = type.CustomAttributes.Single(a => a.AttributeType.Name == "LocalizedHandlerNameAttribute");
+            var helper = type.CustomAttributes.Single(a => a.AttributeType == typeof(HelperNameAttribute) &&
+                a.NamedArguments.Any(p => p.MemberName == nameof(HelperNameAttribute.Language) &&
+                    Equals(p.TypedValue.Value, language)));
+            if (!Equals(diagram.ConstructorArguments[code == "ru" ? 1 : 0].Value, caption) ||
+                !Equals(helper.ConstructorArguments[0].Value, caption) || Read(type.Name + ".Name") != caption)
+                throw new Exception($"Incorrect {code} caption for {type.Name}");
+        }
         if (type == typeof(HullMA))
         {
             foreach (System.Collections.DictionaryEntry entry in resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!)

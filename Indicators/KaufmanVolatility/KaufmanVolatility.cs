@@ -4,9 +4,9 @@ using TSLab.Script.Handlers.Options;
 namespace TSLabIndicators;
 
 [HandlerCategory("Индикаторы · TT")]
-[LocalizedHandlerName("Kaufman volatility (vvTSLtools)", "Волатильность по Кауфману (vvTSLtools)")]
-[HelperName("Kaufman volatility (vvTSLtools)", Language = Constants.En)]
-[HelperName("Волатильность по Кауфману (vvTSLtools)", Language = Constants.Ru)]
+[LocalizedHandlerName("Kaufman volatility", "Волатильность по Кауфману")]
+[HelperName("Kaufman volatility", Language = Constants.En)]
+[HelperName("Волатильность по Кауфману", Language = Constants.Ru)]
 [BlockDescription(nameof(KaufmanVolatility))]
 [BlockHelperDescription(nameof(KaufmanVolatility), Constants.Ru)]
 [BlockHelperDescription(nameof(KaufmanVolatility), Constants.En)]
@@ -40,7 +40,7 @@ public sealed class KaufmanVolatility : IStreamHandler
         int period = ERperiod > 0 ? ERperiod : 10;
         var result = new double[source.Count];
 
-        // vvTSLtools leaves an extra initial zero. Bar period + 1 (zero based)
+        // Skip the first change in price. Bar period + 1 (zero based)
         // is the first reported window, spanning samples 1 through period + 1.
         // Check the available length before adding one to avoid integer overflow.
         if (period >= result.Length - 1) return result;

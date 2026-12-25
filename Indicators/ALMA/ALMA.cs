@@ -4,9 +4,9 @@ using TSLab.Script.Handlers.Options;
 namespace TSLabIndicators;
 
 [HandlerCategory("Индикаторы · TT")]
-[LocalizedHandlerName("ALMA (vvTSLtools)", "ALMA (vvTSLtools)")]
-[HelperName("ALMA (vvTSLtools)", Language = Constants.En)]
-[HelperName("ALMA (vvTSLtools)", Language = Constants.Ru)]
+[LocalizedHandlerName("ALMA", "ALMA")]
+[HelperName("ALMA", Language = Constants.En)]
+[HelperName("ALMA", Language = Constants.Ru)]
 [BlockDescription(nameof(ALMA))]
 [BlockHelperDescription(nameof(ALMA), Constants.Ru)]
 [BlockHelperDescription(nameof(ALMA), Constants.En)]
@@ -49,7 +49,7 @@ public sealed class ALMA : IStreamHandler
         var result = new double[source.Count];
         if (period <= 0 || period >= result.Length) return result;
 
-        // vvTSLtools indexes weights from the oldest sample and floors the center.
+        // Index the weights from the oldest sample and round the center down.
         double center = Math.Floor(Offset * (period - 1));
         double width = period / Sigma;
         double denominator = 2.0 * width * width;

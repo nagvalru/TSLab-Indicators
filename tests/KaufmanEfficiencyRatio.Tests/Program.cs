@@ -52,7 +52,7 @@ foreach (int p in new[] {6, 10, 50, 100, 200})
     }
 }
 
-// Reference results for the deterministic series above, from vvTSLtools.KER.
+// Reference results for the deterministic series above.
 // Include both sides of the smoothing warm-up and a full 127-sample rank buffer.
 foreach (var (n, expected) in new (int, double[])[] {
     (3, [0.09610389610389641, 0.2709680752265658, 0.158506351223776, 0.14296476463679986, 0.49375055636485315, 0.37475203943402013, 0.4784158089618955, 0.6476103431237755]),

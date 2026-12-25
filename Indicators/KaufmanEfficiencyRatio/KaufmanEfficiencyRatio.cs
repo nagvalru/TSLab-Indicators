@@ -4,9 +4,9 @@ using TSLab.Script.Handlers.Options;
 namespace TSLabIndicators;
 
 [HandlerCategory("Индикаторы · TT")]
-[LocalizedHandlerName("Kaufman efficiency ratio (vvTSLtools)", "Коэффициент эффективности Кауфмана (vvTSLtools)")]
-[HelperName("Kaufman efficiency ratio (vvTSLtools)", Language = Constants.En)]
-[HelperName("Коэффициент эффективности Кауфмана (vvTSLtools)", Language = Constants.Ru)]
+[LocalizedHandlerName("Kaufman efficiency ratio", "Коэффициент эффективности Кауфмана")]
+[HelperName("Kaufman efficiency ratio", Language = Constants.En)]
+[HelperName("Коэффициент эффективности Кауфмана", Language = Constants.Ru)]
 [BlockDescription(nameof(KaufmanEfficiencyRatio))]
 [BlockHelperDescription(nameof(KaufmanEfficiencyRatio), Constants.Ru)]
 [BlockHelperDescription(nameof(KaufmanEfficiencyRatio), Constants.En)]
@@ -52,7 +52,7 @@ public sealed class KaufmanEfficiencyRatio : IStreamHandler
                 previous = next;
             }
             double movement = Math.Abs(source[end] - previous);
-            // vvTSLtools substitutes both zeros independently, including 0/0.
+            // Replace each zero independently, including the case of 0/0.
             result[end] = !double.IsFinite(distance) ? double.NaN
                 : (movement == 0 ? 1e-9 : movement) / (distance == 0 ? 1e-9 : distance);
         }
