@@ -592,49 +592,49 @@
     <value>Блок учитывает только позиции с этим именем сигнала входа.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Name" xml:space="preserve">
-    <value>Exponential smoothing</value>
+    <value>Exponential Smoothing</value>
   </data>
   <data name="ExponentialAlphaSmoother.Name.en" xml:space="preserve">
-    <value>Exponential smoothing</value>
+    <value>Exponential Smoothing</value>
   </data>
   <data name="ExponentialAlphaSmoother.Name.ru" xml:space="preserve">
     <value>Экспоненциальное сглаживание</value>
   </data>
   <data name="ExponentialAlphaSmoother.Description" xml:space="preserve">
-    <value>Smooths a numeric series. A higher Alpha makes the line respond faster to changes in the input. At Alpha = 1, the line matches the input series.</value>
+    <value>Smooths a numeric series. The first result equals the first input. On each subsequent bar, the smoothing factor Alpha determines how far the line moves from its previous value toward the current input.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Description.en" xml:space="preserve">
-    <value>Smooths a numeric series. A higher Alpha makes the line respond faster to changes in the input. At Alpha = 1, the line matches the input series.</value>
+    <value>Smooths a numeric series. The first result equals the first input. On each subsequent bar, the smoothing factor Alpha determines how far the line moves from its previous value toward the current input.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Description.ru" xml:space="preserve">
-    <value>Сглаживает числовой ряд. Чем больше Alpha, тем быстрее линия реагирует на изменение исходного значения. При Alpha = 1 линия совпадает с исходным рядом.</value>
+    <value>Сглаживает числовой ряд. На первом баре результат равен входному значению. На каждом следующем баре коэффициент сглаживания Alpha определяет, насколько линия приблизится к текущему входному значению.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Formula" xml:space="preserve">
-    <value>y[t] = y[t − 1] + Alpha × (x[t] − y[t − 1]). On the first bar, y = x.</value>
+    <value>y = p + Alpha × (x − p), where y is the new result, p is the previous result, and x is the current input.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Formula.en" xml:space="preserve">
-    <value>y[t] = y[t − 1] + Alpha × (x[t] − y[t − 1]). On the first bar, y = x.</value>
+    <value>y = p + Alpha × (x − p), where y is the new result, p is the previous result, and x is the current input.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Formula.ru" xml:space="preserve">
-    <value>y[t] = y[t − 1] + Alpha × (x[t] − y[t − 1]). На первом баре y = x.</value>
+    <value>y = p + Alpha × (x − p), где y — новый результат, p — предыдущий результат, x — текущее входное значение.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Meaning" xml:space="preserve">
-    <value>Lower Alpha values smooth out more fluctuations.</value>
+    <value>Set Alpha to choose the weight of the current input. An exponential moving average (EMA) with a period of N bars uses a weight of 2 / (N + 1).</value>
   </data>
   <data name="ExponentialAlphaSmoother.Meaning.en" xml:space="preserve">
-    <value>Lower Alpha values smooth out more fluctuations.</value>
+    <value>Set Alpha to choose the weight of the current input. An exponential moving average (EMA) with a period of N bars uses a weight of 2 / (N + 1).</value>
   </data>
   <data name="ExponentialAlphaSmoother.Meaning.ru" xml:space="preserve">
-    <value>Меньшие значения Alpha сильнее сглаживают колебания.</value>
+    <value>Задайте Alpha, чтобы выбрать вес текущего входного значения. У экспоненциальной скользящей средней (EMA) с периодом N этот вес равен 2 / (N + 1).</value>
   </data>
   <data name="ExponentialAlphaSmoother.Plot" xml:space="preserve">
-    <value>Plot the smoothed series alongside the input.</value>
+    <value>Plot the result alongside the input series on the same scale.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Plot.en" xml:space="preserve">
-    <value>Plot the smoothed series alongside the input.</value>
+    <value>Plot the result alongside the input series on the same scale.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Plot.ru" xml:space="preserve">
-    <value>Сравните сглаженный ряд с исходным на одном графике.</value>
+    <value>Выведите результат и исходный ряд на один график с общей шкалой.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Name" xml:space="preserve">
     <value>Smoothing factor</value>
@@ -646,22 +646,22 @@
     <value>Коэффициент сглаживания</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Description" xml:space="preserve">
-    <value>Weight of the current input. At Alpha = 0.3, the current input contributes 30% and the previous result contributes 70%.</value>
+    <value>Weight of the current input, from 0.01 to 1. The default of 0.30 gives the current input 30% of the weight and the previous result 70%.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Description.en" xml:space="preserve">
-    <value>Weight of the current input. At Alpha = 0.3, the current input contributes 30% and the previous result contributes 70%.</value>
+    <value>Weight of the current input, from 0.01 to 1. The default of 0.30 gives the current input 30% of the weight and the previous result 70%.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Description.ru" xml:space="preserve">
-    <value>Вес текущего значения. При Alpha = 0,3 на него приходится 30 %, на предыдущий результат — 70 %.</value>
+    <value>Вес текущего значения от 0,01 до 1. По умолчанию коэффициент равен 0,30. На текущее значение приходится 30 % веса, на предыдущий результат — 70 %.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Effect" xml:space="preserve">
-    <value>Increasing Alpha makes the line follow the input more closely.</value>
+    <value>Lower the factor to smooth out short-term fluctuations. Raise it for a faster response. At 1, the line matches the input series.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Effect.en" xml:space="preserve">
-    <value>Increasing Alpha makes the line follow the input more closely.</value>
+    <value>Lower the factor to smooth out short-term fluctuations. Raise it for a faster response. At 1, the line matches the input series.</value>
   </data>
   <data name="ExponentialAlphaSmoother.Alpha.Effect.ru" xml:space="preserve">
-    <value>При увеличении Alpha линия быстрее следует за исходным рядом.</value>
+    <value>Уменьшите коэффициент, чтобы сгладить кратковременные колебания. Увеличьте его, чтобы линия быстрее реагировала на изменения. При коэффициенте 1 линия совпадает с исходным рядом.</value>
   </data>
   <data name="TSMADOscillator.Name" xml:space="preserve">
     <value>TSMAD oscillator</value>

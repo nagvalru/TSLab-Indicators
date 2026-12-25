@@ -24,7 +24,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Kaufman Linear Regression Line](Indicators/KaufmanLinearRegressionLine/KaufmanLinearRegressionLine.cs) fits a straight line to the latest input values once a full period is available. The offset selects a point on the line. The result always stays on the current bar. With zero offset and the same period, the indicator uses the same formula as Linear Regression Endpoint.
 - [Linear Regression Endpoint](Indicators/LinearRegressionEndpoint/LinearRegressionEndpoint.cs) fits a straight line to the input values over the selected period and returns its value at the current bar. Until enough bars are available, the block returns the input unchanged.
 - `TSMADOscillator` – Kaufman A/D oscillator (`DRF`) calculated from `Open`, `High`, `Low`, `Close`.
-- `ExponentialAlphaSmoother` – recursive exponential smoothing with a direct `alpha` parameter.
+- [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) — a consecutive-loss counter that resets on each new instrument chart day.
 
 ## How to load the DLL into TSLab
