@@ -2553,4 +2553,76 @@
   <data name="SuperTrend.ATRPeriod.Effect.ru" xml:space="preserve">
     <value>При периоде 7 до конца седьмого бара отступ равен нулю. На восьмом баре блок впервые рассчитывает отступ по истинным диапазонам со второго по восьмой бар. Их веса растут от 1 до 7.</value>
   </data>
+  <data name="Chinkou.Name" xml:space="preserve">
+    <value>Chikou Span</value>
+  </data>
+  <data name="Chinkou.Name.en" xml:space="preserve">
+    <value>Chikou Span</value>
+  </data>
+  <data name="Chinkou.Name.ru" xml:space="preserve">
+    <value>Линия Чикоу</value>
+  </data>
+  <data name="Chinkou.Description" xml:space="preserve">
+    <value>The Chikou Span is one of the lines in the Ichimoku indicator. It plots each close a set number of bars to the left.</value>
+  </data>
+  <data name="Chinkou.Description.en" xml:space="preserve">
+    <value>The Chikou Span is one of the lines in the Ichimoku indicator. It plots each close a set number of bars to the left.</value>
+  </data>
+  <data name="Chinkou.Description.ru" xml:space="preserve">
+    <value>Линия Чикоу — одна из линий индикатора Ишимоку. Она показывает каждую цену закрытия на заданное число баров левее.</value>
+  </data>
+  <data name="Chinkou.Formula" xml:space="preserve">
+    <value>With a 26-bar shift, the indicator plots the close of bar 27 at bar 1. It returns zero for the last 26 bars.</value>
+  </data>
+  <data name="Chinkou.Formula.en" xml:space="preserve">
+    <value>With a 26-bar shift, the indicator plots the close of bar 27 at bar 1. It returns zero for the last 26 bars.</value>
+  </data>
+  <data name="Chinkou.Formula.ru" xml:space="preserve">
+    <value>При сдвиге на 26 баров индикатор показывает цену закрытия 27-го бара на месте первого. На последних 26 барах он возвращает нули.</value>
+  </data>
+  <data name="Chinkou.Meaning" xml:space="preserve">
+    <value>As new bars arrive, their prices replace zeros on earlier bars. When testing a strategy, don’t use those prices for decisions on the earlier bars. They were unknown when those bars closed.</value>
+  </data>
+  <data name="Chinkou.Meaning.en" xml:space="preserve">
+    <value>As new bars arrive, their prices replace zeros on earlier bars. When testing a strategy, don’t use those prices for decisions on the earlier bars. They were unknown when those bars closed.</value>
+  </data>
+  <data name="Chinkou.Meaning.ru" xml:space="preserve">
+    <value>Когда появляется новый бар, его цена заменяет ноль на уже закрытом баре. При проверке стратегии не используйте эту цену для решения на прошлом баре. В момент его закрытия она ещё не была известна.</value>
+  </data>
+  <data name="Chinkou.Plot" xml:space="preserve">
+    <value>Connect an instrument. With a 26-bar shift, compare the current close with the low and high of the candle 26 bars ago.</value>
+  </data>
+  <data name="Chinkou.Plot.en" xml:space="preserve">
+    <value>Connect an instrument. With a 26-bar shift, compare the current close with the low and high of the candle 26 bars ago.</value>
+  </data>
+  <data name="Chinkou.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. При сдвиге на 26 баров сравните цену закрытия текущей свечи с минимумом и максимумом свечи 26 баров назад.</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Name" xml:space="preserve">
+    <value>Shift in bars</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Name.en" xml:space="preserve">
+    <value>Shift in bars</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Name.ru" xml:space="preserve">
+    <value>Сдвиг в барах</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Description" xml:space="preserve">
+    <value>The number of bars to shift each close to the left. The default is 26.</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars to shift each close to the left. The default is 26.</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Description.ru" xml:space="preserve">
+    <value>На сколько баров влево блок переносит цену закрытия. По умолчанию 26.</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Effect" xml:space="preserve">
+    <value>A larger shift places each point farther to the left and leaves more zeros at the end of the series.</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Effect.en" xml:space="preserve">
+    <value>A larger shift places each point farther to the left and leaves more zeros at the end of the series.</value>
+  </data>
+  <data name="Chinkou.KijunPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше сдвиг, тем дальше влево смещается каждая точка и тем больше нулей в конце ряда.</value>
+  </data>
 </root>
