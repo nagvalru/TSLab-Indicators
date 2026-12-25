@@ -2913,4 +2913,103 @@
   <data name="CloudDn.Plot.ru" xml:space="preserve">
     <value>Подключите Сенкоу А к первому входу, а Сенкоу Б — ко второму. Выведите результат на шкалу цены и выберите стиль линии, который скрывает нули. Дождитесь расчёта обеих линий. До этого блок учитывает при сравнении и начальные нули на входах.</value>
   </data>
+  <data name="TenKiHisto.Name" xml:space="preserve">
+    <value>Tenkan–Kijun Difference</value>
+  </data>
+  <data name="TenKiHisto.Name.en" xml:space="preserve">
+    <value>Tenkan–Kijun Difference</value>
+  </data>
+  <data name="TenKiHisto.Name.ru" xml:space="preserve">
+    <value>Разность Тенкан и Киджун</value>
+  </data>
+  <data name="TenKiHisto.Description" xml:space="preserve">
+    <value>The indicator shows how far the Tenkan line is above or below the Kijun line, in price units.</value>
+  </data>
+  <data name="TenKiHisto.Description.en" xml:space="preserve">
+    <value>The indicator shows how far the Tenkan line is above or below the Kijun line, in price units.</value>
+  </data>
+  <data name="TenKiHisto.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, насколько линия Тенкан выше или ниже линии Киджун. Разность выражена в единицах цены.</value>
+  </data>
+  <data name="TenKiHisto.Formula" xml:space="preserve">
+    <value>Each line is the midpoint between the highest high and lowest low over its period. The block subtracts Kijun from Tenkan. The default periods are 10 bars for Tenkan and 20 for Kijun. At the start of the history it uses the available bars, including the current one.</value>
+  </data>
+  <data name="TenKiHisto.Formula.en" xml:space="preserve">
+    <value>Each line is the midpoint between the highest high and lowest low over its period. The block subtracts Kijun from Tenkan. The default periods are 10 bars for Tenkan and 20 for Kijun. At the start of the history it uses the available bars, including the current one.</value>
+  </data>
+  <data name="TenKiHisto.Formula.ru" xml:space="preserve">
+    <value>Каждая линия проходит посередине между самой высокой и самой низкой ценой за свой период. Блок вычитает Киджун из Тенкан. По умолчанию он берёт 10 баров для Тенкан и 20 для Киджун. В начале истории использует доступные бары, включая текущий.</value>
+  </data>
+  <data name="TenKiHisto.Meaning" xml:space="preserve">
+    <value>A positive value means Tenkan is above Kijun. A negative value means Tenkan is below Kijun. With the default settings, the first 10 readings are zero because both lines use the same bars. Later readings can also be zero if the two range midpoints coincide.</value>
+  </data>
+  <data name="TenKiHisto.Meaning.en" xml:space="preserve">
+    <value>A positive value means Tenkan is above Kijun. A negative value means Tenkan is below Kijun. With the default settings, the first 10 readings are zero because both lines use the same bars. Later readings can also be zero if the two range midpoints coincide.</value>
+  </data>
+  <data name="TenKiHisto.Meaning.ru" xml:space="preserve">
+    <value>Если разность положительная, Тенкан выше Киджун. Если отрицательная, Тенкан ниже Киджун. При стандартных настройках первые 10 значений равны нулю, потому что обе линии рассчитаны по одним и тем же барам. Позже разность тоже может быть нулевой, если середины диапазонов совпадают.</value>
+  </data>
+  <data name="TenKiHisto.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the difference as a histogram below the price chart. The difference can change as the current bar’s high or low changes. Adding new bars leaves readings on closed bars unchanged if prices and settings stay the same.</value>
+  </data>
+  <data name="TenKiHisto.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the difference as a histogram below the price chart. The difference can change as the current bar’s high or low changes. Adding new bars leaves readings on closed bars unchanged if prices and settings stay the same.</value>
+  </data>
+  <data name="TenKiHisto.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите разность в виде гистограммы под графиком цены. Пока бар формируется, его максимум и минимум могут измениться, а вместе с ними и разность. Добавление новых баров не меняет показания на закрытых барах, если исходные цены и настройки остались прежними.</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Name" xml:space="preserve">
+    <value>Tenkan period</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Name.en" xml:space="preserve">
+    <value>Tenkan period</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Name.ru" xml:space="preserve">
+    <value>Период Тенкан</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Description" xml:space="preserve">
+    <value>The number of bars in the price range for Tenkan. The default is 10.</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Description.en" xml:space="preserve">
+    <value>The number of bars in the price range for Tenkan. The default is 10.</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта середины диапазона Тенкан. По умолчанию 10.</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Effect" xml:space="preserve">
+    <value>Increasing the Tenkan period keeps earlier highs and lows in the calculation longer. When the Tenkan and Kijun periods are equal, the difference is always zero.</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Effect.en" xml:space="preserve">
+    <value>Increasing the Tenkan period keeps earlier highs and lows in the calculation longer. When the Tenkan and Kijun periods are equal, the difference is always zero.</value>
+  </data>
+  <data name="TenKiHisto.Tenkan.Effect.ru" xml:space="preserve">
+    <value>Чем больше период Тенкан, тем дольше прежние максимумы и минимумы участвуют в расчёте этой линии. Если периоды Тенкан и Киджун одинаковы, разность всегда равна нулю.</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Name" xml:space="preserve">
+    <value>Kijun period</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Name.en" xml:space="preserve">
+    <value>Kijun period</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Name.ru" xml:space="preserve">
+    <value>Период Киджун</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Description" xml:space="preserve">
+    <value>The number of bars in the price range for Kijun. The default is 20.</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Description.en" xml:space="preserve">
+    <value>The number of bars in the price range for Kijun. The default is 20.</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта середины диапазона Киджун. По умолчанию 20.</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Effect" xml:space="preserve">
+    <value>A longer Kijun period can bring earlier highs or lows into the range. The block always subtracts Kijun from Tenkan, even if the Kijun period is shorter.</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Effect.en" xml:space="preserve">
+    <value>A longer Kijun period can bring earlier highs or lows into the range. The block always subtracts Kijun from Tenkan, even if the Kijun period is shorter.</value>
+  </data>
+  <data name="TenKiHisto.Kijun.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в диапазон Киджун могут попасть более ранние максимумы или минимумы. Блок всегда вычитает Киджун из Тенкан, даже если период Киджун короче.</value>
+  </data>
 </root>
