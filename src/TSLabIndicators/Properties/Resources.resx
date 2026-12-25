@@ -736,49 +736,49 @@
     <value>При расширении диапазона значение приближается к 0,5, если цены открытия и закрытия различаются.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Name" xml:space="preserve">
-    <value>Kaufman linear regression line</value>
+    <value>Kaufman Linear Regression Line</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Name.en" xml:space="preserve">
-    <value>Kaufman linear regression line</value>
+    <value>Kaufman Linear Regression Line</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Name.ru" xml:space="preserve">
-    <value>Линия линейной регрессии Кауфмана</value>
+    <value>Линия линейной регрессии Kaufman</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Description" xml:space="preserve">
-    <value>Fits a regression line to the most recent bars and returns its value at a specified offset from the current bar. Until a full period is available, it returns the input value.</value>
+    <value>Until a full period is available, the block returns each input value unchanged. It then fits a least-squares line to the most recent values on each bar. By default, it returns the value of that line at the current bar.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Description.en" xml:space="preserve">
-    <value>Fits a regression line to the most recent bars and returns its value at a specified offset from the current bar. Until a full period is available, it returns the input value.</value>
+    <value>Until a full period is available, the block returns each input value unchanged. It then fits a least-squares line to the most recent values on each bar. By default, it returns the value of that line at the current bar.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Description.ru" xml:space="preserve">
-    <value>Строит прямую линейной регрессии по последним барам и возвращает её значение со смещением на заданное число баров от текущего. Пока баров меньше, чем задано в параметре «Период», блок возвращает исходное значение.</value>
+    <value>Пока баров меньше, чем задано в поле «Период», блок возвращает каждое входное значение без изменений. Затем на каждом баре он строит прямую по последним значениям ряда методом наименьших квадратов. По умолчанию блок возвращает значение этой прямой на текущем баре.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Formula" xml:space="preserve">
-    <value>y = a + b × (n − 1 + _forecastBar), where n is the period and a and b are the least-squares intercept and slope.</value>
+    <value>Output = value of the fitted line at the current bar + slope × offset. The slope is the change in the fitted line over one bar.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Formula.en" xml:space="preserve">
-    <value>y = a + b × (n − 1 + _forecastBar), where n is the period and a and b are the least-squares intercept and slope.</value>
+    <value>Output = value of the fitted line at the current bar + slope × offset. The slope is the change in the fitted line over one bar.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Formula.ru" xml:space="preserve">
-    <value>y = a + b × (n − 1 + _forecastBar), где n — период, a и b — коэффициенты прямой, рассчитанные методом наименьших квадратов.</value>
+    <value>Результат = значение прямой на текущем баре + наклон × смещение. Наклон показывает, на сколько меняется значение прямой за один бар.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Meaning" xml:space="preserve">
-    <value>A positive offset extends the line using only data already available.</value>
+    <value>A positive offset extends the line to the right using only data already available. The actual future price may differ.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Meaning.en" xml:space="preserve">
-    <value>A positive offset extends the line using only data already available.</value>
+    <value>A positive offset extends the line to the right using only data already available. The actual future price may differ.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Meaning.ru" xml:space="preserve">
-    <value>При сдвиге вправо блок продолжает прямую по уже известным значениям.</value>
+    <value>При положительном смещении блок продолжает прямую вправо по уже известным данным. Будущая цена может отличаться от расчётной.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Plot" xml:space="preserve">
-    <value>Plot the line alongside the input series.</value>
+    <value>If the input is the closing price, plot the line and candles on the same scale. The result stays on the current bar for any offset.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Plot.en" xml:space="preserve">
-    <value>Plot the line alongside the input series.</value>
+    <value>If the input is the closing price, plot the line and candles on the same scale. The result stays on the current bar for any offset.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Plot.ru" xml:space="preserve">
-    <value>Сравните линию с исходным рядом на одном графике.</value>
+    <value>Если на вход подана цена закрытия, выведите линию и свечи на одной шкале. Результат остаётся на текущем баре при любом смещении.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Name" xml:space="preserve">
     <value>Period</value>
@@ -790,22 +790,22 @@
     <value>Период</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Description" xml:space="preserve">
-    <value>Number of bars used to fit the line, including the current bar.</value>
+    <value>Number of bars used to fit the line, including the current bar. The default is 14.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Description.en" xml:space="preserve">
-    <value>Number of bars used to fit the line, including the current bar.</value>
+    <value>Number of bars used to fit the line, including the current bar. The default is 14.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Description.ru" xml:space="preserve">
-    <value>Число баров для расчёта прямой, включая текущий.</value>
+    <value>Число баров для расчёта прямой, включая текущий. По умолчанию 14.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Effect" xml:space="preserve">
-    <value>A longer period includes more past values in the fit.</value>
+    <value>A longer period includes more past values. The line usually responds more slowly to a reversal.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Effect.en" xml:space="preserve">
-    <value>A longer period includes more past values in the fit.</value>
+    <value>A longer period includes more past values. The line usually responds more slowly to a reversal.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._period.Effect.ru" xml:space="preserve">
-    <value>Чем больше период, тем больше прошлых значений участвует в расчёте.</value>
+    <value>Чем больше период, тем больше прошлых значений учитывает блок. Линия обычно медленнее реагирует на разворот.</value>
   </data>
   <data name="LinearRegressionEndpoint.Name" xml:space="preserve">
     <value>Linear regression endpoint</value>
@@ -880,31 +880,31 @@
     <value>Чем больше период, тем больше прошлых значений участвует в расчёте.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Name" xml:space="preserve">
-    <value>Offset in bars</value>
+    <value>Offset (bars)</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Name.en" xml:space="preserve">
-    <value>Offset in bars</value>
+    <value>Offset (bars)</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Name.ru" xml:space="preserve">
     <value>Смещение в барах</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Description" xml:space="preserve">
-    <value>Use 0 for the value on the current bar, 1 for one bar to the right, or −1 for one bar to the left.</value>
+    <value>At 0 (the default), the block evaluates the line at the current bar. An offset of 1 moves the evaluation point one bar to the right, and −1 moves it one bar to the left.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Description.en" xml:space="preserve">
-    <value>Use 0 for the value on the current bar, 1 for one bar to the right, or −1 for one bar to the left.</value>
+    <value>At 0 (the default), the block evaluates the line at the current bar. An offset of 1 moves the evaluation point one bar to the right, and −1 moves it one bar to the left.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Description.ru" xml:space="preserve">
-    <value>При 0 блок берёт значение прямой на текущем баре, при 1 — на один бар правее, при −1 — на один бар левее.</value>
+    <value>При нулевом смещении блок берёт значение прямой на текущем баре, при 1 — на один бар правее, при −1 — на один бар левее. По умолчанию — 0.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Effect" xml:space="preserve">
-    <value>The offset changes where the line is evaluated. The bars used to fit it stay the same.</value>
+    <value>The offset changes only where the block evaluates the line. At −1, the result can differ from the zero-offset reading on the previous bar because the current line includes the latest input value.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Effect.en" xml:space="preserve">
-    <value>The offset changes where the line is evaluated. The bars used to fit it stay the same.</value>
+    <value>The offset changes only where the block evaluates the line. At −1, the result can differ from the zero-offset reading on the previous bar because the current line includes the latest input value.</value>
   </data>
   <data name="KaufmanLinearRegressionLine._forecastBar.Effect.ru" xml:space="preserve">
-    <value>Смещение меняет точку на прямой. Набор баров для расчёта остаётся прежним.</value>
+    <value>Смещение меняет только точку расчёта на прямой. При −1 результат может отличаться от показания на предыдущем баре при нулевом смещении, потому что при построении прямой блок уже учитывает значение текущего бара.</value>
   </data>
   <data name="KaufmanAdaptiveAverage.Name" xml:space="preserve">
     <value>KAMA</value>
