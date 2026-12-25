@@ -3111,4 +3111,49 @@
   <data name="SilverSen.SSK.Effect.ru" xml:space="preserve">
     <value>Чем больше процент, тем выше линия. Если максимум и минимум совпадают, при любом проценте линия проходит на уровне этой цены.</value>
   </data>
+  <data name="IchimokuCloud.Name" xml:space="preserve">
+    <value>Alternating Ichimoku Cloud Edges</value>
+  </data>
+  <data name="IchimokuCloud.Name.en" xml:space="preserve">
+    <value>Alternating Ichimoku Cloud Edges</value>
+  </data>
+  <data name="IchimokuCloud.Name.ru" xml:space="preserve">
+    <value>Чередование границ облака Ишимоку</value>
+  </data>
+  <data name="IchimokuCloud.Description" xml:space="preserve">
+    <value>The block alternates between the two lines that form the Ichimoku Cloud, plotting one point per bar.</value>
+  </data>
+  <data name="IchimokuCloud.Description.en" xml:space="preserve">
+    <value>The block alternates between the two lines that form the Ichimoku Cloud, plotting one point per bar.</value>
+  </data>
+  <data name="IchimokuCloud.Description.ru" xml:space="preserve">
+    <value>Блок поочерёдно отмечает на графике две границы облака Ишимоку. На каждом баре он ставит одну точку.</value>
+  </data>
+  <data name="IchimokuCloud.Formula" xml:space="preserve">
+    <value>The block plots Senkou Span B on the first bar of the price history and Senkou Span A on the second. It keeps plotting B on odd-numbered bars and A on even-numbered bars, regardless of which span is higher. Bars with zero values count too.</value>
+  </data>
+  <data name="IchimokuCloud.Formula.en" xml:space="preserve">
+    <value>The block plots Senkou Span B on the first bar of the price history and Senkou Span A on the second. It keeps plotting B on odd-numbered bars and A on even-numbered bars, regardless of which span is higher. Bars with zero values count too.</value>
+  </data>
+  <data name="IchimokuCloud.Formula.ru" xml:space="preserve">
+    <value>На первом баре истории блок возвращает значение линии Сенкоу Б, на втором — Сенкоу А. Дальше он выбирает Б на нечётных барах и А на чётных, независимо от того, какая линия выше. Бары с нулевыми значениями тоже входят в счёт.</value>
+  </data>
+  <data name="IchimokuCloud.Meaning" xml:space="preserve">
+    <value>Adding new bars leaves earlier points unchanged if the starting bar and input values stay the same. Removing the first bar switches the selected span on every remaining bar. To tell whether price has left the cloud, compare it with both spans.</value>
+  </data>
+  <data name="IchimokuCloud.Meaning.en" xml:space="preserve">
+    <value>Adding new bars leaves earlier points unchanged if the starting bar and input values stay the same. Removing the first bar switches the selected span on every remaining bar. To tell whether price has left the cloud, compare it with both spans.</value>
+  </data>
+  <data name="IchimokuCloud.Meaning.ru" xml:space="preserve">
+    <value>При добавлении новых баров прежние отметки сохраняются, если начало истории и входные данные не изменились. Если убрать первый бар, на каждом оставшемся баре блок выберет другую линию. Чтобы определить, вышла ли цена из облака, сравните её с обеими линиями.</value>
+  </data>
+  <data name="IchimokuCloud.Plot" xml:space="preserve">
+    <value>Connect Senkou Span A to the first input and Senkou Span B to the second. Plot the output as dots on the same scale as the candles. Wait until both spans have been calculated before comparing price with the cloud.</value>
+  </data>
+  <data name="IchimokuCloud.Plot.en" xml:space="preserve">
+    <value>Connect Senkou Span A to the first input and Senkou Span B to the second. Plot the output as dots on the same scale as the candles. Wait until both spans have been calculated before comparing price with the cloud.</value>
+  </data>
+  <data name="IchimokuCloud.Plot.ru" xml:space="preserve">
+    <value>Подключите Сенкоу А к первому входу, а Сенкоу Б ко второму. Выведите результат точками на той же шкале, что и свечи. Сравнивайте цену с границами облака, когда обе линии уже рассчитаны.</value>
+  </data>
 </root>
