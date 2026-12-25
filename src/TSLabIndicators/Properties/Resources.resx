@@ -673,31 +673,31 @@
     <value>Осциллятор TSMAD</value>
   </data>
   <data name="TSMADOscillator.Description" xml:space="preserve">
-    <value>Measures the change from open to close relative to the bar’s range. Values above 0.5 indicate a rise, values below 0.5 indicate a decline, and 0.5 means the open and close are equal.</value>
+    <value>Measures the move from open to close relative to the price range. A close above the open gives a reading above 0.5. A close below the open gives a reading below 0.5.</value>
   </data>
   <data name="TSMADOscillator.Description.en" xml:space="preserve">
-    <value>Measures the change from open to close relative to the bar’s range. Values above 0.5 indicate a rise, values below 0.5 indicate a decline, and 0.5 means the open and close are equal.</value>
+    <value>Measures the move from open to close relative to the price range. A close above the open gives a reading above 0.5. A close below the open gives a reading below 0.5.</value>
   </data>
   <data name="TSMADOscillator.Description.ru" xml:space="preserve">
-    <value>Показывает, как изменилась цена от открытия до закрытия бара относительно его диапазона. При росте значение выше 0,5, при снижении — ниже 0,5. Если цены открытия и закрытия совпадают, результат равен 0,5.</value>
+    <value>Сравнивает изменение цены от открытия до закрытия с шириной ценового диапазона. Если бар закрылся выше цены открытия, показание больше 0,5. Если ниже, показание меньше 0,5.</value>
   </data>
   <data name="TSMADOscillator.Formula" xml:space="preserve">
-    <value>0.5 + (Close − Open) / (2 × (High − Low)). A zero range gives 0.5.</value>
+    <value>0.5 + (Close − Open) / (2 × D), where D is the distance between the upper and lower bounds of the range. A zero range gives 0.5.</value>
   </data>
   <data name="TSMADOscillator.Formula.en" xml:space="preserve">
-    <value>0.5 + (Close − Open) / (2 × (High − Low)). A zero range gives 0.5.</value>
+    <value>0.5 + (Close − Open) / (2 × D), where D is the distance between the upper and lower bounds of the range. A zero range gives 0.5.</value>
   </data>
   <data name="TSMADOscillator.Formula.ru" xml:space="preserve">
-    <value>0,5 + (Close − Open) / (2 × (High − Low)). При нулевом диапазоне результат равен 0,5.</value>
+    <value>0,5 + (Close − Open) / (2 × D). D — разница между верхней и нижней границами диапазона. При нулевом диапазоне результат равен 0,5.</value>
   </data>
   <data name="TSMADOscillator.Meaning" xml:space="preserve">
-    <value>The farther the value is from 0.5, the larger the candle body is relative to the range used in the calculation. When Combine = 1, the previous close replaces High if it is higher or Low if it is lower.</value>
+    <value>When the open and close are equal, the reading is 0.5. The larger the difference between them relative to the range, the farther the reading is from 0.5. On the first bar, the range runs from the low to the high of that bar.</value>
   </data>
   <data name="TSMADOscillator.Meaning.en" xml:space="preserve">
-    <value>The farther the value is from 0.5, the larger the candle body is relative to the range used in the calculation. When Combine = 1, the previous close replaces High if it is higher or Low if it is lower.</value>
+    <value>When the open and close are equal, the reading is 0.5. The larger the difference between them relative to the range, the farther the reading is from 0.5. On the first bar, the range runs from the low to the high of that bar.</value>
   </data>
   <data name="TSMADOscillator.Meaning.ru" xml:space="preserve">
-    <value>Чем дальше значение от 0,5, тем большую долю расчётного диапазона занимает тело свечи. При Combine = 1 блок подставляет в формулу цену закрытия предыдущего бара вместо High, если она выше High, или вместо Low, если она ниже Low.</value>
+    <value>При одинаковых ценах открытия и закрытия результат равен 0,5. Чем больше разница между этими ценами по сравнению с шириной диапазона, тем дальше показание от 0,5. На первом баре блок берёт диапазон от минимума до максимума этого бара.</value>
   </data>
   <data name="TSMADOscillator.Plot" xml:space="preserve">
     <value>Plot the oscillator in a separate pane with a reference line at 0.5.</value>
@@ -718,22 +718,22 @@
     <value>Учёт предыдущего закрытия</value>
   </data>
   <data name="TSMADOscillator.Combine.Description" xml:space="preserve">
-    <value>Set to 1 to extend the range to the previous close if it falls outside the current bar’s range. Set to 0 to use only the current high and low.</value>
+    <value>Set to 0 to use the current bar’s low and high as the range limits. With 1 (the default), the block extends the range to include the previous close if it falls outside those limits. The calculation still uses the current bar’s open.</value>
   </data>
   <data name="TSMADOscillator.Combine.Description.en" xml:space="preserve">
-    <value>Set to 1 to extend the range to the previous close if it falls outside the current bar’s range. Set to 0 to use only the current high and low.</value>
+    <value>Set to 0 to use the current bar’s low and high as the range limits. With 1 (the default), the block extends the range to include the previous close if it falls outside those limits. The calculation still uses the current bar’s open.</value>
   </data>
   <data name="TSMADOscillator.Combine.Description.ru" xml:space="preserve">
-    <value>При 1 блок расширяет диапазон до цены закрытия предыдущего бара, если она выше текущего максимума или ниже текущего минимума. При 0 блок берёт диапазон текущего бара.</value>
+    <value>Выберите 0, чтобы учитывать только минимум и максимум текущего бара при расчёте диапазона. При значении 1 (по умолчанию) блок расширяет диапазон до цены закрытия предыдущего бара, если она выше максимума или ниже минимума. Цена открытия остаётся прежней.</value>
   </data>
   <data name="TSMADOscillator.Combine.Effect" xml:space="preserve">
-    <value>Extending the range brings the value closer to 0.5 when the open and close differ.</value>
+    <value>Extending the range moves the reading closer to 0.5 if the open and close differ. Otherwise both settings give the same reading.</value>
   </data>
   <data name="TSMADOscillator.Combine.Effect.en" xml:space="preserve">
-    <value>Extending the range brings the value closer to 0.5 when the open and close differ.</value>
+    <value>Extending the range moves the reading closer to 0.5 if the open and close differ. Otherwise both settings give the same reading.</value>
   </data>
   <data name="TSMADOscillator.Combine.Effect.ru" xml:space="preserve">
-    <value>При расширении диапазона значение приближается к 0,5, если цены открытия и закрытия различаются.</value>
+    <value>Если диапазон расширился, а цены открытия и закрытия различаются, показание приближается к 0,5. В остальных случаях оба режима дают одинаковый результат.</value>
   </data>
   <data name="KaufmanLinearRegressionLine.Name" xml:space="preserve">
     <value>Kaufman Linear Regression Line</value>
