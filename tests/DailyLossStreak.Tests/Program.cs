@@ -131,6 +131,42 @@ checks.Add(("Exported handler contract and bilingual resources", () =>
     }
 }));
 
+checks.Add(("One handler, independent instruments with matching timestamps", () =>
+{
+    var a = Day().Close(1, -3).Close(2, -2);
+    var b = Day().Close(1, 0).Close(2, 1);
+    var daily = new DailyLossStreak();
+    foreach (var t in new[] { a, b, a })
+        Equal(t == a ? 2 : 0, daily.Execute(t.Security, 3), "Different position history");
+}));
+
+checks.Add(("Incremental closes and historical replay match a forward count", () =>
+{
+    var start = new DateTime(2026, 12, 31, 23, 41, 0);
+    var times = Enumerable.Range(0, 900).Select(i => start.AddMinutes(i * 7)).ToArray();
+    var t = new Timeline(times);
+    var daily = new DailyLossStreak();
+    var expected = new int[times.Length];
+    var random = new Random(13);
+    int streak = 0;
+    for (int i = 0; i < times.Length; i++)
+    {
+        if (i > 0 && times[i - 1].Date != times[i].Date)
+            streak = 0;
+        if (i % 6 == 1)
+        {
+            var pnl = random.Next(-4, 3);
+            t.Close(i, pnl, i - 1);
+            streak = pnl > 0 ? 0 : streak + 1;
+        }
+        expected[i] = streak;
+        Equal(streak, daily.Execute(t.Security, i), $"Incremental bar {i}");
+    }
+    var replay = new DailyLossStreak();
+    for (int i = 0; i < times.Length; i++)
+        Equal(expected[i], replay.Execute(t.Security, i), $"Replay bar {i}");
+}));
+
 var failures = 0;
 foreach (var (name, run) in checks)
 {
@@ -146,6 +182,51 @@ foreach (var (name, run) in checks)
     }
 }
 Console.WriteLine($"{checks.Count - failures}/{checks.Count} checks passed; {assertions} assertions.");
+if (failures == 0)
+{
+    const int size = 10_000, repeats = 9, tailRuns = 1_000;
+    var start = new DateTime(2026, 12, 1);
+    var t = new Timeline(Enumerable.Range(0, size).Select(i => start.AddMinutes(i)).ToArray());
+    for (int i = 99; i < size; i += 100)
+        t.Close(i, i / 100 % 5 == 0 ? 1 : -1, i - 1);
+
+    // Includes DispatchProxy and simulated position lookups; excludes data creation.
+    static void Measure(string name, Func<double> work, int runs)
+    {
+        var times = new double[repeats];
+        var bytes = new long[repeats];
+        var reference = work();
+        for (int r = -2; r < repeats; r++)
+        {
+            var b = GC.GetAllocatedBytesForCurrentThread();
+            var stamp = System.Diagnostics.Stopwatch.GetTimestamp();
+            double sum = 0;
+            for (int i = 0; i < runs; i++)
+                sum += work();
+            var elapsed = System.Diagnostics.Stopwatch.GetElapsedTime(stamp);
+            var allocated = GC.GetAllocatedBytesForCurrentThread() - b;
+            if (sum != reference * runs) throw new InvalidOperationException(name);
+            if (r < 0) continue;
+            times[r] = elapsed.TotalMicroseconds / runs;
+            bytes[r] = allocated / runs;
+        }
+        Array.Sort(times);
+        Array.Sort(bytes);
+        Console.WriteLine(FormattableString.Invariant(
+            $"{name}: {times[repeats / 2]:F3} us, {bytes[repeats / 2]} B allocated per run, median of {repeats}, checksum {reference}"));
+    }
+
+    Measure("DailyLossStreak 10000 bars, 100 closes", () =>
+    {
+        var counter = new DailyLossStreak();
+        double sum = 0;
+        for (int i = 0; i < size; i++)
+            sum += counter.Execute(t.Security, i);
+        return sum;
+    }, 1);
+    var last = new DailyLossStreak();
+    Measure("DailyLossStreak repeated last bar", () => last.Execute(t.Security, size - 1), tailRuns);
+}
 return failures == 0 ? 0 : 1;
 
 // The calculation runs against the installed TSLab interfaces and the actual

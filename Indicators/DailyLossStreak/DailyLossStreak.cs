@@ -4,9 +4,10 @@ using TSLab.Script.Handlers.Options;
 
 namespace TSLabIndicators;
 
-[HandlerCategory("Position")]
-[HelperName("Daily consecutive losses", Language = "en-us")]
-[HelperName("Убытков подряд за 1 день", Language = "ru-ru")]
+[HandlerCategory("Позиция · TT")]
+[LocalizedHandlerName("Daily consecutive losses", "Убытков подряд за 1 день")]
+[HelperName("Daily consecutive losses", Language = Constants.En)]
+[HelperName("Убытков подряд за 1 день", Language = Constants.Ru)]
 [BlockDescription(nameof(DailyLossStreak))]
 [BlockHelperDescription(nameof(DailyLossStreak), Constants.Ru)]
 [BlockHelperDescription(nameof(DailyLossStreak), Constants.En)]

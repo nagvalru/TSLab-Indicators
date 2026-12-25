@@ -25,7 +25,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Linear Regression Endpoint](Indicators/LinearRegressionEndpoint/LinearRegressionEndpoint.cs) fits a straight line to the input values over the selected period and returns its value at the current bar. Until enough bars are available, the block returns the input unchanged.
 - [TSMAD oscillator](Indicators/TSMADOscillator/TSMADOscillator.cs) measures the move from open to close relative to the price range. With Combine = 0, the range runs from the low to the high of the current bar. By default (Combine = 1), the block extends the range to include the previous close if it lies outside those bounds. Both settings give the same reading on the first bar because there is no previous close. Whenever the open and close are equal, the reading is 0.5.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
-- [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) — a consecutive-loss counter that resets on each new instrument chart day.
+- [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
 ## How to load the DLL into TSLab
 

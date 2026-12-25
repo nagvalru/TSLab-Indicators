@@ -16,40 +16,40 @@
     <value>Убытков подряд за 1 день</value>
   </data>
   <data name="DailyLossStreak.Description" xml:space="preserve">
-    <value>Counts consecutive positions that closed at a loss or broke even on the current chart date. The count resets when a position closes at a profit or the date changes.</value>
+    <value>Counts consecutive positions the script closed at a loss or at break-even on this instrument during the current day on the chart.</value>
   </data>
   <data name="DailyLossStreak.Description.en" xml:space="preserve">
-    <value>Counts consecutive positions that closed at a loss or broke even on the current chart date. The count resets when a position closes at a profit or the date changes.</value>
+    <value>Counts consecutive positions the script closed at a loss or at break-even on this instrument during the current day on the chart.</value>
   </data>
   <data name="DailyLossStreak.Description.ru" xml:space="preserve">
-    <value>Считает, сколько позиций подряд за текущий день закрылись с убытком или с нулевым результатом. Счётчик обнуляется, когда позиция закрывается с прибылью или на графике меняется дата.</value>
+    <value>Считает, сколько позиций подряд скрипт закрыл по этому инструменту с убытком или с нулевым результатом. День определяется по дате на графике.</value>
   </data>
   <data name="DailyLossStreak.Formula" xml:space="preserve">
-    <value>Count the newest closed positions while ExitBar.Date.Date equals Bars[barNum].Date.Date and Profit() &lt;= 0.</value>
+    <value>Each loss or break-even close adds one. The count resets after a profitable close or when the date changes on the chart.</value>
   </data>
   <data name="DailyLossStreak.Formula.en" xml:space="preserve">
-    <value>Count the newest closed positions while ExitBar.Date.Date equals Bars[barNum].Date.Date and Profit() &lt;= 0.</value>
+    <value>Each loss or break-even close adds one. The count resets after a profitable close or when the date changes on the chart.</value>
   </data>
   <data name="DailyLossStreak.Formula.ru" xml:space="preserve">
-    <value>Считать последние закрытые позиции, пока дата закрытия совпадает с датой текущей свечи и Profit() &lt;= 0.</value>
+    <value>Каждое закрытие с убытком или нулевым результатом добавляет единицу. После прибыльного закрытия или смены даты на графике отсчёт начинается заново.</value>
   </data>
   <data name="DailyLossStreak.Meaning" xml:space="preserve">
-    <value>If you opened a position yesterday and closed it today, the block uses it to calculate today’s streak.</value>
+    <value>Open positions do not affect the count. If the script opened a position yesterday and closed it today, the result belongs to today.</value>
   </data>
   <data name="DailyLossStreak.Meaning.en" xml:space="preserve">
-    <value>If you opened a position yesterday and closed it today, the block uses it to calculate today’s streak.</value>
+    <value>Open positions do not affect the count. If the script opened a position yesterday and closed it today, the result belongs to today.</value>
   </data>
   <data name="DailyLossStreak.Meaning.ru" xml:space="preserve">
-    <value>Если вы открыли позицию вчера, а закрыли сегодня, блок учтёт её при расчёте за сегодняшний день.</value>
+    <value>Пока позиция открыта, она не влияет на счётчик. Если скрипт открыл её вчера, а закрыл сегодня, результат относится к сегодняшнему дню.</value>
   </data>
   <data name="DailyLossStreak.Plot" xml:space="preserve">
-    <value>Plot the count in a separate pane. The block returns nonnegative whole numbers as DOUBLE values.</value>
+    <value>Plot the count below the price chart. Compare the steps in the line with exit markers and changes of date.</value>
   </data>
   <data name="DailyLossStreak.Plot.en" xml:space="preserve">
-    <value>Plot the count in a separate pane. The block returns nonnegative whole numbers as DOUBLE values.</value>
+    <value>Plot the count below the price chart. Compare the steps in the line with exit markers and changes of date.</value>
   </data>
   <data name="DailyLossStreak.Plot.ru" xml:space="preserve">
-    <value>Выведите счётчик на отдельную панель. Блок возвращает целые числа от нуля и выше в формате DOUBLE.</value>
+    <value>Выведите счётчик под графиком цены. Сопоставьте ступеньки на линии с отметками закрытия позиций и сменой даты.</value>
   </data>
   <data name="FractalSwing.Name" xml:space="preserve">
     <value>FractalSwing. Swing points</value>
