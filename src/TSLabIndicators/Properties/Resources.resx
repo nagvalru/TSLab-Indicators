@@ -1698,4 +1698,130 @@
   <data name="KaufmanVolatility.smooth.Effect.ru" xml:space="preserve">
     <value>Сглаживание может уменьшить кратковременные колебания линии и задержать её реакцию на скачок цены.</value>
   </data>
+  <data name="ALMA.Name" xml:space="preserve">
+    <value>ALMA (vvTSLtools)</value>
+  </data>
+  <data name="ALMA.Name.en" xml:space="preserve">
+    <value>ALMA (vvTSLtools)</value>
+  </data>
+  <data name="ALMA.Name.ru" xml:space="preserve">
+    <value>ALMA (vvTSLtools)</value>
+  </data>
+  <data name="ALMA.Description" xml:space="preserve">
+    <value>Calculates the Arnaud Legoux moving average. Each bar contributes to the average according to its weight. By default the latest bar has the most weight.</value>
+  </data>
+  <data name="ALMA.Description.en" xml:space="preserve">
+    <value>Calculates the Arnaud Legoux moving average. Each bar contributes to the average according to its weight. By default the latest bar has the most weight.</value>
+  </data>
+  <data name="ALMA.Description.ru" xml:space="preserve">
+    <value>Рассчитывает скользящую среднюю Арно Легу. Чем больше вес бара, тем сильнее его значение влияет на среднюю. По умолчанию самый большой вес у последнего бара.</value>
+  </data>
+  <data name="ALMA.Formula" xml:space="preserve">
+    <value>The block multiplies each value by its weight, adds the products and divides by the sum of the weights. Weights decrease with distance from the selected bar along a Gaussian curve.</value>
+  </data>
+  <data name="ALMA.Formula.en" xml:space="preserve">
+    <value>The block multiplies each value by its weight, adds the products and divides by the sum of the weights. Weights decrease with distance from the selected bar along a Gaussian curve.</value>
+  </data>
+  <data name="ALMA.Formula.ru" xml:space="preserve">
+    <value>Блок умножает каждое значение на его вес, складывает произведения и делит результат на сумму весов. Чем дальше бар от выбранного, тем меньше его вес. Веса распределены по кривой Гаусса.</value>
+  </data>
+  <data name="ALMA.Meaning" xml:space="preserve">
+    <value>With the default period of 9, the first nine readings are zero. The first average appears on bar 10 and uses bars 2 through 10.</value>
+  </data>
+  <data name="ALMA.Meaning.en" xml:space="preserve">
+    <value>With the default period of 9, the first nine readings are zero. The first average appears on bar 10 and uses bars 2 through 10.</value>
+  </data>
+  <data name="ALMA.Meaning.ru" xml:space="preserve">
+    <value>При периоде 9 (по умолчанию) на первых девяти барах блок показывает ноль. На десятом баре он впервые рассчитывает среднюю по значениям со второго по десятый бар.</value>
+  </data>
+  <data name="ALMA.Plot" xml:space="preserve">
+    <value>Connect Close and plot the line on the price chart. Compare how it responds to a turn in price at different offsets.</value>
+  </data>
+  <data name="ALMA.Plot.en" xml:space="preserve">
+    <value>Connect Close and plot the line on the price chart. Compare how it responds to a turn in price at different offsets.</value>
+  </data>
+  <data name="ALMA.Plot.ru" xml:space="preserve">
+    <value>Подключите «Закрытие» и выведите линию на график цены. Сравните, как она реагирует на разворот цены при разных смещениях.</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Description" xml:space="preserve">
+    <value>The number of bars in each average. The default is 9. The block returns zero for the first full period and calculates the first average on the next bar.</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Description.en" xml:space="preserve">
+    <value>The number of bars in each average. The default is 9. The block returns zero for the first full period and calculates the first average on the next bar.</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта средней. По умолчанию 9. Блок показывает ноль на протяжении первого периода и рассчитывает среднюю на следующем баре.</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Effect" xml:space="preserve">
+    <value>Increasing the period includes more of the earlier bars and usually smooths out short price swings.</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Effect.en" xml:space="preserve">
+    <value>Increasing the period includes more of the earlier bars and usually smooths out short price swings.</value>
+  </data>
+  <data name="ALMA.ALMAperiod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт входят более ранние бары. Краткие колебания цены обычно меньше отражаются на линии.</value>
+  </data>
+  <data name="ALMA.Offset.Name" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="ALMA.Offset.Name.en" xml:space="preserve">
+    <value>Offset</value>
+  </data>
+  <data name="ALMA.Offset.Name.ru" xml:space="preserve">
+    <value>Смещение</value>
+  </data>
+  <data name="ALMA.Offset.Description" xml:space="preserve">
+    <value>Determines which bar has the most weight. At 0 it is the oldest bar in the period. At 1, the default, it is the latest.</value>
+  </data>
+  <data name="ALMA.Offset.Description.en" xml:space="preserve">
+    <value>Determines which bar has the most weight. At 0 it is the oldest bar in the period. At 1, the default, it is the latest.</value>
+  </data>
+  <data name="ALMA.Offset.Description.ru" xml:space="preserve">
+    <value>Определяет, у какого бара самый большой вес. При 0 это первый бар периода, при 1 — последний. По умолчанию 1.</value>
+  </data>
+  <data name="ALMA.Offset.Effect" xml:space="preserve">
+    <value>The block numbers bars from zero, starting with the oldest. It multiplies Offset by the last bar number and rounds down. With a period of 9, offsets of 0.80 and 0.85 both select bar number 6.</value>
+  </data>
+  <data name="ALMA.Offset.Effect.en" xml:space="preserve">
+    <value>The block numbers bars from zero, starting with the oldest. It multiplies Offset by the last bar number and rounds down. With a period of 9, offsets of 0.80 and 0.85 both select bar number 6.</value>
+  </data>
+  <data name="ALMA.Offset.Effect.ru" xml:space="preserve">
+    <value>Блок нумерует бары от самого старого с нуля. Он умножает смещение на номер последнего бара и округляет результат вниз. При периоде 9 смещения 0,80 и 0,85 выбирают один и тот же бар с номером 6.</value>
+  </data>
+  <data name="ALMA.Sigma.Name" xml:space="preserve">
+    <value>Sigma</value>
+  </data>
+  <data name="ALMA.Sigma.Name.en" xml:space="preserve">
+    <value>Sigma</value>
+  </data>
+  <data name="ALMA.Sigma.Name.ru" xml:space="preserve">
+    <value>Сигма</value>
+  </data>
+  <data name="ALMA.Sigma.Description" xml:space="preserve">
+    <value>Controls how quickly weights decrease with distance from the bar with the most weight. The default is 6.</value>
+  </data>
+  <data name="ALMA.Sigma.Description.en" xml:space="preserve">
+    <value>Controls how quickly weights decrease with distance from the bar with the most weight. The default is 6.</value>
+  </data>
+  <data name="ALMA.Sigma.Description.ru" xml:space="preserve">
+    <value>Определяет, как быстро убывают веса по мере удаления от бара с наибольшим весом. По умолчанию 6.</value>
+  </data>
+  <data name="ALMA.Sigma.Effect" xml:space="preserve">
+    <value>A higher Sigma makes weights fall off more steeply around the selected bar. With Offset set to 1, increasing Sigma makes the average respond faster to price changes.</value>
+  </data>
+  <data name="ALMA.Sigma.Effect.en" xml:space="preserve">
+    <value>A higher Sigma makes weights fall off more steeply around the selected bar. With Offset set to 1, increasing Sigma makes the average respond faster to price changes.</value>
+  </data>
+  <data name="ALMA.Sigma.Effect.ru" xml:space="preserve">
+    <value>Чем больше значение параметра, тем быстрее убывают веса соседних баров. При смещении 1 увеличение сигмы ускоряет реакцию средней на изменения цены.</value>
+  </data>
 </root>
