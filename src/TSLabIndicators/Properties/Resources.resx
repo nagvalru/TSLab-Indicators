@@ -412,40 +412,40 @@
     <value>Минимум за переменный период</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Description" xml:space="preserve">
-    <value>Calculates the lowest value of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+    <value>The block finds the lowest value in the first series. On each bar, the second series sets how many recent bars to include, counting the current bar.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Description.en" xml:space="preserve">
-    <value>Calculates the lowest value of source over a window ending on the current bar. The second input, varPeriod, sets the window length on each bar.</value>
+    <value>The block finds the lowest value in the first series. On each bar, the second series sets how many recent bars to include, counting the current bar.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Description.ru" xml:space="preserve">
-    <value>На каждом баре находит минимальное значение ряда source за последние несколько баров, включая текущий. Число баров задаёт второй ряд varPeriod.</value>
+    <value>Блок находит минимум первого ряда. На каждом баре второй ряд задаёт, сколько последних баров учитывать, включая текущий.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Formula" xml:space="preserve">
-    <value>min(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+    <value>The block rounds the period to the nearest whole number. By default, 2.5 rounds to 3. If fewer bars are available, the block uses all of them.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Formula.en" xml:space="preserve">
-    <value>min(source[t − n + 1 … t]), where n is varPeriod rounded to the nearest integer and limited to the range from 1 to the number of available bars.</value>
+    <value>The block rounds the period to the nearest whole number. By default, 2.5 rounds to 3. If fewer bars are available, the block uses all of them.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Formula.ru" xml:space="preserve">
-    <value>min(source[t − n + 1 … t]), где n — округлённое значение varPeriod, не меньше 1 и не больше числа доступных баров.</value>
+    <value>Блок округляет период до ближайшего целого числа. По умолчанию 2,5 округляется до 3. Если баров меньше, чем нужно, блок использует все доступные бары.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Meaning" xml:space="preserve">
-    <value>A longer period includes earlier bars when enough history is available.</value>
+    <value>A longer period can bring an earlier low back into the calculation.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Meaning.en" xml:space="preserve">
-    <value>A longer period includes earlier bars when enough history is available.</value>
+    <value>A longer period can bring an earlier low back into the calculation.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Meaning.ru" xml:space="preserve">
-    <value>При увеличении периода в расчёт входят более ранние бары, если они есть в истории.</value>
+    <value>Если период увеличится, в расчёт может снова попасть прежний минимум.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Plot" xml:space="preserve">
-    <value>Plot the indicator and the input series on the same chart.</value>
+    <value>Plot the line and the input values on the same scale.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Plot.en" xml:space="preserve">
-    <value>Plot the indicator and the input series on the same chart.</value>
+    <value>Plot the line and the input values on the same scale.</value>
   </data>
   <data name="KaufmanAdaptiveLowest.Plot.ru" xml:space="preserve">
-    <value>Сравните линию индикатора с исходным рядом на одном графике.</value>
+    <value>Выведите линию и исходные значения на одну шкалу.</value>
   </data>
   <data name="HasActivePositionByName.Name" xml:space="preserve">
     <value>Has active position by name</value>
@@ -1444,6 +1444,33 @@
     <value>By default, 2.5 rounds to 3. With the checkbox selected, 2.5 rounds to 2. In both cases, 3.5 rounds to 4.</value>
   </data>
   <data name="KaufmanAdaptiveHighest.RoundToEven.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок округляет 2,5 до 3, а при установленном флажке — до 2. В обоих случаях 3,5 округляется до 4.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Name" xml:space="preserve">
+    <value>Round ties to even</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Name.en" xml:space="preserve">
+    <value>Round ties to even</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Name.ru" xml:space="preserve">
+    <value>Половины к чётному</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Description" xml:space="preserve">
+    <value>Select this checkbox to round to the even number when the period falls halfway between two consecutive integers. The checkbox is cleared by default.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Description.en" xml:space="preserve">
+    <value>Select this checkbox to round to the even number when the period falls halfway between two consecutive integers. The checkbox is cleared by default.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Description.ru" xml:space="preserve">
+    <value>Если флажок установлен и период находится ровно посередине между двумя соседними целыми числами, блок выбирает чётное число. По умолчанию флажок снят.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Effect" xml:space="preserve">
+    <value>By default, 2.5 rounds to 3. With the checkbox selected, 2.5 rounds to 2. In both cases, 3.5 rounds to 4.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Effect.en" xml:space="preserve">
+    <value>By default, 2.5 rounds to 3. With the checkbox selected, 2.5 rounds to 2. In both cases, 3.5 rounds to 4.</value>
+  </data>
+  <data name="KaufmanAdaptiveLowest.RoundToEven.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок округляет 2,5 до 3, а при установленном флажке — до 2. В обоих случаях 3,5 округляется до 4.</value>
   </data>
 </root>
