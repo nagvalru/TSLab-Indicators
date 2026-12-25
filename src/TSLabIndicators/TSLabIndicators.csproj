@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.28.0.0</FileVersion>
-    <Version>1.28.0</Version>
+    <FileVersion>1.29.0.0</FileVersion>
+    <Version>1.29.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -43,6 +43,7 @@
     <Compile Include="..\..\Indicators\CloudUp\CloudUp.cs" />
     <Compile Include="..\..\Indicators\CloudDn\CloudDn.cs" />
     <Compile Include="..\..\Indicators\TenKiHisto\TenKiHisto.cs" />
+    <Compile Include="..\..\Indicators\SilverSen\SilverSen.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />

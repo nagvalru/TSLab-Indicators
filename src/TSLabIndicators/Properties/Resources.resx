@@ -3012,4 +3012,103 @@
   <data name="TenKiHisto.Kijun.Effect.ru" xml:space="preserve">
     <value>При увеличении периода в диапазон Киджун могут попасть более ранние максимумы или минимумы. Блок всегда вычитает Киджун из Тенкан, даже если период Киджун короче.</value>
   </data>
+  <data name="SilverSen.Name" xml:space="preserve">
+    <value>Price Range Level</value>
+  </data>
+  <data name="SilverSen.Name.en" xml:space="preserve">
+    <value>Price Range Level</value>
+  </data>
+  <data name="SilverSen.Name.ru" xml:space="preserve">
+    <value>Уровень в ценовом диапазоне</value>
+  </data>
+  <data name="SilverSen.Description" xml:space="preserve">
+    <value>The indicator plots a level between the lowest low and the highest high over the selected number of bars. The percentage is measured up from the low.</value>
+  </data>
+  <data name="SilverSen.Description.en" xml:space="preserve">
+    <value>The indicator plots a level between the lowest low and the highest high over the selected number of bars. The percentage is measured up from the low.</value>
+  </data>
+  <data name="SilverSen.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает уровень между минимумом и максимумом цены за выбранное число баров. Процент отсчитывается от минимума.</value>
+  </data>
+  <data name="SilverSen.Formula" xml:space="preserve">
+    <value>Find the highest high and lowest low over the selected period, including the current bar. Divide the value of “Level, %” by 100, multiply by the difference between the high and low, and add the result to the low.</value>
+  </data>
+  <data name="SilverSen.Formula.en" xml:space="preserve">
+    <value>Find the highest high and lowest low over the selected period, including the current bar. Divide the value of “Level, %” by 100, multiply by the difference between the high and low, and add the result to the low.</value>
+  </data>
+  <data name="SilverSen.Formula.ru" xml:space="preserve">
+    <value>Найдите максимум и минимум за выбранный период, включая текущий бар. Разделите значение параметра «Уровень, %» на 100, умножьте на разность между максимумом и минимумом и прибавьте результат к минимуму.</value>
+  </data>
+  <data name="SilverSen.Meaning" xml:space="preserve">
+    <value>At 50% the line marks the midpoint of the range. At 100% it follows the highest high. With the default period, the first 26 values are zero. The first level appears on bar 27.</value>
+  </data>
+  <data name="SilverSen.Meaning.en" xml:space="preserve">
+    <value>At 50% the line marks the midpoint of the range. At 100% it follows the highest high. With the default period, the first 26 values are zero. The first level appears on bar 27.</value>
+  </data>
+  <data name="SilverSen.Meaning.ru" xml:space="preserve">
+    <value>При 50 % линия проходит посередине диапазона, при 100 % — по его верхней границе. Первые 26 значений при стандартном периоде равны нулю. Первый уровень появится на 27-м баре.</value>
+  </data>
+  <data name="SilverSen.Plot" xml:space="preserve">
+    <value>Connect an instrument. Plot the line on the same scale as the candles and hide zero values. The level can change while a bar is open. If prices and settings stay the same, new bars do not affect readings on closed bars.</value>
+  </data>
+  <data name="SilverSen.Plot.en" xml:space="preserve">
+    <value>Connect an instrument. Plot the line on the same scale as the candles and hide zero values. The level can change while a bar is open. If prices and settings stay the same, new bars do not affect readings on closed bars.</value>
+  </data>
+  <data name="SilverSen.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. Выведите линию на одну шкалу со свечами и скройте нули. На открытом баре уровень может измениться. Если цены и настройки остались прежними, добавление новых баров не меняет показания на закрытых барах.</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to find the highest high and lowest low. The default is 26.</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the highest high and lowest low. The default is 26.</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для поиска максимума и минимума цены. По умолчанию 26.</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can influence the level for more bars. The block returns zero for every bar in the first period.</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can influence the level for more bars. The block returns zero for every bar in the first period.</value>
+  </data>
+  <data name="SilverSen.SSPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние максимумы и минимумы могут влиять на уровень. В начале истории блок выдаёт ноль на протяжении всего первого периода.</value>
+  </data>
+  <data name="SilverSen.SSK.Name" xml:space="preserve">
+    <value>Level, %</value>
+  </data>
+  <data name="SilverSen.SSK.Name.en" xml:space="preserve">
+    <value>Level, %</value>
+  </data>
+  <data name="SilverSen.SSK.Name.ru" xml:space="preserve">
+    <value>Уровень, %</value>
+  </data>
+  <data name="SilverSen.SSK.Description" xml:space="preserve">
+    <value>How far up the range to place the line, as a percentage measured from the lowest low. The default is 73.4%.</value>
+  </data>
+  <data name="SilverSen.SSK.Description.en" xml:space="preserve">
+    <value>How far up the range to place the line, as a percentage measured from the lowest low. The default is 73.4%.</value>
+  </data>
+  <data name="SilverSen.SSK.Description.ru" xml:space="preserve">
+    <value>Задаёт, сколько процентов высоты диапазона индикатор отсчитывает от минимума. По умолчанию 73,4 %.</value>
+  </data>
+  <data name="SilverSen.SSK.Effect" xml:space="preserve">
+    <value>Increasing the percentage raises the line. If the high and low are equal, the line stays at that price for any percentage.</value>
+  </data>
+  <data name="SilverSen.SSK.Effect.en" xml:space="preserve">
+    <value>Increasing the percentage raises the line. If the high and low are equal, the line stays at that price for any percentage.</value>
+  </data>
+  <data name="SilverSen.SSK.Effect.ru" xml:space="preserve">
+    <value>Чем больше процент, тем выше линия. Если максимум и минимум совпадают, при любом проценте линия проходит на уровне этой цены.</value>
+  </data>
 </root>

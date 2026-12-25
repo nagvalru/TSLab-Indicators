@@ -10,7 +10,7 @@ var assembly = typeof(FractalSwing).Assembly;
 var resources = new ResourceManager("TSLabIndicators.Properties.Resources", assembly);
 var handlers = assembly.GetExportedTypes()
     .Where(t => !t.IsAbstract && typeof(IHandler).IsAssignableFrom(t)).ToArray();
-if (handlers.Length < 30 || !handlers.Contains(typeof(TenKiHisto)) || !handlers.Contains(typeof(CloudDn)) || !handlers.Contains(typeof(CloudUp)) || !handlers.Contains(typeof(SenkouB)) || !handlers.Contains(typeof(SenkouA)) || !handlers.Contains(typeof(Chinkou)) || !handlers.Contains(typeof(SuperTrend)) || !handlers.Contains(typeof(KBWidth)) || !handlers.Contains(typeof(KeltnerBands)) || !handlers.Contains(typeof(GeometricMean)) || !handlers.Contains(typeof(MovingMedian)) || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
+if (handlers.Length < 31 || !handlers.Contains(typeof(SilverSen)) || !handlers.Contains(typeof(TenKiHisto)) || !handlers.Contains(typeof(CloudDn)) || !handlers.Contains(typeof(CloudUp)) || !handlers.Contains(typeof(SenkouB)) || !handlers.Contains(typeof(SenkouA)) || !handlers.Contains(typeof(Chinkou)) || !handlers.Contains(typeof(SuperTrend)) || !handlers.Contains(typeof(KBWidth)) || !handlers.Contains(typeof(KeltnerBands)) || !handlers.Contains(typeof(GeometricMean)) || !handlers.Contains(typeof(MovingMedian)) || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
     throw new Exception($"Missing handlers, found {handlers.Length}");
 
 foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en-US", "en-us", "en") })
@@ -25,6 +25,7 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
             nameof(KaufmanEfficiencyRatio) => code == "ru" ? "Коэффициент эффективности Кауфмана" : "Kaufman efficiency ratio",
             nameof(KaufmanVolatility) => code == "ru" ? "Волатильность по Кауфману" : "Kaufman volatility",
             nameof(ALMA) => "ALMA",
+            nameof(SilverSen) => code == "ru" ? "Уровень в ценовом диапазоне" : "Price Range Level",
             nameof(TenKiHisto) => code == "ru" ? "Разность Тенкан и Киджун" : "Tenkan–Kijun Difference",
             nameof(CloudDn) => code == "ru" ? "Облако Ишимоку при А < Б" : "Ichimoku Cloud when A < B",
             nameof(CloudUp) => code == "ru" ? "Облако Ишимоку при А ≥ Б" : "Ichimoku Cloud when A ≥ B",
@@ -49,7 +50,7 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
                 !Equals(helper.ConstructorArguments[0].Value, caption) || Read(type.Name + ".Name") != caption)
                 throw new Exception($"Incorrect {code} caption for {type.Name}");
         }
-        if (type == typeof(HullMA) || type == typeof(MovingMedian) || type == typeof(GeometricMean) || type == typeof(KeltnerBands) || type == typeof(KBWidth) || type == typeof(SuperTrend) || type == typeof(Chinkou) || type == typeof(SenkouA) || type == typeof(SenkouB) || type == typeof(CloudUp) || type == typeof(CloudDn) || type == typeof(TenKiHisto))
+        if (type == typeof(HullMA) || type == typeof(MovingMedian) || type == typeof(GeometricMean) || type == typeof(KeltnerBands) || type == typeof(KBWidth) || type == typeof(SuperTrend) || type == typeof(Chinkou) || type == typeof(SenkouA) || type == typeof(SenkouB) || type == typeof(CloudUp) || type == typeof(CloudDn) || type == typeof(TenKiHisto) || type == typeof(SilverSen))
         {
             foreach (System.Collections.DictionaryEntry entry in resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!)
             {
