@@ -6990,4 +6990,76 @@
   <data name="AcceleratedHullMA.Period.Effect.ru" xml:space="preserve">
     <value>При увеличении периода линия обычно слабее реагирует на отдельные свечи. Для первого значения потребуется больше истории.</value>
   </data>
+  <data name="ILRS.Name" xml:space="preserve">
+    <value>Slope-Adjusted Average (ILRS)</value>
+  </data>
+  <data name="ILRS.Name.en" xml:space="preserve">
+    <value>Slope-Adjusted Average (ILRS)</value>
+  </data>
+  <data name="ILRS.Name.ru" xml:space="preserve">
+    <value>Средняя с учётом наклона (ILRS)</value>
+  </data>
+  <data name="ILRS.Description" xml:space="preserve">
+    <value>ILRS adds the slope of a regression line to the simple moving average (SMA). With the default period of 15, the block returns the input unchanged for the first 15 bars and starts calculating ILRS on bar 16.</value>
+  </data>
+  <data name="ILRS.Description.en" xml:space="preserve">
+    <value>ILRS adds the slope of a regression line to the simple moving average (SMA). With the default period of 15, the block returns the input unchanged for the first 15 bars and starts calculating ILRS on bar 16.</value>
+  </data>
+  <data name="ILRS.Description.ru" xml:space="preserve">
+    <value>Индикатор прибавляет к простой скользящей средней (SMA) наклон прямой регрессии. При стандартном периоде 15 блок возвращает исходные значения на первых 15 барах и начинает рассчитывать ILRS на 16-м баре.</value>
+  </data>
+  <data name="ILRS.Formula" xml:space="preserve">
+    <value>The block fits a straight line to the input values over the selected period using least squares. The slope tells you how much the value on that line changes per bar. ILRS equals the mean of the same input values plus the slope.</value>
+  </data>
+  <data name="ILRS.Formula.en" xml:space="preserve">
+    <value>The block fits a straight line to the input values over the selected period using least squares. The slope tells you how much the value on that line changes per bar. ILRS equals the mean of the same input values plus the slope.</value>
+  </data>
+  <data name="ILRS.Formula.ru" xml:space="preserve">
+    <value>Блок строит прямую регрессии по значениям входного ряда за выбранный период методом наименьших квадратов. Наклон показывает, на сколько меняется значение на этой прямой за один бар. Блок прибавляет наклон к среднему арифметическому тех же значений.</value>
+  </data>
+  <data name="ILRS.Meaning" xml:space="preserve">
+    <value>Use the same closing prices and period for ILRS and the SMA. When the price first closes above the SMA, check ILRS. If ILRS is above the SMA, the regression line slopes up. If ILRS is below the SMA, the line slopes down. The reading can change until the bar closes. New bars do not affect earlier readings if the input data stays the same.</value>
+  </data>
+  <data name="ILRS.Meaning.en" xml:space="preserve">
+    <value>Use the same closing prices and period for ILRS and the SMA. When the price first closes above the SMA, check ILRS. If ILRS is above the SMA, the regression line slopes up. If ILRS is below the SMA, the line slopes down. The reading can change until the bar closes. New bars do not affect earlier readings if the input data stays the same.</value>
+  </data>
+  <data name="ILRS.Meaning.ru" xml:space="preserve">
+    <value>Рассчитайте ILRS и SMA по одним и тем же ценам закрытия за одинаковый период. Когда цена впервые закроется выше SMA, посмотрите, где проходит линия ILRS. Если ILRS выше SMA, прямая регрессии направлена вверх. Если ниже, прямая направлена вниз. До закрытия свечи показание может меняться. При неизменных данных новые бары не меняют показания на закрытых свечах.</value>
+  </data>
+  <data name="ILRS.Plot" xml:space="preserve">
+    <value>Plot ILRS and the SMA on the same price scale as the candles. If the lines nearly overlap, plot ILRS − SMA in a separate pane. If the period is greater than 1, skip the number of bars specified in Period. Starting on the next bar, the difference gives you the slope.</value>
+  </data>
+  <data name="ILRS.Plot.en" xml:space="preserve">
+    <value>Plot ILRS and the SMA on the same price scale as the candles. If the lines nearly overlap, plot ILRS − SMA in a separate pane. If the period is greater than 1, skip the number of bars specified in Period. Starting on the next bar, the difference gives you the slope.</value>
+  </data>
+  <data name="ILRS.Plot.ru" xml:space="preserve">
+    <value>Выведите ILRS и SMA на одну ценовую шкалу со свечами. Если линии почти совпадают, выведите разность ILRS − SMA на отдельную панель. Если период больше единицы, пропустите столько баров, сколько указано в поле «Период». Со следующего бара разность показывает наклон прямой.</value>
+  </data>
+  <data name="ILRS.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ILRS.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ILRS.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="ILRS.Period.Description" xml:space="preserve">
+    <value>The number of bars used to calculate both the average and the slope. The default is 15. With a period of 1, the block returns the input unchanged on every bar.</value>
+  </data>
+  <data name="ILRS.Period.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate both the average and the slope. The default is 15. With a period of 1, the block returns the input unchanged on every bar.</value>
+  </data>
+  <data name="ILRS.Period.Description.ru" xml:space="preserve">
+    <value>Число баров, по которым блок рассчитывает среднее значение и наклон прямой. По умолчанию период равен 15. При периоде 1 блок повторяет входной ряд на всех барах.</value>
+  </data>
+  <data name="ILRS.Period.Effect" xml:space="preserve">
+    <value>With a longer period, older prices stay in the calculation longer. The line is usually smoother and responds later to price reversals.</value>
+  </data>
+  <data name="ILRS.Period.Effect.en" xml:space="preserve">
+    <value>With a longer period, older prices stay in the calculation longer. The line is usually smoother and responds later to price reversals.</value>
+  </data>
+  <data name="ILRS.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше блок учитывает прежние цены. Линия обычно становится плавнее и позже реагирует на разворот цены.</value>
+  </data>
 </root>
