@@ -5739,4 +5739,103 @@
   <data name="DoubleSmoothedEMA.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем слабее линия реагирует на короткие колебания цены и тем позже может повернуть вслед за ценой.</value>
   </data>
+  <data name="TrendAdjustedEMA.Name" xml:space="preserve">
+    <value>Trend-Adjusted EMA</value>
+  </data>
+  <data name="TrendAdjustedEMA.Name.en" xml:space="preserve">
+    <value>Trend-Adjusted EMA</value>
+  </data>
+  <data name="TrendAdjustedEMA.Name.ru" xml:space="preserve">
+    <value>EMA с поправкой на тренд</value>
+  </data>
+  <data name="TrendAdjustedEMA.Description" xml:space="preserve">
+    <value>The indicator smooths the input series and adjusts for the slope of the line. If you connect Close, the line starts at the first closing price. From the second bar onward, the indicator uses the previous close. You know the level as soon as the bar opens, and it stays the same when the bar closes. The line can keep rising during a pullback.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Description.en" xml:space="preserve">
+    <value>The indicator smooths the input series and adjusts for the slope of the line. If you connect Close, the line starts at the first closing price. From the second bar onward, the indicator uses the previous close. You know the level as soon as the bar opens, and it stays the same when the bar closes. The line can keep rising during a pullback.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Description.ru" xml:space="preserve">
+    <value>Индикатор сглаживает входной ряд с учётом наклона линии. Если подключить блок «Закрытие», на первой свече линия совпадает с ценой закрытия. Со второй свечи индикатор берёт цену закрытия предыдущей свечи. Поэтому уровень известен уже в начале бара и не меняется при его закрытии. При откате линия может продолжать расти.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Formula" xml:space="preserve">
+    <value>The initial level equals the first input, and the initial slope is zero. On each subsequent bar, the block adds the previous slope to the previous level and multiplies the sum by 1 − Alpha. It then adds Alpha times the previous input. The new slope equals Beta times the latest change in level plus (1 − Beta) times the previous slope.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Formula.en" xml:space="preserve">
+    <value>The initial level equals the first input, and the initial slope is zero. On each subsequent bar, the block adds the previous slope to the previous level and multiplies the sum by 1 − Alpha. It then adds Alpha times the previous input. The new slope equals Beta times the latest change in level plus (1 − Beta) times the previous slope.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Formula.ru" xml:space="preserve">
+    <value>На первом баре уровень равен входному значению, а наклон равен нулю. Затем блок прибавляет к предыдущему уровню прежний наклон и умножает сумму на 1 − Альфа. К результату он прибавляет предыдущее входное значение, умноженное на коэффициент «Альфа». Чтобы обновить наклон, блок складывает последнее изменение уровня с весом Бета и прежний наклон с весом 1 − Бета.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Meaning" xml:space="preserve">
+    <value>After a pullback, you can wait for a bar to close back above the rising line. If the uptrend has ended, the very next bar may close below the line.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Meaning.en" xml:space="preserve">
+    <value>After a pullback, you can wait for a bar to close back above the rising line. If the uptrend has ended, the very next bar may close below the line.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Meaning.ru" xml:space="preserve">
+    <value>После отката вы можете дождаться, когда свеча снова закроется выше растущей линии. Если подъём закончился, уже следующая свеча может закрыться ниже линии.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Plot" xml:space="preserve">
+    <value>Connect Close and plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Plot.en" xml:space="preserve">
+    <value>Connect Close and plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Plot.ru" xml:space="preserve">
+    <value>Подключите блок «Закрытие» и выведите линию и свечи на одну ценовую шкалу.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Name" xml:space="preserve">
+    <value>Alpha</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Name.en" xml:space="preserve">
+    <value>Alpha</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Name.ru" xml:space="preserve">
+    <value>Альфа</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Description" xml:space="preserve">
+    <value>A higher Alpha gives more weight to the previous input and less to the previous slope when calculating the level. The default is 0.2. Choose a value from 0.1 to 0.8.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Description.en" xml:space="preserve">
+    <value>A higher Alpha gives more weight to the previous input and less to the previous slope when calculating the level. The default is 0.2. Choose a value from 0.1 to 0.8.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Description.ru" xml:space="preserve">
+    <value>Чем больше значение параметра «Альфа», тем больший вес получает предыдущее входное значение и тем меньше на уровень линии влияет прежний наклон. По умолчанию 0,2. Диапазон от 0,1 до 0,8.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Effect" xml:space="preserve">
+    <value>With a smaller Alpha, the earlier slope has more influence on the level.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Effect.en" xml:space="preserve">
+    <value>With a smaller Alpha, the earlier slope has more influence on the level.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Alpha.Effect.ru" xml:space="preserve">
+    <value>Если уменьшить значение параметра «Альфа», прежний наклон будет сильнее влиять на новый уровень.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Name" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Name.en" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Name.ru" xml:space="preserve">
+    <value>Бета</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Description" xml:space="preserve">
+    <value>Weight of the most recent change in the level when updating the slope. A larger Beta makes the slope respond faster. The default is 0.3. Choose a value from 0.1 to 0.8.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Description.en" xml:space="preserve">
+    <value>Weight of the most recent change in the level when updating the slope. A larger Beta makes the slope respond faster. The default is 0.3. Choose a value from 0.1 to 0.8.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Description.ru" xml:space="preserve">
+    <value>Чем больше значение параметра «Бета», тем больший вес получает последнее изменение уровня линии и тем быстрее наклон реагирует на это изменение. По умолчанию 0,3. Диапазон от 0,1 до 0,8.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Effect" xml:space="preserve">
+    <value>With a smaller Beta, earlier changes in the level influence the slope for longer.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Effect.en" xml:space="preserve">
+    <value>With a smaller Beta, earlier changes in the level influence the slope for longer.</value>
+  </data>
+  <data name="TrendAdjustedEMA.Beta.Effect.ru" xml:space="preserve">
+    <value>Если уменьшить значение параметра «Бета», прежние изменения уровня будут дольше влиять на наклон.</value>
+  </data>
 </root>
