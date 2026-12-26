@@ -164,7 +164,62 @@ simple.MAType = 13;
 simple.MaParam1 = 0;
 Near(simple.Execute(sample)[2], 2 + 4 * 0.1 + (2 + 4) * 0.01);
 simple.MAType = 25;
-Check(simple.Execute(sample).All(v => v == 0), "RSI speed zero");
+// Method 25 used to start at zero and could diverge at high speeds.
+Check(simple.Execute(sample).SequenceEqual(new double[] {2, 4, 6, 6, 6, 6}), "zero speed holds the seed");
+var rma = new AllAverages { MAType = 25, MaPeriod = 3, MaParam1 = 1.5 };
+Check(rma.Execute([100, 103, 103, 102]).SequenceEqual([100d,103,103,103]), "balanced RSI holds last average");
+Check(rma.Execute([100,100,100,100,102,101,101]).SequenceEqual([100d,100,100,100,101.5,101.5,101.5]), "equal nonzero gain and loss");
+Check(rma.Execute([100,101,102,103,104]).SequenceEqual([100d,101,102,102.75,103.6875]), "rising");
+Check(rma.Execute([100,99,98,97,96]).SequenceEqual([100d,99,98,97.25,96.3125]), "falling");
+foreach (double gap in new[]{double.NaN,double.NegativeInfinity,double.PositiveInfinity})
+{
+    var part = rma.Execute([1,2,3,7,gap,9,10,11,12,13]);
+    Check(double.IsNaN(part[4]) && part.Skip(5).SequenceEqual(rma.Execute([9,10,11,12,13])), "gap recovery");
+}
+rma.MaPeriod = 1;
+Check(rma.Execute([double.MaxValue, -double.MaxValue, 0]).All(double.IsFinite), "opposite extremes");
+rma.MaParam1 = 5;
+Check(rma.Execute([100,101,102,103,104,105]).SequenceEqual([100d,101,102,103,104,105]), "fast saturated gain");
+Check(rma.Execute([105,104,103,102,101,100]).SequenceEqual([105d,104,103,102,101,100]), "fast saturated loss");
+
+double[] Reference25(double[] x, int period, double speed)
+{
+    var result = new double[x.Length];
+    double up = 0, down = 0;
+    for (int i = 0; i < x.Length; ++i)
+    {
+        double step = i == 0 ? 0 : x[i] - x[i-1];
+        double alpha = i < period ? 1.0/(i+1) : 2.0/(period+1);
+        up = (1-alpha)*up + alpha*Math.Max(step,0);
+        down = (1-alpha)*down + alpha*Math.Max(-step,0);
+        double rsi = up == down ? 50 : down == 0 ? 100 : 100 - 100/(1 + up/down);
+        double weight = Math.Min(1, speed * Math.Abs(rsi/100 - 0.5));
+        result[i] = i < period ? x[i] : (1-weight)*result[i-1] + weight*x[i];
+    }
+    return result;
+}
+for (int n = 1; n <= 30; n++)
+{
+    rma.MaPeriod = n;
+    for (int j = 1; j <= 50; j++)
+    {
+        rma.MaParam1 = j/10.0;
+        var y = rma.Execute(prices);
+        var expected = Reference25(prices,n,j/10.0);
+        for (int i=0;i<prices.Length;i++)
+        {
+            Near(y[i],expected[i]);
+            if (i>=n) Check(y[i] >= Math.Min(y[i-1],prices[i]) && y[i]<=Math.Max(y[i-1],prices[i]),"bounded");
+        }
+        Check(rma.Execute(Enumerable.Repeat(100d,100).ToArray()).All(v=>v==100),"constant");
+        var revised=(double[])prices.Clone();
+        revised[65]+=450;
+        var update=rma.Execute(revised);
+        Check(update.Take(65).SequenceEqual(y.Take(65)), "earlier outputs");
+        var reference=Reference25(revised,n,j/10.0);
+        for(int i=65;i<prices.Length;i++)Near(update[i],reference[i]);
+    }
+}
 simple.MAType = 23;
 simple.MaPeriod = 1;
 Check(simple.Execute(sample).SequenceEqual(sample), "zero lag");
@@ -230,6 +285,13 @@ if (args.Length != 0)
         if (row.GetProperty("problem").ValueKind != JsonValueKind.Null) { recovered++; continue; }
         var original = row.GetProperty("r").Deserialize<double[]>(options)!;
         Check(original.Length == output.Count, key);
+        if (block.MAType == 25)
+        {
+            // The archive uses a zero seed and an unbounded weight. Compare to the corrected definition.
+            var expected = Reference25(samples[key], block.MaPeriod, block.MaParam1);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
         int skip = block.MAType switch { 1 => block.MaPeriod2, 5 => block.MaPeriod, _ => 0 };
         bool reported = false;
         for (int i = 0; i < output.Count; ++i)

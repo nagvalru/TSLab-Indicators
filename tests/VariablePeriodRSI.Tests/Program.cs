@@ -36,7 +36,8 @@ Check(h.Execute([4,8,4],[1,1,int.MaxValue])[2] is > 49.999 and < 50.0, "avoid in
 Check(h.Execute([1000,..Enumerable.Repeat(100d,15)],Enumerable.Repeat(3d,16).ToArray())[15] == 0, "earlier bars still matter");
 Check(h.Execute([100,106,102,105,105,109],[2,2,2,4,4,2]).Zip(new[]{100,100,33.33333333333333,68.25396825396825,68.25396825396825,96.7479674796748}).All(x=>Math.Abs(x.First-x.Second)<1e-12),"return to previous period");
 Check(h.Execute([99,99,99],[3,4,10]).All(x=>x==100),"constant");
-Check(h.Execute([100,102,101,101],[3,3,3,3]).SequenceEqual([100d,100,0,0]),"equal positive averages");
+Check(h.Execute([100,102,101,101],[3,3,3,3]).SequenceEqual([100d,100,50,50]),"equal positive averages");
+Check(h.Execute([100,100,100,100,102,101,101],[3,3,3,3,3,3,3]).SequenceEqual([100d,100,100,100,100,50,50]),"balance after a flat start");
 Check(h.Execute([100,102,101.00000000001],[3,3,3])[2] > 50, "near equality");
 Check(h.Execute([5,4,double.NaN,7,9],[3,3,3,3,3]).SequenceEqual([100d,0,0,0,94.11764705882354]), "undefined changes");
 double Reference(double[] x, int i, double period)
@@ -53,7 +54,7 @@ double Reference(double[] x, int i, double period)
         return y;
     }
     double u = Average(1), d = Average(-1);
-    return d == 0 ? 100 : u == d ? 0 : 100 - 100/(1+u/d);
+    return d == 0 ? 100 : 100 - 100/(1+u/d);
 }
 
 var rng = new Random(4242);
@@ -83,15 +84,17 @@ if (args.Length != 0)
     foreach (var row in rows)
     {
         var series = h.Execute(row.data,row.period);
-        Check(series.SequenceEqual(row.y),row.name);
+        Check(series.Count==row.y.Length,row.name);
         for (int i=0; i<series.Count; i++)
         {
-            Check(h.Execute(row.data[i],row.period[i],i)==row.y[i],row.name);
+            double expected = Reference(row.data, i, row.period[i]);
+            Check(series[i]==expected && h.Execute(row.data[i],row.period[i],i)==expected,row.name);
+            Check(row.y[i]==expected || (row.y[i]==0 && expected==50),row.name);
             if (row.scalar[i]!=row.y[i]) differences++;
             points++;
         }
     }
-    Console.WriteLine($"Original full series, both overloads: {rows.Length} sets, {points} bars, exact. Legacy scalar differences: {differences}.");
+    Console.WriteLine($"Corrected RSI, both overloads: {rows.Length} sets, {points} bars, exact. Legacy scalar differences: {differences}.");
 }
 Console.WriteLine($"VariablePeriodRSI: {checks} checks passed.");
 record Sample(string name, double[] data, double[] period, double[] y, double[] scalar);

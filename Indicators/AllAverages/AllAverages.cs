@@ -471,25 +471,65 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
         return y;
     }
 
+    // Method 25. Seed with the source, then weight each move by the
+    // distance of the EMA-based RSI from 50. A gap starts a new segment.
     private static double[] RelativeStrength(IList<double> x, int n, double speed)
     {
         var y = new double[x.Count];
         double up = 0, down = 0, k = 2.0 / (n + 1.0);
-        for (int i = 1; i < y.Length; i++)
+        int start = 0;
+        bool scaled = false;
+        for (int i = 0; i < y.Length; i++)
         {
-            double delta = x[i] - x[i - 1];
-            double plus = delta > 0 ? delta : 0, minus = delta < 0 ? -delta : 0;
-            if (i < n)
+            double price = x[i];
+            if (!double.IsFinite(price))
             {
-                up += plus;
-                down += minus;
+                y[i] = double.NaN;
+                start = i + 1;
+                up = down = 0;
+                scaled = false;
                 continue;
             }
-            if (i == n) { up /= n; down /= n; }
-            up += k * (plus - up);
-            down += k * (minus - down);
-            double rsi = down == 0 ? 100 : up / down == 1 ? 0 : 100 - 100 / (1 + up / down);
-            y[i] = y[i - 1] + speed * Math.Abs(rsi / 100 - 0.5) * (x[i] - y[i - 1]);
+
+            int age = i - start;
+            if (age == 0)
+            {
+                y[i] = price;
+                continue;
+            }
+
+            double change = price - x[i - 1];
+            // If opposite extremes overflow, halve both EMA states and all
+            // subsequent changes. The common scale cancels from the ratio.
+            if (!scaled && !double.IsFinite(change))
+            {
+                up *= 0.5;
+                down *= 0.5;
+                scaled = true;
+            }
+            if (scaled) change = price * 0.5 - x[i - 1] * 0.5;
+            double gain = Math.Max(change, 0), loss = Math.Max(-change, 0);
+            if (age < n)
+            {
+                // Initial arithmetic means include the first zero change.
+                up += (gain - up) / (age + 1.0);
+                down += (loss - down) / (age + 1.0);
+                y[i] = price;
+                continue;
+            }
+
+            up = n == 1 ? gain : up + k * (gain - up);
+            down = n == 1 ? loss : down + k * (loss - down);
+            // |RSI / 100 - 0.5| = |up - down| / (2 * (up + down)).
+            // Use a ratio bounded by 1 to avoid overflowing the denominator.
+            double larger = Math.Max(up, down);
+            double ratio = larger == 0 ? 1 : Math.Min(up, down) / larger;
+            double weight = Math.Clamp(speed * (0.5 * (1 - ratio) / (1 + ratio)), 0, 1);
+            double last = y[i - 1];
+            if (weight == 0 || last == price) y[i] = last;
+            else if (weight == 1) y[i] = price;
+            else if ((last < 0) != (price < 0)) y[i] = (1 - weight) * last + weight * price;
+            else y[i] = last + weight * (price - last);
         }
         return y;
     }

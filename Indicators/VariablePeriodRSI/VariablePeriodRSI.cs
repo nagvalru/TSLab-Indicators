@@ -74,9 +74,8 @@ public sealed class VariablePeriodRSI : IStreamHandler, ITwoSourcesHandler, IDou
         states[n] = new(i - 1, up, down);
         Advance(source[i] - source[i - 1], alpha, ref up, ref down);
 
-        // Match TSLab RSI, including the order of its special cases.
+        // Equal, positive averages imply RS = 1, so RSI = 50.
         if (down == 0) return 100;
-        if (up == down) return 0;
         return 100 - 100 / (1 + up / down);
     }
 

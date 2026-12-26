@@ -4201,13 +4201,13 @@
     <value>Для каждого периода n блок ведёт расчёт с начала истории. На первом баре средний рост и среднее падение равны нулю. Далее блок применяет экспоненциальное сглаживание отдельно к росту и к величине падения. Коэффициент сглаживания равен 2 / (n + 1).</value>
   </data>
   <data name="VariablePeriodRSI.Meaning" xml:space="preserve">
-    <value>If the average loss is zero, RSI is 100. This happens on the first bar and whenever the price has stayed constant since then. If the average gain and average loss are exactly equal and both are positive, RSI is 0. Otherwise, RSI = 100 − 100 / (1 + average gain / average loss).</value>
+    <value>If the average loss is zero, RSI is 100. This happens on the first bar and whenever the price has stayed constant since then. If the average gain and loss are equal and both are positive, RSI is 50. Otherwise, RSI = 100 − 100 / (1 + average gain / average loss).</value>
   </data>
   <data name="VariablePeriodRSI.Meaning.en" xml:space="preserve">
-    <value>If the average loss is zero, RSI is 100. This happens on the first bar and whenever the price has stayed constant since then. If the average gain and average loss are exactly equal and both are positive, RSI is 0. Otherwise, RSI = 100 − 100 / (1 + average gain / average loss).</value>
+    <value>If the average loss is zero, RSI is 100. This happens on the first bar and whenever the price has stayed constant since then. If the average gain and loss are equal and both are positive, RSI is 50. Otherwise, RSI = 100 − 100 / (1 + average gain / average loss).</value>
   </data>
   <data name="VariablePeriodRSI.Meaning.ru" xml:space="preserve">
-    <value>Если среднее падение равно нулю, RSI равен 100. Так происходит на первом баре и во всех случаях, когда цена с начала истории не менялась. Если средний рост и среднее падение точно равны друг другу и больше нуля, RSI равен 0. В остальных случаях RSI = 100 − 100 / (1 + средний рост / среднее падение).</value>
+    <value>Если среднее падение равно нулю, RSI равен 100. Так происходит на первом баре и во всех случаях, когда цена с начала истории не менялась. Если средний рост и среднее падение одинаковы и больше нуля, RSI равен 50. В остальных случаях RSI = 100 − 100 / (1 + средний рост / среднее падение).</value>
   </data>
   <data name="VariablePeriodRSI.Plot" xml:space="preserve">
     <value>Plot RSI in a separate pane. Changing the period can make the line jump even when the price barely moves. The block rounds the period to the nearest integer. If the period falls exactly halfway between two integers, the block chooses the even one. If the result is less than 1, the block uses 1.</value>
@@ -4849,13 +4849,13 @@
     <value>Параметр используют методы 4, 8, 9, 11–16, 20, 21 и 25. В ALMA он задаёт сигму, от которой зависит распределение весов, а у средней по RSI — скорость реакции на изменения ряда. В методе 9 (кривая Безье) выбирайте значение от 0 до 1. После начальных нулей блок при 0 возвращает текущую цену, а при 1 — самую раннюю цену в окне. При 0,5 наибольший вес приходится на середину окна.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect" xml:space="preserve">
-    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA. For method 13, this is K. Increasing K gives more weight to both the current deviation from the first price and the sum of all deviations. If you enter 0, the block uses 1.</value>
+    <value>At zero, ALMA gives all values in the period equal weight. This setting has no effect on EMA. In method 25, the line matches the price for the first MaPeriod bars. If MaParam1 is zero, the line then stays at the last of those prices. With MaParam1 set to 1.5, the weight of the current price rises from 0 at RSI 50 to 0.75 at RSI 0 or 100. Increasing MaParam1 increases this weight whenever RSI differs from 50, up to a limit of 1. In method 13, MaParam1 sets K. Increasing K gives more weight to both the current deviation from the first price and the sum of all deviations. If you enter 0, the block uses 1.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect.en" xml:space="preserve">
-    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA. For method 13, this is K. Increasing K gives more weight to both the current deviation from the first price and the sum of all deviations. If you enter 0, the block uses 1.</value>
+    <value>At zero, ALMA gives all values in the period equal weight. This setting has no effect on EMA. In method 25, the line matches the price for the first MaPeriod bars. If MaParam1 is zero, the line then stays at the last of those prices. With MaParam1 set to 1.5, the weight of the current price rises from 0 at RSI 50 to 0.75 at RSI 0 or 100. Increasing MaParam1 increases this weight whenever RSI differs from 50, up to a limit of 1. In method 13, MaParam1 sets K. Increasing K gives more weight to both the current deviation from the first price and the sum of all deviations. If you enter 0, the block uses 1.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect.ru" xml:space="preserve">
-    <value>При нулевом значении параметра ALMA присваивает всем значениям за период одинаковый вес, а средняя по RSI остаётся равной нулю. На EMA параметр не влияет. В методе 13 это коэффициент K. Чем он больше, тем сильнее на линию влияют и текущее отклонение от первой цены, и сумма всех отклонений. При нуле блок использует 1.</value>
+    <value>При MaParam1 = 0 все значения за период в ALMA получают одинаковый вес. На EMA параметр не влияет. В методе 25 первые MaPeriod баров линия повторяет цену. Если MaParam1 равен нулю, дальше линия остаётся на уровне последней из этих цен. При MaParam1 = 1,5 вес текущей цены растёт от 0 при RSI = 50 до 0,75 при RSI = 0 или 100. Если RSI отличается от 50, с увеличением MaParam1 вес растёт, но не превышает 1. В методе 13 MaParam1 задаёт коэффициент K. Чем он больше, тем сильнее на линию влияют и текущее отклонение от первой цены, и сумма всех отклонений. При нуле блок использует 1.</value>
   </data>
   <data name="AllAverages.MaParam2.Description" xml:space="preserve">
     <value>ALMA offset (8), Kalman sharpness (13) or percentage adjustment for NonLagMA (16).</value>
