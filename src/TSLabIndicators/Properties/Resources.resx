@@ -4425,4 +4425,76 @@
   <data name="PearsonCorrelation.Depth.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем больше пар учитывает блок и тем позже начинает расчёт. Например, при периоде 3 блок возвращает ноль на первых трёх барах и начинает расчёт на четвёртом.</value>
   </data>
+  <data name="FlatOscillator.Name" xml:space="preserve">
+    <value>Flat Oscillator</value>
+  </data>
+  <data name="FlatOscillator.Name.en" xml:space="preserve">
+    <value>Flat Oscillator</value>
+  </data>
+  <data name="FlatOscillator.Name.ru" xml:space="preserve">
+    <value>Осциллятор флета</value>
+  </data>
+  <data name="FlatOscillator.Description" xml:space="preserve">
+    <value>The indicator compares the current bar’s full price range with the combined range of the bars immediately preceding it. The fewer bars needed to cover that range, the higher the reading.</value>
+  </data>
+  <data name="FlatOscillator.Description.en" xml:space="preserve">
+    <value>The indicator compares the current bar’s full price range with the combined range of the bars immediately preceding it. The fewer bars needed to cover that range, the higher the reading.</value>
+  </data>
+  <data name="FlatOscillator.Description.ru" xml:space="preserve">
+    <value>Чем меньше предыдущих свечей подряд нужно, чтобы их общий диапазон цен включил текущую свечу целиком, тем выше показание индикатора.</value>
+  </data>
+  <data name="FlatOscillator.Formula" xml:space="preserve">
+    <value>Let n be the period. Starting with the previous bar, the indicator looks back one bar at a time until the combined range includes both the low and the high of the current bar. Either price can equal the corresponding boundary. If this takes k of the preceding n bars, the reading is 100 − (100 / n) × (k − 1).</value>
+  </data>
+  <data name="FlatOscillator.Formula.en" xml:space="preserve">
+    <value>Let n be the period. Starting with the previous bar, the indicator looks back one bar at a time until the combined range includes both the low and the high of the current bar. Either price can equal the corresponding boundary. If this takes k of the preceding n bars, the reading is 100 − (100 / n) × (k − 1).</value>
+  </data>
+  <data name="FlatOscillator.Formula.ru" xml:space="preserve">
+    <value>Пусть n — период. Начиная с предыдущей свечи, индикатор по одной добавляет более ранние свечи, пока их общий диапазон не включит и минимум, и максимум текущей свечи. Совпадение с границей допускается. Если для этого понадобилось k свечей из последних n, результат равен 100 − (100 / n) × (k − 1).</value>
+  </data>
+  <data name="FlatOscillator.Meaning" xml:space="preserve">
+    <value>The first n readings are zero. After that, a reading of 100 means the current bar falls entirely within the previous bar’s range. If price breaks above the high or below the low of the preceding n bars, the reading is zero in either case.</value>
+  </data>
+  <data name="FlatOscillator.Meaning.en" xml:space="preserve">
+    <value>The first n readings are zero. After that, a reading of 100 means the current bar falls entirely within the previous bar’s range. If price breaks above the high or below the low of the preceding n bars, the reading is zero in either case.</value>
+  </data>
+  <data name="FlatOscillator.Meaning.ru" xml:space="preserve">
+    <value>На первых n барах индикатор показывает 0. Затем 100 означает, что текущая свеча целиком укладывается в диапазон предыдущей. Если цена выходит за диапазон предыдущих n баров, индикатор показывает 0 независимо от направления выхода.</value>
+  </data>
+  <data name="FlatOscillator.Plot" xml:space="preserve">
+    <value>Plot the result below the price chart on a scale from 0 to 100.</value>
+  </data>
+  <data name="FlatOscillator.Plot.en" xml:space="preserve">
+    <value>Plot the result below the price chart on a scale from 0 to 100.</value>
+  </data>
+  <data name="FlatOscillator.Plot.ru" xml:space="preserve">
+    <value>Выведите результат под графиком цены на шкале от 0 до 100.</value>
+  </data>
+  <data name="FlatOscillator.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FlatOscillator.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FlatOscillator.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FlatOscillator.Period.Description" xml:space="preserve">
+    <value>The maximum number of preceding bars to check, excluding the current bar. The default is 20.</value>
+  </data>
+  <data name="FlatOscillator.Period.Description.en" xml:space="preserve">
+    <value>The maximum number of preceding bars to check, excluding the current bar. The default is 20.</value>
+  </data>
+  <data name="FlatOscillator.Period.Description.ru" xml:space="preserve">
+    <value>Максимальное число предыдущих баров, которые проверяет блок. Текущий бар в это число не входит. По умолчанию период равен 20.</value>
+  </data>
+  <data name="FlatOscillator.Period.Effect" xml:space="preserve">
+    <value>A longer period lets the indicator look further back. Each additional bar needed reduces the reading by 100 divided by the period. With a period of 20, the step is 5. The reading is 100 if the previous bar alone covers the current bar’s range and 95 if it takes the previous two.</value>
+  </data>
+  <data name="FlatOscillator.Period.Effect.en" xml:space="preserve">
+    <value>A longer period lets the indicator look further back. Each additional bar needed reduces the reading by 100 divided by the period. With a period of 20, the step is 5. The reading is 100 if the previous bar alone covers the current bar’s range and 95 if it takes the previous two.</value>
+  </data>
+  <data name="FlatOscillator.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше предыдущих баров может учесть индикатор. Каждый дополнительный бар снижает показание на 100 / период. При периоде 20 шаг равен 5. Если для расчёта достаточно предыдущей свечи, результат равен 100, а если нужны две последние свечи перед текущей, то 95.</value>
+  </data>
 </root>

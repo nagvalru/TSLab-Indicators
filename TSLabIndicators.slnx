@@ -38,6 +38,7 @@
     <Project Path="tests/VariablePeriodStochK.Tests/VariablePeriodStochK.Tests.csproj" />
     <Project Path="tests/VariablePeriodSum.Tests/VariablePeriodSum.Tests.csproj" />
     <Project Path="tests/PearsonCorrelation.Tests/PearsonCorrelation.Tests.csproj" />
+    <Project Path="tests/FlatOscillator.Tests/FlatOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
