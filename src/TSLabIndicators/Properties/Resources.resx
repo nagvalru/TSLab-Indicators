@@ -5118,4 +5118,157 @@
   <data name="AMMA.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше линия реагирует на отдельную свечу и тем медленнее приближается к цене.</value>
   </data>
+  <data name="CandleAverage.Name" xml:space="preserve">
+    <value>EMA Balance of Bar Highs</value>
+  </data>
+  <data name="CandleAverage.Name.en" xml:space="preserve">
+    <value>EMA Balance of Bar Highs</value>
+  </data>
+  <data name="CandleAverage.Name.ru" xml:space="preserve">
+    <value>Баланс средних по максимумам</value>
+  </data>
+  <data name="CandleAverage.Description" xml:space="preserve">
+    <value>The indicator calculates three exponential moving averages (EMAs) from bar highs. The balance line is above zero if, over the selected period, EMA C spent more bars above the midpoint of EMA H and EMA L than below it. The line is below zero if EMA C spent more bars below the midpoint.</value>
+  </data>
+  <data name="CandleAverage.Description.en" xml:space="preserve">
+    <value>The indicator calculates three exponential moving averages (EMAs) from bar highs. The balance line is above zero if, over the selected period, EMA C spent more bars above the midpoint of EMA H and EMA L than below it. The line is below zero if EMA C spent more bars below the midpoint.</value>
+  </data>
+  <data name="CandleAverage.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает три экспоненциальные скользящие средние (EMA) по максимумам свечей. Если за выбранный период EMA C чаще была выше середины между EMA H и EMA L, чем ниже, линия баланса проходит выше нуля. Если EMA C чаще была ниже середины, линия проходит ниже нуля.</value>
+  </data>
+  <data name="CandleAverage.Formula" xml:space="preserve">
+    <value>Each bar contributes +1 if EMA C is above the midpoint, −1 if it is below and 0 if it is exactly at the midpoint. The balance is the arithmetic mean of these values over the selected period. All three EMAs are equal on the first bar, so the balance starts at zero. Until a full period is available, the block averages the values for all available bars.</value>
+  </data>
+  <data name="CandleAverage.Formula.en" xml:space="preserve">
+    <value>Each bar contributes +1 if EMA C is above the midpoint, −1 if it is below and 0 if it is exactly at the midpoint. The balance is the arithmetic mean of these values over the selected period. All three EMAs are equal on the first bar, so the balance starts at zero. Until a full period is available, the block averages the values for all available bars.</value>
+  </data>
+  <data name="CandleAverage.Formula.ru" xml:space="preserve">
+    <value>Если EMA C выше середины, блок учитывает на этом баре +1, если ниже — −1, при равенстве — 0. Баланс равен среднему арифметическому этих значений за выбранный период. На первом баре все три EMA равны, поэтому баланс равен нулю. Пока баров меньше, чем задано в настройках, блок усредняет значения по всем доступным барам.</value>
+  </data>
+  <data name="CandleAverage.Meaning" xml:space="preserve">
+    <value>The size of the gap between EMA C and the midpoint has no effect on a bar’s contribution. Even if the price drops sharply, the balance can stay positive as long as bars with +1 outnumber those with −1.</value>
+  </data>
+  <data name="CandleAverage.Meaning.en" xml:space="preserve">
+    <value>The size of the gap between EMA C and the midpoint has no effect on a bar’s contribution. Even if the price drops sharply, the balance can stay positive as long as bars with +1 outnumber those with −1.</value>
+  </data>
+  <data name="CandleAverage.Meaning.ru" xml:space="preserve">
+    <value>Расстояние от EMA C до середины не влияет на вклад бара в расчёт. Даже при резком падении цены баланс может оставаться положительным, пока баров с +1 больше, чем баров с −1.</value>
+  </data>
+  <data name="CandleAverage.Plot" xml:space="preserve">
+    <value>Plot the balance in a separate pane below the candles. Values range from −1 to +1.</value>
+  </data>
+  <data name="CandleAverage.Plot.en" xml:space="preserve">
+    <value>Plot the balance in a separate pane below the candles. Values range from −1 to +1.</value>
+  </data>
+  <data name="CandleAverage.Plot.ru" xml:space="preserve">
+    <value>Выведите баланс на отдельную панель под свечами. Значения лежат в диапазоне от −1 до +1.</value>
+  </data>
+  <data name="CandleAverage.C_period.Name" xml:space="preserve">
+    <value>EMA C period</value>
+  </data>
+  <data name="CandleAverage.C_period.Name.en" xml:space="preserve">
+    <value>EMA C period</value>
+  </data>
+  <data name="CandleAverage.C_period.Name.ru" xml:space="preserve">
+    <value>Период EMA C</value>
+  </data>
+  <data name="CandleAverage.C_period.Description" xml:space="preserve">
+    <value>Period of EMA C in bars. The block compares EMA C with the midpoint of EMA H and EMA L. The default is 9 bars.</value>
+  </data>
+  <data name="CandleAverage.C_period.Description.en" xml:space="preserve">
+    <value>Period of EMA C in bars. The block compares EMA C with the midpoint of EMA H and EMA L. The default is 9 bars.</value>
+  </data>
+  <data name="CandleAverage.C_period.Description.ru" xml:space="preserve">
+    <value>Период EMA C в барах. Блок сравнивает эту среднюю с серединой между EMA H и EMA L. По умолчанию 9 баров.</value>
+  </data>
+  <data name="CandleAverage.C_period.Effect" xml:space="preserve">
+    <value>A shorter period makes EMA C more responsive to changes in bar highs.</value>
+  </data>
+  <data name="CandleAverage.C_period.Effect.en" xml:space="preserve">
+    <value>A shorter period makes EMA C more responsive to changes in bar highs.</value>
+  </data>
+  <data name="CandleAverage.C_period.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем быстрее EMA C реагирует на изменение максимумов свечей.</value>
+  </data>
+  <data name="CandleAverage.H_period.Name" xml:space="preserve">
+    <value>EMA H period</value>
+  </data>
+  <data name="CandleAverage.H_period.Name.en" xml:space="preserve">
+    <value>EMA H period</value>
+  </data>
+  <data name="CandleAverage.H_period.Name.ru" xml:space="preserve">
+    <value>Период EMA H</value>
+  </data>
+  <data name="CandleAverage.H_period.Description" xml:space="preserve">
+    <value>Period of EMA H in bars. The midpoint is the average of EMA H and EMA L. The default is 25 bars.</value>
+  </data>
+  <data name="CandleAverage.H_period.Description.en" xml:space="preserve">
+    <value>Period of EMA H in bars. The midpoint is the average of EMA H and EMA L. The default is 25 bars.</value>
+  </data>
+  <data name="CandleAverage.H_period.Description.ru" xml:space="preserve">
+    <value>Период EMA H в барах. Середина между EMA H и EMA L равна полусумме этих двух средних. По умолчанию 25 баров.</value>
+  </data>
+  <data name="CandleAverage.H_period.Effect" xml:space="preserve">
+    <value>A longer period makes EMA H respond more slowly.</value>
+  </data>
+  <data name="CandleAverage.H_period.Effect.en" xml:space="preserve">
+    <value>A longer period makes EMA H respond more slowly.</value>
+  </data>
+  <data name="CandleAverage.H_period.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем медленнее меняется EMA H.</value>
+  </data>
+  <data name="CandleAverage.L_period.Name" xml:space="preserve">
+    <value>EMA L period</value>
+  </data>
+  <data name="CandleAverage.L_period.Name.en" xml:space="preserve">
+    <value>EMA L period</value>
+  </data>
+  <data name="CandleAverage.L_period.Name.ru" xml:space="preserve">
+    <value>Период EMA L</value>
+  </data>
+  <data name="CandleAverage.L_period.Description" xml:space="preserve">
+    <value>Period of EMA L in bars. Like EMA H, EMA L uses bar highs. The default is 27 bars.</value>
+  </data>
+  <data name="CandleAverage.L_period.Description.en" xml:space="preserve">
+    <value>Period of EMA L in bars. Like EMA H, EMA L uses bar highs. The default is 27 bars.</value>
+  </data>
+  <data name="CandleAverage.L_period.Description.ru" xml:space="preserve">
+    <value>Период EMA L в барах. Эта средняя, как и EMA H, рассчитывается по максимумам свечей. По умолчанию 27 баров.</value>
+  </data>
+  <data name="CandleAverage.L_period.Effect" xml:space="preserve">
+    <value>If you set the same period for all three EMAs, the balance stays at zero.</value>
+  </data>
+  <data name="CandleAverage.L_period.Effect.en" xml:space="preserve">
+    <value>If you set the same period for all three EMAs, the balance stays at zero.</value>
+  </data>
+  <data name="CandleAverage.L_period.Effect.ru" xml:space="preserve">
+    <value>Если задать одинаковый период для всех трёх EMA, баланс будет равен нулю.</value>
+  </data>
+  <data name="CandleAverage.Length.Name" xml:space="preserve">
+    <value>Balance period</value>
+  </data>
+  <data name="CandleAverage.Length.Name.en" xml:space="preserve">
+    <value>Balance period</value>
+  </data>
+  <data name="CandleAverage.Length.Name.ru" xml:space="preserve">
+    <value>Период баланса</value>
+  </data>
+  <data name="CandleAverage.Length.Description" xml:space="preserve">
+    <value>Number of recent bars used to average the values +1, 0 and −1. The default is 31 bars.</value>
+  </data>
+  <data name="CandleAverage.Length.Description.en" xml:space="preserve">
+    <value>Number of recent bars used to average the values +1, 0 and −1. The default is 31 bars.</value>
+  </data>
+  <data name="CandleAverage.Length.Description.ru" xml:space="preserve">
+    <value>Число последних баров, по которым блок усредняет значения +1, 0 и −1. По умолчанию 31 бар.</value>
+  </data>
+  <data name="CandleAverage.Length.Effect" xml:space="preserve">
+    <value>With a longer period, earlier bars continue to affect the balance for longer after a reversal.</value>
+  </data>
+  <data name="CandleAverage.Length.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier bars continue to affect the balance for longer after a reversal.</value>
+  </data>
+  <data name="CandleAverage.Length.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше прежние значения влияют на баланс после разворота цены.</value>
+  </data>
 </root>
