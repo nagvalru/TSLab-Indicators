@@ -5937,4 +5937,130 @@
   <data name="AtrAdaptiveEMA.AtrPeriod2.Effect.ru" xml:space="preserve">
     <value>Чем длиннее период, тем медленнее меняется второй ATR и тем позже блок начинает сглаживать цену.</value>
   </data>
+  <data name="ExponentialAverageSlope.Name" xml:space="preserve">
+    <value>EMA Slope</value>
+  </data>
+  <data name="ExponentialAverageSlope.Name.en" xml:space="preserve">
+    <value>EMA Slope</value>
+  </data>
+  <data name="ExponentialAverageSlope.Name.ru" xml:space="preserve">
+    <value>Наклон EMA</value>
+  </data>
+  <data name="ExponentialAverageSlope.Description" xml:space="preserve">
+    <value>The block shows how much the exponential moving average (EMA) has changed over the selected number of bars. If a bar closes above the EMA, a positive reading confirms that the EMA itself rose by more than the threshold over that interval.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Description.en" xml:space="preserve">
+    <value>The block shows how much the exponential moving average (EMA) has changed over the selected number of bars. If a bar closes above the EMA, a positive reading confirms that the EMA itself rose by more than the threshold over that interval.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Description.ru" xml:space="preserve">
+    <value>Блок показывает, на сколько изменилась экспоненциальная скользящая средняя (EMA) за выбранное число баров. Если свеча закрылась выше EMA, положительное значение наклона подтверждает, что за это время сама EMA выросла больше чем на заданный порог.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Formula" xml:space="preserve">
+    <value>The block calculates the EMA using the midpoint between the high and low of each bar. It returns zero for the first 15 bars by default. The longer of the EMA period and the lookback determines the length of this initial period. The block then subtracts the earlier EMA value from the current one. By default, it uses the EMA from two bars ago. The difference is in price units.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Formula.en" xml:space="preserve">
+    <value>The block calculates the EMA using the midpoint between the high and low of each bar. It returns zero for the first 15 bars by default. The longer of the EMA period and the lookback determines the length of this initial period. The block then subtracts the earlier EMA value from the current one. By default, it uses the EMA from two bars ago. The difference is in price units.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Formula.ru" xml:space="preserve">
+    <value>Для расчёта EMA блок берёт середину между максимумом и минимумом каждой свечи. По умолчанию на первых 15 барах блок выдаёт ноль. Длительность этого начального участка определяет большее из двух чисел — период EMA или число баров для сравнения. Затем блок вычитает из текущего значения EMA более раннее значение. По умолчанию он берёт значение EMA два бара назад. Разность выражена в единицах цены.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Meaning" xml:space="preserve">
+    <value>A positive value means the EMA rose by more than the threshold. A negative value means it fell by more than the threshold. If the absolute change is at or below the threshold, the block returns zero.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Meaning.en" xml:space="preserve">
+    <value>A positive value means the EMA rose by more than the threshold. A negative value means it fell by more than the threshold. If the absolute change is at or below the threshold, the block returns zero.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение показывает рост EMA, отрицательное — снижение. Если модуль изменения меньше порога или равен ему, блок выдаёт ноль.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Plot" xml:space="preserve">
+    <value>Connect the instrument source to the block and plot the change in the EMA in a separate pane below the price chart.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Plot.en" xml:space="preserve">
+    <value>Connect the instrument source to the block and plot the change in the EMA in a separate pane below the price chart.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Plot.ru" xml:space="preserve">
+    <value>Подключите к блоку источник инструмента и выведите изменение EMA на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Name" xml:space="preserve">
+    <value>Bars back</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Name.en" xml:space="preserve">
+    <value>Bars back</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Name.ru" xml:space="preserve">
+    <value>Число баров</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Description" xml:space="preserve">
+    <value>How far back to look for the earlier EMA value. The default is 2 bars. Choose from 1 to 20.</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Description.en" xml:space="preserve">
+    <value>How far back to look for the earlier EMA value. The default is 2 bars. Choose from 1 to 20.</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Description.ru" xml:space="preserve">
+    <value>На сколько баров назад отступить для сравнения с текущей EMA. По умолчанию 2 бара. Диапазон от 1 до 20.</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Effect" xml:space="preserve">
+    <value>A longer lookback can reveal a gradual move but can also delay a change of sign after a reversal.</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Effect.en" xml:space="preserve">
+    <value>A longer lookback can reveal a gradual move but can also delay a change of sign after a reversal.</value>
+  </data>
+  <data name="ExponentialAverageSlope.BarsNumber.Effect.ru" xml:space="preserve">
+    <value>За больший промежуток заметнее плавное движение, но после разворота знак может смениться позже.</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Name" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Name.en" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Name.ru" xml:space="preserve">
+    <value>Период EMA</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Description" xml:space="preserve">
+    <value>The EMA period in bars. The default is 15. Choose from 1 to 50.</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Description.en" xml:space="preserve">
+    <value>The EMA period in bars. The default is 15. Choose from 1 to 50.</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Description.ru" xml:space="preserve">
+    <value>Период EMA в барах. По умолчанию 15. Диапазон от 1 до 50.</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Effect" xml:space="preserve">
+    <value>A shorter period gives the latest bar more weight. A brief price swing can change the sign sooner.</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Effect.en" xml:space="preserve">
+    <value>A shorter period gives the latest bar more weight. A brief price swing can change the sign sooner.</value>
+  </data>
+  <data name="ExponentialAverageSlope.EMAperiod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем больше вес последней свечи. Даже короткий отскок может быстрее изменить знак наклона.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Name" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Name.en" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Name.ru" xml:space="preserve">
+    <value>Порог</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Description" xml:space="preserve">
+    <value>Threshold for the absolute change in the EMA, in price units. The default is 3. Choose from 0 to 20 in steps of 0.1.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Description.en" xml:space="preserve">
+    <value>Threshold for the absolute change in the EMA, in price units. The default is 3. Choose from 0 to 20 in steps of 0.1.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Description.ru" xml:space="preserve">
+    <value>Порог изменения EMA в единицах цены. По умолчанию 3. Диапазон от 0 до 20 с шагом 0,1.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Effect" xml:space="preserve">
+    <value>Raising the threshold hides more small moves. Set it to zero to see the full change after the initial bars.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Effect.en" xml:space="preserve">
+    <value>Raising the threshold hides more small moves. Set it to zero to see the full change after the initial bars.</value>
+  </data>
+  <data name="ExponentialAverageSlope.Sense.Effect.ru" xml:space="preserve">
+    <value>Чем выше порог, тем больше изменений блок заменяет нулём. При нулевом пороге после начального участка видно любое изменение EMA.</value>
+  </data>
 </root>
