@@ -21,7 +21,7 @@ public sealed class FastAdaptiveTrendLine : IStreamHandler, IOneSourceHandler, I
 {
     // FATL low-pass coefficients, newest sample first. Preserve the published
     // decimal precision and the summation order (www.mql5.com/en/articles/32).
-    private static ReadOnlySpan<double> Weights =>
+    internal static ReadOnlySpan<double> Weights =>
     [
         0.4360409450, 0.3658689069, 0.2460452079, 0.1104506886,
         -0.0054034585, -0.0760367731, -0.0933058722, -0.0670110374,

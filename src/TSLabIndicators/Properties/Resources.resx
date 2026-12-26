@@ -6576,4 +6576,49 @@
   <data name="FractalAdaptiveSma.SMAperiod.Name.ru" xml:space="preserve">
     <value>Период оценки</value>
   </data>
+  <data name="FastTrendMomentum.Name" xml:space="preserve">
+    <value>Fast Trend Line Momentum (FTLM)</value>
+  </data>
+  <data name="FastTrendMomentum.Name.en" xml:space="preserve">
+    <value>Fast Trend Line Momentum (FTLM)</value>
+  </data>
+  <data name="FastTrendMomentum.Name.ru" xml:space="preserve">
+    <value>Импульс быстрой линии FTLM</value>
+  </data>
+  <data name="FastTrendMomentum.Description" xml:space="preserve">
+    <value>Connect a numeric series to the block. On the first 44 bars, the block returns the input values unchanged. Starting on bar 45, FTLM shows the difference between the fast and reference trend lines in the same units as the input.</value>
+  </data>
+  <data name="FastTrendMomentum.Description.en" xml:space="preserve">
+    <value>Connect a numeric series to the block. On the first 44 bars, the block returns the input values unchanged. Starting on bar 45, FTLM shows the difference between the fast and reference trend lines in the same units as the input.</value>
+  </data>
+  <data name="FastTrendMomentum.Description.ru" xml:space="preserve">
+    <value>Подключите к блоку числовой ряд. На первых 44 барах блок повторяет входные значения. С 45-го бара FTLM показывает разность между быстрой и опорной линиями тренда в единицах входного ряда.</value>
+  </data>
+  <data name="FastTrendMomentum.Formula" xml:space="preserve">
+    <value>The fast line is a weighted sum of the last 39 input values. The reference line uses the last 44 values and a different set of weights. Both sums include the current bar. FTLM subtracts the reference line value from the fast line value.</value>
+  </data>
+  <data name="FastTrendMomentum.Formula.en" xml:space="preserve">
+    <value>The fast line is a weighted sum of the last 39 input values. The reference line uses the last 44 values and a different set of weights. Both sums include the current bar. FTLM subtracts the reference line value from the fast line value.</value>
+  </data>
+  <data name="FastTrendMomentum.Formula.ru" xml:space="preserve">
+    <value>Для быстрой линии блок вычисляет взвешенную сумму последних 39 значений входного ряда. Для опорной линии он берёт последние 44 значения и применяет другие веса. Обе суммы включают значение текущего бара. Из значения быстрой линии блок вычитает значение опорной линии.</value>
+  </data>
+  <data name="FastTrendMomentum.Meaning" xml:space="preserve">
+    <value>When FTLM is positive, the fast line is above the reference line. When FTLM is negative, the fast line is below it. Rounded weights can leave FTLM slightly off zero even when the input is constant. The earliest you can check for a zero crossing is at the close of bar 46, by comparing FTLM on bars 45 and 46.</value>
+  </data>
+  <data name="FastTrendMomentum.Meaning.en" xml:space="preserve">
+    <value>When FTLM is positive, the fast line is above the reference line. When FTLM is negative, the fast line is below it. Rounded weights can leave FTLM slightly off zero even when the input is constant. The earliest you can check for a zero crossing is at the close of bar 46, by comparing FTLM on bars 45 and 46.</value>
+  </data>
+  <data name="FastTrendMomentum.Meaning.ru" xml:space="preserve">
+    <value>Если FTLM положителен, быстрая линия проходит выше опорной линии. Если FTLM отрицателен, быстрая линия проходит ниже. Из-за округления весов FTLM может немного отличаться от нуля даже при постоянном входном значении. Впервые проверить пересечение нуля можно на закрытии 46-го бара. Для этого сравните значения FTLM на 45-м и 46-м барах.</value>
+  </data>
+  <data name="FastTrendMomentum.Plot" xml:space="preserve">
+    <value>Plot FTLM in a separate pane with a zero line. Keep the first 44 bars out of view. If the input values are much larger than the differences, swings in FTLM can be hard to see.</value>
+  </data>
+  <data name="FastTrendMomentum.Plot.en" xml:space="preserve">
+    <value>Plot FTLM in a separate pane with a zero line. Keep the first 44 bars out of view. If the input values are much larger than the differences, swings in FTLM can be hard to see.</value>
+  </data>
+  <data name="FastTrendMomentum.Plot.ru" xml:space="preserve">
+    <value>Выведите FTLM на отдельную панель с нулевой линией. Оставьте первые 44 бара за пределами видимого участка. Если входные значения намного больше разности, на общей шкале будет трудно различить колебания FTLM.</value>
+  </data>
 </root>
