@@ -4353,4 +4353,76 @@
   <data name="VariablePeriodSum.Plot.ru" xml:space="preserve">
     <value>Например, выведите сумму объёмов торгов под графиком цены. При увеличении периода в расчёт может снова попасть бар с большим объёмом торгов.</value>
   </data>
+  <data name="PearsonCorrelation.Name" xml:space="preserve">
+    <value>Pearson Correlation</value>
+  </data>
+  <data name="PearsonCorrelation.Name.en" xml:space="preserve">
+    <value>Pearson Correlation</value>
+  </data>
+  <data name="PearsonCorrelation.Name.ru" xml:space="preserve">
+    <value>Корреляция Пирсона</value>
+  </data>
+  <data name="PearsonCorrelation.Description" xml:space="preserve">
+    <value>The block measures the strength and direction of the linear relationship between two numeric series. It pairs values from the same bar. With the default period of 50, it returns zero on the first 50 bars and uses bars 2 through 51 for the first calculation.</value>
+  </data>
+  <data name="PearsonCorrelation.Description.en" xml:space="preserve">
+    <value>The block measures the strength and direction of the linear relationship between two numeric series. It pairs values from the same bar. With the default period of 50, it returns zero on the first 50 bars and uses bars 2 through 51 for the first calculation.</value>
+  </data>
+  <data name="PearsonCorrelation.Description.ru" xml:space="preserve">
+    <value>Блок измеряет силу и направление линейной связи между двумя числовыми рядами. В каждую пару входят значения с одного бара. При стандартном периоде 50 блок возвращает ноль на первых 50 барах. На 51-м баре он впервые рассчитывает коэффициент по парам со 2-го по 51-й бар.</value>
+  </data>
+  <data name="PearsonCorrelation.Formula" xml:space="preserve">
+    <value>For each series, subtract its mean from each value. Multiply the deviations in each pair and add the products. Divide the result by √(A × B), where A and B are the sums of squared deviations for the two series.</value>
+  </data>
+  <data name="PearsonCorrelation.Formula.en" xml:space="preserve">
+    <value>For each series, subtract its mean from each value. Multiply the deviations in each pair and add the products. Divide the result by √(A × B), where A and B are the sums of squared deviations for the two series.</value>
+  </data>
+  <data name="PearsonCorrelation.Formula.ru" xml:space="preserve">
+    <value>Из каждого значения вычтите среднее значение его ряда за период. Перемножьте отклонения в каждой паре и сложите произведения. Разделите результат на √(A × B), где A и B — суммы квадратов отклонений для первого и второго рядов.</value>
+  </data>
+  <data name="PearsonCorrelation.Meaning" xml:space="preserve">
+    <value>At +1, higher values in one series always correspond to higher values in the other. At −1, they always correspond to lower values. A calculated zero means there is no linear correlation. If either series is constant over the period, the coefficient is undefined and the block returns zero.</value>
+  </data>
+  <data name="PearsonCorrelation.Meaning.en" xml:space="preserve">
+    <value>At +1, higher values in one series always correspond to higher values in the other. At −1, they always correspond to lower values. A calculated zero means there is no linear correlation. If either series is constant over the period, the coefficient is undefined and the block returns zero.</value>
+  </data>
+  <data name="PearsonCorrelation.Meaning.ru" xml:space="preserve">
+    <value>При +1 большему значению одного ряда всегда соответствует большее значение другого, при −1 — меньшее. Если результат расчёта равен нулю, линейной связи нет. Если за весь период хотя бы один ряд не меняется, коэффициент не определён и блок тоже возвращает ноль.</value>
+  </data>
+  <data name="PearsonCorrelation.Plot" xml:space="preserve">
+    <value>Plot the coefficient in a separate pane with a scale from −1 to +1.</value>
+  </data>
+  <data name="PearsonCorrelation.Plot.en" xml:space="preserve">
+    <value>Plot the coefficient in a separate pane with a scale from −1 to +1.</value>
+  </data>
+  <data name="PearsonCorrelation.Plot.ru" xml:space="preserve">
+    <value>Выведите коэффициент на отдельную панель со шкалой от −1 до +1.</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Description" xml:space="preserve">
+    <value>The number of pairs in each calculation, including the pair on the current bar. The minimum is 3 and the default is 50.</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Description.en" xml:space="preserve">
+    <value>The number of pairs in each calculation, including the pair on the current bar. The minimum is 3 and the default is 50.</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Description.ru" xml:space="preserve">
+    <value>Число пар значений в расчёте, включая пару на текущем баре. Минимум 3, по умолчанию 50.</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Effect" xml:space="preserve">
+    <value>A longer period includes more pairs and delays the first calculation. For example, with a period of 3, the block returns zero on the first three bars and starts calculating on the fourth.</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Effect.en" xml:space="preserve">
+    <value>A longer period includes more pairs and delays the first calculation. For example, with a period of 3, the block returns zero on the first three bars and starts calculating on the fourth.</value>
+  </data>
+  <data name="PearsonCorrelation.Depth.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше пар учитывает блок и тем позже начинает расчёт. Например, при периоде 3 блок возвращает ноль на первых трёх барах и начинает расчёт на четвёртом.</value>
+  </data>
 </root>
