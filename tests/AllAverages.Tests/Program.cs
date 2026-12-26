@@ -70,6 +70,55 @@ static double DeCasteljau(double[] x, int end, int n, double t)
     return v[0];
 }
 
+// The first sample anchors the entire calculation. Use a separate sum of
+// deviations as a reference instead of accumulating scaled increments.
+var kalman = new AllAverages { MAType = 13 };
+double[] jump = [100, 110, 110, 100, 90, 100];
+var initial = kalman.Execute(jump);
+Check(initial.Count == jump.Length && initial[0] == 0, "Kalman initial zero");
+Near(initial[1], 101.1);
+Near(initial[2], 101.2);
+Near(initial[3], 100.2);
+Near(initial[4], 99.1);
+Near(initial[5], 100.1);
+Check(kalman.Execute(jump[1..])[1] == 110, "changing the first input changes later values");
+var level = Enumerable.Repeat(110d, 1001).ToArray();
+level[0] = 100;
+Near(kalman.Execute(level)[1000], 201);
+Check(kalman.Execute([10, 10, 10]).SequenceEqual(new[] { 0d, 10, 10 }), "flat");
+Check(kalman.Execute([10, double.NaN, 12]).Skip(1).All(double.IsNaN), "missing value in sum");
+for (int p = 1; p <= 10; p++)
+for (int q = 1; q <= 10; q++)
+{
+    double k = p / 10d, sharpness = q / 10d;
+    kalman.MaParam1 = k;
+    kalman.MaParam2 = sharpness;
+    var filtered = kalman.Execute(prices);
+    double sum = 0;
+    for (int i = 1; i < prices.Length; i++)
+    {
+        double delta = prices[i] - prices[0];
+        sum += delta;
+        Near(filtered[i], prices[0] + delta * Math.Sqrt(k * sharpness) / 10 + k * sum / 100);
+    }
+    kalman.MaPeriod = 50;
+    kalman.MaPeriod2 = 5;
+    Check(filtered.SequenceEqual(kalman.Execute(prices)), "Kalman ignores both periods");
+    Check(kalman.Execute(prices[..237]).SequenceEqual(filtered.Take(237)), "Kalman closed bars");
+    kalman.MaPeriod = 10;
+    kalman.MaPeriod2 = 0;
+}
+Check(initial.SequenceEqual(kalman.Execute(jump)), "zeros default to ones");
+foreach (bool first in new[] { true, false })
+{
+    kalman.MaParam1 = first ? 0 : 0.3;
+    kalman.MaParam2 = first ? 0.8 : 0;
+    var fallback = kalman.Execute(jump);
+    if (first) kalman.MaParam1 = 1;
+    else kalman.MaParam2 = 1;
+    Check(fallback.SequenceEqual(kalman.Execute(jump)), "independent Kalman defaults");
+}
+
 var bezier = new AllAverages { MAType = 9 };
 double[] bezierRamp = Enumerable.Range(0, 100).Select(i => (double)i).ToArray();
 double[] stepInput = Enumerable.Range(0, 100).Select(i => i == 51 ? 1d : 0d).ToArray();

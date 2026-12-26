@@ -4768,13 +4768,13 @@
     <value>На первом баре EMA равна первому значению ряда. На каждом следующем баре блок вычитает предыдущее значение EMA из текущего значения ряда, умножает разность на 2 / (период + 1) и прибавляет результат к предыдущему значению EMA.</value>
   </data>
   <data name="AllAverages.Meaning" xml:space="preserve">
-    <value>With a 10-bar period, ALMA returns zero on each of the first ten bars and HullMA returns no value on those bars. Load earlier bars before comparing the lines over the interval you want to study.</value>
+    <value>With a 10-bar period, ALMA returns zero on each of the first ten bars and HullMA returns no value on those bars. Load earlier bars before comparing the lines over the interval you want to study. Method 13 (Kalman filter) starts at zero, then accumulates differences from the first price. Adding earlier bars can move the line from above the price to below it or vice versa. Adding later bars alone leaves past readings unchanged.</value>
   </data>
   <data name="AllAverages.Meaning.en" xml:space="preserve">
-    <value>With a 10-bar period, ALMA returns zero on each of the first ten bars and HullMA returns no value on those bars. Load earlier bars before comparing the lines over the interval you want to study.</value>
+    <value>With a 10-bar period, ALMA returns zero on each of the first ten bars and HullMA returns no value on those bars. Load earlier bars before comparing the lines over the interval you want to study. Method 13 (Kalman filter) starts at zero, then accumulates differences from the first price. Adding earlier bars can move the line from above the price to below it or vice versa. Adding later bars alone leaves past readings unchanged.</value>
   </data>
   <data name="AllAverages.Meaning.ru" xml:space="preserve">
-    <value>При периоде 10 первые десять значений ALMA равны нулю. У HullMA на этих барах значений ещё нет. Для сравнения линий загрузите историю с запасом до начала нужного участка графика.</value>
+    <value>При периоде 10 первые десять значений ALMA равны нулю. У HullMA на этих барах значений ещё нет. Для сравнения линий загрузите историю с запасом до начала нужного участка графика. В методе 13 (фильтр Калмана) на первом баре вы увидите ноль. Дальше блок накапливает отклонения от первой цены. Если добавить более ранние бары, линия может оказаться ниже цены там, где была выше, и наоборот. Если добавить бары только в конец ряда, прежние показания сохранятся.</value>
   </data>
   <data name="AllAverages.Plot" xml:space="preserve">
     <value>If you use closing prices, plot the indicator and the candles on the same scale. If the candles look compressed, check for zeros at the start of the indicator series.</value>
@@ -4849,13 +4849,13 @@
     <value>Параметр используют методы 4, 8, 9, 11–16, 20, 21 и 25. В ALMA он задаёт сигму, от которой зависит распределение весов, а у средней по RSI — скорость реакции на изменения ряда. В методе 9 (кривая Безье) выбирайте значение от 0 до 1. После начальных нулей блок при 0 возвращает текущую цену, а при 1 — самую раннюю цену в окне. При 0,5 наибольший вес приходится на середину окна.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect" xml:space="preserve">
-    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA.</value>
+    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA. For method 13, this is K. Increasing K gives more weight to both the current deviation from the first price and the sum of all deviations. If you enter 0, the block uses 1.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect.en" xml:space="preserve">
-    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA.</value>
+    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA. For method 13, this is K. Increasing K gives more weight to both the current deviation from the first price and the sum of all deviations. If you enter 0, the block uses 1.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect.ru" xml:space="preserve">
-    <value>При нулевом значении параметра ALMA присваивает всем значениям за период одинаковый вес, а средняя по RSI остаётся равной нулю. На EMA параметр не влияет.</value>
+    <value>При нулевом значении параметра ALMA присваивает всем значениям за период одинаковый вес, а средняя по RSI остаётся равной нулю. На EMA параметр не влияет. В методе 13 это коэффициент K. Чем он больше, тем сильнее на линию влияют и текущее отклонение от первой цены, и сумма всех отклонений. При нуле блок использует 1.</value>
   </data>
   <data name="AllAverages.MaParam2.Description" xml:space="preserve">
     <value>ALMA offset (8), Kalman sharpness (13) or percentage adjustment for NonLagMA (16).</value>
@@ -4867,13 +4867,13 @@
     <value>Положение центра весов ALMA (8), резкость фильтра Калмана (13) или поправка в процентах для NonLagMA (16).</value>
   </data>
   <data name="AllAverages.MaParam2.Effect" xml:space="preserve">
-    <value>When ALMA sigma is positive, a setting of 0 gives the oldest input in the period the most weight. A setting of 1 gives the newest input the most weight.</value>
+    <value>When ALMA sigma is positive, a setting of 0 gives the oldest input in the period the most weight. A setting of 1 gives the newest input the most weight. In method 13, increasing Sharpness gives the current deviation from the first price more weight without changing the weight of the sum of deviations. If you enter 0, the block uses 1.</value>
   </data>
   <data name="AllAverages.MaParam2.Effect.en" xml:space="preserve">
-    <value>When ALMA sigma is positive, a setting of 0 gives the oldest input in the period the most weight. A setting of 1 gives the newest input the most weight.</value>
+    <value>When ALMA sigma is positive, a setting of 0 gives the oldest input in the period the most weight. A setting of 1 gives the newest input the most weight. In method 13, increasing Sharpness gives the current deviation from the first price more weight without changing the weight of the sum of deviations. If you enter 0, the block uses 1.</value>
   </data>
   <data name="AllAverages.MaParam2.Effect.ru" xml:space="preserve">
-    <value>Если сигма ALMA положительна и параметр равен 0, наибольший вес получает самое старое значение за период. При той же сигме и значении параметра 1 наибольший вес получает самое новое значение.</value>
+    <value>Если сигма ALMA положительна и параметр равен 0, наибольший вес получает самое старое значение за период. При той же сигме и значении параметра 1 наибольший вес получает самое новое значение. В методе 13 при увеличении Sharpness растёт вес текущего отклонения от первой цены. Вес суммы отклонений при этом не меняется. При нуле блок использует 1.</value>
   </data>
   <data name="AllAverages.MAType.Name" xml:space="preserve">
     <value>Method code</value>

@@ -268,7 +268,10 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
 
     private static double[] Kalman(IList<double> x, double k, double sharpness)
     {
-        // This variant always measures the deviation from the FIRST input.
+        // Method 13 also covers the standalone Kalman filter. Its zero at index 0
+        // is intentional. Every deviation uses the first sample, including after
+        // a price step. Replacing the anchor with y[i - 1] would change saved scripts.
+        // Sharpness only scales the current deviation. K also scales the running sum.
         double anchor = x[0], gain = Math.Sqrt(sharpness * k / 100), drift = 0;
         var y = new double[x.Count];
         for (int i = 1; i < y.Length; i++)
