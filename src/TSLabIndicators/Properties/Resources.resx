@@ -6477,4 +6477,103 @@
   <data name="FirMovingAverage.Window.Name.ru" xml:space="preserve">
     <value>Тип окна</value>
   </data>
+  <data name="FractalAdaptiveSma.Name" xml:space="preserve">
+    <value>Fractal Simple Moving Average (FRASMA)</value>
+  </data>
+  <data name="FractalAdaptiveSma.Name.en" xml:space="preserve">
+    <value>Fractal Simple Moving Average (FRASMA)</value>
+  </data>
+  <data name="FractalAdaptiveSma.Name.ru" xml:space="preserve">
+    <value>Фрактальная средняя FRASMA</value>
+  </data>
+  <data name="FractalAdaptiveSma.Description" xml:space="preserve">
+    <value>Calculates a simple moving average with a variable period. By default, the block returns zero for the first 30 bars and starts calculating the average on bar 31. Values on closed bars stay the same if the input data, settings, and start of the series are unchanged.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Description.en" xml:space="preserve">
+    <value>Calculates a simple moving average with a variable period. By default, the block returns zero for the first 30 bars and starts calculating the average on bar 31. Values on closed bars stay the same if the input data, settings, and start of the series are unchanged.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Description.ru" xml:space="preserve">
+    <value>Рассчитывает простую скользящую среднюю с переменным периодом. По умолчанию блок возвращает ноль на первых 30 барах и начинает расчёт на 31-м баре. Показания на закрытых барах сохраняются, если данные, настройки и начало истории не меняются.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Formula" xml:space="preserve">
+    <value>The block estimates the fractal dimension D from the length of the line connecting recent values scaled to a range of 0 to 1. If all values are equal, D = 0. To get the averaging period, the block divides the base period by 2 × (2 − D) and rounds to the nearest integer. It returns NaN if D ≥ 2 or if any input value used to calculate D or the average is missing.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Formula.en" xml:space="preserve">
+    <value>The block estimates the fractal dimension D from the length of the line connecting recent values scaled to a range of 0 to 1. If all values are equal, D = 0. To get the averaging period, the block divides the base period by 2 × (2 − D) and rounds to the nearest integer. It returns NaN if D ≥ 2 or if any input value used to calculate D or the average is missing.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Formula.ru" xml:space="preserve">
+    <value>Блок приводит последние значения к шкале от 0 до 1 и по длине соединяющей их линии оценивает фрактальную размерность D. Если все значения одинаковы, D = 0. Чтобы получить период усреднения, блок делит базовый период на 2 × (2 − D) и округляет результат до ближайшего целого. При D ≥ 2 блок возвращает NaN. То же происходит, если в данных для оценки D или расчёта средней есть пропуск.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Meaning" xml:space="preserve">
+    <value>Frequent changes in direction within the same price range usually lengthen the period. Older prices can then reenter the calculation and change the slope of the average.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Meaning.en" xml:space="preserve">
+    <value>Frequent changes in direction within the same price range usually lengthen the period. Older prices can then reenter the calculation and change the slope of the average.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Meaning.ru" xml:space="preserve">
+    <value>Когда цена часто меняет направление в пределах одного диапазона, период усреднения обычно растёт. В расчёт могут вернуться более старые цены и изменить наклон линии.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Plot" xml:space="preserve">
+    <value>Use the same prices for FRASMA and a simple moving average (SMA). Set the SMA period to the FRASMA base period. Plot both lines on the same scale as the price and see which line turns first during a pullback.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Plot.en" xml:space="preserve">
+    <value>Use the same prices for FRASMA and a simple moving average (SMA). Set the SMA period to the FRASMA base period. Plot both lines on the same scale as the price and see which line turns first during a pullback.</value>
+  </data>
+  <data name="FractalAdaptiveSma.Plot.ru" xml:space="preserve">
+    <value>Подайте один и тот же ряд цен на входы FRASMA и простой скользящей средней (SMA). Установите для SMA период, равный базовому периоду FRASMA. Выведите обе линии на одну шкалу с ценой и сравните, какая из них раньше повернёт при откате.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Description" xml:space="preserve">
+    <value>Sets the base period for the simple moving average. The range is 10 to 30. The default is 20.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Description.en" xml:space="preserve">
+    <value>Sets the base period for the simple moving average. The range is 10 to 30. The default is 20.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Description.ru" xml:space="preserve">
+    <value>Задаёт базовый период простой средней. Допустимы значения от 10 до 30, по умолчанию 20.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Effect" xml:space="preserve">
+    <value>For the same price movement, a longer base period generally includes more prices in the average.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Effect.en" xml:space="preserve">
+    <value>For the same price movement, a longer base period generally includes more prices in the average.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Effect.ru" xml:space="preserve">
+    <value>Чем больше базовый период, тем больше цен обычно входит в среднюю при том же характере движения.</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Description" xml:space="preserve">
+    <value>Sets how many bars the block uses to assess the price path. The range is 10 to 50. The default is 30.</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Description.en" xml:space="preserve">
+    <value>Sets how many bars the block uses to assess the price path. The range is 10 to 50. The default is 30.</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Description.ru" xml:space="preserve">
+    <value>Задаёт число баров, по которым блок оценивает характер движения цены. Допустимы значения от 10 до 50, по умолчанию 30.</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Effect" xml:space="preserve">
+    <value>Increasing the lookback period keeps earlier price fluctuations in the calculation longer. The block returns zero for the entire first lookback period. For example, with a 15-bar lookback, the first 15 values are zero.</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Effect.en" xml:space="preserve">
+    <value>Increasing the lookback period keeps earlier price fluctuations in the calculation longer. The block returns zero for the entire first lookback period. For example, with a 15-bar lookback, the first 15 values are zero.</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период оценки, тем дольше блок учитывает прошлые колебания цены. Период оценки также задаёт число нулей в начале ряда. Например, при периоде 15 первые 15 значений равны нулю.</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Name" xml:space="preserve">
+    <value>Base period</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Name.en" xml:space="preserve">
+    <value>Base period</value>
+  </data>
+  <data name="FractalAdaptiveSma.normal_speed.Name.ru" xml:space="preserve">
+    <value>Базовый период</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Name" xml:space="preserve">
+    <value>Lookback period</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Name.en" xml:space="preserve">
+    <value>Lookback period</value>
+  </data>
+  <data name="FractalAdaptiveSma.SMAperiod.Name.ru" xml:space="preserve">
+    <value>Период оценки</value>
+  </data>
 </root>
