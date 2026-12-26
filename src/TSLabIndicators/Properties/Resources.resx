@@ -4569,4 +4569,103 @@
   <data name="TwoFactorLinearRegression.Depth.Effect.ru" xml:space="preserve">
     <value>При увеличении периода в расчёт коэффициентов входят более ранние наблюдения. Прогноз по-прежнему относится к следующему бару.</value>
   </data>
+  <data name="TwoPeriodDEMA.Name" xml:space="preserve">
+    <value>Two-Period DEMA</value>
+  </data>
+  <data name="TwoPeriodDEMA.Name.en" xml:space="preserve">
+    <value>Two-Period DEMA</value>
+  </data>
+  <data name="TwoPeriodDEMA.Name.ru" xml:space="preserve">
+    <value>DEMA с двумя периодами</value>
+  </data>
+  <data name="TwoPeriodDEMA.Description" xml:space="preserve">
+    <value>The block calculates a double exponential moving average (DEMA). You can set a separate period for each smoothing step. The first reading equals the first input value.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Description.en" xml:space="preserve">
+    <value>The block calculates a double exponential moving average (DEMA). You can set a separate period for each smoothing step. The first reading equals the first input value.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает двойную экспоненциальную скользящую среднюю (DEMA). Для каждого из двух сглаживаний можно задать свой период. Первое показание равно первому значению входного ряда.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Formula" xml:space="preserve">
+    <value>A is the exponential moving average (EMA) of the input. B is the EMA of A. The result is 2 × A − B.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Formula.en" xml:space="preserve">
+    <value>A is the exponential moving average (EMA) of the input. B is the EMA of A. The result is 2 × A − B.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Formula.ru" xml:space="preserve">
+    <value>A — экспоненциальная скользящая средняя (EMA) входного ряда. B — EMA ряда A. Результат равен 2 × A − B.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Meaning" xml:space="preserve">
+    <value>If both periods are the same, the result matches the built-in DEMA with that period on the same input series. If the second period is 1, the result equals the first EMA. The current reading can change until the bar closes.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Meaning.en" xml:space="preserve">
+    <value>If both periods are the same, the result matches the built-in DEMA with that period on the same input series. If the second period is 1, the result equals the first EMA. The current reading can change until the bar closes.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Meaning.ru" xml:space="preserve">
+    <value>Чтобы получить тот же результат, что и у штатной DEMA, подайте на вход тот же ряд и задайте для обоих сглаживаний период штатной DEMA. Если второй период равен 1, результат совпадает с первой EMA. Пока бар открыт, показание может меняться.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Plot" xml:space="preserve">
+    <value>For closing prices, plot the line on the same scale as the candles. After a sharp move the line can extend beyond the price range.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Plot.en" xml:space="preserve">
+    <value>For closing prices, plot the line on the same scale as the candles. After a sharp move the line can extend beyond the price range.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Plot.ru" xml:space="preserve">
+    <value>Если на вход поданы цены закрытия, выведите линию на одну шкалу со свечами. После резкого движения линия может выйти за пределы ценового диапазона.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Name" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Name.en" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Name.ru" xml:space="preserve">
+    <value>Первый период</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Description" xml:space="preserve">
+    <value>Period of the EMA applied to the input series. The default is 7 bars.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Description.en" xml:space="preserve">
+    <value>Period of the EMA applied to the input series. The default is 7 bars.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Description.ru" xml:space="preserve">
+    <value>Период EMA входного ряда. По умолчанию 7 баров.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest input less weight in the first EMA.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest input less weight in the first EMA.</value>
+  </data>
+  <data name="TwoPeriodDEMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес последнего значения входного ряда в первой EMA.</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Name" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Name.en" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Name.ru" xml:space="preserve">
+    <value>Второй период</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Description" xml:space="preserve">
+    <value>Period of the EMA applied to the first EMA. The default is 15 bars.</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Description.en" xml:space="preserve">
+    <value>Period of the EMA applied to the first EMA. The default is 15 bars.</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания первой EMA. По умолчанию 15 баров.</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Effect" xml:space="preserve">
+    <value>A longer second period makes the second EMA respond more slowly to changes in the first EMA. The wider the gap between the two EMAs, the farther the indicator line moves away from the first EMA.</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Effect.en" xml:space="preserve">
+    <value>A longer second period makes the second EMA respond more slowly to changes in the first EMA. The wider the gap between the two EMAs, the farther the indicator line moves away from the first EMA.</value>
+  </data>
+  <data name="TwoPeriodDEMA.SmoothPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше второй период, тем медленнее вторая EMA реагирует на изменения первой EMA. Чем больше разница между значениями двух EMA, тем дальше линия индикатора от первой EMA.</value>
+  </data>
 </root>

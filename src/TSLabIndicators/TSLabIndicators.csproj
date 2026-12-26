@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.47.0.0</FileVersion>
-    <Version>1.47.0</Version>
+    <FileVersion>1.48.0.0</FileVersion>
+    <Version>1.48.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -65,6 +65,7 @@
     <Compile Include="..\..\Indicators\PearsonCorrelation\PearsonCorrelation.cs" />
     <Compile Include="..\..\Indicators\FlatOscillator\FlatOscillator.cs" />
     <Compile Include="..\..\Indicators\TwoFactorLinearRegression\TwoFactorLinearRegression.cs" />
+    <Compile Include="..\..\Indicators\TwoPeriodDEMA\TwoPeriodDEMA.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />
