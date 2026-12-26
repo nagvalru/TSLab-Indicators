@@ -29,7 +29,7 @@ public sealed class AdaptiveTrendLine : IStreamHandler, IOneSourceHandler, IDoub
 
     // SATL coefficients in descending time order, starting at the current bar.
     // The negative middle section can carry the line past a new price level.
-    private static ReadOnlySpan<double> SlowWeights =>
+    internal static ReadOnlySpan<double> SlowWeights =>
     [
         0.0982862174, 0.0975682269, 0.0961401078, 0.0940230544,
         0.0912437090, 0.0878391006, 0.0838544303, 0.0793406350,

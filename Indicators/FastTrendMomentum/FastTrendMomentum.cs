@@ -22,7 +22,7 @@ public sealed class FastTrendMomentum : IStreamHandler, IOneSourceHandler, IDoub
     // Reference kernel for FTLM, distinct from the standalone RFTL variant.
     // Lag zero is the current bar. Keep the two sums separate: rounding can
     // change the sign near a zero crossing.
-    private static ReadOnlySpan<double> ReferenceWeights =>
+    internal static ReadOnlySpan<double> ReferenceWeights =>
     [
         -0.0025097319, 0.0513007762, 0.1142800493, 0.1699342860,
         0.2025269304, 0.2025269304, 0.1699342860, 0.1142800493,
@@ -40,6 +40,13 @@ public sealed class FastTrendMomentum : IStreamHandler, IOneSourceHandler, IDoub
     public IList<double> Execute(IList<double> source) => Calculate(source);
 
     internal static IList<double> Calculate(IList<double> source)
+        => Difference(source, FastAdaptiveTrendLine.Weights, ReferenceWeights, 44, false);
+
+    // Standalone FTLM repeats the first 44 inputs. The paired indicator
+    // leaves 90 zeros in both modes. Keep these conventions independent.
+    internal static IList<double> Difference(IList<double> source,
+        ReadOnlySpan<double> trend, ReadOnlySpan<double> reference,
+        int firstIndex, bool zeroPrefix)
     {
         ArgumentNullException.ThrowIfNull(source);
         if (source.Count == 0)
@@ -53,17 +60,14 @@ public sealed class FastTrendMomentum : IStreamHandler, IOneSourceHandler, IDoub
         }
 
         // All earlier samples remain untouched while iterating backwards.
-        // Preserve the original 44 leading input values, even on a short series.
-        var fast = FastAdaptiveTrendLine.Weights;
-        var reference = ReferenceWeights;
-        for (int i = values.Length - 1; i >= reference.Length; i--)
+        for (int i = values.Length - 1; i >= firstIndex; i--)
         {
             double a = 0, b = 0;
             int k = 0;
-            for (; k < fast.Length; k++)
+            for (; k < trend.Length; k++)
             {
                 double x = values[i - k];
-                a += fast[k] * x;
+                a += trend[k] * x;
                 b += reference[k] * x;
             }
             for (; k < reference.Length; k++)
@@ -74,8 +78,8 @@ public sealed class FastTrendMomentum : IStreamHandler, IOneSourceHandler, IDoub
             if (double.IsInfinity(a) || double.IsInfinity(b))
             {
                 a = b = 0;
-                for (k = 0; k < fast.Length; k++)
-                    a += fast[k] * (values[i - k] * 0.125);
+                for (k = 0; k < trend.Length; k++)
+                    a += trend[k] * (values[i - k] * 0.125);
                 for (k = 0; k < reference.Length; k++)
                     b += reference[k] * (values[i - k] * 0.125);
                 values[i] = (a - b) * 8;
@@ -83,6 +87,9 @@ public sealed class FastTrendMomentum : IStreamHandler, IOneSourceHandler, IDoub
             else
                 values[i] = a - b;
         }
+        // The slow sum at index 90 needs the input at index 0.
+        if (zeroPrefix)
+            Array.Clear(values, 0, Math.Min(firstIndex, values.Length));
         return values;
     }
 }

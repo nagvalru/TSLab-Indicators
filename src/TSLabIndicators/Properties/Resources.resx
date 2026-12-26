@@ -6621,4 +6621,76 @@
   <data name="FastTrendMomentum.Plot.ru" xml:space="preserve">
     <value>Выведите FTLM на отдельную панель с нулевой линией. Оставьте первые 44 бара за пределами видимого участка. Если входные значения намного больше разности, на общей шкале будет трудно различить колебания FTLM.</value>
   </data>
+  <data name="TrendLineMomentum.Name" xml:space="preserve">
+    <value>Fast or Slow Trend Line Momentum (FTLM or STLM)</value>
+  </data>
+  <data name="TrendLineMomentum.Name.en" xml:space="preserve">
+    <value>Fast or Slow Trend Line Momentum (FTLM or STLM)</value>
+  </data>
+  <data name="TrendLineMomentum.Name.ru" xml:space="preserve">
+    <value>Импульс линии тренда FTLM или STLM</value>
+  </data>
+  <data name="TrendLineMomentum.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The indicator calculates fast (FTLM) or slow (STLM) momentum by subtracting the value of the corresponding smoothed reference line from the trend line value. In either mode, the block returns zero for the first 90 bars and calculates the difference starting on bar 91.</value>
+  </data>
+  <data name="TrendLineMomentum.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The indicator calculates fast (FTLM) or slow (STLM) momentum by subtracting the value of the corresponding smoothed reference line from the trend line value. In either mode, the block returns zero for the first 90 bars and calculates the difference starting on bar 91.</value>
+  </data>
+  <data name="TrendLineMomentum.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Чтобы рассчитать быстрый импульс FTLM, индикатор вычитает из значения быстрой линии тренда значение её сглаженной опорной линии. Для медленного импульса STLM он использует медленную линию тренда и её опорную линию. В обоих режимах на первых 90 барах блок выдаёт ноль, а с 91-го бара рассчитывает разность.</value>
+  </data>
+  <data name="TrendLineMomentum.Formula" xml:space="preserve">
+    <value>For FTLM, the indicator uses the last 39 values for the trend line and the last 44 for the reference line. For STLM, it uses 65 and 91 values, respectively. Each line is a weighted sum with its own weights and includes the current bar.</value>
+  </data>
+  <data name="TrendLineMomentum.Formula.en" xml:space="preserve">
+    <value>For FTLM, the indicator uses the last 39 values for the trend line and the last 44 for the reference line. For STLM, it uses 65 and 91 values, respectively. Each line is a weighted sum with its own weights and includes the current bar.</value>
+  </data>
+  <data name="TrendLineMomentum.Formula.ru" xml:space="preserve">
+    <value>Для расчёта FTLM индикатор берёт последние 39 значений ряда для линии тренда и последние 44 для опорной линии. Для STLM он берёт 65 значений для линии тренда и 91 для опорной линии. Каждую линию индикатор рассчитывает как взвешенную сумму со своим набором весов. Обе суммы включают значение текущего бара.</value>
+  </data>
+  <data name="TrendLineMomentum.Meaning" xml:space="preserve">
+    <value>If FTLM is above zero and STLM is below zero, the fast trend line is above its reference line and the slow trend line is below its own. To check for a zero crossing, you need two calculated values. The first time you can compare them is when bar 92 closes.</value>
+  </data>
+  <data name="TrendLineMomentum.Meaning.en" xml:space="preserve">
+    <value>If FTLM is above zero and STLM is below zero, the fast trend line is above its reference line and the slow trend line is below its own. To check for a zero crossing, you need two calculated values. The first time you can compare them is when bar 92 closes.</value>
+  </data>
+  <data name="TrendLineMomentum.Meaning.ru" xml:space="preserve">
+    <value>Если FTLM выше нуля, а STLM ниже нуля, быстрая линия тренда находится выше своей опорной линии, а медленная линия тренда — ниже своей. Для проверки пересечения нуля нужны два расчётных значения импульса. Впервые их можно сравнить на закрытии 92-го бара.</value>
+  </data>
+  <data name="TrendLineMomentum.Plot" xml:space="preserve">
+    <value>Connect the same series to two blocks. Leave the first block at its default setting (FTLM) and select DrawSTLM on the second. Plot both lines in a pane below the candles using the same scale with zero in view.</value>
+  </data>
+  <data name="TrendLineMomentum.Plot.en" xml:space="preserve">
+    <value>Connect the same series to two blocks. Leave the first block at its default setting (FTLM) and select DrawSTLM on the second. Plot both lines in a pane below the candles using the same scale with zero in view.</value>
+  </data>
+  <data name="TrendLineMomentum.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд к двум блокам. В первом оставьте настройку по умолчанию (FTLM), во втором установите флажок DrawSTLM. Выведите обе линии на одной панели под свечами. Выберите общую шкалу так, чтобы была видна нулевая отметка.</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Name" xml:space="preserve">
+    <value>Slow momentum (STLM)</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Name.en" xml:space="preserve">
+    <value>Slow momentum (STLM)</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Name.ru" xml:space="preserve">
+    <value>Медленный импульс STLM</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Description" xml:space="preserve">
+    <value>Select the checkbox to calculate slow momentum (STLM). By default, the block calculates fast momentum (FTLM).</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Description.en" xml:space="preserve">
+    <value>Select the checkbox to calculate slow momentum (STLM). By default, the block calculates fast momentum (FTLM).</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Description.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы рассчитать медленный импульс STLM. По умолчанию блок рассчитывает быстрый импульс FTLM.</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Effect" xml:space="preserve">
+    <value>STLM uses more bars and can cross zero later than FTLM after a sharp price reversal.</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Effect.en" xml:space="preserve">
+    <value>STLM uses more bars and can cross zero later than FTLM after a sharp price reversal.</value>
+  </data>
+  <data name="TrendLineMomentum.DrawSTLM.Effect.ru" xml:space="preserve">
+    <value>STLM учитывает больше баров. После резкого разворота цены он может пересечь ноль позже FTLM.</value>
+  </data>
 </root>

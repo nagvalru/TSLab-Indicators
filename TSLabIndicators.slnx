@@ -61,6 +61,7 @@
     <Project Path="tests/FirMovingAverage.Tests/FirMovingAverage.Tests.csproj" />
     <Project Path="tests/FractalAdaptiveSma.Tests/FractalAdaptiveSma.Tests.csproj" />
     <Project Path="tests/FastTrendMomentum.Tests/FastTrendMomentum.Tests.csproj" />
+    <Project Path="tests/TrendLineMomentum.Tests/TrendLineMomentum.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
