@@ -4173,4 +4173,49 @@
   <data name="VariablePeriodMACD.Plot.ru" xml:space="preserve">
     <value>Выведите MACD на отдельную панель графика. Если MACD выше нуля, линия быстрой EMA проходит выше линии медленной EMA. При смене периода MACD может пересечь ноль, даже если цена почти не изменилась.</value>
   </data>
+  <data name="VariablePeriodRSI.Name" xml:space="preserve">
+    <value>Variable-Period RSI</value>
+  </data>
+  <data name="VariablePeriodRSI.Name.en" xml:space="preserve">
+    <value>Variable-Period RSI</value>
+  </data>
+  <data name="VariablePeriodRSI.Name.ru" xml:space="preserve">
+    <value>RSI с переменным периодом</value>
+  </data>
+  <data name="VariablePeriodRSI.Description" xml:space="preserve">
+    <value>The Relative Strength Index (RSI) compares average gains and losses. Connect the source series to the first input and a period series of the same length to the second. On each bar, the block selects the RSI value for that bar’s period.</value>
+  </data>
+  <data name="VariablePeriodRSI.Description.en" xml:space="preserve">
+    <value>The Relative Strength Index (RSI) compares average gains and losses. Connect the source series to the first input and a period series of the same length to the second. On each bar, the block selects the RSI value for that bar’s period.</value>
+  </data>
+  <data name="VariablePeriodRSI.Description.ru" xml:space="preserve">
+    <value>Индекс относительной силы (RSI) сравнивает средний рост со средним падением. На первый вход подайте исходный ряд, на второй — ряд периодов той же длины. На каждом баре блок выбирает значение RSI для периода, заданного на этом баре.</value>
+  </data>
+  <data name="VariablePeriodRSI.Formula" xml:space="preserve">
+    <value>For each period n, the block starts with an average gain and an average loss of zero on the first bar. It then applies exponential smoothing to gains and losses separately, using a factor of 2 / (n + 1).</value>
+  </data>
+  <data name="VariablePeriodRSI.Formula.en" xml:space="preserve">
+    <value>For each period n, the block starts with an average gain and an average loss of zero on the first bar. It then applies exponential smoothing to gains and losses separately, using a factor of 2 / (n + 1).</value>
+  </data>
+  <data name="VariablePeriodRSI.Formula.ru" xml:space="preserve">
+    <value>Для каждого периода n блок ведёт расчёт с начала истории. На первом баре средний рост и среднее падение равны нулю. Далее блок применяет экспоненциальное сглаживание отдельно к росту и к величине падения. Коэффициент сглаживания равен 2 / (n + 1).</value>
+  </data>
+  <data name="VariablePeriodRSI.Meaning" xml:space="preserve">
+    <value>If the average loss is zero, RSI is 100. This happens on the first bar and whenever the price has stayed constant since then. If the average gain and average loss are exactly equal and both are positive, RSI is 0. Otherwise, RSI = 100 − 100 / (1 + average gain / average loss).</value>
+  </data>
+  <data name="VariablePeriodRSI.Meaning.en" xml:space="preserve">
+    <value>If the average loss is zero, RSI is 100. This happens on the first bar and whenever the price has stayed constant since then. If the average gain and average loss are exactly equal and both are positive, RSI is 0. Otherwise, RSI = 100 − 100 / (1 + average gain / average loss).</value>
+  </data>
+  <data name="VariablePeriodRSI.Meaning.ru" xml:space="preserve">
+    <value>Если среднее падение равно нулю, RSI равен 100. Так происходит на первом баре и во всех случаях, когда цена с начала истории не менялась. Если средний рост и среднее падение точно равны друг другу и больше нуля, RSI равен 0. В остальных случаях RSI = 100 − 100 / (1 + средний рост / среднее падение).</value>
+  </data>
+  <data name="VariablePeriodRSI.Plot" xml:space="preserve">
+    <value>Plot RSI in a separate pane. Changing the period can make the line jump even when the price barely moves. The block rounds the period to the nearest integer. If the period falls exactly halfway between two integers, the block chooses the even one. If the result is less than 1, the block uses 1.</value>
+  </data>
+  <data name="VariablePeriodRSI.Plot.en" xml:space="preserve">
+    <value>Plot RSI in a separate pane. Changing the period can make the line jump even when the price barely moves. The block rounds the period to the nearest integer. If the period falls exactly halfway between two integers, the block chooses the even one. If the result is less than 1, the block uses 1.</value>
+  </data>
+  <data name="VariablePeriodRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите RSI на отдельную панель графика. При смене периода линия может резко сдвинуться, даже если цена почти не изменилась. Блок округляет период до ближайшего целого числа. Если период лежит ровно посередине между двумя целыми числами, блок выбирает чётное число. Если результат меньше 1, блок использует 1.</value>
+  </data>
 </root>
