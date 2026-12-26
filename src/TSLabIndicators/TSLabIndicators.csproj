@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.81.0.0</FileVersion>
-    <Version>1.81.0</Version>
+    <FileVersion>1.82.0.0</FileVersion>
+    <Version>1.82.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -97,6 +97,7 @@
     <Compile Include="..\..\Indicators\LinearRegressionSlope\LinearRegressionSlope.cs" />
     <Compile Include="..\..\Indicators\MomentumDoubleSlope\MomentumDoubleSlope.cs" />
     <Compile Include="..\..\Indicators\OpenToLwma\OpenToLwma.cs" />
+    <Compile Include="..\..\Indicators\SmaDeviation\SmaDeviation.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />

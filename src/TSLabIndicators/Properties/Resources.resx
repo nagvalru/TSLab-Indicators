@@ -7575,4 +7575,76 @@
   <data name="OpenToLwma.LWMAperiod.Effect.ru" xml:space="preserve">
     <value>Чем короче период, тем сильнее последняя свеча влияет на LWMA. При периоде 1 блок сравнивает цену открытия с серединой диапазона той же свечи.</value>
   </data>
+  <data name="SmaDeviation.Name" xml:space="preserve">
+    <value>Deviation from the Simple Moving Average</value>
+  </data>
+  <data name="SmaDeviation.Name.en" xml:space="preserve">
+    <value>Deviation from the Simple Moving Average</value>
+  </data>
+  <data name="SmaDeviation.Name.ru" xml:space="preserve">
+    <value>Отклонение от простой скользящей средней</value>
+  </data>
+  <data name="SmaDeviation.Description" xml:space="preserve">
+    <value>Subtracts the simple moving average (SMA) from the current input. The result uses the same units as the input.</value>
+  </data>
+  <data name="SmaDeviation.Description.en" xml:space="preserve">
+    <value>Subtracts the simple moving average (SMA) from the current input. The result uses the same units as the input.</value>
+  </data>
+  <data name="SmaDeviation.Description.ru" xml:space="preserve">
+    <value>Вычитает простую скользящую среднюю (SMA) из текущего значения. Результат выражен в тех же единицах, что и входной ряд.</value>
+  </data>
+  <data name="SmaDeviation.Formula" xml:space="preserve">
+    <value>Input − SMA(Input, MaPeriod). The average includes the current bar.</value>
+  </data>
+  <data name="SmaDeviation.Formula.en" xml:space="preserve">
+    <value>Input − SMA(Input, MaPeriod). The average includes the current bar.</value>
+  </data>
+  <data name="SmaDeviation.Formula.ru" xml:space="preserve">
+    <value>Входное значение − SMA за выбранный период. В расчёт SMA входит текущий бар.</value>
+  </data>
+  <data name="SmaDeviation.Meaning" xml:space="preserve">
+    <value>The deviation is positive when the current input is above its SMA and negative when it is below. Even if the price stays flat, the deviation can approach zero as the SMA moves closer to the price.</value>
+  </data>
+  <data name="SmaDeviation.Meaning.en" xml:space="preserve">
+    <value>The deviation is positive when the current input is above its SMA and negative when it is below. Even if the price stays flat, the deviation can approach zero as the SMA moves closer to the price.</value>
+  </data>
+  <data name="SmaDeviation.Meaning.ru" xml:space="preserve">
+    <value>Отклонение положительно, если текущее значение выше SMA, и отрицательно, если ниже. Если линия SMA приближается к цене, отклонение стремится к нулю даже при неизменной цене.</value>
+  </data>
+  <data name="SmaDeviation.Plot" xml:space="preserve">
+    <value>Plot the result as a histogram in a separate pane. The zero line marks where the input equals its average.</value>
+  </data>
+  <data name="SmaDeviation.Plot.en" xml:space="preserve">
+    <value>Plot the result as a histogram in a separate pane. The zero line marks where the input equals its average.</value>
+  </data>
+  <data name="SmaDeviation.Plot.ru" xml:space="preserve">
+    <value>Выведите отклонение в виде гистограммы на отдельной панели. Ноль означает, что текущее значение равно SMA.</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Name" xml:space="preserve">
+    <value>SMA period</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Name.en" xml:space="preserve">
+    <value>SMA period</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период SMA</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Description" xml:space="preserve">
+    <value>The number of bars in the average. Choose 1 to 50 bars in steps of 1. The default is 20.</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars in the average. Choose 1 to 50 bars in steps of 1. The default is 20.</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта SMA. Выберите от 1 до 50 баров с шагом 1. По умолчанию — 20 баров.</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Effect" xml:space="preserve">
+    <value>A longer period keeps older values in the SMA for more bars. Until the full period is available, the block averages all values so far. The deviation is zero on the first bar and when the period is 1. If any value in the window is missing, the block returns NaN.</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period keeps older values in the SMA for more bars. Until the full period is available, the block averages all values so far. The deviation is zero on the first bar and when the period is 1. If any value in the window is missing, the block returns NaN.</value>
+  </data>
+  <data name="SmaDeviation.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние значения влияют на SMA. Пока баров меньше, чем задано, блок усредняет все значения с начала истории. На первом баре и при периоде 1 отклонение равно нулю. Пока в расчёт попадает пропуск, блок возвращает NaN.</value>
+  </data>
 </root>
