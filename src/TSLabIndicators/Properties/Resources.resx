@@ -6693,4 +6693,103 @@
   <data name="TrendLineMomentum.DrawSTLM.Effect.ru" xml:space="preserve">
     <value>STLM учитывает больше баров. После резкого разворота цены он может пересечь ноль позже FTLM.</value>
   </data>
+  <data name="GaussianFilter.Name" xml:space="preserve">
+    <value>Gaussian Filter</value>
+  </data>
+  <data name="GaussianFilter.Name.en" xml:space="preserve">
+    <value>Gaussian Filter</value>
+  </data>
+  <data name="GaussianFilter.Name.ru" xml:space="preserve">
+    <value>Фильтр Гаусса</value>
+  </data>
+  <data name="GaussianFilter.Description" xml:space="preserve">
+    <value>The Gaussian filter smooths a numeric series such as closing prices. Order sets the number of smoothing stages. Each stage starts at zero, so the line can rise at first even if the price stays constant.</value>
+  </data>
+  <data name="GaussianFilter.Description.en" xml:space="preserve">
+    <value>The Gaussian filter smooths a numeric series such as closing prices. Order sets the number of smoothing stages. Each stage starts at zero, so the line can rise at first even if the price stays constant.</value>
+  </data>
+  <data name="GaussianFilter.Description.ru" xml:space="preserve">
+    <value>Фильтр Гаусса сглаживает числовой ряд, например цены закрытия. Параметр Order задаёт число ступеней сглаживания. На каждой ступени расчёт начинается с нуля, поэтому вначале линия может расти даже при постоянной цене.</value>
+  </data>
+  <data name="GaussianFilter.Formula" xml:space="preserve">
+    <value>The first stage smooths the input series. Each subsequent stage smooths the output of the previous stage. On each bar, each stage moves a fraction of the way from its previous value toward its current input. Length and Order determine that fraction.</value>
+  </data>
+  <data name="GaussianFilter.Formula.en" xml:space="preserve">
+    <value>The first stage smooths the input series. Each subsequent stage smooths the output of the previous stage. On each bar, each stage moves a fraction of the way from its previous value toward its current input. Length and Order determine that fraction.</value>
+  </data>
+  <data name="GaussianFilter.Formula.ru" xml:space="preserve">
+    <value>На первой ступени блок сглаживает исходный ряд, на каждой следующей — результат предыдущей ступени. За один бар результат каждой ступени проходит часть расстояния от предыдущего показания этой ступени до нового значения на её входе. Эта доля зависит от Length и Order.</value>
+  </data>
+  <data name="GaussianFilter.Meaning" xml:space="preserve">
+    <value>The line may keep rising during a brief pullback and turn with a delay if the price reverses. The reading can change while the candle is open. If the input is NaN or infinite, the block returns NaN for that bar and keeps the previous value at each stage.</value>
+  </data>
+  <data name="GaussianFilter.Meaning.en" xml:space="preserve">
+    <value>The line may keep rising during a brief pullback and turn with a delay if the price reverses. The reading can change while the candle is open. If the input is NaN or infinite, the block returns NaN for that bar and keeps the previous value at each stage.</value>
+  </data>
+  <data name="GaussianFilter.Meaning.ru" xml:space="preserve">
+    <value>Во время короткого отката линия может продолжать расти, а при развороте цены — повернуть с задержкой. Пока свеча открыта, показание может меняться. Если на вход поступает NaN или бесконечность, блок выдаёт на этом баре NaN и сохраняет предыдущее значение каждой ступени.</value>
+  </data>
+  <data name="GaussianFilter.Plot" xml:space="preserve">
+    <value>Plot the filter on the same scale as price. Load enough earlier history to keep the initial rise from zero to the left of the visible chart.</value>
+  </data>
+  <data name="GaussianFilter.Plot.en" xml:space="preserve">
+    <value>Plot the filter on the same scale as price. Load enough earlier history to keep the initial rise from zero to the left of the visible chart.</value>
+  </data>
+  <data name="GaussianFilter.Plot.ru" xml:space="preserve">
+    <value>Выведите фильтр на график цены с общей шкалой. Загрузите историю до нужного участка, чтобы начальный подъём от нуля остался за левым краем графика.</value>
+  </data>
+  <data name="GaussianFilter.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="GaussianFilter.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="GaussianFilter.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="GaussianFilter.Length.Description" xml:space="preserve">
+    <value>Length sets the period in bars. The default is 20. The block treats values below 2 as 2.</value>
+  </data>
+  <data name="GaussianFilter.Length.Description.en" xml:space="preserve">
+    <value>Length sets the period in bars. The default is 20. The block treats values below 2 as 2.</value>
+  </data>
+  <data name="GaussianFilter.Length.Description.ru" xml:space="preserve">
+    <value>Length задаёт период в барах. По умолчанию он равен 20. Значения меньше 2 блок заменяет на 2.</value>
+  </data>
+  <data name="GaussianFilter.Length.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of individual candles and makes the line slower to respond to a change in direction.</value>
+  </data>
+  <data name="GaussianFilter.Length.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of individual candles and makes the line slower to respond to a change in direction.</value>
+  </data>
+  <data name="GaussianFilter.Length.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее линия реагирует на отдельные свечи и тем медленнее меняет направление при развороте цены.</value>
+  </data>
+  <data name="GaussianFilter.Order.Name" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="GaussianFilter.Order.Name.en" xml:space="preserve">
+    <value>Order</value>
+  </data>
+  <data name="GaussianFilter.Order.Name.ru" xml:space="preserve">
+    <value>Порядок</value>
+  </data>
+  <data name="GaussianFilter.Order.Description" xml:space="preserve">
+    <value>Order sets the number of smoothing stages, from 1 to 12. The block skips the same number of bars at the start of the series. On those bars, it returns zero for finite inputs. With the default Order of 2, smoothing starts on the third bar.</value>
+  </data>
+  <data name="GaussianFilter.Order.Description.en" xml:space="preserve">
+    <value>Order sets the number of smoothing stages, from 1 to 12. The block skips the same number of bars at the start of the series. On those bars, it returns zero for finite inputs. With the default Order of 2, smoothing starts on the third bar.</value>
+  </data>
+  <data name="GaussianFilter.Order.Description.ru" xml:space="preserve">
+    <value>Order задаёт число ступеней сглаживания от 1 до 12. Столько же баров в начале истории блок пропускает. Если на входе конечные числа, на этих барах блок выдаёт ноль. По умолчанию Order равен 2, поэтому сглаживание начинается с третьего бара.</value>
+  </data>
+  <data name="GaussianFilter.Order.Effect" xml:space="preserve">
+    <value>At higher orders, the line tends to change direction less often during brief pullbacks but may take longer to turn when the price reverses.</value>
+  </data>
+  <data name="GaussianFilter.Order.Effect.en" xml:space="preserve">
+    <value>At higher orders, the line tends to change direction less often during brief pullbacks but may take longer to turn when the price reverses.</value>
+  </data>
+  <data name="GaussianFilter.Order.Effect.ru" xml:space="preserve">
+    <value>Чем выше порядок, тем реже линия обычно меняет направление при коротких откатах. Если цена развернётся, линия может повернуть позже.</value>
+  </data>
 </root>
