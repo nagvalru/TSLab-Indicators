@@ -6918,4 +6918,76 @@
   <data name="HoltWintersMA.c.Effect.ru" xml:space="preserve">
     <value>Чем больше c, тем сильнее ускорение реагирует на изменение скорости. При a = 0,2 и b = 0,1 значение c = 0,3 делает расчёт неустойчивым. Блок возвращает NaN на всех барах, поэтому линия исчезает.</value>
   </data>
+  <data name="AcceleratedHullMA.Name" xml:space="preserve">
+    <value>Accelerated Hull Moving Average</value>
+  </data>
+  <data name="AcceleratedHullMA.Name.en" xml:space="preserve">
+    <value>Accelerated Hull Moving Average</value>
+  </data>
+  <data name="AcceleratedHullMA.Name.ru" xml:space="preserve">
+    <value>Ускоренная средняя Халла</value>
+  </data>
+  <data name="AcceleratedHullMA.Description" xml:space="preserve">
+    <value>The block combines two Hull moving averages of the same numeric series. The accelerated line can turn up while both averages are still falling. With the default period of 20 and no gaps in the data, the first value appears on bar 46.</value>
+  </data>
+  <data name="AcceleratedHullMA.Description.en" xml:space="preserve">
+    <value>The block combines two Hull moving averages of the same numeric series. The accelerated line can turn up while both averages are still falling. With the default period of 20 and no gaps in the data, the first value appears on bar 46.</value>
+  </data>
+  <data name="AcceleratedHullMA.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает две средние Халла по одному числовому ряду и объединяет их в одну линию. Ускоренная средняя может повернуть вверх, пока обе средние Халла ещё снижаются. При стандартном периоде 20 и без пропусков в данных первое значение появляется на 46-м баре.</value>
+  </data>
+  <data name="AcceleratedHullMA.Formula" xml:space="preserve">
+    <value>The block doubles the Hull moving average for the selected period and subtracts the Hull moving average for twice that period. For each average, it rounds half the period down and the square root of the period to the nearest integer. Both calculations use only the current and previous bars.</value>
+  </data>
+  <data name="AcceleratedHullMA.Formula.en" xml:space="preserve">
+    <value>The block doubles the Hull moving average for the selected period and subtracts the Hull moving average for twice that period. For each average, it rounds half the period down and the square root of the period to the nearest integer. Both calculations use only the current and previous bars.</value>
+  </data>
+  <data name="AcceleratedHullMA.Formula.ru" xml:space="preserve">
+    <value>Блок удваивает значение средней Халла за выбранный период и вычитает значение средней Халла за вдвое больший период. Для каждой средней блок округляет половину периода вниз, а квадратный корень из периода — до ближайшего целого числа. В обоих расчётах блок использует только текущий и предыдущие бары.</value>
+  </data>
+  <data name="AcceleratedHullMA.Meaning" xml:space="preserve">
+    <value>When both averages fall, the accelerated line rises if the longer average drops by more than twice as much as the shorter one. Suppose the 20-bar average falls by 1 point in one bar and the 40-bar average falls by 3. Doubling the first average gives a drop of 2 points. The block now subtracts 3 points less, so the accelerated line rises by 1 point. Price may still be falling. The reading can change until the bar closes. The block returns NaN if it needs more history or a required value is missing.</value>
+  </data>
+  <data name="AcceleratedHullMA.Meaning.en" xml:space="preserve">
+    <value>When both averages fall, the accelerated line rises if the longer average drops by more than twice as much as the shorter one. Suppose the 20-bar average falls by 1 point in one bar and the 40-bar average falls by 3. Doubling the first average gives a drop of 2 points. The block now subtracts 3 points less, so the accelerated line rises by 1 point. Price may still be falling. The reading can change until the bar closes. The block returns NaN if it needs more history or a required value is missing.</value>
+  </data>
+  <data name="AcceleratedHullMA.Meaning.ru" xml:space="preserve">
+    <value>Когда обе средние падают, ускоренная средняя растёт, если за бар снижение длинной средней превышает удвоенное снижение короткой. Допустим, за один бар средняя Халла с периодом 20 снизилась на 1 пункт, а с периодом 40 — на 3 пункта. Удвоенное значение первой средней уменьшилось на 2 пункта, но блок теперь вычитает на 3 пункта меньше. Поэтому ускоренная средняя выросла на 1 пункт. При этом цена может по-прежнему снижаться. До закрытия бара показание может меняться. Если истории ещё недостаточно или в расчёт попадает пропуск, блок возвращает NaN.</value>
+  </data>
+  <data name="AcceleratedHullMA.Plot" xml:space="preserve">
+    <value>If you use closing prices, plot the accelerated line on the same scale as the candles. Add a Hull moving average with the same period to see when the accelerated line turns earlier.</value>
+  </data>
+  <data name="AcceleratedHullMA.Plot.en" xml:space="preserve">
+    <value>If you use closing prices, plot the accelerated line on the same scale as the candles. Add a Hull moving average with the same period to see when the accelerated line turns earlier.</value>
+  </data>
+  <data name="AcceleratedHullMA.Plot.ru" xml:space="preserve">
+    <value>Если вы подключили цены закрытия, выведите ускоренную среднюю на одну шкалу со свечами. Добавьте обычную среднюю Халла с тем же периодом, чтобы увидеть, когда ускоренная средняя поворачивает раньше.</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Description" xml:space="preserve">
+    <value>Set the period of the shorter Hull moving average in bars. The block doubles this period for the longer average. The default periods are 20 and 40 bars. If you set the period below 2, the block returns NaN on every bar.</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Description.en" xml:space="preserve">
+    <value>Set the period of the shorter Hull moving average in bars. The block doubles this period for the longer average. The default periods are 20 and 40 bars. If you set the period below 2, the block returns NaN on every bar.</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Description.ru" xml:space="preserve">
+    <value>Укажите период короткой средней Халла в барах. Для длинной средней блок удваивает этот период. По умолчанию периоды равны 20 и 40 барам. Если вы зададите период меньше 2, блок вернёт NaN на всех барах.</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Effect" xml:space="preserve">
+    <value>A longer period generally reduces the effect of individual candles. It also requires more history before the first reading appears.</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period generally reduces the effect of individual candles. It also requires more history before the first reading appears.</value>
+  </data>
+  <data name="AcceleratedHullMA.Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода линия обычно слабее реагирует на отдельные свечи. Для первого значения потребуется больше истории.</value>
+  </data>
 </root>
