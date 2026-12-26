@@ -4263,4 +4263,49 @@
   <data name="VariablePeriodStDev.Plot.ru" xml:space="preserve">
     <value>Выведите результат на отдельную панель графика. Если увеличить период, в расчёт могут снова попасть прошлые колебания цены. В зависимости от того, какие значения добавятся, стандартное отклонение может вырасти, уменьшиться или остаться прежним.</value>
   </data>
+  <data name="VariablePeriodStochK.Name" xml:space="preserve">
+    <value>Variable-Period Stochastic %K</value>
+  </data>
+  <data name="VariablePeriodStochK.Name.en" xml:space="preserve">
+    <value>Variable-Period Stochastic %K</value>
+  </data>
+  <data name="VariablePeriodStochK.Name.ru" xml:space="preserve">
+    <value>Стохастик %K с переменным периодом</value>
+  </data>
+  <data name="VariablePeriodStochK.Description" xml:space="preserve">
+    <value>Stochastic %K shows where the close falls within the price range for the selected period. Connect the instrument to the first input and the period series to the second. On each bar, the period specifies how many bars to include, counting the current bar.</value>
+  </data>
+  <data name="VariablePeriodStochK.Description.en" xml:space="preserve">
+    <value>Stochastic %K shows where the close falls within the price range for the selected period. Connect the instrument to the first input and the period series to the second. On each bar, the period specifies how many bars to include, counting the current bar.</value>
+  </data>
+  <data name="VariablePeriodStochK.Description.ru" xml:space="preserve">
+    <value>Стохастик %K показывает, где находится цена закрытия в диапазоне цен за выбранный период. На первый вход подайте инструмент, на второй — ряд периодов. На каждом баре период задаёт, сколько последних баров учитывать, включая текущий.</value>
+  </data>
+  <data name="VariablePeriodStochK.Formula" xml:space="preserve">
+    <value>The block finds the highest high and the lowest low over the period, including the current bar. It subtracts the lowest low from the close, divides by the width of the range and multiplies by 100. If the range is zero, the result is 0.</value>
+  </data>
+  <data name="VariablePeriodStochK.Formula.en" xml:space="preserve">
+    <value>The block finds the highest high and the lowest low over the period, including the current bar. It subtracts the lowest low from the close, divides by the width of the range and multiplies by 100. If the range is zero, the result is 0.</value>
+  </data>
+  <data name="VariablePeriodStochK.Formula.ru" xml:space="preserve">
+    <value>Блок находит максимум и минимум цены за период, включая текущий бар. Из цены закрытия он вычитает минимум, делит разность на ширину диапазона и умножает на 100. Если максимум и минимум совпадают, результат равен 0.</value>
+  </data>
+  <data name="VariablePeriodStochK.Meaning" xml:space="preserve">
+    <value>The block rounds each period to the nearest integer, choosing the even one in a tie. The minimum period is 1. If fewer bars are available, the block uses all of them.</value>
+  </data>
+  <data name="VariablePeriodStochK.Meaning.en" xml:space="preserve">
+    <value>The block rounds each period to the nearest integer, choosing the even one in a tie. The minimum period is 1. If fewer bars are available, the block uses all of them.</value>
+  </data>
+  <data name="VariablePeriodStochK.Meaning.ru" xml:space="preserve">
+    <value>Блок округляет период до ближайшего целого числа. Если два числа одинаково близки, он выбирает чётное. Минимальный период равен 1. Если баров меньше, чем задано периодом, в расчёт входят все доступные бары.</value>
+  </data>
+  <data name="VariablePeriodStochK.Plot" xml:space="preserve">
+    <value>Plot the result below the price chart. A reading of 100 means the bar closed at the top of the range. A reading of 0 can mean the bar closed at the bottom or the price stayed flat throughout the period.</value>
+  </data>
+  <data name="VariablePeriodStochK.Plot.en" xml:space="preserve">
+    <value>Plot the result below the price chart. A reading of 100 means the bar closed at the top of the range. A reading of 0 can mean the bar closed at the bottom or the price stayed flat throughout the period.</value>
+  </data>
+  <data name="VariablePeriodStochK.Plot.ru" xml:space="preserve">
+    <value>Выведите результат под графиком цены. Значение 100 означает, что бар закрылся на верхней границе диапазона. Значение 0 возможно и при закрытии на нижней границе, и при неизменной цене за весь период.</value>
+  </data>
 </root>

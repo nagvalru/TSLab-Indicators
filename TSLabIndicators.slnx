@@ -35,6 +35,7 @@
     <Project Path="tests/VariablePeriodMACD.Tests/VariablePeriodMACD.Tests.csproj" />
     <Project Path="tests/VariablePeriodRSI.Tests/VariablePeriodRSI.Tests.csproj" />
     <Project Path="tests/VariablePeriodStDev.Tests/VariablePeriodStDev.Tests.csproj" />
+    <Project Path="tests/VariablePeriodStochK.Tests/VariablePeriodStochK.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
