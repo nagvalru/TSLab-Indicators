@@ -5046,4 +5046,76 @@
   <data name="AMASlope.nslow.Effect.ru" xml:space="preserve">
     <value>Чем длиннее медленный период, тем меньше вес последней цены, если подъёмы и снижения почти уравновешивают друг друга.</value>
   </data>
+  <data name="AMMA.Name" xml:space="preserve">
+    <value>Modified Moving Average</value>
+  </data>
+  <data name="AMMA.Name.en" xml:space="preserve">
+    <value>Modified Moving Average</value>
+  </data>
+  <data name="AMMA.Name.ru" xml:space="preserve">
+    <value>Модифицированная скользящая средняя</value>
+  </data>
+  <data name="AMMA.Description" xml:space="preserve">
+    <value>Smooths a numeric series. If you use closing prices, check whether each candle closes above or below the line.</value>
+  </data>
+  <data name="AMMA.Description.en" xml:space="preserve">
+    <value>Smooths a numeric series. If you use closing prices, check whether each candle closes above or below the line.</value>
+  </data>
+  <data name="AMMA.Description.ru" xml:space="preserve">
+    <value>Сглаживает числовой ряд. Если вы подключите цены закрытия, следите за тем, выше или ниже линии закрывается каждая свеча.</value>
+  </data>
+  <data name="AMMA.Formula" xml:space="preserve">
+    <value>The block returns the first two inputs unchanged. Starting with the third bar, it multiplies the previous result by (N − 1), adds the current input and divides the sum by N, where N is the period.</value>
+  </data>
+  <data name="AMMA.Formula.en" xml:space="preserve">
+    <value>The block returns the first two inputs unchanged. Starting with the third bar, it multiplies the previous result by (N − 1), adds the current input and divides the sum by N, where N is the period.</value>
+  </data>
+  <data name="AMMA.Formula.ru" xml:space="preserve">
+    <value>Первые два значения блок возвращает без изменений. С третьего бара он умножает предыдущий результат на (N − 1), прибавляет текущее входное значение и делит сумму на N, где N — период.</value>
+  </data>
+  <data name="AMMA.Meaning" xml:space="preserve">
+    <value>With a period of 25, each closing price from the third bar onward has a weight of 4%. During a brief pullback, the price may stay above the line. If the trend reverses, the line may turn down later than the price.</value>
+  </data>
+  <data name="AMMA.Meaning.en" xml:space="preserve">
+    <value>With a period of 25, each closing price from the third bar onward has a weight of 4%. During a brief pullback, the price may stay above the line. If the trend reverses, the line may turn down later than the price.</value>
+  </data>
+  <data name="AMMA.Meaning.ru" xml:space="preserve">
+    <value>При периоде 25 вес каждой новой цены закрытия с третьего бара равен 4 %. Во время короткого отката цена может остаться выше линии. Если рост сменится падением, линия может повернуть вниз позже, чем цена.</value>
+  </data>
+  <data name="AMMA.Plot" xml:space="preserve">
+    <value>For price data, plot the average on the same price scale as the candles.</value>
+  </data>
+  <data name="AMMA.Plot.en" xml:space="preserve">
+    <value>For price data, plot the average on the same price scale as the candles.</value>
+  </data>
+  <data name="AMMA.Plot.ru" xml:space="preserve">
+    <value>Если вы подключили цены, выведите линию скользящей средней на график свечей и выберите общую шкалу цен.</value>
+  </data>
+  <data name="AMMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AMMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AMMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="AMMA.Period.Description" xml:space="preserve">
+    <value>Sets the weight of the latest input. Starting with the third bar, its weight is one divided by the period.</value>
+  </data>
+  <data name="AMMA.Period.Description.en" xml:space="preserve">
+    <value>Sets the weight of the latest input. Starting with the third bar, its weight is one divided by the period.</value>
+  </data>
+  <data name="AMMA.Period.Description.ru" xml:space="preserve">
+    <value>Задаёт вес нового значения. Начиная с третьего бара он равен единице, делённой на период.</value>
+  </data>
+  <data name="AMMA.Period.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of a single candle and makes the average approach the price more slowly.</value>
+  </data>
+  <data name="AMMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of a single candle and makes the average approach the price more slowly.</value>
+  </data>
+  <data name="AMMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше линия реагирует на отдельную свечу и тем медленнее приближается к цене.</value>
+  </data>
 </root>
