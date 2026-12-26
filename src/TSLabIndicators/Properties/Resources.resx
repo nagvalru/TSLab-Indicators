@@ -5838,4 +5838,103 @@
   <data name="TrendAdjustedEMA.Beta.Effect.ru" xml:space="preserve">
     <value>Если уменьшить значение параметра «Бета», прежние изменения уровня будут дольше влиять на наклон.</value>
   </data>
+  <data name="AtrAdaptiveEMA.Name" xml:space="preserve">
+    <value>ATR-Adaptive EMA</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Name.en" xml:space="preserve">
+    <value>ATR-Adaptive EMA</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Name.ru" xml:space="preserve">
+    <value>EMA с адаптацией по ATR</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Description" xml:space="preserve">
+    <value>The block adjusts the weight of the latest close in an exponential moving average (EMA). It compares average true range (ATR) over two periods. At the default settings, the close carries more weight than in a standard 50-bar EMA when the 50-bar ATR exceeds the 150-bar ATR.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Description.en" xml:space="preserve">
+    <value>The block adjusts the weight of the latest close in an exponential moving average (EMA). It compares average true range (ATR) over two periods. At the default settings, the close carries more weight than in a standard 50-bar EMA when the 50-bar ATR exceeds the 150-bar ATR.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Description.ru" xml:space="preserve">
+    <value>Блок меняет вес цены закрытия в экспоненциальной скользящей средней (EMA). Для этого он сравнивает средний истинный диапазон (ATR) за два периода. По умолчанию периоды равны 50 и 150 барам. Если первый ATR выше второго, цена закрытия получает больший вес, чем в обычной EMA за 50 баров.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Formula" xml:space="preserve">
+    <value>The line matches each close for one bar longer than the second ATR period. With the default settings, it matches the first 151 closes and starts smoothing on bar 152. The weight is 2 / (first period + 1) × (first ATR / second ATR). The block adds the weight times (close − previous EMA) to the previous EMA. If the second ATR is zero, the EMA stays at its previous value.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Formula.en" xml:space="preserve">
+    <value>The line matches each close for one bar longer than the second ATR period. With the default settings, it matches the first 151 closes and starts smoothing on bar 152. The weight is 2 / (first period + 1) × (first ATR / second ATR). The block adds the weight times (close − previous EMA) to the previous EMA. If the second ATR is zero, the EMA stays at its previous value.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Formula.ru" xml:space="preserve">
+    <value>В начале расчёта линия повторяет цены закрытия. Число таких баров на один больше второго периода ATR. При втором периоде 150 линия повторяет цены закрытия с 1-го по 151-й бар. Сглаживание начинается на 152-м баре. Вес равен 2 / (первый период + 1) × (первый ATR / второй ATR). Из цены закрытия блок вычитает предыдущее значение EMA, умножает разность на вес и прибавляет результат к предыдущему значению EMA. Если второй ATR равен нулю, значение EMA не меняется.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Meaning" xml:space="preserve">
+    <value>After a quiet stretch, even one wide bar can increase the weight of the close. ATR measures the size of a move regardless of direction, so the EMA can also react faster to a brief pullback. If the weight exceeds one, the line can move past the close without a price reversal.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Meaning.en" xml:space="preserve">
+    <value>After a quiet stretch, even one wide bar can increase the weight of the close. ATR measures the size of a move regardless of direction, so the EMA can also react faster to a brief pullback. If the weight exceeds one, the line can move past the close without a price reversal.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Meaning.ru" xml:space="preserve">
+    <value>После затишья даже одна широкая свеча может увеличить вес цены закрытия. ATR учитывает размах движения в любую сторону, поэтому EMA может быстрее отреагировать и на короткий откат. Если вес превышает единицу, линия может перескочить через цену закрытия даже без разворота цены.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на ту же шкалу цены, что и свечи.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Name" xml:space="preserve">
+    <value>First ATR period</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Name.en" xml:space="preserve">
+    <value>First ATR period</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Name.ru" xml:space="preserve">
+    <value>Первый период ATR</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Description" xml:space="preserve">
+    <value>Period in bars for the first ATR and the base EMA weight. The default is 50. Choose a value from 1 to 60.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Description.en" xml:space="preserve">
+    <value>Period in bars for the first ATR and the base EMA weight. The default is 50. Choose a value from 1 to 60.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Description.ru" xml:space="preserve">
+    <value>Период в барах для первого ATR и базового веса цены в EMA. По умолчанию 50. Диапазон от 1 до 60.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Effect" xml:space="preserve">
+    <value>A shorter period increases the base weight and lets the first ATR respond faster to changes in true range.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Effect.en" xml:space="preserve">
+    <value>A shorter period increases the base weight and lets the first ATR respond faster to changes in true range.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod1.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем больше базовый вес цены закрытия и тем быстрее первый ATR реагирует на изменение истинного диапазона.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Name" xml:space="preserve">
+    <value>Second ATR period</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Name.en" xml:space="preserve">
+    <value>Second ATR period</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Name.ru" xml:space="preserve">
+    <value>Второй период ATR</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Description" xml:space="preserve">
+    <value>Period in bars for the second ATR, the denominator of the ratio. The default is 150. Choose a value from 1 to 200.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Description.en" xml:space="preserve">
+    <value>Period in bars for the second ATR, the denominator of the ratio. The default is 150. Choose a value from 1 to 200.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Description.ru" xml:space="preserve">
+    <value>Период в барах для второго ATR, на который блок делит первый. По умолчанию 150. Диапазон от 1 до 200.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Effect" xml:space="preserve">
+    <value>A longer period makes the second ATR respond more slowly and delays the first weighted calculation.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Effect.en" xml:space="preserve">
+    <value>A longer period makes the second ATR respond more slowly and delays the first weighted calculation.</value>
+  </data>
+  <data name="AtrAdaptiveEMA.AtrPeriod2.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем медленнее меняется второй ATR и тем позже блок начинает сглаживать цену.</value>
+  </data>
 </root>
