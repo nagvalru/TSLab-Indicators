@@ -7503,4 +7503,76 @@
   <data name="MomentumDoubleSlope.Xio.Effect.ru" xml:space="preserve">
     <value>При 0,01 наибольший вес получает темп изменения цены за Nio баров. При 0,5 веса для периодов Nio и Nio + 1 почти одинаковы. При 1 блок учитывает только темп за Nio + 1 бар.</value>
   </data>
+  <data name="OpenToLwma.Name" xml:space="preserve">
+    <value>Open Relative to LWMA</value>
+  </data>
+  <data name="OpenToLwma.Name.en" xml:space="preserve">
+    <value>Open Relative to LWMA</value>
+  </data>
+  <data name="OpenToLwma.Name.ru" xml:space="preserve">
+    <value>Цена открытия относительно LWMA</value>
+  </data>
+  <data name="OpenToLwma.Description" xml:space="preserve">
+    <value>Compares the opening price with a linearly weighted moving average (LWMA) of the midpoints between each bar’s high and low.</value>
+  </data>
+  <data name="OpenToLwma.Description.en" xml:space="preserve">
+    <value>Compares the opening price with a linearly weighted moving average (LWMA) of the midpoints between each bar’s high and low.</value>
+  </data>
+  <data name="OpenToLwma.Description.ru" xml:space="preserve">
+    <value>Сравнивает цену открытия с линейно-взвешенной скользящей средней (LWMA). Для каждой свечи блок берёт середину между её максимумом и минимумом.</value>
+  </data>
+  <data name="OpenToLwma.Formula" xml:space="preserve">
+    <value>(Open / LWMA((High + Low) / 2, LWMAperiod))⁵. The latest bar has the greatest weight.</value>
+  </data>
+  <data name="OpenToLwma.Formula.en" xml:space="preserve">
+    <value>(Open / LWMA((High + Low) / 2, LWMAperiod))⁵. The latest bar has the greatest weight.</value>
+  </data>
+  <data name="OpenToLwma.Formula.ru" xml:space="preserve">
+    <value>(Open / LWMA((High + Low) / 2, LWMAperiod))⁵. Наибольший вес получает последняя свеча.</value>
+  </data>
+  <data name="OpenToLwma.Meaning" xml:space="preserve">
+    <value>For positive prices, a reading above 1 means the bar opened above the average. A reading below 1 means it opened below the average. The average includes the high and low of that same bar.</value>
+  </data>
+  <data name="OpenToLwma.Meaning.en" xml:space="preserve">
+    <value>For positive prices, a reading above 1 means the bar opened above the average. A reading below 1 means it opened below the average. The average includes the high and low of that same bar.</value>
+  </data>
+  <data name="OpenToLwma.Meaning.ru" xml:space="preserve">
+    <value>При положительных ценах показание выше 1 означает, что цена открытия выше LWMA, а показание ниже 1 — что цена открытия ниже LWMA. В расчёт LWMA входят максимум и минимум этой же свечи.</value>
+  </data>
+  <data name="OpenToLwma.Plot" xml:space="preserve">
+    <value>Plot the line in a separate pane with a reference line at 1. The block returns NaN if there are too few bars for the selected period or if the LWMA is zero.</value>
+  </data>
+  <data name="OpenToLwma.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate pane with a reference line at 1. The block returns NaN if there are too few bars for the selected period or if the LWMA is zero.</value>
+  </data>
+  <data name="OpenToLwma.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель и добавьте уровень 1. Блок возвращает NaN, если для выбранного периода не хватает свечей или LWMA равна нулю.</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Name" xml:space="preserve">
+    <value>LWMA period</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Name.en" xml:space="preserve">
+    <value>LWMA period</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Name.ru" xml:space="preserve">
+    <value>Период LWMA</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Description" xml:space="preserve">
+    <value>The number of bars in the weighted average. Choose 1 to 25 bars in steps of 1. The default is 15.</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Description.en" xml:space="preserve">
+    <value>The number of bars in the weighted average. Choose 1 to 25 bars in steps of 1. The default is 15.</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта LWMA. Можно выбрать от 1 до 25 с шагом 1. По умолчанию 15.</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Effect" xml:space="preserve">
+    <value>With a shorter period, the latest bar has more influence on the LWMA. With a period of 1, the block compares the opening price with the midpoint of the same bar’s range.</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, the latest bar has more influence on the LWMA. With a period of 1, the block compares the opening price with the midpoint of the same bar’s range.</value>
+  </data>
+  <data name="OpenToLwma.LWMAperiod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее последняя свеча влияет на LWMA. При периоде 1 блок сравнивает цену открытия с серединой диапазона той же свечи.</value>
+  </data>
 </root>
