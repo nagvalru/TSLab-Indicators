@@ -4083,4 +4083,49 @@
   <data name="VariableBollingerUpper.Width.Effect.ru" xml:space="preserve">
     <value>Если увеличить ширину с 2 до 3, при том же периоде полоса поднимется ещё на одно стандартное отклонение. Если все значения в расчёте одинаковы, полоса по-прежнему совпадает со средним значением.</value>
   </data>
+  <data name="VariablePeriodEMA.Name" xml:space="preserve">
+    <value>Variable-Period EMA</value>
+  </data>
+  <data name="VariablePeriodEMA.Name.en" xml:space="preserve">
+    <value>Variable-Period EMA</value>
+  </data>
+  <data name="VariablePeriodEMA.Name.ru" xml:space="preserve">
+    <value>EMA с переменным периодом</value>
+  </data>
+  <data name="VariablePeriodEMA.Description" xml:space="preserve">
+    <value>Connect a numeric series to the first input and a series of periods to the second. On each bar the block returns the exponential moving average (EMA) for the specified period.</value>
+  </data>
+  <data name="VariablePeriodEMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series to the first input and a series of periods to the second. On each bar the block returns the exponential moving average (EMA) for the specified period.</value>
+  </data>
+  <data name="VariablePeriodEMA.Description.ru" xml:space="preserve">
+    <value>На первый вход подайте числовой ряд, на второй — период для каждого бара. Блок покажет значение экспоненциальной скользящей средней (EMA) с этим периодом.</value>
+  </data>
+  <data name="VariablePeriodEMA.Formula" xml:space="preserve">
+    <value>The block calculates a separate EMA for each period n. Each EMA starts at the first value in the series. On each subsequent bar, the block subtracts the previous EMA for period n from the current input. It multiplies the difference by 2 / (n + 1) and adds the result to that same previous EMA.</value>
+  </data>
+  <data name="VariablePeriodEMA.Formula.en" xml:space="preserve">
+    <value>The block calculates a separate EMA for each period n. Each EMA starts at the first value in the series. On each subsequent bar, the block subtracts the previous EMA for period n from the current input. It multiplies the difference by 2 / (n + 1) and adds the result to that same previous EMA.</value>
+  </data>
+  <data name="VariablePeriodEMA.Formula.ru" xml:space="preserve">
+    <value>Для каждого периода n блок рассчитывает отдельную EMA. На первом баре она равна первому значению ряда. На каждом следующем баре блок вычитает из текущего значения ряда предыдущее значение EMA с периодом n. Затем умножает разность на 2 / (n + 1) и прибавляет результат к предыдущему значению этой EMA.</value>
+  </data>
+  <data name="VariablePeriodEMA.Meaning" xml:space="preserve">
+    <value>The block rounds the period to the nearest integer. If the value is exactly halfway between two integers, it chooses the even one. If the result is below 1, it uses 1. With a period of 1, the block returns the current value of the first input.</value>
+  </data>
+  <data name="VariablePeriodEMA.Meaning.en" xml:space="preserve">
+    <value>The block rounds the period to the nearest integer. If the value is exactly halfway between two integers, it chooses the even one. If the result is below 1, it uses 1. With a period of 1, the block returns the current value of the first input.</value>
+  </data>
+  <data name="VariablePeriodEMA.Meaning.ru" xml:space="preserve">
+    <value>Блок округляет период до ближайшего целого числа. Если два целых числа одинаково близки, он выбирает чётное. Если после округления получилось меньше 1, блок берёт 1. При периоде 1 блок возвращает текущее значение первого входа.</value>
+  </data>
+  <data name="VariablePeriodEMA.Plot" xml:space="preserve">
+    <value>When the period changes from 50 to 100, the line switches to the 100-period EMA calculated from the first bar. This switch can cause a jump even if the price barely moves.</value>
+  </data>
+  <data name="VariablePeriodEMA.Plot.en" xml:space="preserve">
+    <value>When the period changes from 50 to 100, the line switches to the 100-period EMA calculated from the first bar. This switch can cause a jump even if the price barely moves.</value>
+  </data>
+  <data name="VariablePeriodEMA.Plot.ru" xml:space="preserve">
+    <value>Когда период меняется с 50 на 100, линия переходит на EMA с периодом 100, рассчитанную с первого бара. Поэтому на графике возможен скачок, даже если цена почти не изменилась.</value>
+  </data>
 </root>
