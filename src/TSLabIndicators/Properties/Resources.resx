@@ -5541,4 +5541,130 @@
   <data name="DoubleSimpleMA.DsmaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше на линию влияет предыдущее движение цены.</value>
   </data>
+  <data name="EhlersLeading.Name" xml:space="preserve">
+    <value>Ehlers Leading Indicator</value>
+  </data>
+  <data name="EhlersLeading.Name.en" xml:space="preserve">
+    <value>Ehlers Leading Indicator</value>
+  </data>
+  <data name="EhlersLeading.Name.ru" xml:space="preserve">
+    <value>Опережающий индикатор Элерса</value>
+  </data>
+  <data name="EhlersLeading.Description" xml:space="preserve">
+    <value>To calculate the main line, the block averages each bar’s high and low, adjusts this midpoint for recent changes in its value, and smooths the result. Both lines start at zero. Their values can change until the bar closes.</value>
+  </data>
+  <data name="EhlersLeading.Description.en" xml:space="preserve">
+    <value>To calculate the main line, the block averages each bar’s high and low, adjusts this midpoint for recent changes in its value, and smooths the result. Both lines start at zero. Their values can change until the bar closes.</value>
+  </data>
+  <data name="EhlersLeading.Description.ru" xml:space="preserve">
+    <value>Для основной линии блок берёт полусумму максимума и минимума бара, добавляет поправку на недавние изменения этой цены и сглаживает результат. Обе линии начинаются с нуля. До закрытия бара их значения могут меняться.</value>
+  </data>
+  <data name="EhlersLeading.Formula" xml:space="preserve">
+    <value>Both lines start at zero on the first bar and restart at zero after a gap in the input values. On subsequent bars, the block adjusts the midpoint for recent changes in that price and smooths the result to get the main line. The signal line averages the current midpoint and its own previous value.</value>
+  </data>
+  <data name="EhlersLeading.Formula.en" xml:space="preserve">
+    <value>Both lines start at zero on the first bar and restart at zero after a gap in the input values. On subsequent bars, the block adjusts the midpoint for recent changes in that price and smooths the result to get the main line. The signal line averages the current midpoint and its own previous value.</value>
+  </data>
+  <data name="EhlersLeading.Formula.ru" xml:space="preserve">
+    <value>На первом баре и на первом баре после пропуска в данных обе линии равны нулю. Затем для основной линии блок прибавляет к средней цене поправку, которая учитывает последние изменения этой цены, и сглаживает результат. Для сигнальной линии блок складывает среднюю цену текущего бара и предыдущее значение сигнальной линии и делит сумму пополам.</value>
+  </data>
+  <data name="EhlersLeading.Meaning" xml:space="preserve">
+    <value>In a steady uptrend, you can hold a long position while the main line stays above the signal line. With the default settings, the adjustment still reflects the earlier rise after a sharp reversal. By the time the main line crosses below the signal line, the price may have fallen considerably.</value>
+  </data>
+  <data name="EhlersLeading.Meaning.en" xml:space="preserve">
+    <value>In a steady uptrend, you can hold a long position while the main line stays above the signal line. With the default settings, the adjustment still reflects the earlier rise after a sharp reversal. By the time the main line crosses below the signal line, the price may have fallen considerably.</value>
+  </data>
+  <data name="EhlersLeading.Meaning.ru" xml:space="preserve">
+    <value>При устойчивом росте цены вы можете удерживать длинную позицию, пока основная линия выше сигнальной. При стандартных настройках поправка даже после резкого разворота ещё учитывает предшествующий рост. К тому времени, когда основная линия пересечёт сигнальную сверху вниз, цена уже может заметно снизиться.</value>
+  </data>
+  <data name="EhlersLeading.Plot" xml:space="preserve">
+    <value>Connect two copies of the block to the same instrument. Enable Signal line in the second block and plot both lines on the same scale as the candles. Load earlier bars to reduce the effect of the initial zeros.</value>
+  </data>
+  <data name="EhlersLeading.Plot.en" xml:space="preserve">
+    <value>Connect two copies of the block to the same instrument. Enable Signal line in the second block and plot both lines on the same scale as the candles. Load earlier bars to reduce the effect of the initial zeros.</value>
+  </data>
+  <data name="EhlersLeading.Plot.ru" xml:space="preserve">
+    <value>Подключите два блока к одному инструменту. Во втором блоке включите параметр «Сигнальная линия». Выведите обе линии на одну шкалу со свечами. Загрузите историю до начала видимого участка, чтобы ослабить влияние начальных нулей.</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Name" xml:space="preserve">
+    <value>Alpha 1</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Name.en" xml:space="preserve">
+    <value>Alpha 1</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Name.ru" xml:space="preserve">
+    <value>Альфа 1</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Description" xml:space="preserve">
+    <value>Controls how long past price changes affect the adjustment. The block uses the average of each bar’s high and low as the price. The default is 0.25. Values range from 0.01 to 1.</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Description.en" xml:space="preserve">
+    <value>Controls how long past price changes affect the adjustment. The block uses the average of each bar’s high and low as the price. The default is 0.25. Values range from 0.01 to 1.</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Description.ru" xml:space="preserve">
+    <value>Определяет, как долго блок учитывает прошлые изменения цены при расчёте поправки. За цену блок берёт полусумму максимума и минимума бара. По умолчанию 0,25. Диапазон от 0,01 до 1.</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Effect" xml:space="preserve">
+    <value>A lower value gives earlier moves more influence. After a rise stops, the main line can stay above price longer.</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Effect.en" xml:space="preserve">
+    <value>A lower value gives earlier moves more influence. After a rise stops, the main line can stay above price longer.</value>
+  </data>
+  <data name="EhlersLeading.Alpha1.Effect.ru" xml:space="preserve">
+    <value>Чем меньше значение, тем сильнее влияют предыдущие движения. После остановки роста основная линия может дольше оставаться выше цены.</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Name" xml:space="preserve">
+    <value>Alpha 2</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Name.en" xml:space="preserve">
+    <value>Alpha 2</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Name.ru" xml:space="preserve">
+    <value>Альфа 2</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Description" xml:space="preserve">
+    <value>Sets the weight of the current adjusted midpoint when smoothing the main line. The default is 0.33. Values range from 0.01 to 1.</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Description.en" xml:space="preserve">
+    <value>Sets the weight of the current adjusted midpoint when smoothing the main line. The default is 0.33. Values range from 0.01 to 1.</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Description.ru" xml:space="preserve">
+    <value>Задаёт вес средней цены текущего бара с учётом поправки при сглаживании основной линии. По умолчанию 0,33. Диапазон от 0,01 до 1.</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Effect" xml:space="preserve">
+    <value>A higher value makes the main line respond faster to a change in direction and to brief price spikes.</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Effect.en" xml:space="preserve">
+    <value>A higher value makes the main line respond faster to a change in direction and to brief price spikes.</value>
+  </data>
+  <data name="EhlersLeading.Alpha2.Effect.ru" xml:space="preserve">
+    <value>Чем больше значение, тем быстрее основная линия реагирует на смену направления и на кратковременные скачки цены.</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Description" xml:space="preserve">
+    <value>This setting is off by default, so the block returns the main line. Turn it on to get the signal line, which smooths the unadjusted midpoint between each bar’s high and low with a fixed weight of 0.5.</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Description.en" xml:space="preserve">
+    <value>This setting is off by default, so the block returns the main line. Turn it on to get the signal line, which smooths the unadjusted midpoint between each bar’s high and low with a fixed weight of 0.5.</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Description.ru" xml:space="preserve">
+    <value>По умолчанию параметр выключен и блок возвращает основную линию. Если включить параметр, блок вернёт сигнальную линию. Для её расчёта блок берёт полусумму максимума и минимума бара без поправки и сглаживает её с постоянным коэффициентом 0,5.</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Effect" xml:space="preserve">
+    <value>Alpha 1 and Alpha 2 affect only the main line.</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Effect.en" xml:space="preserve">
+    <value>Alpha 1 and Alpha 2 affect only the main line.</value>
+  </data>
+  <data name="EhlersLeading.SignalLine.Effect.ru" xml:space="preserve">
+    <value>Альфа 1 и Альфа 2 влияют только на основную линию.</value>
+  </data>
 </root>
