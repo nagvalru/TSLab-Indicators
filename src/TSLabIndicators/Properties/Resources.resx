@@ -5271,4 +5271,103 @@
   <data name="CandleAverage.Length.Effect.ru" xml:space="preserve">
     <value>Чем длиннее период, тем дольше прежние значения влияют на баланс после разворота цены.</value>
   </data>
+  <data name="CorrectedMA.Name" xml:space="preserve">
+    <value>Corrected Moving Average</value>
+  </data>
+  <data name="CorrectedMA.Name.en" xml:space="preserve">
+    <value>Corrected Moving Average</value>
+  </data>
+  <data name="CorrectedMA.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя с поправкой на разброс</value>
+  </data>
+  <data name="CorrectedMA.Description" xml:space="preserve">
+    <value>The line stays flat if the gap between its previous level and the base moving average is no greater than one standard deviation of the input values. If the gap is larger, the line moves toward the base moving average.</value>
+  </data>
+  <data name="CorrectedMA.Description.en" xml:space="preserve">
+    <value>The line stays flat if the gap between its previous level and the base moving average is no greater than one standard deviation of the input values. If the gap is larger, the line moves toward the base moving average.</value>
+  </data>
+  <data name="CorrectedMA.Description.ru" xml:space="preserve">
+    <value>Линия остаётся на месте, пока расстояние от её прежнего уровня до базовой скользящей средней не превышает одного стандартного отклонения входных значений. При большем расстоянии линия сдвигается к базовой скользящей средней.</value>
+  </data>
+  <data name="CorrectedMA.Formula" xml:space="preserve">
+    <value>N is the period in bars. The block sums the squared deviations of the last N values from their mean, divides by N − 1 and takes the square root. The larger the gap relative to this threshold, the greater the fraction of the gap the line closes.</value>
+  </data>
+  <data name="CorrectedMA.Formula.en" xml:space="preserve">
+    <value>N is the period in bars. The block sums the squared deviations of the last N values from their mean, divides by N − 1 and takes the square root. The larger the gap relative to this threshold, the greater the fraction of the gap the line closes.</value>
+  </data>
+  <data name="CorrectedMA.Formula.ru" xml:space="preserve">
+    <value>N — период в барах. Блок делит сумму квадратов отклонений N значений от их среднего на N − 1 и извлекает квадратный корень. Чем больше расстояние до базовой средней относительно этого порога, тем большую долю расстояния проходит линия.</value>
+  </data>
+  <data name="CorrectedMA.Meaning" xml:space="preserve">
+    <value>The block returns zero on bar 1. On bars 2 through N, it returns the base moving average unless you select method 2, which gives zero. The adjustment starts on bar N + 1. The block returns NaN for a missing input and restarts at zero on the next valid bar.</value>
+  </data>
+  <data name="CorrectedMA.Meaning.en" xml:space="preserve">
+    <value>The block returns zero on bar 1. On bars 2 through N, it returns the base moving average unless you select method 2, which gives zero. The adjustment starts on bar N + 1. The block returns NaN for a missing input and restarts at zero on the next valid bar.</value>
+  </data>
+  <data name="CorrectedMA.Meaning.ru" xml:space="preserve">
+    <value>На первом баре блок возвращает ноль. Со второго по N-й бар он показывает базовую скользящую среднюю, а при методе 2 — ноль. Поправка действует с бара N + 1. При пропуске блок возвращает NaN. На первом баре с данными после пропуска расчёт начинается с нуля.</value>
+  </data>
+  <data name="CorrectedMA.Plot" xml:space="preserve">
+    <value>For closing prices, plot the line on the price scale. When the range widens, the line can lag even after a sharp move.</value>
+  </data>
+  <data name="CorrectedMA.Plot.en" xml:space="preserve">
+    <value>For closing prices, plot the line on the price scale. When the range widens, the line can lag even after a sharp move.</value>
+  </data>
+  <data name="CorrectedMA.Plot.ru" xml:space="preserve">
+    <value>Если на вход подана цена закрытия, выведите линию на шкале цены. При расширении диапазона линия может запаздывать даже после резкого движения.</value>
+  </data>
+  <data name="CorrectedMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="CorrectedMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="CorrectedMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="CorrectedMA.Period.Description" xml:space="preserve">
+    <value>Number of bars used for the average and the standard deviation. The default is 30. Values range from 10 to 60.</value>
+  </data>
+  <data name="CorrectedMA.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used for the average and the standard deviation. The default is 30. Values range from 10 to 60.</value>
+  </data>
+  <data name="CorrectedMA.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта средней и разброса. По умолчанию 30, допустимо от 10 до 60.</value>
+  </data>
+  <data name="CorrectedMA.Period.Effect" xml:space="preserve">
+    <value>A longer period keeps sharp swings in the calculation longer. They affect the standard deviation, which sets the threshold for moving the line.</value>
+  </data>
+  <data name="CorrectedMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period keeps sharp swings in the calculation longer. They affect the standard deviation, which sets the threshold for moving the line.</value>
+  </data>
+  <data name="CorrectedMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше резкие колебания влияют на стандартное отклонение, которое задаёт порог для сдвига линии.</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Name" xml:space="preserve">
+    <value>Averaging method</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Name.en" xml:space="preserve">
+    <value>Averaging method</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Name.ru" xml:space="preserve">
+    <value>Метод расчёта средней</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Description" xml:space="preserve">
+    <value>0 selects a simple average, 1 an exponential average, 2 a smoothed average using the previous window, 3 a linearly weighted average and 4 the linear regression endpoint. The default is 0.</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Description.en" xml:space="preserve">
+    <value>0 selects a simple average, 1 an exponential average, 2 a smoothed average using the previous window, 3 a linearly weighted average and 4 the linear regression endpoint. The default is 0.</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Description.ru" xml:space="preserve">
+    <value>0 — простая средняя, 1 — экспоненциальная, 2 — сглаженная с учётом предыдущего окна, 3 — линейно-взвешенная, 4 — конечная точка линейной регрессии. По умолчанию 0.</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Effect" xml:space="preserve">
+    <value>The method changes the base average. The threshold always depends on the spread of the input values.</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Effect.en" xml:space="preserve">
+    <value>The method changes the base average. The threshold always depends on the spread of the input values.</value>
+  </data>
+  <data name="CorrectedMA.MaMethod.Effect.ru" xml:space="preserve">
+    <value>Метод меняет базовую среднюю. Порог во всех случаях зависит от разброса входных значений.</value>
+  </data>
 </root>
