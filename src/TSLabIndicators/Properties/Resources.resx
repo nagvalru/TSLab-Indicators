@@ -4218,4 +4218,49 @@
   <data name="VariablePeriodRSI.Plot.ru" xml:space="preserve">
     <value>Выведите RSI на отдельную панель графика. При смене периода линия может резко сдвинуться, даже если цена почти не изменилась. Блок округляет период до ближайшего целого числа. Если период лежит ровно посередине между двумя целыми числами, блок выбирает чётное число. Если результат меньше 1, блок использует 1.</value>
   </data>
+  <data name="VariablePeriodStDev.Name" xml:space="preserve">
+    <value>Variable-Period Standard Deviation</value>
+  </data>
+  <data name="VariablePeriodStDev.Name.en" xml:space="preserve">
+    <value>Variable-Period Standard Deviation</value>
+  </data>
+  <data name="VariablePeriodStDev.Name.ru" xml:space="preserve">
+    <value>Стандартное отклонение с переменным периодом</value>
+  </data>
+  <data name="VariablePeriodStDev.Description" xml:space="preserve">
+    <value>Standard deviation measures the spread of values around their mean. Connect a numeric series to the first input and a period series of the same length to the second. The result uses the same units as the first input.</value>
+  </data>
+  <data name="VariablePeriodStDev.Description.en" xml:space="preserve">
+    <value>Standard deviation measures the spread of values around their mean. Connect a numeric series to the first input and a period series of the same length to the second. The result uses the same units as the first input.</value>
+  </data>
+  <data name="VariablePeriodStDev.Description.ru" xml:space="preserve">
+    <value>Стандартное отклонение показывает, насколько сильно значения разбросаны вокруг среднего. На первый вход подайте числовой ряд, на второй — ряд периодов той же длины. Результат выражен в тех же единицах, что и исходные значения.</value>
+  </data>
+  <data name="VariablePeriodStDev.Formula" xml:space="preserve">
+    <value>The block uses the last m values, including the current one. Here m is the period or the number of available bars, whichever is smaller. If m = 1, the block returns 0. If m &gt; 1, it sums the squared differences from the mean, divides by m − 1 and takes the square root.</value>
+  </data>
+  <data name="VariablePeriodStDev.Formula.en" xml:space="preserve">
+    <value>The block uses the last m values, including the current one. Here m is the period or the number of available bars, whichever is smaller. If m = 1, the block returns 0. If m &gt; 1, it sums the squared differences from the mean, divides by m − 1 and takes the square root.</value>
+  </data>
+  <data name="VariablePeriodStDev.Formula.ru" xml:space="preserve">
+    <value>Блок берёт последние m значений, включая текущее. Число m равно периоду или числу доступных баров, если их меньше. При m = 1 результат равен 0. При m &gt; 1 блок складывает квадраты отклонений от среднего арифметического, делит сумму на m − 1 и извлекает квадратный корень.</value>
+  </data>
+  <data name="VariablePeriodStDev.Meaning" xml:space="preserve">
+    <value>On each bar, the block rounds the period to the nearest integer. If the period falls exactly halfway between two integers, the block chooses the even one. If the result is less than 1, the block uses 1.</value>
+  </data>
+  <data name="VariablePeriodStDev.Meaning.en" xml:space="preserve">
+    <value>On each bar, the block rounds the period to the nearest integer. If the period falls exactly halfway between two integers, the block chooses the even one. If the result is less than 1, the block uses 1.</value>
+  </data>
+  <data name="VariablePeriodStDev.Meaning.ru" xml:space="preserve">
+    <value>На каждом баре блок округляет период до ближайшего целого числа. Если два соседних целых числа одинаково близки, блок выбирает чётное. Если после округления получилось меньше 1, блок использует 1.</value>
+  </data>
+  <data name="VariablePeriodStDev.Plot" xml:space="preserve">
+    <value>Plot the result in a separate pane. A longer period can bring earlier price swings back into the calculation. Depending on which values are added, standard deviation may rise, fall or stay the same.</value>
+  </data>
+  <data name="VariablePeriodStDev.Plot.en" xml:space="preserve">
+    <value>Plot the result in a separate pane. A longer period can bring earlier price swings back into the calculation. Depending on which values are added, standard deviation may rise, fall or stay the same.</value>
+  </data>
+  <data name="VariablePeriodStDev.Plot.ru" xml:space="preserve">
+    <value>Выведите результат на отдельную панель графика. Если увеличить период, в расчёт могут снова попасть прошлые колебания цены. В зависимости от того, какие значения добавятся, стандартное отклонение может вырасти, уменьшиться или остаться прежним.</value>
+  </data>
 </root>

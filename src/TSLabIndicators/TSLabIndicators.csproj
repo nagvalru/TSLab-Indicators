@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.41.0.0</FileVersion>
-    <Version>1.41.0</Version>
+    <FileVersion>1.42.0.0</FileVersion>
+    <Version>1.42.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -59,6 +59,7 @@
     <Compile Include="..\..\Indicators\VariablePeriodEMA\VariablePeriodEMA.cs" />
     <Compile Include="..\..\Indicators\VariablePeriodMACD\VariablePeriodMACD.cs" />
     <Compile Include="..\..\Indicators\VariablePeriodRSI\VariablePeriodRSI.cs" />
+    <Compile Include="..\..\Indicators\VariablePeriodStDev\VariablePeriodStDev.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />
