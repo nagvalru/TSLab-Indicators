@@ -6351,4 +6351,130 @@
   <data name="AdaptiveTrendLine.DrawSATL.Effect.ru" xml:space="preserve">
     <value>SATL слабее реагирует на кратковременные колебания цены, чем FATL. В расчёте обеих линий есть отрицательные коэффициенты. Поэтому после резкого движения каждая линия может оказаться выше максимальной или ниже минимальной цены за период расчёта.</value>
   </data>
+  <data name="FirMovingAverage.Name" xml:space="preserve">
+    <value>FIR Moving Average</value>
+  </data>
+  <data name="FirMovingAverage.Name.en" xml:space="preserve">
+    <value>FIR Moving Average</value>
+  </data>
+  <data name="FirMovingAverage.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя FIR</value>
+  </data>
+  <data name="FirMovingAverage.Description" xml:space="preserve">
+    <value>Smooths a numeric series. By default, the block returns the input for the first 15 bars. Starting on bar 16, it calculates a weighted average of the latest 15 values. The current value can change until the bar closes. Closed-bar values stay the same if the inputs, settings, and start of the series are unchanged.</value>
+  </data>
+  <data name="FirMovingAverage.Description.en" xml:space="preserve">
+    <value>Smooths a numeric series. By default, the block returns the input for the first 15 bars. Starting on bar 16, it calculates a weighted average of the latest 15 values. The current value can change until the bar closes. Closed-bar values stay the same if the inputs, settings, and start of the series are unchanged.</value>
+  </data>
+  <data name="FirMovingAverage.Description.ru" xml:space="preserve">
+    <value>Сглаживает числовой ряд. По умолчанию на первых 15 барах блок возвращает входные значения. С 16-го бара он рассчитывает взвешенную среднюю по последним 15 значениям. Пока бар открыт, результат может меняться. На закрытых барах он сохраняется, если настройки, входные данные и начало истории остаются прежними.</value>
+  </data>
+  <data name="FirMovingAverage.Formula" xml:space="preserve">
+    <value>The filter length N determines how many values the block uses. It multiplies each of the latest N values by its weight and adds the products. The weights sum to one.</value>
+  </data>
+  <data name="FirMovingAverage.Formula.en" xml:space="preserve">
+    <value>The filter length N determines how many values the block uses. It multiplies each of the latest N values by its weight and adds the products. The weights sum to one.</value>
+  </data>
+  <data name="FirMovingAverage.Formula.ru" xml:space="preserve">
+    <value>Длина фильтра N задаёт число значений в расчёте. Блок умножает каждое из последних N значений на соответствующий вес и складывает результаты. Сумма весов равна единице.</value>
+  </data>
+  <data name="FirMovingAverage.Meaning" xml:space="preserve">
+    <value>With the default settings, prices from seven and eight bars ago carry the most weight. That’s why the line can keep rising after the price starts to fall.</value>
+  </data>
+  <data name="FirMovingAverage.Meaning.en" xml:space="preserve">
+    <value>With the default settings, prices from seven and eight bars ago carry the most weight. That’s why the line can keep rising after the price starts to fall.</value>
+  </data>
+  <data name="FirMovingAverage.Meaning.ru" xml:space="preserve">
+    <value>При настройках по умолчанию сильнее всего на результат влияют цены за 7 и 8 баров до текущего. Поэтому линия может продолжать расти, когда цена уже падает.</value>
+  </data>
+  <data name="FirMovingAverage.Plot" xml:space="preserve">
+    <value>Plot the FIR moving average and the price on the same scale. Compare how the line responds to a brief pullback and to a sustained decline.</value>
+  </data>
+  <data name="FirMovingAverage.Plot.en" xml:space="preserve">
+    <value>Plot the FIR moving average and the price on the same scale. Compare how the line responds to a brief pullback and to a sustained decline.</value>
+  </data>
+  <data name="FirMovingAverage.Plot.ru" xml:space="preserve">
+    <value>Выведите на график линию скользящей средней FIR и цену на одной шкале. Сравните, как линия реагирует на короткий откат и на затяжное снижение цены.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Description" xml:space="preserve">
+    <value>Controls how strongly the filter smooths short-term fluctuations. The range is 3 to 15. The default is 7.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Description.en" xml:space="preserve">
+    <value>Controls how strongly the filter smooths short-term fluctuations. The range is 3 to 15. The default is 7.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Description.ru" xml:space="preserve">
+    <value>Определяет, насколько сильно фильтр сглаживает кратковременные колебания. Допустимы значения от 3 до 15, по умолчанию 7.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Effect" xml:space="preserve">
+    <value>A longer period generally smooths out more short-term fluctuations. The Filter length setting determines how many values the block uses.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Effect.en" xml:space="preserve">
+    <value>A longer period generally smooths out more short-term fluctuations. The Filter length setting determines how many values the block uses.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем сильнее фильтр обычно сглаживает быстрые колебания. Число значений в расчёте задаёт параметр «Длина фильтра».</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Description" xml:space="preserve">
+    <value>Sets the number of bars in the calculation. The range is 7 to 25 in steps of 2. The default is 15. The block rounds even values up to the next odd number.</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Description.en" xml:space="preserve">
+    <value>Sets the number of bars in the calculation. The range is 7 to 25 in steps of 2. The default is 15. The block rounds even values up to the next odd number.</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Description.ru" xml:space="preserve">
+    <value>Задаёт число баров в расчёте. Диапазон от 7 до 25 с шагом 2, по умолчанию 15. Чётное значение блок увеличивает на единицу.</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Effect" xml:space="preserve">
+    <value>With a shorter filter, the line usually turns sooner but may also react to brief pullbacks. If the filter length after rounding is N, the block returns the input for the first N bars and starts smoothing on bar N + 1.</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Effect.en" xml:space="preserve">
+    <value>With a shorter filter, the line usually turns sooner but may also react to brief pullbacks. If the filter length after rounding is N, the block returns the input for the first N bars and starts smoothing on bar N + 1.</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Effect.ru" xml:space="preserve">
+    <value>Чем короче фильтр, тем раньше обычно поворачивает линия, но она может реагировать и на короткие откаты. Если длина фильтра после округления равна N, на первых N барах блок возвращает входные значения, а с бара N + 1 начинает сглаживание.</value>
+  </data>
+  <data name="FirMovingAverage.Window.Description" xml:space="preserve">
+    <value>Controls how the filter distributes the weights across bars. Choose 1 for rectangular, 2 for Hann, 3 for Hamming, 4 for Blackman (default), or 5 for Blackman–Harris.</value>
+  </data>
+  <data name="FirMovingAverage.Window.Description.en" xml:space="preserve">
+    <value>Controls how the filter distributes the weights across bars. Choose 1 for rectangular, 2 for Hann, 3 for Hamming, 4 for Blackman (default), or 5 for Blackman–Harris.</value>
+  </data>
+  <data name="FirMovingAverage.Window.Description.ru" xml:space="preserve">
+    <value>Определяет, как фильтр распределяет веса между барами. 1 — прямоугольное окно, 2 — окно Ханна, 3 — Хэмминга, 4 — Блэкмана (по умолчанию), 5 — Блэкмана — Харриса.</value>
+  </data>
+  <data name="FirMovingAverage.Window.Effect" xml:space="preserve">
+    <value>With a Blackman window, the oldest and newest prices in the calculation have less influence on the result than with a rectangular window.</value>
+  </data>
+  <data name="FirMovingAverage.Window.Effect.en" xml:space="preserve">
+    <value>With a Blackman window, the oldest and newest prices in the calculation have less influence on the result than with a rectangular window.</value>
+  </data>
+  <data name="FirMovingAverage.Window.Effect.ru" xml:space="preserve">
+    <value>При выборе окна Блэкмана самые старые и самые новые цены в расчёте влияют на результат меньше, чем при выборе прямоугольного окна.</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Name" xml:space="preserve">
+    <value>Filter period</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Name.en" xml:space="preserve">
+    <value>Filter period</value>
+  </data>
+  <data name="FirMovingAverage.Periods.Name.ru" xml:space="preserve">
+    <value>Период фильтра</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Name" xml:space="preserve">
+    <value>Filter length</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Name.en" xml:space="preserve">
+    <value>Filter length</value>
+  </data>
+  <data name="FirMovingAverage.Taps.Name.ru" xml:space="preserve">
+    <value>Длина фильтра</value>
+  </data>
+  <data name="FirMovingAverage.Window.Name" xml:space="preserve">
+    <value>Window type</value>
+  </data>
+  <data name="FirMovingAverage.Window.Name.en" xml:space="preserve">
+    <value>Window type</value>
+  </data>
+  <data name="FirMovingAverage.Window.Name.ru" xml:space="preserve">
+    <value>Тип окна</value>
+  </data>
 </root>
