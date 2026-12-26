@@ -3309,4 +3309,184 @@
   <data name="AMkA.Pow.Effect.ru" xml:space="preserve">
     <value>На каждом баре средняя сдвигается от своего предыдущего значения к текущему значению ряда. Чем выше степень, тем меньшую долю этого расстояния она проходит. При степени 1 коэффициент не меняется.</value>
   </data>
+  <data name="AMkADown.Name" xml:space="preserve">
+    <value>Adaptive Average Decline</value>
+  </data>
+  <data name="AMkADown.Name.en" xml:space="preserve">
+    <value>Adaptive Average Decline</value>
+  </data>
+  <data name="AMkADown.Name.ru" xml:space="preserve">
+    <value>Снижение адаптивной средней</value>
+  </data>
+  <data name="AMkADown.Description" xml:space="preserve">
+    <value>The block marks bars where the adaptive average falls by more than a threshold. The threshold depends on the spread of the changes in the average and on the multiplier you choose.</value>
+  </data>
+  <data name="AMkADown.Description.en" xml:space="preserve">
+    <value>The block marks bars where the adaptive average falls by more than a threshold. The threshold depends on the spread of the changes in the average and on the multiplier you choose.</value>
+  </data>
+  <data name="AMkADown.Description.ru" xml:space="preserve">
+    <value>Блок отмечает бары, на которых величина снижения адаптивной средней превышает порог. Порог зависит от разброса изменений самой средней и выбранного множителя.</value>
+  </data>
+  <data name="AMkADown.Formula" xml:space="preserve">
+    <value>To calculate the threshold, the block stores N changes in the average, where N is the efficiency period. All N entries start at zero. Each new change replaces the first zero or, if none remain, the oldest change. The block takes the square root of the sum of squared deviations from the mean of all N entries, including zeros, divides by N and applies the threshold multiplier.</value>
+  </data>
+  <data name="AMkADown.Formula.en" xml:space="preserve">
+    <value>To calculate the threshold, the block stores N changes in the average, where N is the efficiency period. All N entries start at zero. Each new change replaces the first zero or, if none remain, the oldest change. The block takes the square root of the sum of squared deviations from the mean of all N entries, including zeros, divides by N and applies the threshold multiplier.</value>
+  </data>
+  <data name="AMkADown.Formula.ru" xml:space="preserve">
+    <value>Для расчёта порога блок хранит N изменений средней, где N — период эффективности. Сначала все N значений равны нулю. Разность между текущим и предыдущим значениями средней заменяет первый ноль, а если нулей нет — самую раннюю разность. Блок учитывает все N значений, включая нули. Он берёт корень из суммы квадратов отклонений от их среднего, делит результат на N и умножает на множитель порога.</value>
+  </data>
+  <data name="AMkADown.Meaning" xml:space="preserve">
+    <value>The block returns zero for the first N + 2 bars, where N is the efficiency period. After that, it returns the current average only if the drop exceeds the threshold. Otherwise it returns zero, even if the drop equals the threshold. A zero alone does not tell you whether the average rose or fell.</value>
+  </data>
+  <data name="AMkADown.Meaning.en" xml:space="preserve">
+    <value>The block returns zero for the first N + 2 bars, where N is the efficiency period. After that, it returns the current average only if the drop exceeds the threshold. Otherwise it returns zero, even if the drop equals the threshold. A zero alone does not tell you whether the average rose or fell.</value>
+  </data>
+  <data name="AMkADown.Meaning.ru" xml:space="preserve">
+    <value>Первые N + 2 значения равны нулю, где N — период эффективности. Затем блок возвращает текущее значение средней, только если величина снижения превышает порог. В остальных случаях, включая равенство порогу, результат равен нулю. По нулю на выходе нельзя определить, росла средняя или снижалась.</value>
+  </data>
+  <data name="AMkADown.Plot" xml:space="preserve">
+    <value>Connect closing prices and plot the output as dots on the price scale. Exclude the dots from autoscaling so zeros do not compress the candles.</value>
+  </data>
+  <data name="AMkADown.Plot.en" xml:space="preserve">
+    <value>Connect closing prices and plot the output as dots on the price scale. Exclude the dots from autoscaling so zeros do not compress the candles.</value>
+  </data>
+  <data name="AMkADown.Plot.ru" xml:space="preserve">
+    <value>Подключите цены закрытия и выведите результат точками на той же шкале, что и свечи. Исключите точки из автоматического масштабирования, чтобы из-за нулей свечи не сжимались по вертикали.</value>
+  </data>
+  <data name="AMkADown.dK.Name" xml:space="preserve">
+    <value>Threshold multiplier</value>
+  </data>
+  <data name="AMkADown.dK.Name.en" xml:space="preserve">
+    <value>Threshold multiplier</value>
+  </data>
+  <data name="AMkADown.dK.Name.ru" xml:space="preserve">
+    <value>Множитель порога</value>
+  </data>
+  <data name="AMkADown.dK.Description" xml:space="preserve">
+    <value>The block multiplies the threshold calculated from changes in the average by this number.</value>
+  </data>
+  <data name="AMkADown.dK.Description.en" xml:space="preserve">
+    <value>The block multiplies the threshold calculated from changes in the average by this number.</value>
+  </data>
+  <data name="AMkADown.dK.Description.ru" xml:space="preserve">
+    <value>Блок умножает на это число порог, рассчитанный по изменениям средней.</value>
+  </data>
+  <data name="AMkADown.dK.Effect" xml:space="preserve">
+    <value>Increase the multiplier to select steeper declines. The average itself stays the same.</value>
+  </data>
+  <data name="AMkADown.dK.Effect.en" xml:space="preserve">
+    <value>Increase the multiplier to select steeper declines. The average itself stays the same.</value>
+  </data>
+  <data name="AMkADown.dK.Effect.ru" xml:space="preserve">
+    <value>Увеличьте множитель, чтобы отобрать более сильные снижения. Сама средняя останется прежней.</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Name" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Name.en" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Name.ru" xml:space="preserve">
+    <value>Период эффективности</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Description" xml:space="preserve">
+    <value>The number of bar-to-bar changes used to calculate the efficiency ratio.</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Description.en" xml:space="preserve">
+    <value>The number of bar-to-bar changes used to calculate the efficiency ratio.</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Description.ru" xml:space="preserve">
+    <value>Число изменений от бара к бару, по которым индикатор рассчитывает эффективность движения.</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Effect" xml:space="preserve">
+    <value>A longer period includes more changes in the threshold calculation. The block returns zero for the first N + 2 bars, where N is the selected period.</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Effect.en" xml:space="preserve">
+    <value>A longer period includes more changes in the threshold calculation. The block returns zero for the first N + 2 bars, where N is the selected period.</value>
+  </data>
+  <data name="AMkADown.PeriodAMA.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт порога входит больше изменений. Блок возвращает ноль на первых N + 2 барах, где N — выбранный период.</value>
+  </data>
+  <data name="AMkADown.NFast.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMkADown.NFast.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMkADown.NFast.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="AMkADown.NFast.Description" xml:space="preserve">
+    <value>For a sustained move in one direction, the smoothing factor approaches 2 / (fast period + 1).</value>
+  </data>
+  <data name="AMkADown.NFast.Description.en" xml:space="preserve">
+    <value>For a sustained move in one direction, the smoothing factor approaches 2 / (fast period + 1).</value>
+  </data>
+  <data name="AMkADown.NFast.Description.ru" xml:space="preserve">
+    <value>При движении в одну сторону коэффициент сглаживания приближается к значению 2 / (быстрый период + 1).</value>
+  </data>
+  <data name="AMkADown.NFast.Effect" xml:space="preserve">
+    <value>A shorter fast period makes the average respond more quickly to a sustained move.</value>
+  </data>
+  <data name="AMkADown.NFast.Effect.en" xml:space="preserve">
+    <value>A shorter fast period makes the average respond more quickly to a sustained move.</value>
+  </data>
+  <data name="AMkADown.NFast.Effect.ru" xml:space="preserve">
+    <value>Чем меньше быстрый период, тем быстрее средняя реагирует на устойчивое движение.</value>
+  </data>
+  <data name="AMkADown.NSlow.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMkADown.NSlow.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMkADown.NSlow.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="AMkADown.NSlow.Description" xml:space="preserve">
+    <value>When the input ends the period where it started, the smoothing factor is 2 / (slow period + 1).</value>
+  </data>
+  <data name="AMkADown.NSlow.Description.en" xml:space="preserve">
+    <value>When the input ends the period where it started, the smoothing factor is 2 / (slow period + 1).</value>
+  </data>
+  <data name="AMkADown.NSlow.Description.ru" xml:space="preserve">
+    <value>Если в конце периода значение ряда такое же, как в начале, коэффициент сглаживания равен 2 / (медленный период + 1).</value>
+  </data>
+  <data name="AMkADown.NSlow.Effect" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth price moves on the average.</value>
+  </data>
+  <data name="AMkADown.NSlow.Effect.en" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth price moves on the average.</value>
+  </data>
+  <data name="AMkADown.NSlow.Effect.ru" xml:space="preserve">
+    <value>Чем больше медленный период, тем слабее средняя реагирует на колебания цены с возвратом к исходному уровню.</value>
+  </data>
+  <data name="AMkADown.Pow.Name" xml:space="preserve">
+    <value>Smoothing exponent</value>
+  </data>
+  <data name="AMkADown.Pow.Name.en" xml:space="preserve">
+    <value>Smoothing exponent</value>
+  </data>
+  <data name="AMkADown.Pow.Name.ru" xml:space="preserve">
+    <value>Степень сглаживания</value>
+  </data>
+  <data name="AMkADown.Pow.Description" xml:space="preserve">
+    <value>The power applied to the smoothing factor before the average updates. The default is 2, which squares the factor.</value>
+  </data>
+  <data name="AMkADown.Pow.Description.en" xml:space="preserve">
+    <value>The power applied to the smoothing factor before the average updates. The default is 2, which squares the factor.</value>
+  </data>
+  <data name="AMkADown.Pow.Description.ru" xml:space="preserve">
+    <value>Степень, в которую блок возводит коэффициент перед обновлением средней. По умолчанию блок берёт квадрат коэффициента.</value>
+  </data>
+  <data name="AMkADown.Pow.Effect" xml:space="preserve">
+    <value>A higher exponent makes the average move a smaller fraction of the way from its previous value toward the current input. An exponent of 1 leaves the factor unchanged.</value>
+  </data>
+  <data name="AMkADown.Pow.Effect.en" xml:space="preserve">
+    <value>A higher exponent makes the average move a smaller fraction of the way from its previous value toward the current input. An exponent of 1 leaves the factor unchanged.</value>
+  </data>
+  <data name="AMkADown.Pow.Effect.ru" xml:space="preserve">
+    <value>На каждом баре средняя сдвигается от своего предыдущего значения к текущему значению ряда. Чем выше степень, тем меньшую долю этого расстояния она проходит. При степени 1 коэффициент не меняется.</value>
+  </data>
 </root>
