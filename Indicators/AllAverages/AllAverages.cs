@@ -80,7 +80,7 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
             11 => Regularized(source, n, a),
             12 => GaussianFilter(source, n, Math.Clamp(a == 0 ? 2 : Round(a), 1, 12)),
             13 => Kalman(source, a <= 0 ? 1 : a, b <= 0 ? 1 : b),
-            14 => Momentum(source, a <= 0 ? 0.1 : a),
+            14 => Momentum(source, a),
             15 => Natural(source, n, a <= 0 ? 1 : Round(a)),
             16 => NonLag(source, n, a, b),
             17 => Quick(source, n),
@@ -285,10 +285,48 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
 
     private static double[] Momentum(IList<double> x, double factor)
     {
-        var y = new double[x.Count];
+        // Method 14 shares MaParam1 with other methods. Zero selects the MEMA
+        // default. Only this method uses the original factor range 0.01..1.
+        factor = !double.IsFinite(factor) || factor <= 0 ? 0.1 : Math.Clamp(factor, 0.01, 1);
         double persistence = 1 - Math.Sqrt(factor);
+        var y = new double[x.Count];
+        int start = 0;
         for (int i = 0; i < y.Length; i++)
-            y[i] = i < 2 ? x[i] : factor * (x[i] - y[i - 1]) + persistence * (y[i - 1] - y[i - 2]) + y[i - 1];
+        {
+            double value = x[i];
+            if (!double.IsFinite(value))
+            {
+                y[i] = double.NaN;
+                start = i + 1;
+                continue;
+            }
+
+            // Each uninterrupted segment starts with two unfiltered samples.
+            // At factor 1 the previous step has no influence, even at extremes.
+            if (i - start < 2 || factor == 1)
+            {
+                y[i] = value;
+                continue;
+            }
+
+            double prev = y[i - 1], older = y[i - 2];
+            // Retain a fraction of the previous movement. A temporary
+            // overshoot after a price jump is part of the filter response.
+            double next = factor * (value - prev) + persistence * (prev - older) + prev;
+            if (!double.IsFinite(next))
+            {
+                // Opposite signs can overflow a difference even when the
+                // final value fits. Evaluate the same expression at 1/8 scale.
+                double p = prev * 0.125;
+                next = (factor * (value * 0.125 - p) + persistence * (p - older * 0.125) + p) * 8;
+                if (!double.IsFinite(next))
+                {
+                    next = double.NaN;
+                    start = i + 1;
+                }
+            }
+            y[i] = next;
+        }
         return y;
     }
 

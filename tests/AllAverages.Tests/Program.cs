@@ -265,6 +265,75 @@ example.MAType = 22;
 Near(example.Execute(ramp)[10], 6.5);
 Near(example.Execute(ramp)[11], 6.5 + (12 - 6.5) / 10);
 
+// MEMA uses a coefficient, independent of all period settings. Evaluate
+// the expanded recurrence with decimal arithmetic for the reference.
+static double[] Reference14(IList<double> x, double a)
+{
+    decimal f = !double.IsFinite(a) || a <= 0 ? 0.1m : (decimal)Math.Clamp(a, 0.01, 1);
+    decimal root = 1m;
+    for (int j = 0; j < 12; ++j) root = (root + f / root) / 2m;
+    var output = new double[x.Count];
+    decimal prev = 0, older = 0;
+    int count = 0;
+    for (int i = 0; i < x.Count; ++i)
+    {
+        if (!double.IsFinite(x[i]))
+        {
+            count = 0;
+            output[i] = double.NaN;
+            continue;
+        }
+        decimal price = (decimal)x[i];
+        decimal value = count < 2 ? price : f * price + (2 - f - root) * prev + (root - 1) * older;
+        older = prev;
+        prev = value;
+        output[i] = (double)value;
+        ++count;
+    }
+    return output;
+}
+{
+    var m = new AllAverages { MAType = 14 };
+    double[] gap = [0, -1, 5, double.NaN, 12, 14, -3, double.PositiveInfinity, double.NegativeInfinity, 0, 0, 1];
+    double[] memaJump = [100, 100, .. Enumerable.Repeat(110d, 500)];
+    double[] mixed = [.. prices, .. gap, .. memaJump];
+    Check(m.Execute([]).Count == 0 && m.Execute([4d]).Single() == 4, "MEMA short input");
+    var memaResponse = m.Execute(memaJump);
+    Near(memaResponse[2], 101);
+    Near(memaResponse[11], 111.30966763631265);
+    Near(memaResponse[^1], 110);
+    Check(m.Execute(gap).Skip(4).Take(3).SequenceEqual(m.Execute([12d, 14, -3])), "MEMA recovery");
+    foreach (double a in Enumerable.Range(1, 100).Select(i => i / 100.0)
+        .Concat([0, 0.001, -1, 1.1, 2, 6, 10, double.NaN, double.PositiveInfinity, double.NegativeInfinity]))
+    {
+        m.MaParam1 = a;
+        var actual = m.Execute(mixed);
+        var expected = Reference14(mixed, a);
+        for (int i = 0; i < expected.Length; ++i) Near(actual[i], expected[i]);
+        foreach (int length in new[] { 1, 2, 3, 399, 404, 405, 406, 409, 450, 900 })
+            Check(m.Execute(mixed[..length]).SequenceEqual(actual.Take(length)), "MEMA closed prefix");
+        m.MaPeriod = 51;
+        m.MaPeriod2 = 4;
+        m.MaParam2 = 6;
+        Check(m.Execute(mixed).SequenceEqual(actual), "MEMA only uses MaParam1");
+        Check(m.Execute(Enumerable.Repeat(-2d, 60).ToArray()).All(y => y == -2), "MEMA constant");
+    }
+    m.MaParam1 = 0.1;
+    Check(m.Execute(memaJump).SequenceEqual(memaResponse), "MEMA default and independence");
+    double big = double.MaxValue;
+    foreach (double a in new[] { 1d, 2, 6, 10 })
+    {
+        m.MaParam1 = a;
+        double[] extremes = [big, -big, 1, -big, big, 0, -1, 2];
+        Check(m.Execute(extremes).SequenceEqual(extremes), "MEMA identity and upper bound");
+        Check(m.Execute(memaJump).SequenceEqual(memaJump), "MEMA no divergence above one");
+    }
+    m.MaParam1 = 0.25;
+    Check(m.Execute([-big, -big, big])[2] == -big / 2, "MEMA finite difference recovery");
+    Check(m.Execute([-big, big, big, 10, 11, 12]).Skip(2).SequenceEqual([double.NaN, 10, 11, 11.75]),
+        "MEMA restart after unrepresentable result");
+}
+
 if (args.Length != 0)
 {
     var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
@@ -285,6 +354,13 @@ if (args.Length != 0)
         if (row.GetProperty("problem").ValueKind != JsonValueKind.Null) { recovered++; continue; }
         var original = row.GetProperty("r").Deserialize<double[]>(options)!;
         Check(original.Length == output.Count, key);
+        if (block.MAType == 14 && (block.MaParam1 > 1 || block.MaParam1 is > 0 and < 0.01
+            || samples[key].Any(v => !double.IsFinite(v))))
+        {
+            var expected = Reference14(samples[key], block.MaParam1);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
         if (block.MAType == 25)
         {
             // The archive uses a zero seed and an unbounded weight. Compare to the corrected definition.
