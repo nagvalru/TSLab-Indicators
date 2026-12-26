@@ -7404,4 +7404,103 @@
   <data name="LinearRegressionSlope.Length.Effect.ru" xml:space="preserve">
     <value>При коротком периоде наклон обычно быстрее реагирует на откат. При длинном периоде прямая может по-прежнему идти вверх, хотя цена снижается уже несколько баров.</value>
   </data>
+  <data name="MomentumDoubleSlope.Name" xml:space="preserve">
+    <value>Double Slope of Price Momentum</value>
+  </data>
+  <data name="MomentumDoubleSlope.Name.en" xml:space="preserve">
+    <value>Double Slope of Price Momentum</value>
+  </data>
+  <data name="MomentumDoubleSlope.Name.ru" xml:space="preserve">
+    <value>Двойной наклон темпа изменения цены</value>
+  </data>
+  <data name="MomentumDoubleSlope.Description" xml:space="preserve">
+    <value>The block fits a line to recent values of the average rate of price change. Histogram bars below zero mean the slope of that line is generally decreasing. After a jump, the price can still hold its new level.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Description.en" xml:space="preserve">
+    <value>The block fits a line to recent values of the average rate of price change. Histogram bars below zero mean the slope of that line is generally decreasing. After a jump, the price can still hold its new level.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Description.ru" xml:space="preserve">
+    <value>Блок проводит прямую по последним значениям среднего темпа изменения цены. Столбики гистограммы ниже нуля означают, что наклон этой прямой в целом уменьшается. После скачка вверх цена при этом может держаться на новом уровне.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Formula" xml:space="preserve">
+    <value>For each of four lookback periods from Nio − 1 to Nio + 2, the block divides the percentage price change by the number of bars. It averages the four rates using weights set by Xio, fits a line to the last Nio averages, then fits another line to the last Nio slopes. The output is the slope of the second line.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Formula.en" xml:space="preserve">
+    <value>For each of four lookback periods from Nio − 1 to Nio + 2, the block divides the percentage price change by the number of bars. It averages the four rates using weights set by Xio, fits a line to the last Nio averages, then fits another line to the last Nio slopes. The output is the slope of the second line.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Formula.ru" xml:space="preserve">
+    <value>Для каждого из четырёх периодов от Nio − 1 до Nio + 2 блок делит процентное изменение цены на число баров. Затем он усредняет полученные темпы с учётом весов, которые задаёт Xio. На каждом баре блок проводит прямую по последним Nio значениям среднего темпа. По последним Nio значениям наклона этой прямой он проводит вторую прямую. Её наклон и есть показание индикатора.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Meaning" xml:space="preserve">
+    <value>When the histogram is above zero, the slope of the first line is generally increasing. When the histogram is below zero, that slope is generally decreasing. Check the candles to see which way the price is moving. The first Nio + 2 readings are zero. From bar 3 × Nio + 1 onward, the initial zeros no longer affect the result.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Meaning.en" xml:space="preserve">
+    <value>When the histogram is above zero, the slope of the first line is generally increasing. When the histogram is below zero, that slope is generally decreasing. Check the candles to see which way the price is moving. The first Nio + 2 readings are zero. From bar 3 × Nio + 1 onward, the initial zeros no longer affect the result.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Meaning.ru" xml:space="preserve">
+    <value>Когда гистограмма выше нуля, наклон первой прямой в целом растёт, а когда ниже нуля — уменьшается. Направление движения самой цены проверьте по свечам. На первых Nio + 2 барах блок выдаёт ноль. С бара 3 × Nio + 1 начальные нули уже не влияют на результат.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Plot" xml:space="preserve">
+    <value>Connect closing prices and plot the histogram in a separate pane below the candles. If all the axis labels round to zero, increase the number of decimal places.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Plot.en" xml:space="preserve">
+    <value>Connect closing prices and plot the histogram in a separate pane below the candles. If all the axis labels round to zero, increase the number of decimal places.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Plot.ru" xml:space="preserve">
+    <value>Подключите цены закрытия и выведите гистограмму на отдельную панель под свечами. Если шкала показывает одни нули, увеличьте число знаков после запятой.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Description" xml:space="preserve">
+    <value>The number of bars used to fit each line. Enter an integer from 3 to 1,000. The default of 14 uses price changes over 13, 14, 15 and 16 bars.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Description.en" xml:space="preserve">
+    <value>The number of bars used to fit each line. Enter an integer from 3 to 1,000. The default of 14 uses price changes over 13, 14, 15 and 16 bars.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Description.ru" xml:space="preserve">
+    <value>Число баров, по которым блок строит каждую прямую. Задайте целое число от 3 до 1000. По умолчанию период равен 14, а изменение цены блок измеряет за 13, 14, 15 и 16 баров.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Effect" xml:space="preserve">
+    <value>The longer the period, the longer a single price jump affects the histogram.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Effect.en" xml:space="preserve">
+    <value>The longer the period, the longer a single price jump affects the histogram.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Nio.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше один скачок цены влияет на показания гистограммы.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Name" xml:space="preserve">
+    <value>Weight shift</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Name.en" xml:space="preserve">
+    <value>Weight shift</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Name.ru" xml:space="preserve">
+    <value>Смещение весов</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Description" xml:space="preserve">
+    <value>Sets the relative weights of the four rates. The range is 0.01 to 1 in steps of 0.01. The default is 0.5.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Description.en" xml:space="preserve">
+    <value>Sets the relative weights of the four rates. The range is 0.01 to 1 in steps of 0.01. The default is 0.5.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Description.ru" xml:space="preserve">
+    <value>Задаёт вес каждого из четырёх темпов. Диапазон от 0,01 до 1 с шагом 0,01. По умолчанию 0,5.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Effect" xml:space="preserve">
+    <value>At 0.01, the Nio-bar rate has the most weight. At 0.5, the rates over Nio and Nio + 1 bars have nearly equal weights. At 1, the block uses only the rate over Nio + 1 bars.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Effect.en" xml:space="preserve">
+    <value>At 0.01, the Nio-bar rate has the most weight. At 0.5, the rates over Nio and Nio + 1 bars have nearly equal weights. At 1, the block uses only the rate over Nio + 1 bars.</value>
+  </data>
+  <data name="MomentumDoubleSlope.Xio.Effect.ru" xml:space="preserve">
+    <value>При 0,01 наибольший вес получает темп изменения цены за Nio баров. При 0,5 веса для периодов Nio и Nio + 1 почти одинаковы. При 1 блок учитывает только темп за Nio + 1 бар.</value>
+  </data>
 </root>
