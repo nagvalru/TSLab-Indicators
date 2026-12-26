@@ -7647,4 +7647,103 @@
   <data name="SmaDeviation.MaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше прежние значения влияют на SMA. Пока баров меньше, чем задано, блок усредняет все значения с начала истории. На первом баре и при периоде 1 отклонение равно нулю. Пока в расчёт попадает пропуск, блок возвращает NaN.</value>
   </data>
+  <data name="McGinleyDynamic.Name" xml:space="preserve">
+    <value>McGinley Dynamic</value>
+  </data>
+  <data name="McGinleyDynamic.Name.en" xml:space="preserve">
+    <value>McGinley Dynamic</value>
+  </data>
+  <data name="McGinleyDynamic.Name.ru" xml:space="preserve">
+    <value>Динамическая средняя Макгинли</value>
+  </data>
+  <data name="McGinleyDynamic.Description" xml:space="preserve">
+    <value>The block smooths a series of positive prices. It returns the first two prices of each uninterrupted series unchanged. From the third bar on, the line responds faster to a price below it than to a price the same distance above it.</value>
+  </data>
+  <data name="McGinleyDynamic.Description.en" xml:space="preserve">
+    <value>The block smooths a series of positive prices. It returns the first two prices of each uninterrupted series unchanged. From the third bar on, the line responds faster to a price below it than to a price the same distance above it.</value>
+  </data>
+  <data name="McGinleyDynamic.Description.ru" xml:space="preserve">
+    <value>Блок сглаживает ряд положительных цен. Первые две цены каждого непрерывного участка он выводит без изменений. С третьего бара линия быстрее реагирует на отклонение цены вниз, чем на такое же отклонение вверх.</value>
+  </data>
+  <data name="McGinleyDynamic.Formula" xml:space="preserve">
+    <value>M = A + (X − A) × min(1, (A / X)^Power / Length). M and A are the current and previous indicator values. X is the current price, Length is the period, and Power is the exponent.</value>
+  </data>
+  <data name="McGinleyDynamic.Formula.en" xml:space="preserve">
+    <value>M = A + (X − A) × min(1, (A / X)^Power / Length). M and A are the current and previous indicator values. X is the current price, Length is the period, and Power is the exponent.</value>
+  </data>
+  <data name="McGinleyDynamic.Formula.ru" xml:space="preserve">
+    <value>M = A + (X − A) × min(1, (A / X)^Power / Length). M и A — текущее и предыдущее значения индикатора, X — текущая цена. Length — период, Power — степень.</value>
+  </data>
+  <data name="McGinleyDynamic.Meaning" xml:space="preserve">
+    <value>The weight of the current price determines how much of the gap the line closes in one bar. The block caps the weight at 1, so even in a sharp drop the line can reach the price but cannot fall past it. If the price is missing, zero, negative, or infinite, the block skips the bar and restarts the calculation at the next positive price.</value>
+  </data>
+  <data name="McGinleyDynamic.Meaning.en" xml:space="preserve">
+    <value>The weight of the current price determines how much of the gap the line closes in one bar. The block caps the weight at 1, so even in a sharp drop the line can reach the price but cannot fall past it. If the price is missing, zero, negative, or infinite, the block skips the bar and restarts the calculation at the next positive price.</value>
+  </data>
+  <data name="McGinleyDynamic.Meaning.ru" xml:space="preserve">
+    <value>Вес текущей цены показывает, какую долю расстояния до неё проходит линия за бар. Блок ограничивает вес единицей, поэтому даже при резком падении линия может дойти до цены, но не опустится ниже неё. Если цена отсутствует, равна нулю, отрицательна или бесконечна, блок пропускает бар и начинает расчёт заново со следующей положительной цены.</value>
+  </data>
+  <data name="McGinleyDynamic.Plot" xml:space="preserve">
+    <value>Plot the indicator and the price on the same scale. If the price crosses above the line after a decline, check how far the line itself has fallen.</value>
+  </data>
+  <data name="McGinleyDynamic.Plot.en" xml:space="preserve">
+    <value>Plot the indicator and the price on the same scale. If the price crosses above the line after a decline, check how far the line itself has fallen.</value>
+  </data>
+  <data name="McGinleyDynamic.Plot.ru" xml:space="preserve">
+    <value>Выведите линию индикатора и цену на одной шкале. Если после падения цена пересекла линию снизу вверх, проверьте, насколько успела опуститься сама линия.</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Description" xml:space="preserve">
+    <value>The period sets the base weight of the new price. Choose an integer from 6 to 30. The default is 15.</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Description.en" xml:space="preserve">
+    <value>The period sets the base weight of the new price. Choose an integer from 6 to 30. The default is 15.</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Description.ru" xml:space="preserve">
+    <value>Период определяет исходный вес новой цены. Выберите целое число от 6 до 30. По умолчанию 15.</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Effect" xml:space="preserve">
+    <value>Near the line, the price carries a weight of about 1 / Length. A longer period slows the response.</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Effect.en" xml:space="preserve">
+    <value>Near the line, the price carries a weight of about 1 / Length. A longer period slows the response.</value>
+  </data>
+  <data name="McGinleyDynamic.Length.Effect.ru" xml:space="preserve">
+    <value>Когда цена близка к линии, её вес примерно равен 1 / Length. Чем больше период, тем медленнее движется линия.</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Name" xml:space="preserve">
+    <value>Power</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Name.en" xml:space="preserve">
+    <value>Power</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Name.ru" xml:space="preserve">
+    <value>Степень</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Description" xml:space="preserve">
+    <value>The block divides the previous indicator value by the current price and raises the result to this power. Choose an integer from 1 to 5. The default is 4.</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Description.en" xml:space="preserve">
+    <value>The block divides the previous indicator value by the current price and raises the result to this power. Choose an integer from 1 to 5. The default is 4.</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Description.ru" xml:space="preserve">
+    <value>Блок делит предыдущее значение индикатора на текущую цену и возводит результат в заданную степень. Выберите целое число от 1 до 5. По умолчанию 4.</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Effect" xml:space="preserve">
+    <value>Increasing Power raises the weight of a price below the line up to a maximum of 1. It reduces the weight of a price above the line.</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Effect.en" xml:space="preserve">
+    <value>Increasing Power raises the weight of a price below the line up to a maximum of 1. It reduces the weight of a price above the line.</value>
+  </data>
+  <data name="McGinleyDynamic.Power.Effect.ru" xml:space="preserve">
+    <value>Если цена ниже линии, при увеличении степени вес текущей цены растёт, пока не достигнет единицы. Если цена выше линии, её вес уменьшается.</value>
+  </data>
 </root>
