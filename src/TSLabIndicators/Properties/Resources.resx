@@ -3849,4 +3849,49 @@
   <data name="AMkAUp.dK.Effect.ru" xml:space="preserve">
     <value>Если удвоить множитель, порог тоже удвоится. Сама средняя при этом не изменится.</value>
   </data>
+  <data name="DailyCloseVWAP.Name" xml:space="preserve">
+    <value>Daily VWAP Using Closing Prices</value>
+  </data>
+  <data name="DailyCloseVWAP.Name.en" xml:space="preserve">
+    <value>Daily VWAP Using Closing Prices</value>
+  </data>
+  <data name="DailyCloseVWAP.Name.ru" xml:space="preserve">
+    <value>Дневной VWAP по ценам закрытия</value>
+  </data>
+  <data name="DailyCloseVWAP.Description" xml:space="preserve">
+    <value>The block averages closing prices starting with the first available bar of each day. The higher a bar’s volume, the more weight its closing price carries.</value>
+  </data>
+  <data name="DailyCloseVWAP.Description.en" xml:space="preserve">
+    <value>The block averages closing prices starting with the first available bar of each day. The higher a bar’s volume, the more weight its closing price carries.</value>
+  </data>
+  <data name="DailyCloseVWAP.Description.ru" xml:space="preserve">
+    <value>Блок усредняет цены закрытия с первого доступного бара каждого дня. Чем больше объём бара, тем сильнее его цена закрытия влияет на среднюю.</value>
+  </data>
+  <data name="DailyCloseVWAP.Formula" xml:space="preserve">
+    <value>The block multiplies each closing price by the volume of that bar and divides the sum of these products by total volume. If the current bar has a later date than the previous bar, the calculation starts over with the current bar.</value>
+  </data>
+  <data name="DailyCloseVWAP.Formula.en" xml:space="preserve">
+    <value>The block multiplies each closing price by the volume of that bar and divides the sum of these products by total volume. If the current bar has a later date than the previous bar, the calculation starts over with the current bar.</value>
+  </data>
+  <data name="DailyCloseVWAP.Formula.ru" xml:space="preserve">
+    <value>Блок умножает цену закрытия каждого бара на его объём, складывает произведения и делит сумму на общий объём. Если дата текущего бара позже даты предыдущего, блок начинает расчёт заново с текущего бара.</value>
+  </data>
+  <data name="DailyCloseVWAP.Meaning" xml:space="preserve">
+    <value>The block uses only the closing price of each bar, so the result may differ from an average based on individual trades. The average is undefined (NaN) until the first bar of the day with nonzero volume. A zero-volume bar later that day leaves the average unchanged.</value>
+  </data>
+  <data name="DailyCloseVWAP.Meaning.en" xml:space="preserve">
+    <value>The block uses only the closing price of each bar, so the result may differ from an average based on individual trades. The average is undefined (NaN) until the first bar of the day with nonzero volume. A zero-volume bar later that day leaves the average unchanged.</value>
+  </data>
+  <data name="DailyCloseVWAP.Meaning.ru" xml:space="preserve">
+    <value>Из всех цен бара блок учитывает только цену закрытия. Поэтому результат может отличаться от средней цены по отдельным сделкам. Пока суммарный объём за день равен нулю, средняя не определена (NaN). Как только появляется первый ненулевой объём, блок рассчитывает среднюю. Бары с нулевым объёмом в тот же день её уже не меняют.</value>
+  </data>
+  <data name="DailyCloseVWAP.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the line on the price scale. Load intraday bars from the start of the day to include the full day’s volume.</value>
+  </data>
+  <data name="DailyCloseVWAP.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the line on the price scale. Load intraday bars from the start of the day to include the full day’s volume.</value>
+  </data>
+  <data name="DailyCloseVWAP.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на шкалу цены. Для полного расчёта за день загрузите внутридневные бары с начала дня.</value>
+  </data>
 </root>
