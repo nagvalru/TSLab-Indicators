@@ -4497,4 +4497,76 @@
   <data name="FlatOscillator.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем больше предыдущих баров может учесть индикатор. Каждый дополнительный бар снижает показание на 100 / период. При периоде 20 шаг равен 5. Если для расчёта достаточно предыдущей свечи, результат равен 100, а если нужны две последние свечи перед текущей, то 95.</value>
   </data>
+  <data name="TwoFactorLinearRegression.Name" xml:space="preserve">
+    <value>Two-Factor Linear Regression</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Name.en" xml:space="preserve">
+    <value>Two-Factor Linear Regression</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Name.ru" xml:space="preserve">
+    <value>Линейная регрессия по двум факторам</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Description" xml:space="preserve">
+    <value>Connect two numeric series to X and Y and the series you want to forecast to Z. The indicator displays the forecast for the next bar on the current bar. Compare it with the actual value of Z on the next bar.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Description.en" xml:space="preserve">
+    <value>Connect two numeric series to X and Y and the series you want to forecast to Z. The indicator displays the forecast for the next bar on the current bar. Compare it with the actual value of Z on the next bar.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Description.ru" xml:space="preserve">
+    <value>Подключите к входам X и Y два числовых ряда, а к входу Z — ряд, который хотите прогнозировать. Индикатор показывает на текущем баре прогноз для следующего бара. Сравните его с фактическим значением Z на следующем баре.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Formula" xml:space="preserve">
+    <value>Let n be the period. For each of the previous n bars, the indicator pairs X and Y with the value of Z one bar later. The last pair uses Z from the current bar. The indicator fits a and b by least squares, then uses the current values of X and Y to calculate the forecast a × X + b × Y. The formula has no intercept.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Formula.en" xml:space="preserve">
+    <value>Let n be the period. For each of the previous n bars, the indicator pairs X and Y with the value of Z one bar later. The last pair uses Z from the current bar. The indicator fits a and b by least squares, then uses the current values of X and Y to calculate the forecast a × X + b × Y. The formula has no intercept.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Formula.ru" xml:space="preserve">
+    <value>Пусть n — период расчёта. Для каждого из n предыдущих баров индикатор сопоставляет значения X и Y со значением Z на следующем баре. Так в расчёт попадает и текущее значение Z. Индикатор подбирает коэффициенты a и b методом наименьших квадратов и подставляет текущие значения X и Y в формулу a × X + b × Y. Свободного члена в формуле нет.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Meaning" xml:space="preserve">
+    <value>With a period of n, the indicator returns zero for the first n bars. For example, with a period of 50, the first forecast appears on bar 51 and predicts Z for bar 52. It can change until bar 51 closes. As new bars arrive, forecasts on closed bars stay the same if the period and the input values on those bars remain unchanged.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Meaning.en" xml:space="preserve">
+    <value>With a period of n, the indicator returns zero for the first n bars. For example, with a period of 50, the first forecast appears on bar 51 and predicts Z for bar 52. It can change until bar 51 closes. As new bars arrive, forecasts on closed bars stay the same if the period and the input values on those bars remain unchanged.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Meaning.ru" xml:space="preserve">
+    <value>Если период равен n, на первых n барах индикатор выдаёт ноль. Например, при периоде 50 вы увидите на 51-м баре первый прогноз для 52-го бара. Пока 51-й бар открыт, прогноз может меняться. Новые бары не меняют прогнозы на закрытых барах, если период и данные на этих барах остаются прежними.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Plot" xml:space="preserve">
+    <value>Plot the forecast and Z on the same scale. If Z is the closing price, show the forecast alongside the candles.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Plot.en" xml:space="preserve">
+    <value>Plot the forecast and Z on the same scale. If Z is the closing price, show the forecast alongside the candles.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Plot.ru" xml:space="preserve">
+    <value>Выведите прогноз и ряд Z на одну шкалу. Если к Z подключена цена закрытия, покажите прогноз на графике свечей.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Description" xml:space="preserve">
+    <value>Number of observations used to fit the two coefficients. The default is 50. The minimum is 3.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Description.en" xml:space="preserve">
+    <value>Number of observations used to fit the two coefficients. The default is 50. The minimum is 3.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Description.ru" xml:space="preserve">
+    <value>Число наблюдений для расчёта двух коэффициентов. По умолчанию 50, минимум 3.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Effect" xml:space="preserve">
+    <value>Increasing the period includes older observations in the fit. The forecast still refers to the next bar.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Effect.en" xml:space="preserve">
+    <value>Increasing the period includes older observations in the fit. The forecast still refers to the next bar.</value>
+  </data>
+  <data name="TwoFactorLinearRegression.Depth.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт коэффициентов входят более ранние наблюдения. Прогноз по-прежнему относится к следующему бару.</value>
+  </data>
 </root>
