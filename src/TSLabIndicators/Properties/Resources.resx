@@ -4128,4 +4128,49 @@
   <data name="VariablePeriodEMA.Plot.ru" xml:space="preserve">
     <value>Когда период меняется с 50 на 100, линия переходит на EMA с периодом 100, рассчитанную с первого бара. Поэтому на графике возможен скачок, даже если цена почти не изменилась.</value>
   </data>
+  <data name="VariablePeriodMACD.Name" xml:space="preserve">
+    <value>Variable-Period MACD</value>
+  </data>
+  <data name="VariablePeriodMACD.Name.en" xml:space="preserve">
+    <value>Variable-Period MACD</value>
+  </data>
+  <data name="VariablePeriodMACD.Name.ru" xml:space="preserve">
+    <value>MACD с переменными периодами</value>
+  </data>
+  <data name="VariablePeriodMACD.Description" xml:space="preserve">
+    <value>MACD shows the difference between two exponential moving averages (EMAs). Connect the source series to the first input, the fast EMA period to the second and the slow EMA period to the third. You can change both periods on each bar.</value>
+  </data>
+  <data name="VariablePeriodMACD.Description.en" xml:space="preserve">
+    <value>MACD shows the difference between two exponential moving averages (EMAs). Connect the source series to the first input, the fast EMA period to the second and the slow EMA period to the third. You can change both periods on each bar.</value>
+  </data>
+  <data name="VariablePeriodMACD.Description.ru" xml:space="preserve">
+    <value>MACD показывает разность двух экспоненциальных скользящих средних (EMA). На первый вход подайте ряд значений, на второй — период быстрой EMA, на третий — период медленной EMA. Оба периода можно менять на каждом баре.</value>
+  </data>
+  <data name="VariablePeriodMACD.Formula" xml:space="preserve">
+    <value>On each bar, the block subtracts the slow EMA from the fast EMA. For each selected period, the calculation starts at the first bar of the series, even if you used a different period on earlier bars.</value>
+  </data>
+  <data name="VariablePeriodMACD.Formula.en" xml:space="preserve">
+    <value>On each bar, the block subtracts the slow EMA from the fast EMA. For each selected period, the calculation starts at the first bar of the series, even if you used a different period on earlier bars.</value>
+  </data>
+  <data name="VariablePeriodMACD.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок вычитает значение медленной EMA из значения быстрой EMA. Для каждого выбранного периода расчёт начинается с первого бара истории, даже если на предыдущих барах вы задавали другой период.</value>
+  </data>
+  <data name="VariablePeriodMACD.Meaning" xml:space="preserve">
+    <value>The block rounds each period to the nearest integer, choosing the even one in a tie. If the result is less than 1, the block uses 1. It keeps the periods in the order you supply them, even if the fast period is longer than the slow period.</value>
+  </data>
+  <data name="VariablePeriodMACD.Meaning.en" xml:space="preserve">
+    <value>The block rounds each period to the nearest integer, choosing the even one in a tie. If the result is less than 1, the block uses 1. It keeps the periods in the order you supply them, even if the fast period is longer than the slow period.</value>
+  </data>
+  <data name="VariablePeriodMACD.Meaning.ru" xml:space="preserve">
+    <value>Блок округляет каждый период до ближайшего целого числа. Если два целых числа одинаково близки, он выбирает чётное. Если результат меньше 1, блок берёт 1. Даже если период на втором входе больше, чем на третьем, блок не меняет периоды местами.</value>
+  </data>
+  <data name="VariablePeriodMACD.Plot" xml:space="preserve">
+    <value>Plot MACD in a separate pane. A positive value means the fast EMA is above the slow EMA. Changing a period can make MACD cross zero even when the price barely moves.</value>
+  </data>
+  <data name="VariablePeriodMACD.Plot.en" xml:space="preserve">
+    <value>Plot MACD in a separate pane. A positive value means the fast EMA is above the slow EMA. Changing a period can make MACD cross zero even when the price barely moves.</value>
+  </data>
+  <data name="VariablePeriodMACD.Plot.ru" xml:space="preserve">
+    <value>Выведите MACD на отдельную панель графика. Если MACD выше нуля, линия быстрой EMA проходит выше линии медленной EMA. При смене периода MACD может пересечь ноль, даже если цена почти не изменилась.</value>
+  </data>
 </root>

@@ -32,6 +32,7 @@
     <Project Path="tests/VariableBollingerLower.Tests/VariableBollingerLower.Tests.csproj" />
     <Project Path="tests/VariableBollingerUpper.Tests/VariableBollingerUpper.Tests.csproj" />
     <Project Path="tests/VariablePeriodEMA.Tests/VariablePeriodEMA.Tests.csproj" />
+    <Project Path="tests/VariablePeriodMACD.Tests/VariablePeriodMACD.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
