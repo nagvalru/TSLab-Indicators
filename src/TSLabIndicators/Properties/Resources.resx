@@ -7332,4 +7332,76 @@
   <data name="JsMA.Length.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше влияние последнего бара. Линия слабее реагирует на короткие движения и может позже сменить направление.</value>
   </data>
+  <data name="LinearRegressionSlope.Name" xml:space="preserve">
+    <value>Linear Regression Slope</value>
+  </data>
+  <data name="LinearRegressionSlope.Name.en" xml:space="preserve">
+    <value>Linear Regression Slope</value>
+  </data>
+  <data name="LinearRegressionSlope.Name.ru" xml:space="preserve">
+    <value>Наклон линейной регрессии</value>
+  </data>
+  <data name="LinearRegressionSlope.Description" xml:space="preserve">
+    <value>Shows the direction and steepness of a straight line fitted to the latest values. The block multiplies the slope by 100. A reading of 25 means the line rises by 0.25 units per bar.</value>
+  </data>
+  <data name="LinearRegressionSlope.Description.en" xml:space="preserve">
+    <value>Shows the direction and steepness of a straight line fitted to the latest values. The block multiplies the slope by 100. A reading of 25 means the line rises by 0.25 units per bar.</value>
+  </data>
+  <data name="LinearRegressionSlope.Description.ru" xml:space="preserve">
+    <value>Показывает направление и крутизну прямой, проведённой по последним значениям ряда. Блок умножает наклон на 100. Например, показание 25 означает, что прямая поднимается на 0,25 единицы за бар.</value>
+  </data>
+  <data name="LinearRegressionSlope.Formula" xml:space="preserve">
+    <value>The block fits a straight line that minimizes the sum of the squared differences between the input values and the values on the line. It multiplies the slope by 100 without dividing by the price.</value>
+  </data>
+  <data name="LinearRegressionSlope.Formula.en" xml:space="preserve">
+    <value>The block fits a straight line that minimizes the sum of the squared differences between the input values and the values on the line. It multiplies the slope by 100 without dividing by the price.</value>
+  </data>
+  <data name="LinearRegressionSlope.Formula.ru" xml:space="preserve">
+    <value>Блок подбирает прямую так, чтобы сумма квадратов отклонений исходных значений от прямой была наименьшей. Затем он умножает изменение уровня прямой за один бар на 100. В формуле нет деления на цену.</value>
+  </data>
+  <data name="LinearRegressionSlope.Meaning" xml:space="preserve">
+    <value>If the reading falls but stays above zero, the fitted line still slopes up, just less steeply. Once the reading turns negative, the line slopes down.</value>
+  </data>
+  <data name="LinearRegressionSlope.Meaning.en" xml:space="preserve">
+    <value>If the reading falls but stays above zero, the fitted line still slopes up, just less steeply. Once the reading turns negative, the line slopes down.</value>
+  </data>
+  <data name="LinearRegressionSlope.Meaning.ru" xml:space="preserve">
+    <value>Если показание снижается, но остаётся выше нуля, прямая по-прежнему идёт вверх, хотя и не так круто. Когда показание становится отрицательным, прямая идёт вниз.</value>
+  </data>
+  <data name="LinearRegressionSlope.Plot" xml:space="preserve">
+    <value>Plot the slope as a histogram below the price chart. Each bar’s length shows how steep the fitted line is. Its position above or below zero shows the direction. The initial zeros appear before the block starts calculating the slope.</value>
+  </data>
+  <data name="LinearRegressionSlope.Plot.en" xml:space="preserve">
+    <value>Plot the slope as a histogram below the price chart. Each bar’s length shows how steep the fitted line is. Its position above or below zero shows the direction. The initial zeros appear before the block starts calculating the slope.</value>
+  </data>
+  <data name="LinearRegressionSlope.Plot.ru" xml:space="preserve">
+    <value>Выведите наклон в виде гистограммы под графиком цены. Длина столбика показывает крутизну прямой, а его положение относительно нуля — направление. В начале ряда блок выдаёт нули, пока не начнёт рассчитывать наклон.</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Description" xml:space="preserve">
+    <value>Number of bars used to fit the line. Choose a whole number from 1 to 100. The block returns zero for the first full period. With the default period of 14, it first calculates the slope on bar 15 using bars 2 through 15. A period of 1 always returns zero.</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Description.en" xml:space="preserve">
+    <value>Number of bars used to fit the line. Choose a whole number from 1 to 100. The block returns zero for the first full period. With the default period of 14, it first calculates the slope on bar 15 using bars 2 through 15. A period of 1 always returns zero.</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Description.ru" xml:space="preserve">
+    <value>Число баров для построения прямой. Задайте целое число от 1 до 100. В течение первого периода блок выдаёт нули. По умолчанию период равен 14. При такой настройке блок впервые рассчитывает наклон на 15-м баре по значениям со 2-го по 15-й бар. При периоде 1 результат всегда равен нулю.</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Effect" xml:space="preserve">
+    <value>A shorter period usually makes the slope more responsive to pullbacks. With a longer period, the fitted line may still slope up after several bars of falling prices.</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Effect.en" xml:space="preserve">
+    <value>A shorter period usually makes the slope more responsive to pullbacks. With a longer period, the fitted line may still slope up after several bars of falling prices.</value>
+  </data>
+  <data name="LinearRegressionSlope.Length.Effect.ru" xml:space="preserve">
+    <value>При коротком периоде наклон обычно быстрее реагирует на откат. При длинном периоде прямая может по-прежнему идти вверх, хотя цена снижается уже несколько баров.</value>
+  </data>
 </root>
