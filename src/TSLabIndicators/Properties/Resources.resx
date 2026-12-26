@@ -4308,4 +4308,49 @@
   <data name="VariablePeriodStochK.Plot.ru" xml:space="preserve">
     <value>Выведите результат под графиком цены. Значение 100 означает, что бар закрылся на верхней границе диапазона. Значение 0 возможно и при закрытии на нижней границе, и при неизменной цене за весь период.</value>
   </data>
+  <data name="VariablePeriodSum.Name" xml:space="preserve">
+    <value>Variable-Period Sum</value>
+  </data>
+  <data name="VariablePeriodSum.Name.en" xml:space="preserve">
+    <value>Variable-Period Sum</value>
+  </data>
+  <data name="VariablePeriodSum.Name.ru" xml:space="preserve">
+    <value>Сумма с переменным периодом</value>
+  </data>
+  <data name="VariablePeriodSum.Description" xml:space="preserve">
+    <value>The block sums the most recent values in a series. Connect a numeric series to the first input and a series of periods to the second. On each bar, the period specifies how many bars to include in the sum, counting the current bar.</value>
+  </data>
+  <data name="VariablePeriodSum.Description.en" xml:space="preserve">
+    <value>The block sums the most recent values in a series. Connect a numeric series to the first input and a series of periods to the second. On each bar, the period specifies how many bars to include in the sum, counting the current bar.</value>
+  </data>
+  <data name="VariablePeriodSum.Description.ru" xml:space="preserve">
+    <value>Блок складывает значения за последние бары. На первый вход подайте числовой ряд, на второй — ряд периодов. На каждом баре период задаёт, сколько баров включить в сумму, считая текущий.</value>
+  </data>
+  <data name="VariablePeriodSum.Formula" xml:space="preserve">
+    <value>The sum includes the current bar. If fewer bars are available than the period specifies, the block adds all the available values. With a period of 1, the result is the current value.</value>
+  </data>
+  <data name="VariablePeriodSum.Formula.en" xml:space="preserve">
+    <value>The sum includes the current bar. If fewer bars are available than the period specifies, the block adds all the available values. With a period of 1, the result is the current value.</value>
+  </data>
+  <data name="VariablePeriodSum.Formula.ru" xml:space="preserve">
+    <value>В сумму входит текущий бар. Если баров меньше, чем задано периодом, блок складывает все доступные значения. При периоде 1 результат равен текущему значению.</value>
+  </data>
+  <data name="VariablePeriodSum.Meaning" xml:space="preserve">
+    <value>The block rounds each period to the nearest integer, choosing the even one in a tie. The minimum period is 1.</value>
+  </data>
+  <data name="VariablePeriodSum.Meaning.en" xml:space="preserve">
+    <value>The block rounds each period to the nearest integer, choosing the even one in a tie. The minimum period is 1.</value>
+  </data>
+  <data name="VariablePeriodSum.Meaning.ru" xml:space="preserve">
+    <value>Блок округляет период до ближайшего целого числа. Если два числа одинаково близки, он выбирает чётное. Минимальный период равен 1.</value>
+  </data>
+  <data name="VariablePeriodSum.Plot" xml:space="preserve">
+    <value>For example, plot the sum of trading volume below the price chart. Increasing the period can bring an earlier spike in volume back into the sum.</value>
+  </data>
+  <data name="VariablePeriodSum.Plot.en" xml:space="preserve">
+    <value>For example, plot the sum of trading volume below the price chart. Increasing the period can bring an earlier spike in volume back into the sum.</value>
+  </data>
+  <data name="VariablePeriodSum.Plot.ru" xml:space="preserve">
+    <value>Например, выведите сумму объёмов торгов под графиком цены. При увеличении периода в расчёт может снова попасть бар с большим объёмом торгов.</value>
+  </data>
 </root>
