@@ -4804,13 +4804,13 @@
     <value>Код определяет способ расчёта и то, какие параметры использует блок. По умолчанию выбран код 2 (EMA).</value>
   </data>
   <data name="AllAverages.MaPeriod.Description" xml:space="preserve">
-    <value>Main period in bars. The default is 10. Codes 13 and 14 ignore it.</value>
+    <value>Main period in bars. The default is 10. Codes 13 and 14 ignore it. For method 9 (Bézier), the period sets how many previous bars to include alongside the current bar. With a period of 9, the first nine readings are zero. Each subsequent reading uses ten prices.</value>
   </data>
   <data name="AllAverages.MaPeriod.Description.en" xml:space="preserve">
-    <value>Main period in bars. The default is 10. Codes 13 and 14 ignore it.</value>
+    <value>Main period in bars. The default is 10. Codes 13 and 14 ignore it. For method 9 (Bézier), the period sets how many previous bars to include alongside the current bar. With a period of 9, the first nine readings are zero. Each subsequent reading uses ten prices.</value>
   </data>
   <data name="AllAverages.MaPeriod.Description.ru" xml:space="preserve">
-    <value>Основной период в барах. По умолчанию 10. Методы 13 и 14 его не используют.</value>
+    <value>Основной период в барах. По умолчанию 10. Методы 13 и 14 его не используют. В методе 9 (кривая Безье) период задаёт, сколько предыдущих баров блок учитывает вместе с текущим. При периоде 9 первые девять значений равны нулю. Каждое следующее значение блок рассчитывает по десяти ценам.</value>
   </data>
   <data name="AllAverages.MaPeriod.Effect" xml:space="preserve">
     <value>A longer EMA period gives the current input less weight, so the line responds more slowly to changes.</value>
@@ -4840,13 +4840,13 @@
     <value>Если задать сдвиг 2, первые два бара останутся без значений. Начиная с третьего бара блок показывает значение SMA, рассчитанное двумя барами ранее.</value>
   </data>
   <data name="AllAverages.MaParam1.Description" xml:space="preserve">
-    <value>Methods 4, 8, 9, 11–16, 20, 21 and 25 use this setting. For ALMA, it sets sigma, which controls how weights are distributed. For the RSI adaptive average, it sets how quickly the line responds to changes in the input.</value>
+    <value>Methods 4, 8, 9, 11–16, 20, 21 and 25 use this setting. For ALMA, it sets sigma, which controls how weights are distributed. For the RSI adaptive average, it sets how quickly the line responds to changes in the input. For method 9 (Bézier), use a value from 0 to 1. After the initial zeros, the block returns the current price at 0 and the oldest price in the window at 1. At 0.5, prices near the center of the window carry the most weight.</value>
   </data>
   <data name="AllAverages.MaParam1.Description.en" xml:space="preserve">
-    <value>Methods 4, 8, 9, 11–16, 20, 21 and 25 use this setting. For ALMA, it sets sigma, which controls how weights are distributed. For the RSI adaptive average, it sets how quickly the line responds to changes in the input.</value>
+    <value>Methods 4, 8, 9, 11–16, 20, 21 and 25 use this setting. For ALMA, it sets sigma, which controls how weights are distributed. For the RSI adaptive average, it sets how quickly the line responds to changes in the input. For method 9 (Bézier), use a value from 0 to 1. After the initial zeros, the block returns the current price at 0 and the oldest price in the window at 1. At 0.5, prices near the center of the window carry the most weight.</value>
   </data>
   <data name="AllAverages.MaParam1.Description.ru" xml:space="preserve">
-    <value>Параметр используют методы 4, 8, 9, 11–16, 20, 21 и 25. В ALMA он задаёт сигму, от которой зависит распределение весов, а у средней по RSI — скорость реакции на изменения ряда.</value>
+    <value>Параметр используют методы 4, 8, 9, 11–16, 20, 21 и 25. В ALMA он задаёт сигму, от которой зависит распределение весов, а у средней по RSI — скорость реакции на изменения ряда. В методе 9 (кривая Безье) выбирайте значение от 0 до 1. После начальных нулей блок при 0 возвращает текущую цену, а при 1 — самую раннюю цену в окне. При 0,5 наибольший вес приходится на середину окна.</value>
   </data>
   <data name="AllAverages.MaParam1.Effect" xml:space="preserve">
     <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA.</value>

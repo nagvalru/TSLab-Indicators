@@ -58,6 +58,56 @@ Near(simple.Execute(sample)[4], 10);
 simple.MAType = 9;
 simple.MaParam1 = 0.5;
 Near(simple.Execute(sample)[3], (2 + 3 * 4 + 3 * 6 + 8) / 8.0);
+// Method 9 uses n + 1 samples in reverse chronological order.
+// Evaluate the curve independently by de Casteljau interpolation.
+static double DeCasteljau(double[] x, int end, int n, double t)
+{
+    var v = new double[n + 1];
+    for (int j = 0; j <= n; j++) v[j] = x[end - j];
+    for (int size = n; size > 0; size--)
+        for (int j = 0; j < size; j++)
+            v[j] = (1 - t) * v[j] + t * v[j + 1];
+    return v[0];
+}
+
+var bezier = new AllAverages { MAType = 9 };
+double[] bezierRamp = Enumerable.Range(0, 100).Select(i => (double)i).ToArray();
+double[] stepInput = Enumerable.Range(0, 100).Select(i => i == 51 ? 1d : 0d).ToArray();
+int pairs = 0;
+for (int n = 3; n <= 50; n++)
+{
+    bezier.MaPeriod = n;
+    var x = prices[..(n + 9)];
+    for (int hundredths = 0; hundredths <= 100; hundredths++)
+    {
+        double t = hundredths / 100.0;
+        bezier.MaParam1 = t;
+        var y = bezier.Execute(x);
+        Check(y.Count == x.Length && y.Take(n).All(v => v == 0), "Bezier warm-up");
+        for (int i = n; i < y.Count; i++)
+            Near(y[i], DeCasteljau(x, i, n, t));
+        Near(bezier.Execute(bezierRamp)[^1], bezierRamp[^1] - n * t);
+        Check(bezier.Execute(x[..(n + 1)]).SequenceEqual(y.Take(n + 1)), "Bezier prefix");
+        pairs++;
+    }
+    bezier.MaParam1 = 0;
+    Check(bezier.Execute(x).Skip(n).SequenceEqual(x.Skip(n)), "Bezier newest");
+    bezier.MaParam1 = 1;
+    Check(bezier.Execute(x).Skip(n).SequenceEqual(x.Take(x.Length - n)), "Bezier oldest");
+}
+bezier.MaPeriod = 9;
+bezier.MaParam1 = 0.5;
+var response = bezier.Execute(stepInput);
+Near(response.Sum(), 1);
+Near(response[55], 126.0 / 512);
+Near(response[56], response[55]);
+Check(response[50] == 0 && response[61] == 0, "Bezier impulse support");
+var gapInput = bezierRamp.ToArray();
+gapInput[60] = double.NaN;
+var gapResponse = bezier.Execute(gapInput);
+Check(gapResponse.Skip(60).Take(10).All(double.IsNaN) && double.IsFinite(gapResponse[70]), "Bezier missing price");
+Console.WriteLine($"Bezier: {pairs} settings checked against de Casteljau interpolation");
+
 simple.MAType = 10;
 Check(simple.Execute(sample).Take(4).SequenceEqual(sample.Take(4)), "DEMA warm-up");
 Near(simple.Execute(sample)[4], 2 * ema[4] - 6.5);
