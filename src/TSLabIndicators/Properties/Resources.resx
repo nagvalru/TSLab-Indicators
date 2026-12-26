@@ -3939,4 +3939,76 @@
   <data name="VariablePeriodATR.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент к первому входу, а числовой ряд периодов — ко второму. Выведите ATR под свечами. При постоянном периоде рост ATR означает, что средний размах колебаний цены увеличился. При смене периода значение может резко измениться из-за перехода на другой ряд ATR.</value>
   </data>
+  <data name="VariableBollingerLower.Name" xml:space="preserve">
+    <value>Variable-Period Lower Bollinger Band</value>
+  </data>
+  <data name="VariableBollingerLower.Name.en" xml:space="preserve">
+    <value>Variable-Period Lower Bollinger Band</value>
+  </data>
+  <data name="VariableBollingerLower.Name.ru" xml:space="preserve">
+    <value>Нижняя полоса Боллинджера с переменным периодом</value>
+  </data>
+  <data name="VariableBollingerLower.Description" xml:space="preserve">
+    <value>The block plots the lower Bollinger Band. On each bar, the second input sets how many recent values of the first series to use, including the current value.</value>
+  </data>
+  <data name="VariableBollingerLower.Description.en" xml:space="preserve">
+    <value>The block plots the lower Bollinger Band. On each bar, the second input sets how many recent values of the first series to use, including the current value.</value>
+  </data>
+  <data name="VariableBollingerLower.Description.ru" xml:space="preserve">
+    <value>Блок строит нижнюю полосу Боллинджера. На каждом баре второй вход задаёт, сколько последних значений первого ряда взять для расчёта, включая текущее.</value>
+  </data>
+  <data name="VariableBollingerLower.Formula" xml:space="preserve">
+    <value>If fewer bars are available than the period specifies, the block uses all available values. For a single value, it returns that value. For m values, with m greater than 1, the block divides the sum of squared deviations from the mean by m − 1 and takes the square root. It multiplies the resulting standard deviation by the width and subtracts the product from the arithmetic mean.</value>
+  </data>
+  <data name="VariableBollingerLower.Formula.en" xml:space="preserve">
+    <value>If fewer bars are available than the period specifies, the block uses all available values. For a single value, it returns that value. For m values, with m greater than 1, the block divides the sum of squared deviations from the mean by m − 1 and takes the square root. It multiplies the resulting standard deviation by the width and subtracts the product from the arithmetic mean.</value>
+  </data>
+  <data name="VariableBollingerLower.Formula.ru" xml:space="preserve">
+    <value>Если баров меньше, чем задано периодом, блок использует все доступные значения. Если значение одно, блок возвращает его. Для m значений, где m больше 1, блок делит сумму квадратов отклонений от среднего на m − 1 и извлекает квадратный корень. Полученное стандартное отклонение блок умножает на ширину и вычитает результат из среднего арифметического.</value>
+  </data>
+  <data name="VariableBollingerLower.Meaning" xml:space="preserve">
+    <value>Changing the period can change both the mean and the spread of values around it. The block rounds the period to the nearest integer. If the value is exactly halfway between two integers, it chooses the even one. If the result is below 1, it uses 1.</value>
+  </data>
+  <data name="VariableBollingerLower.Meaning.en" xml:space="preserve">
+    <value>Changing the period can change both the mean and the spread of values around it. The block rounds the period to the nearest integer. If the value is exactly halfway between two integers, it chooses the even one. If the result is below 1, it uses 1.</value>
+  </data>
+  <data name="VariableBollingerLower.Meaning.ru" xml:space="preserve">
+    <value>При смене периода могут измениться и среднее значение, и разброс вокруг него. Блок округляет период до ближайшего целого. Если число ровно посередине между двумя целыми, блок выбирает чётное. Если результат меньше 1, блок берёт 1.</value>
+  </data>
+  <data name="VariableBollingerLower.Plot" xml:space="preserve">
+    <value>Connect closing prices to the first input and a series of periods to the second. Plot the band on the same price scale as the candles.</value>
+  </data>
+  <data name="VariableBollingerLower.Plot.en" xml:space="preserve">
+    <value>Connect closing prices to the first input and a series of periods to the second. Plot the band on the same price scale as the candles.</value>
+  </data>
+  <data name="VariableBollingerLower.Plot.ru" xml:space="preserve">
+    <value>Подключите цены закрытия к первому входу, а ряд периодов — ко второму. Выведите полосу на ту же шкалу цены, что и свечи.</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Name" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Name.en" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Name.ru" xml:space="preserve">
+    <value>Ширина</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Description" xml:space="preserve">
+    <value>The distance from the mean to the lower band in standard deviations. Enter a positive number. The default is 2.</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Description.en" xml:space="preserve">
+    <value>The distance from the mean to the lower band in standard deviations. Enter a positive number. The default is 2.</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Description.ru" xml:space="preserve">
+    <value>Расстояние от среднего значения до нижней полосы в стандартных отклонениях. Задайте положительное число. По умолчанию ширина равна 2.</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Effect" xml:space="preserve">
+    <value>Increasing the width from 2 to 3 lowers the band by one more standard deviation for the same period. If all the values are identical, the band stays at the mean.</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Effect.en" xml:space="preserve">
+    <value>Increasing the width from 2 to 3 lowers the band by one more standard deviation for the same period. If all the values are identical, the band stays at the mean.</value>
+  </data>
+  <data name="VariableBollingerLower.Width.Effect.ru" xml:space="preserve">
+    <value>Если увеличить ширину с 2 до 3, при том же периоде полоса опустится ещё на одно стандартное отклонение. Если все значения в расчёте одинаковы, полоса по-прежнему совпадает со средним значением.</value>
+  </data>
 </root>

@@ -10,7 +10,7 @@ var assembly = typeof(FractalSwing).Assembly;
 var resources = new ResourceManager("TSLabIndicators.Properties.Resources", assembly);
 var handlers = assembly.GetExportedTypes()
     .Where(t => !t.IsAbstract && typeof(IHandler).IsAssignableFrom(t)).ToArray();
-if (handlers.Length < 38 || !handlers.Contains(typeof(VariablePeriodATR)) || !handlers.Contains(typeof(DailyCloseVWAP)) || !handlers.Contains(typeof(AMkAUp)) || !handlers.Contains(typeof(AMkASignal)) || !handlers.Contains(typeof(AMkADown)) || !handlers.Contains(typeof(AMkA)) || !handlers.Contains(typeof(IchimokuCloud)) || !handlers.Contains(typeof(SilverSen)) || !handlers.Contains(typeof(TenKiHisto)) || !handlers.Contains(typeof(CloudDn)) || !handlers.Contains(typeof(CloudUp)) || !handlers.Contains(typeof(SenkouB)) || !handlers.Contains(typeof(SenkouA)) || !handlers.Contains(typeof(Chinkou)) || !handlers.Contains(typeof(SuperTrend)) || !handlers.Contains(typeof(KBWidth)) || !handlers.Contains(typeof(KeltnerBands)) || !handlers.Contains(typeof(GeometricMean)) || !handlers.Contains(typeof(MovingMedian)) || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
+if (handlers.Length < 39 || !handlers.Contains(typeof(VariableBollingerLower)) || !handlers.Contains(typeof(VariablePeriodATR)) || !handlers.Contains(typeof(DailyCloseVWAP)) || !handlers.Contains(typeof(AMkAUp)) || !handlers.Contains(typeof(AMkASignal)) || !handlers.Contains(typeof(AMkADown)) || !handlers.Contains(typeof(AMkA)) || !handlers.Contains(typeof(IchimokuCloud)) || !handlers.Contains(typeof(SilverSen)) || !handlers.Contains(typeof(TenKiHisto)) || !handlers.Contains(typeof(CloudDn)) || !handlers.Contains(typeof(CloudUp)) || !handlers.Contains(typeof(SenkouB)) || !handlers.Contains(typeof(SenkouA)) || !handlers.Contains(typeof(Chinkou)) || !handlers.Contains(typeof(SuperTrend)) || !handlers.Contains(typeof(KBWidth)) || !handlers.Contains(typeof(KeltnerBands)) || !handlers.Contains(typeof(GeometricMean)) || !handlers.Contains(typeof(MovingMedian)) || !handlers.Contains(typeof(HullMA)) || !handlers.Contains(typeof(ALMA)) || !handlers.Contains(typeof(KaufmanVolatility)) || !handlers.Contains(typeof(KaufmanEfficiencyRatio)) || !handlers.Contains(typeof(WriteToFile)))
     throw new Exception($"Missing handlers, found {handlers.Length}");
 
 foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en-US", "en-us", "en") })
@@ -25,6 +25,7 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
             nameof(KaufmanEfficiencyRatio) => code == "ru" ? "Коэффициент эффективности Кауфмана" : "Kaufman efficiency ratio",
             nameof(KaufmanVolatility) => code == "ru" ? "Волатильность по Кауфману" : "Kaufman volatility",
             nameof(ALMA) => "ALMA",
+            nameof(VariableBollingerLower) => code == "ru" ? "Нижняя полоса Боллинджера с переменным периодом" : "Variable-Period Lower Bollinger Band",
             nameof(VariablePeriodATR) => code == "ru" ? "ATR с переменным периодом" : "Variable-Period ATR",
             nameof(DailyCloseVWAP) => code == "ru" ? "Дневной VWAP по ценам закрытия" : "Daily VWAP Using Closing Prices",
             nameof(AMkAUp) => code == "ru" ? "Рост адаптивной средней" : "Adaptive Average Rise",
@@ -57,7 +58,7 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
                 !Equals(helper.ConstructorArguments[0].Value, caption) || Read(type.Name + ".Name") != caption)
                 throw new Exception($"Incorrect {code} caption for {type.Name}");
         }
-        if (type == typeof(HullMA) || type == typeof(MovingMedian) || type == typeof(GeometricMean) || type == typeof(KeltnerBands) || type == typeof(KBWidth) || type == typeof(SuperTrend) || type == typeof(Chinkou) || type == typeof(SenkouA) || type == typeof(SenkouB) || type == typeof(CloudUp) || type == typeof(CloudDn) || type == typeof(TenKiHisto) || type == typeof(SilverSen) || type == typeof(IchimokuCloud) || type == typeof(AMkA) || type == typeof(AMkADown) || type == typeof(AMkASignal) || type == typeof(AMkAUp) || type == typeof(DailyCloseVWAP) || type == typeof(VariablePeriodATR))
+        if (type == typeof(HullMA) || type == typeof(MovingMedian) || type == typeof(GeometricMean) || type == typeof(KeltnerBands) || type == typeof(KBWidth) || type == typeof(SuperTrend) || type == typeof(Chinkou) || type == typeof(SenkouA) || type == typeof(SenkouB) || type == typeof(CloudUp) || type == typeof(CloudDn) || type == typeof(TenKiHisto) || type == typeof(SilverSen) || type == typeof(IchimokuCloud) || type == typeof(AMkA) || type == typeof(AMkADown) || type == typeof(AMkASignal) || type == typeof(AMkAUp) || type == typeof(DailyCloseVWAP) || type == typeof(VariablePeriodATR) || type == typeof(VariableBollingerLower))
         {
             foreach (System.Collections.DictionaryEntry entry in resources.GetResourceSet(CultureInfo.InvariantCulture, true, true)!)
             {
