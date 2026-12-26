@@ -4740,4 +4740,184 @@
   <data name="ADXVMA.AdxVmaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше максимальный вес нового значения и тем больше нулей в начале ряда.</value>
   </data>
+  <data name="AllAverages.Name" xml:space="preserve">
+    <value>Moving Average by Method</value>
+  </data>
+  <data name="AllAverages.Name.en" xml:space="preserve">
+    <value>Moving Average by Method</value>
+  </data>
+  <data name="AllAverages.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя с выбором метода</value>
+  </data>
+  <data name="AllAverages.Description" xml:space="preserve">
+    <value>Smooths a numeric series. The code in the MAType field determines the calculation method. The default is a 10-bar exponential moving average (EMA).</value>
+  </data>
+  <data name="AllAverages.Description.en" xml:space="preserve">
+    <value>Smooths a numeric series. The code in the MAType field determines the calculation method. The default is a 10-bar exponential moving average (EMA).</value>
+  </data>
+  <data name="AllAverages.Description.ru" xml:space="preserve">
+    <value>Сглаживает числовой ряд. Код в поле MAType задаёт способ расчёта. По умолчанию блок рассчитывает экспоненциальную скользящую среднюю (EMA) с периодом 10 баров.</value>
+  </data>
+  <data name="AllAverages.Formula" xml:space="preserve">
+    <value>The first EMA value equals the first input. On each subsequent bar, the block subtracts the previous EMA from the current input, multiplies the difference by 2 / (period + 1) and adds the result to the previous EMA.</value>
+  </data>
+  <data name="AllAverages.Formula.en" xml:space="preserve">
+    <value>The first EMA value equals the first input. On each subsequent bar, the block subtracts the previous EMA from the current input, multiplies the difference by 2 / (period + 1) and adds the result to the previous EMA.</value>
+  </data>
+  <data name="AllAverages.Formula.ru" xml:space="preserve">
+    <value>На первом баре EMA равна первому значению ряда. На каждом следующем баре блок вычитает предыдущее значение EMA из текущего значения ряда, умножает разность на 2 / (период + 1) и прибавляет результат к предыдущему значению EMA.</value>
+  </data>
+  <data name="AllAverages.Meaning" xml:space="preserve">
+    <value>With a 10-bar period, ALMA returns zero on each of the first ten bars and HullMA returns no value on those bars. Load earlier bars before comparing the lines over the interval you want to study.</value>
+  </data>
+  <data name="AllAverages.Meaning.en" xml:space="preserve">
+    <value>With a 10-bar period, ALMA returns zero on each of the first ten bars and HullMA returns no value on those bars. Load earlier bars before comparing the lines over the interval you want to study.</value>
+  </data>
+  <data name="AllAverages.Meaning.ru" xml:space="preserve">
+    <value>При периоде 10 первые десять значений ALMA равны нулю. У HullMA на этих барах значений ещё нет. Для сравнения линий загрузите историю с запасом до начала нужного участка графика.</value>
+  </data>
+  <data name="AllAverages.Plot" xml:space="preserve">
+    <value>If you use closing prices, plot the indicator and the candles on the same scale. If the candles look compressed, check for zeros at the start of the indicator series.</value>
+  </data>
+  <data name="AllAverages.Plot.en" xml:space="preserve">
+    <value>If you use closing prices, plot the indicator and the candles on the same scale. If the candles look compressed, check for zeros at the start of the indicator series.</value>
+  </data>
+  <data name="AllAverages.Plot.ru" xml:space="preserve">
+    <value>Для линии индикатора по ценам закрытия и свечей используйте общую шкалу. Если свечи стали плохо различимы, проверьте, нет ли нулей в начале ряда значений индикатора.</value>
+  </data>
+  <data name="AllAverages.MAType.Description" xml:space="preserve">
+    <value>0 and 24 SMA, 1 SMMA, 2 EMA, 3 LWMA, 4 JMA, 5 HullMA, 6 AMA, 7 LRMA, 8 ALMA, 9 Bézier, 10 DEMA, 11 REMA, 12 Gaussian, 13 Kalman, 14 MEMA, 15 NMA, 16 NonLagMA, 17 QuickMA, 18 SineWMA, 19 TEMA, 20 T3, 21 VIDYA, 22 Wilder, 23 ZLEMA, 25 RSI adaptive.</value>
+  </data>
+  <data name="AllAverages.MAType.Description.en" xml:space="preserve">
+    <value>0 and 24 SMA, 1 SMMA, 2 EMA, 3 LWMA, 4 JMA, 5 HullMA, 6 AMA, 7 LRMA, 8 ALMA, 9 Bézier, 10 DEMA, 11 REMA, 12 Gaussian, 13 Kalman, 14 MEMA, 15 NMA, 16 NonLagMA, 17 QuickMA, 18 SineWMA, 19 TEMA, 20 T3, 21 VIDYA, 22 Wilder, 23 ZLEMA, 25 RSI adaptive.</value>
+  </data>
+  <data name="AllAverages.MAType.Description.ru" xml:space="preserve">
+    <value>0 и 24 SMA, 1 SMMA, 2 EMA, 3 LWMA, 4 JMA, 5 HullMA, 6 AMA, 7 LRMA, 8 ALMA, 9 Безье, 10 DEMA, 11 REMA, 12 фильтр Гаусса, 13 фильтр Калмана, 14 MEMA, 15 NMA, 16 NonLagMA, 17 QuickMA, 18 SineWMA, 19 TEMA, 20 T3, 21 VIDYA, 22 средняя Уайлдера, 23 ZLEMA, 25 средняя по RSI.</value>
+  </data>
+  <data name="AllAverages.MAType.Effect" xml:space="preserve">
+    <value>The code determines how the block calculates the result and which settings it uses. The default is 2 (EMA).</value>
+  </data>
+  <data name="AllAverages.MAType.Effect.en" xml:space="preserve">
+    <value>The code determines how the block calculates the result and which settings it uses. The default is 2 (EMA).</value>
+  </data>
+  <data name="AllAverages.MAType.Effect.ru" xml:space="preserve">
+    <value>Код определяет способ расчёта и то, какие параметры использует блок. По умолчанию выбран код 2 (EMA).</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Description" xml:space="preserve">
+    <value>Main period in bars. The default is 10. Codes 13 and 14 ignore it.</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Description.en" xml:space="preserve">
+    <value>Main period in bars. The default is 10. Codes 13 and 14 ignore it.</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Основной период в барах. По умолчанию 10. Методы 13 и 14 его не используют.</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Effect" xml:space="preserve">
+    <value>A longer EMA period gives the current input less weight, so the line responds more slowly to changes.</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer EMA period gives the current input less weight, so the line responds more slowly to changes.</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период EMA, тем меньше вес текущего значения ряда и тем медленнее линия реагирует на изменения.</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Description" xml:space="preserve">
+    <value>For SMMA (code 1) only, this setting shifts the line to the right by the specified number of bars. With no shift, the line matches the simple moving average (SMA).</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Description.en" xml:space="preserve">
+    <value>For SMMA (code 1) only, this setting shifts the line to the right by the specified number of bars. With no shift, the line matches the simple moving average (SMA).</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Description.ru" xml:space="preserve">
+    <value>Задаёт сдвиг линии вправо в барах только для SMMA (код 1). При нулевом сдвиге линия совпадает с линией простой скользящей средней (SMA).</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Effect" xml:space="preserve">
+    <value>With a shift of 2 bars, the first two bars have no reading. Starting on the third bar, the block shows the SMA calculated two bars earlier.</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Effect.en" xml:space="preserve">
+    <value>With a shift of 2 bars, the first two bars have no reading. Starting on the third bar, the block shows the SMA calculated two bars earlier.</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Effect.ru" xml:space="preserve">
+    <value>Если задать сдвиг 2, первые два бара останутся без значений. Начиная с третьего бара блок показывает значение SMA, рассчитанное двумя барами ранее.</value>
+  </data>
+  <data name="AllAverages.MaParam1.Description" xml:space="preserve">
+    <value>Methods 4, 8, 9, 11–16, 20, 21 and 25 use this setting. For ALMA, it sets sigma, which controls how weights are distributed. For the RSI adaptive average, it sets how quickly the line responds to changes in the input.</value>
+  </data>
+  <data name="AllAverages.MaParam1.Description.en" xml:space="preserve">
+    <value>Methods 4, 8, 9, 11–16, 20, 21 and 25 use this setting. For ALMA, it sets sigma, which controls how weights are distributed. For the RSI adaptive average, it sets how quickly the line responds to changes in the input.</value>
+  </data>
+  <data name="AllAverages.MaParam1.Description.ru" xml:space="preserve">
+    <value>Параметр используют методы 4, 8, 9, 11–16, 20, 21 и 25. В ALMA он задаёт сигму, от которой зависит распределение весов, а у средней по RSI — скорость реакции на изменения ряда.</value>
+  </data>
+  <data name="AllAverages.MaParam1.Effect" xml:space="preserve">
+    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA.</value>
+  </data>
+  <data name="AllAverages.MaParam1.Effect.en" xml:space="preserve">
+    <value>When this setting is zero, ALMA gives every input in the period equal weight, and the RSI adaptive average stays at zero. This setting has no effect on EMA.</value>
+  </data>
+  <data name="AllAverages.MaParam1.Effect.ru" xml:space="preserve">
+    <value>При нулевом значении параметра ALMA присваивает всем значениям за период одинаковый вес, а средняя по RSI остаётся равной нулю. На EMA параметр не влияет.</value>
+  </data>
+  <data name="AllAverages.MaParam2.Description" xml:space="preserve">
+    <value>ALMA offset (8), Kalman sharpness (13) or percentage adjustment for NonLagMA (16).</value>
+  </data>
+  <data name="AllAverages.MaParam2.Description.en" xml:space="preserve">
+    <value>ALMA offset (8), Kalman sharpness (13) or percentage adjustment for NonLagMA (16).</value>
+  </data>
+  <data name="AllAverages.MaParam2.Description.ru" xml:space="preserve">
+    <value>Положение центра весов ALMA (8), резкость фильтра Калмана (13) или поправка в процентах для NonLagMA (16).</value>
+  </data>
+  <data name="AllAverages.MaParam2.Effect" xml:space="preserve">
+    <value>When ALMA sigma is positive, a setting of 0 gives the oldest input in the period the most weight. A setting of 1 gives the newest input the most weight.</value>
+  </data>
+  <data name="AllAverages.MaParam2.Effect.en" xml:space="preserve">
+    <value>When ALMA sigma is positive, a setting of 0 gives the oldest input in the period the most weight. A setting of 1 gives the newest input the most weight.</value>
+  </data>
+  <data name="AllAverages.MaParam2.Effect.ru" xml:space="preserve">
+    <value>Если сигма ALMA положительна и параметр равен 0, наибольший вес получает самое старое значение за период. При той же сигме и значении параметра 1 наибольший вес получает самое новое значение.</value>
+  </data>
+  <data name="AllAverages.MAType.Name" xml:space="preserve">
+    <value>Method code</value>
+  </data>
+  <data name="AllAverages.MAType.Name.en" xml:space="preserve">
+    <value>Method code</value>
+  </data>
+  <data name="AllAverages.MAType.Name.ru" xml:space="preserve">
+    <value>Код метода</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AllAverages.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Name" xml:space="preserve">
+    <value>SMMA shift</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Name.en" xml:space="preserve">
+    <value>SMMA shift</value>
+  </data>
+  <data name="AllAverages.MaPeriod2.Name.ru" xml:space="preserve">
+    <value>Сдвиг SMMA</value>
+  </data>
+  <data name="AllAverages.MaParam1.Name" xml:space="preserve">
+    <value>Parameter 1</value>
+  </data>
+  <data name="AllAverages.MaParam1.Name.en" xml:space="preserve">
+    <value>Parameter 1</value>
+  </data>
+  <data name="AllAverages.MaParam1.Name.ru" xml:space="preserve">
+    <value>Параметр 1</value>
+  </data>
+  <data name="AllAverages.MaParam2.Name" xml:space="preserve">
+    <value>Parameter 2</value>
+  </data>
+  <data name="AllAverages.MaParam2.Name.en" xml:space="preserve">
+    <value>Parameter 2</value>
+  </data>
+  <data name="AllAverages.MaParam2.Name.ru" xml:space="preserve">
+    <value>Параметр 2</value>
+  </data>
 </root>

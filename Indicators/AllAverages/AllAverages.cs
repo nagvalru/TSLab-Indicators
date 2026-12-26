@@ -1,0 +1,597 @@
+using TSLab.Script;
+using TSLab.Script.Handlers;
+using TSLab.Script.Handlers.Options;
+
+namespace TSLabIndicators;
+
+[HandlerCategory("Индикаторы · TT")]
+[LocalizedHandlerName("Moving Average by Method", "Скользящая средняя с выбором метода")]
+[HelperName("Moving Average by Method", Language = Constants.En)]
+[HelperName("Скользящая средняя с выбором метода", Language = Constants.Ru)]
+[BlockDescription(nameof(AllAverages))]
+[BlockHelperDescription(nameof(AllAverages), Constants.Ru)]
+[BlockHelperDescription(nameof(AllAverages), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
+[InputsCount(1)]
+[Input(0, TemplateTypes.DOUBLE, false, "Source")]
+[OutputsCount(1)]
+[OutputType(TemplateTypes.DOUBLE)]
+public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleReturns
+{
+    [HelperName("Method code", Constants.En)]
+    [HelperName("Код метода", Constants.Ru)]
+    [BlockDescription(nameof(AllAverages) + "." + nameof(MAType))]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MAType), Constants.Ru)]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MAType), Constants.En)]
+    [HandlerParameter(true, "2", Min = "0", Max = "25", Step = "1", Name = "MAType", NotOptimized = false)]
+    public int MAType { get; set; } = 2;
+
+    [HelperName("Period", Constants.En)]
+    [HelperName("Период", Constants.Ru)]
+    [BlockDescription(nameof(AllAverages) + "." + nameof(MaPeriod))]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaPeriod), Constants.Ru)]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaPeriod), Constants.En)]
+    [HandlerParameter(true, "10", Min = "1", Max = "20", Step = "1", Name = "MaPeriod", NotOptimized = false)]
+    public int MaPeriod { get; set; } = 10;
+
+    [HelperName("SMMA shift", Constants.En)]
+    [HelperName("Сдвиг SMMA", Constants.Ru)]
+    [BlockDescription(nameof(AllAverages) + "." + nameof(MaPeriod2))]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaPeriod2), Constants.Ru)]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaPeriod2), Constants.En)]
+    [HandlerParameter(true, "0", Min = "1", Max = "20", Step = "1", Name = "MaPeriod2", NotOptimized = false)]
+    public int MaPeriod2 { get; set; }
+
+    [HelperName("Parameter 1", Constants.En)]
+    [HelperName("Параметр 1", Constants.Ru)]
+    [BlockDescription(nameof(AllAverages) + "." + nameof(MaParam1))]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaParam1), Constants.Ru)]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaParam1), Constants.En)]
+    [HandlerParameter(true, "0", Min = "0", Max = "10", Step = "1", Name = "MaParam1", NotOptimized = false)]
+    public double MaParam1 { get; set; }
+
+    [HelperName("Parameter 2", Constants.En)]
+    [HelperName("Параметр 2", Constants.Ru)]
+    [BlockDescription(nameof(AllAverages) + "." + nameof(MaParam2))]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaParam2), Constants.Ru)]
+    [BlockHelperDescription(nameof(AllAverages) + "." + nameof(MaParam2), Constants.En)]
+    [HandlerParameter(true, "0", Min = "0", Max = "10", Step = "1", Name = "MaParam2", NotOptimized = false)]
+    public double MaParam2 { get; set; }
+
+    // Each run owns its state. Changing the method or the source cannot reuse another line.
+    public IList<double> Execute(IList<double> source)
+    {
+        ArgumentNullException.ThrowIfNull(source);
+        if (source.Count == 0) return Array.Empty<double>();
+        int n = Math.Max(1, MaPeriod);
+        double a = MaParam1, b = MaParam2;
+        return MAType switch
+        {
+            1 => Simple(source, n, Math.Max(0, MaPeriod2)),
+            2 or 10 or 19 => Exponential(source, n, MAType),
+            3 => Weighted(source, n),
+            4 => PhaseAverage(source, n, Round(a)),
+            5 => Hull(source, n),
+            6 => Adaptive(source, n),
+            7 => Regression(source, n),
+            8 => GaussianWeights(source, n, a, b),
+            9 => Bezier(source, n, a),
+            11 => Regularized(source, n, a),
+            12 => GaussianFilter(source, n, Math.Clamp(a == 0 ? 2 : Round(a), 1, 12)),
+            13 => Kalman(source, a <= 0 ? 1 : a, b <= 0 ? 1 : b),
+            14 => Momentum(source, a <= 0 ? 0.1 : a),
+            15 => Natural(source, n, a <= 0 ? 1 : Round(a)),
+            16 => NonLag(source, n, a, b),
+            17 => Quick(source, n),
+            18 => Sine(source, n),
+            20 => Tilson(source, n, a),
+            21 => Variable(source, n, a == 0 ? 30 : Math.Max(1, Round(a))),
+            22 => Wilder(source, n),
+            23 => ZeroLag(source, n),
+            25 => RelativeStrength(source, n, a),
+            _ => Simple(source, n, 0) // Both 0 and 24 select SMA.
+        };
+    }
+
+    private static int Round(double x) => (int)Math.Clamp(Math.Round(x), int.MinValue, int.MaxValue);
+
+    private static double[] Simple(IList<double> x, int n, int delay)
+    {
+        var y = new double[x.Count];
+        // An odd shift in the old padding could copy the second price to the first bar.
+        // Leave the entire unavailable prefix empty instead.
+        Array.Fill(y, double.NaN, 0, Math.Min(delay, y.Length));
+        double sum = 0;
+        for (int i = 0; i < y.Length - delay; ++i)
+        {
+            if (n < 4)
+            {
+                sum = 0;
+                for (int j = Math.Max(0, i - n + 1); j <= i; ++j) sum += x[j];
+                y[i + delay] = sum / Math.Min(i + 1, n);
+            }
+            else if (i < n)
+            {
+                sum += x[i];
+                y[i + delay] = sum / (i + 1);
+            }
+            else y[i + delay] = y[i + delay - 1] + (x[i] - x[i - n]) / n;
+        }
+        return y;
+    }
+
+    private static double[] Exponential(IList<double> x, int n, int method)
+    {
+        var y = new double[x.Count];
+        double k = 2.0 / (n + 1.0), e1 = x[0], e2 = e1, e3 = e1;
+        for (int i = 0; i < y.Length; i++)
+        {
+            if (i > 0) e1 += k * (x[i] - e1);
+            if (method == 2) { y[i] = e1; continue; }
+            if (i > 0) e2 += k * (e1 - e2);
+            if (method == 10)
+            {
+                // In this variant DEMA returns the input through index n.
+                y[i] = i <= n ? x[i] : 2 * e1 - e2;
+                continue;
+            }
+            if (i > 0) e3 += k * (e2 - e3);
+            y[i] = 3 * e1 - 3 * e2 + e3;
+        }
+        return y;
+    }
+
+    private static double Wma(IList<double> x, int i, int n)
+    {
+        double total = 0;
+        for (int k = 1; k <= n; k++) total += k * x[i - n + k];
+        return total / (n * (n + 1.0) / 2);
+    }
+
+    private static double[] Weighted(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        for (int i = n; i < y.Length; i++) y[i] = Wma(x, i, n);
+        return y;
+    }
+
+    private static double[] Regression(IList<double> x, int n)
+    {
+        var y = Weighted(x, n);
+        double[] mean = Simple(x, n, 0);
+        for (int i = n; i < y.Length; i++) y[i] = 3 * y[i] - 2 * mean[i];
+        return y;
+    }
+
+    private static double[] Hull(IList<double> x, int n)
+    {
+        int half = Round(n / 2.0), width = Round(Math.Sqrt(n));
+        var y = new double[x.Count];
+        // The intermediate series was backfilled from x[n]. Do not publish that
+        // seed until bar n exists. On and after bar n the same seed is causal.
+        Array.Fill(y, double.NaN, 0, Math.Min(n, y.Length));
+        if (n >= y.Length) return y;
+        var ring = new double[width];
+        Array.Fill(ring, x[n]);
+        for (int i = n; i < y.Length; i++)
+        {
+            ring[i % width] = 2 * Wma(x, i, half) - Wma(x, i, n);
+            double sum = 0;
+            for (int j = 1; j <= width; ++j) sum += j * ring[(i - width + j) % width];
+            y[i] = sum / (width * (width + 1.0) / 2);
+        }
+        return y;
+    }
+
+    private static double[] Adaptive(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        for (int i = 0; i < y.Length; ++i)
+        {
+            if (i - 1 <= n) { y[i] = x[i]; continue; }
+            double path = 1e-9;
+            for (int k = i; k > i - n; k--) path += Math.Abs(x[k] - x[k - 1]);
+            double rate = Math.Abs(x[i] - x[i - n]) / path * 0.60215 + 0.06452;
+            y[i] = y[i - 1] + Math.Pow(rate, 2) * (x[i] - y[i - 1]);
+        }
+        return y;
+    }
+
+    private static double[] GaussianWeights(IList<double> x, int n, double sigma, double offset)
+    {
+        var y = new double[x.Count];
+        if (n >= y.Length) return y;
+        double center = Math.Floor(offset * (n - 1)), width = n / sigma, sum = 0;
+        var weights = new double[n];
+        for (int k = 0; k < n; k++)
+        {
+            double d = k - center;
+            sum += weights[k] = Math.Exp(-(d * d) / (2 * width * width));
+        }
+        for (int k = 0; k < n; k++) weights[k] /= sum;
+        for (int i = n; i < y.Length; i++)
+            for (int k = 0; k < n; k++) y[i] += weights[k] * x[i - n + 1 + k];
+        return y;
+    }
+
+    private static double[] Bezier(IList<double> x, int n, double t)
+    {
+        var y = new double[x.Count];
+        if (n >= y.Length) return y;
+        // Bernstein polynomial. Compute the basis only once per run.
+        var choose = new double[n + 1];
+        var left = new double[n + 1];
+        var right = new double[n + 1];
+        choose[0] = 1;
+        for (int k = 0; k <= n; k++)
+        {
+            if (k > 0) choose[k] = choose[k - 1] * (n + 1 - k) / k;
+            left[k] = Math.Pow(t, k);
+            right[k] = Math.Pow(1 - t, n - k);
+        }
+        for (int i = n; i < y.Length; i++)
+            for (int k = n; k >= 0; k--) y[i] += x[i - k] * choose[k] * left[k] * right[k];
+        return y;
+    }
+
+    private static double[] Regularized(IList<double> x, int n, double lambda)
+    {
+        var y = new double[x.Count];
+        double k = 2.0 / (n + 1.0);
+        for (int i = 0; i < y.Length; i++)
+            y[i] = i < n || i <= 3 ? x[i] :
+                (y[i - 1] * (1 + 2 * lambda) + k * (x[i] - y[i - 1]) - lambda * y[i - 2]) / (1 + lambda);
+        return y;
+    }
+
+    private static double[] GaussianFilter(IList<double> x, int n, int order)
+    {
+        var y = new double[x.Count];
+        double beta = (1 - Math.Cos(2 * Math.PI / Math.Max(2, n))) / (Math.Pow(Math.Sqrt(2), 2.0 / order) - 1);
+        double a = Math.Sqrt(beta * beta + 2 * beta) - beta;
+        double weight = Math.Pow(a, order);
+        Span<double> coef = stackalloc double[13];
+        int c = 1;
+        for (int k = 1; k <= order; k++)
+        {
+            c = c * (order - k + 1) / k;
+            coef[k] = (k % 2 == 0 ? -c : c) * Math.Pow(1 - a, k);
+        }
+        for (int i = order; i < y.Length; ++i)
+        {
+            y[i] = weight * x[i];
+            for (int k = 1; k <= order; ++k) y[i] += coef[k] * y[i - k];
+        }
+        return y;
+    }
+
+    private static double[] Kalman(IList<double> x, double k, double sharpness)
+    {
+        // This variant always measures the deviation from the FIRST input.
+        double anchor = x[0], gain = Math.Sqrt(sharpness * k / 100), drift = 0;
+        var y = new double[x.Count];
+        for (int i = 1; i < y.Length; i++)
+        {
+            double distance = x[i] - anchor;
+            drift += distance * k / 100;
+            y[i] = anchor + distance * gain + drift;
+        }
+        return y;
+    }
+
+    private static double[] Momentum(IList<double> x, double factor)
+    {
+        var y = new double[x.Count];
+        double persistence = 1 - Math.Sqrt(factor);
+        for (int i = 0; i < y.Length; i++)
+            y[i] = i < 2 ? x[i] : factor * (x[i] - y[i - 1]) + persistence * (y[i - 1] - y[i - 2]) + y[i - 1];
+        return y;
+    }
+
+    private static double[] Natural(IList<double> x, int n, int smooth)
+    {
+        var y = new double[x.Count];
+        if (n >= y.Length - 1) return y;
+        var weights = new double[n];
+        for (int k = 0; k < n; k++) weights[k] = Math.Sqrt(k + 1) - Math.Sqrt(k);
+        Span<double> state = stackalloc double[6];
+        state.Clear();
+        for (int i = n + 1; i < y.Length; i++)
+        {
+            double path = 0, weighted = 0, price = Math.Log(x[i]) * 100000;
+            for (int k = 0; k < n; k++)
+            {
+                double prior = Math.Log(x[i - k - 1]) * 100000;
+                double change = Math.Abs(price - prior);
+                path += change;
+                weighted += change * weights[k];
+                price = prior;
+            }
+            double alpha = path == 0 ? 0 : Math.Round(weighted) / Math.Round(path);
+            state[..5].CopyTo(state[1..]);
+            state[0] += alpha * (x[i] - state[0]);
+            y[i] = smooth switch
+            {
+                <= 0 => state[0],
+                1 => (state[0] + state[1] + state[2]) / 3,
+                2 => (state[0] + 2 * state[1] + 2 * state[2] + state[3]) / 6,
+                _ => (state[0] + 2 * state[1] + 3 * state[2] + 3 * state[3] + 2 * state[4] + state[5]) / 12
+            };
+        }
+        return y;
+    }
+
+    private const double WindowPi = 3.1415926535;
+
+    private static double[] NonLag(IList<double> x, int n, double filter, double deviation)
+    {
+        var y = new double[x.Count];
+        int width = (int)Math.Min(y.Length, 5L * n - 1);
+        for (int i = 1; i < width; ++i) y[i] = x[i];
+        if (width == y.Length) return y;
+        var w = new double[width];
+        double sum = 0;
+        for (int j = 0; j < width - 1; ++j)
+        {
+            double t = j <= n - 2 ? (double)j / (n - 2) : 1 + (j - n + 2) * 7.0 / (4.0 * n - 1);
+            double scale = t <= 0.5 ? 1 : 1 / (3 * WindowPi * t + 1);
+            sum += w[j] = scale * Math.Cos(WindowPi * t);
+        }
+        var changes = filter > 0 ? new double[n] : Array.Empty<double>();
+        var errors = filter > 0 ? new double[n] : Array.Empty<double>();
+        for (int i = width; i < y.Length; ++i)
+        {
+            double total = 0;
+            for (int j = 0; j < width; j++) total += w[j] * x[i - j];
+            if (sum > 0) y[i] = (1 + deviation / 100) * total / sum;
+            if (filter <= 0) continue;
+            // Each residual uses the mean that was available on its own bar.
+            double diff = Math.Abs(y[i] - y[i - 1]), mean = 0, variance = 0;
+            changes[i % n] = diff;
+            for (int j = 0; j < n; j++) mean += changes[(i - j) % n];
+            errors[i % n] = Math.Pow(diff - mean / n, 2);
+            for (int j = 0; j < n; j++) variance += errors[(i - j) % n];
+            if (diff < filter * Math.Sqrt(variance / n)) y[i] = y[i - 1];
+        }
+        return y;
+    }
+
+    private static double[] Quick(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        int start = (int)Math.Min(y.Length, n + 2L);
+        for (int i = 0; i < start; i++) y[i] = x[i];
+        if (start == y.Length) return y;
+        double peak = n / 3.0, sum = 0;
+        var w = new double[n + 2];
+        for (int j = 1; j <= n + 1; j++) sum += w[j] = j <= peak ? j / peak : (n + 1 - j) / (n + 1 - peak);
+        for (int i = start; i < y.Length; i++)
+        {
+            // The latest sampled value is two bars back.
+            for (int j = 1; j <= n + 1; j++) y[i] += x[i - j - 1] * w[j];
+            y[i] = sum != 0 ? y[i] / sum : 0;
+        }
+        return y;
+    }
+
+    private static double[] Sine(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        for (int i = 0; i < Math.Min(n, y.Length); i++) y[i] = x[i];
+        if (n >= y.Length) return y;
+        var w = new double[n - 1];
+        double sum = 0;
+        for (int j = 0; j < w.Length; j++) sum += w[j] = Math.Sin(WindowPi * (j + 1) / (n + 1));
+        for (int i = n; i < y.Length; i++)
+        {
+            for (int j = 0; j < w.Length; j++) y[i] += x[i - j] * w[j];
+            y[i] = sum > 0 ? y[i] / sum : 0;
+        }
+        return y;
+    }
+
+    private static double[] Tilson(IList<double> x, int n, double v)
+    {
+        Span<double> ema = stackalloc double[6];
+        double k = 2.0 / (n + 1.0), square = 3 * v * v, cube = square * v;
+        double c1 = -v * v * v, c2 = square + cube;
+        double c3 = -6 * v * v - 3 * v - cube, c4 = 1 + 3 * v + v * v * v + square;
+        var y = new double[x.Count];
+        for (int i = 0; i < y.Length; i++)
+        {
+            double input = x[i];
+            if (i < 2) ema.Fill(input);
+            else foreach (ref double level in ema)
+            {
+                level += k * (input - level);
+                input = level;
+            }
+            y[i] = c1 * ema[5] + c2 * ema[4] + c3 * ema[3] + c4 * ema[2];
+        }
+        return y;
+    }
+
+    private static double[] Variable(IList<double> x, int n, int length)
+    {
+        var y = new double[x.Count];
+        double gains = 0, losses = 0, k = 2.0 / (length + 1.0);
+        for (int i = 0; i < y.Length; ++i)
+        {
+            double cmo = 0;
+            if (i >= n)
+            {
+                double change = x[i] - x[i - 1];
+                if (change > 0) gains += change;
+                if (change < 0) losses -= change;
+                // This CMO starts accumulating only at index n.
+                if (i - n >= n)
+                {
+                    double old = x[i - n] - x[i - n - 1];
+                    if (old > 0) gains -= old;
+                    if (old < 0) losses += old;
+                }
+                cmo = (gains - losses) / (gains + losses) * 100;
+            }
+            double ratio = Math.Abs(cmo / 100);
+            y[i] = i < length ? x[i] : x[i] * k * ratio + y[i - 1] * (1 - k * ratio);
+        }
+        return y;
+    }
+
+    private static double[] Wilder(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        for (int i = 0; i < y.Length; i++)
+        {
+            if (i <= 1) y[i] = x[i];
+            else if (i <= n)
+            {
+                // Initial averages exclude the first input.
+                for (int j = i; j > 0; j--) y[i] += x[j];
+                y[i] /= i;
+            }
+            else y[i] = y[i - 1] + (x[i] - y[i - 1]) / n;
+        }
+        return y;
+    }
+
+    private static double[] ZeroLag(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        double k = 2.0 / (n + 1.0);
+        int lag = (n - 1) / 2;
+        // For zero lag, seed an ordinary EMA with the first price instead of indexing -1.
+        if (lag == 0) return Exponential(x, n, 2);
+        for (int i = lag; i < y.Length; i++)
+            y[i] = y[i - 1] + k * (x[i] + (x[i] - x[i - lag]) - y[i - 1]);
+        return y;
+    }
+
+    private static double[] RelativeStrength(IList<double> x, int n, double speed)
+    {
+        var y = new double[x.Count];
+        double up = 0, down = 0, k = 2.0 / (n + 1.0);
+        for (int i = 1; i < y.Length; i++)
+        {
+            double delta = x[i] - x[i - 1];
+            double plus = delta > 0 ? delta : 0, minus = delta < 0 ? -delta : 0;
+            if (i < n)
+            {
+                up += plus;
+                down += minus;
+                continue;
+            }
+            if (i == n) { up /= n; down /= n; }
+            up += k * (plus - up);
+            down += k * (minus - down);
+            double rsi = down == 0 ? 100 : up / down == 1 ? 0 : 100 - 100 / (1 + up / down);
+            y[i] = y[i - 1] + speed * Math.Abs(rsi / 100 - 0.5) * (x[i] - y[i - 1]);
+        }
+        return y;
+    }
+
+    // The JMA variant tracks the distance to a pair of adaptive envelopes.
+    // It passes through n + 60 prices, estimating volatility over the last 30.
+    private static double[] PhaseAverage(IList<double> x, int n, int phase)
+    {
+        var y = new double[x.Count];
+        int start = (int)Math.Min(y.Length, n + 30L);
+        for (int i = 0; i < start; i++) y[i] = x[i];
+        if (start == y.Length) return y;
+        double half = n == 1 ? 1e-10 : (n - 1) / 2.0;
+        double ceiling = Math.Max(0, Math.Log(Math.Sqrt(half)) / Math.Log(2) + 2);
+        double exponent = Math.Max(0.5, ceiling - 2);
+        double width = Math.Sqrt(half) * ceiling;
+        double decay = width / (width + 1), beta = half * 0.9 / (half * 0.9 + 2);
+        // Keep integer division: parameter values from 0 to 10 yield the same phase.
+        double correction = 1.5 + Math.Clamp(phase, -100, 100) / 100;
+        double top = 0, bottom = 0, trend = 0, level = 0, velocity = 0;
+        var volatility = new RankWindow();
+        for (int i = start; i < y.Length; i++)
+        {
+            double price = x[i], hi = price - top, lo = price - bottom;
+            double distance = Math.Max(Math.Abs(hi), Math.Abs(lo));
+            double normal = volatility.Push(distance + 1e-10);
+            int age = i - start + 1;
+            double ratio = Math.Pow(distance / normal, exponent);
+            double power = Math.Max(1, ratio <= ceiling ? ratio : ceiling);
+            double retain = age <= 30 ? decay : Math.Pow(decay, Math.Sqrt(power));
+            top = hi > 0 ? price : price - hi * retain;
+            bottom = lo < 0 ? price : price - lo * retain;
+            if (age <= 30)
+            {
+                level = y[i] = price;
+                if (age == 30)
+                {
+                    double left = Math.Max(Math.Floor(width), 1), right = Math.Max(Math.Ceiling(width), 1);
+                    double fraction = left == right ? 1 : (width - left) / (right - left);
+                    velocity = (price - x[i - (int)Math.Min(29, left)]) * (1 - fraction) / left
+                             + (price - x[i - (int)Math.Min(29, right)]) * fraction / right;
+                }
+                continue;
+            }
+            double alpha = Math.Pow(beta, power);
+            level = (1 - alpha) * price + alpha * level;
+            trend = (price - level) * (1 - beta) + beta * trend;
+            double target = correction * trend + level;
+            velocity = (target - y[i - 1]) * (-2 * alpha + alpha * alpha + 1) + alpha * alpha * velocity;
+            y[i] = y[i - 1] + velocity;
+        }
+        return y;
+    }
+
+    private sealed class RankWindow
+    {
+        // One-based ranks. Before the window fills, remove slot t on sample t.
+        private readonly double[] _ranks = new double[128];
+        private readonly double[] _history = new double[127];
+        private readonly double[] _recent = new double[10];
+        private int _count;
+        private double _sum, _middle;
+
+        private int Locate(double value, bool insert)
+        {
+            int rank = 64;
+            for (int step = 32; step > 0; step /= 2)
+            {
+                if (insert ? _ranks[rank] >= value && _ranks[rank - 1] <= value : _ranks[rank] == value)
+                    return rank;
+                rank += _ranks[rank] < value ? step : -step;
+            }
+            return insert && rank == 127 && value > _ranks[rank] ? 128 : rank;
+        }
+
+        public double Push(double value)
+        {
+            int slot = _count % 10, oldest = _count % 127;
+            _sum = _sum + value - _recent[slot];
+            _recent[slot] = value;
+            double mean = _sum / Math.Min(++_count, 10);
+            int remove = _count <= 127 ? _count : Locate(_history[oldest], false);
+            _history[oldest] = mean;
+            int insert = Locate(mean, true);
+            int target = insert > remove ? insert - 1 : insert;
+            // Adjust the sum of ranks 32..96 by the entering and leaving terms.
+            if (_count > 127)
+            {
+                if (target is >= 32 and <= 96) _middle += mean;
+                else if (target < 32 && remove >= 32) _middle += _ranks[31];
+                else if (target > 96 && remove <= 96) _middle += _ranks[97];
+                if (remove is >= 32 and <= 96) _middle -= _ranks[remove];
+                else if (remove < 32 && target >= 32) _middle -= _ranks[32];
+                else if (remove > 96 && target <= 96) _middle -= _ranks[96];
+            }
+            if (remove < target) Array.Copy(_ranks, remove + 1, _ranks, remove, target - remove);
+            if (remove > target) Array.Copy(_ranks, target, _ranks, target + 1, remove - target);
+            _ranks[target] = mean;
+            int end = Math.Min(96, _count);
+            if (_count <= 127)
+            {
+                _middle = 0;
+                for (int j = 32; j <= end; ++j) _middle += _ranks[j];
+            }
+            return _middle / (end - 31);
+        }
+    }
+}

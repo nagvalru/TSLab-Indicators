@@ -1,0 +1,153 @@
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using TSLabIndicators;
+
+int checks = 0;
+void Check(bool ok, string description)
+{
+    if (!ok) throw new Exception(description);
+    checks++;
+}
+var block = new AllAverages();
+Check((block.MAType, block.MaPeriod, block.MaPeriod2, block.MaParam1, block.MaParam2) == (2, 10, 0, 0, 0), "defaults");
+var rng = new Random(51);
+var prices = Enumerable.Range(0, 400).Select(i => 100 + 5 * Math.Sin(i / 10.0) + rng.NextDouble()).ToArray();
+void Near(double actual, double expected)
+    => Check(actual.Equals(expected) || Math.Abs(actual - expected) < 1e-10, $"{actual} != {expected}");
+
+foreach (int n in new[] { 1, 2, 3, 5, 10, 20, 50 })
+foreach (int mode in Enumerable.Range(0, 26))
+foreach (var (delay, a, b) in new[] { (0, 0.0, 0.0), (1, 0.5, 0.8), (2, 3.0, 0.5), (20, 10.0, 10.0) })
+{
+    block.MAType = mode;
+    block.MaPeriod = n;
+    block.MaPeriod2 = delay;
+    block.MaParam1 = a;
+    block.MaParam2 = b;
+    var x = prices.ToArray();
+    var y = block.Execute(x);
+    Check(y.Count == x.Length && x.SequenceEqual(prices), "input and length");
+    foreach (int length in new[] { 0, 1, 2, 3, n - 1, n, n + 1, n * 2, 79, 159, 200, 320, 399 })
+    {
+        var prefix = block.Execute(x[..length]);
+        Check(prefix.SequenceEqual(y.Take(length)), $"prefix: method {mode} n={n} length={length}");
+    }
+    foreach (var other in new[] { new double[210], Enumerable.Repeat(100d, 210).ToArray(),
+        Enumerable.Range(0, 210).Select(i => i == 45 ? double.NaN : i < 100 ? 1.0 : -1.0).ToArray() })
+        Check(block.Execute(other).Count == other.Length, "short or missing");
+    Check(block.Execute(x).SequenceEqual(y), "independent runs");
+}
+
+var simple = new AllAverages { MaPeriod = 3 };
+double[] sample = [2, 4, 6, 8, 10, 12];
+double[] ema = [2, 3, 4.5, 6.25, 8.125, 10.0625];
+Check(simple.Execute(sample).SequenceEqual(ema), "EMA weight 1/2");
+simple.MAType = 0;
+Check(simple.Execute(sample).SequenceEqual([2d, 3, 4, 6, 8, 10]), "SMA");
+simple.MAType = 24;
+Check(simple.Execute(sample).SequenceEqual([2d, 3, 4, 6, 8, 10]), "SMA fallback");
+simple.MAType = 1;
+simple.MaPeriod2 = 1;
+Check(simple.Execute(sample).SequenceEqual([double.NaN, 2, 3, 4, 6, 8]), "no forward padding");
+simple.MAType = 3;
+Near(simple.Execute(sample)[3], (4 + 2 * 6 + 3 * 8) / 6.0);
+simple.MAType = 5;
+Check(simple.Execute(sample).Take(3).All(double.IsNaN), "no future Hull seed");
+simple.MAType = 7;
+Near(simple.Execute(sample)[4], 10);
+simple.MAType = 9;
+simple.MaParam1 = 0.5;
+Near(simple.Execute(sample)[3], (2 + 3 * 4 + 3 * 6 + 8) / 8.0);
+simple.MAType = 10;
+Check(simple.Execute(sample).Take(4).SequenceEqual(sample.Take(4)), "DEMA warm-up");
+Near(simple.Execute(sample)[4], 2 * ema[4] - 6.5);
+simple.MAType = 13;
+simple.MaParam1 = 0;
+Near(simple.Execute(sample)[2], 2 + 4 * 0.1 + (2 + 4) * 0.01);
+simple.MAType = 25;
+Check(simple.Execute(sample).All(v => v == 0), "RSI speed zero");
+simple.MAType = 23;
+simple.MaPeriod = 1;
+Check(simple.Execute(sample).SequenceEqual(sample), "zero lag");
+
+// Important method-specific behavior also covered without the local compatibility data.
+var example = new AllAverages { MaPeriod = 10 };
+double[] steady = Enumerable.Repeat(100d, 100).ToArray();
+double[] ramp = Enumerable.Range(1, 150).Select(i => (double)i).ToArray();
+example.MAType = 4;
+var phaseZero = example.Execute(prices);
+Check(phaseZero.Take(70).SequenceEqual(prices.Take(70)), "JMA passes the first n+60 bars");
+example.MaParam1 = 10;
+Check(phaseZero.SequenceEqual(example.Execute(prices)), "phase uses integer division");
+example.MaParam1 = 0;
+example.MAType = 6;
+Check(example.Execute(ramp).Take(12).SequenceEqual(ramp.Take(12)), "AMA start");
+example.MAType = 8;
+Near(example.Execute(ramp)[10], 6.5);
+example.MAType = 11;
+Near(example.Execute(ramp)[10], 10 + 2.0 / 11);
+example.MAType = 12;
+Check(example.Execute(ramp).Take(2).All(v => v == 0), "Gaussian order");
+example.MAType = 14;
+Near(example.Execute(ramp)[2], 0.1 + (1 - Math.Sqrt(0.1)) + 2);
+example.MAType = 15;
+Check(example.Execute(steady).All(v => v == 0), "NMA on flat input");
+example.MAType = 16;
+Check(example.Execute(ramp).Skip(1).Take(48).SequenceEqual(ramp.Skip(1).Take(48)), "NonLagMA seed");
+example.MAType = 17;
+var altered = prices.ToArray();
+altered[^1] = -1;
+altered[^2] = -2;
+Check(example.Execute(altered)[^1] == example.Execute(prices)[^1], "QuickMA uses a delayed window");
+example.MAType = 18;
+Near(example.Execute(steady)[12], 100);
+example.MAType = 19;
+Near(example.Execute(steady)[22], 100);
+example.MAType = 20;
+Near(example.Execute(ramp)[2], 2 + Math.Pow(2.0 / 11, 3));
+example.MAType = 21;
+Check(example.Execute(steady).Skip(30).All(double.IsNaN), "VIDYA on zero CMO denominator");
+example.MAType = 22;
+Near(example.Execute(ramp)[10], 6.5);
+Near(example.Execute(ramp)[11], 6.5 + (12 - 6.5) / 10);
+
+if (args.Length != 0)
+{
+    var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
+    var samples = JsonSerializer.Deserialize<Dictionary<string, double[]>>(File.ReadAllText(Path.Combine(Path.GetDirectoryName(args[0])!, "samples.json")))!;
+    using var file = JsonDocument.Parse(File.ReadAllBytes(args[0]));
+    int count = 0, masked = 0, recovered = 0, bad = 0;
+    double max = 0;
+    foreach (var row in file.RootElement.EnumerateArray())
+    {
+        var key = row.GetProperty("key").GetString()!;
+        block.MAType = row.GetProperty("mode").GetInt32();
+        block.MaPeriod = row.GetProperty("n").GetInt32();
+        block.MaPeriod2 = row.GetProperty("shift").GetInt32();
+        block.MaParam1 = row.GetProperty("a").GetDouble();
+        block.MaParam2 = row.GetProperty("b").GetDouble();
+        var output = block.Execute(samples[key]);
+        Check(output.Count == samples[key].Length, key);
+        if (row.GetProperty("problem").ValueKind != JsonValueKind.Null) { recovered++; continue; }
+        var original = row.GetProperty("r").Deserialize<double[]>(options)!;
+        Check(original.Length == output.Count, key);
+        int skip = block.MAType switch { 1 => block.MaPeriod2, 5 => block.MaPeriod, _ => 0 };
+        bool reported = false;
+        for (int i = 0; i < output.Count; ++i)
+        {
+            if (i < skip) { Check(double.IsNaN(output[i]), "missing seed"); masked++; continue; }
+            double diff = original[i].Equals(output[i]) ? 0 : Math.Abs(original[i] - output[i]);
+            if (!(diff <= 1e-8))
+            {
+                if (!reported) Console.WriteLine($"{key} {block.MAType} n={block.MaPeriod} p={block.MaParam1} #{i}: {output[i]:R} vs {original[i]:R}");
+                bad++;
+                reported = true;
+            }
+            max = Math.Max(diff, max);
+            count++;
+        }
+    }
+    Console.WriteLine($"Original: {count} compared, {max:R} max, {bad} differences above 1e-8, {masked} unavailable, {recovered} error cases handled.");
+    Check(count > 0 && bad == 0, "source comparison");
+}
+Console.WriteLine($"AllAverages: {checks} checks passed.");
