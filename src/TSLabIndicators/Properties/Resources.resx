@@ -7260,4 +7260,76 @@
   <data name="JMA.Phase.Effect.ru" xml:space="preserve">
     <value>При увеличении фазы линия обычно быстрее догоняет цену. После резкого разворота цены линия может ещё двигаться в прежнем направлении. Фаза не переносит точки на другие бары.</value>
   </data>
+  <data name="JsMA.Name" xml:space="preserve">
+    <value>Double-Smoothed DEMA (JsMA)</value>
+  </data>
+  <data name="JsMA.Name.en" xml:space="preserve">
+    <value>Double-Smoothed DEMA (JsMA)</value>
+  </data>
+  <data name="JsMA.Name.ru" xml:space="preserve">
+    <value>Дважды сглаженная DEMA (JsMA)</value>
+  </data>
+  <data name="JsMA.Description" xml:space="preserve">
+    <value>JsMA smooths a numeric series. Its first value equals the first input. If you use closing prices, the reading can change until the bar closes.</value>
+  </data>
+  <data name="JsMA.Description.en" xml:space="preserve">
+    <value>JsMA smooths a numeric series. Its first value equals the first input. If you use closing prices, the reading can change until the bar closes.</value>
+  </data>
+  <data name="JsMA.Description.ru" xml:space="preserve">
+    <value>JsMA сглаживает числовой ряд. Первое значение JsMA равно первому значению ряда. Если вы используете цены закрытия, показание JsMA может меняться до закрытия бара.</value>
+  </data>
+  <data name="JsMA.Formula" xml:space="preserve">
+    <value>The block smooths a double exponential moving average (DEMA) twice. Each stage gives the newest value a weight of 2 / (2 + 0.45 × (Period − 1)).</value>
+  </data>
+  <data name="JsMA.Formula.en" xml:space="preserve">
+    <value>The block smooths a double exponential moving average (DEMA) twice. Each stage gives the newest value a weight of 2 / (2 + 0.45 × (Period − 1)).</value>
+  </data>
+  <data name="JsMA.Formula.ru" xml:space="preserve">
+    <value>Блок дважды сглаживает двойную экспоненциальную среднюю (DEMA). На каждой ступени вес нового значения равен 2 / (2 + 0,45 × (Период − 1)).</value>
+  </data>
+  <data name="JsMA.Meaning" xml:space="preserve">
+    <value>During a brief rebound, JsMA may keep falling. Waiting for it to turn up can help you avoid buying just before the price falls again. If the reversal is sharp, you may miss part of the rally.</value>
+  </data>
+  <data name="JsMA.Meaning.en" xml:space="preserve">
+    <value>During a brief rebound, JsMA may keep falling. Waiting for it to turn up can help you avoid buying just before the price falls again. If the reversal is sharp, you may miss part of the rally.</value>
+  </data>
+  <data name="JsMA.Meaning.ru" xml:space="preserve">
+    <value>При коротком отскоке цены JsMA может продолжать снижаться. Если дождаться поворота линии вверх, можно избежать покупки перед новым падением. При резком развороте за время ожидания цена может заметно вырасти.</value>
+  </data>
+  <data name="JsMA.Plot" xml:space="preserve">
+    <value>If you use closing prices, plot JsMA on the same scale as the candles. Compare the last three closed bars. An upward turn means JsMA fell from the first bar to the second and rose from the second to the third. You can confirm the turn at the close of the third bar.</value>
+  </data>
+  <data name="JsMA.Plot.en" xml:space="preserve">
+    <value>If you use closing prices, plot JsMA on the same scale as the candles. Compare the last three closed bars. An upward turn means JsMA fell from the first bar to the second and rose from the second to the third. You can confirm the turn at the close of the third bar.</value>
+  </data>
+  <data name="JsMA.Plot.ru" xml:space="preserve">
+    <value>Если вы используете цены закрытия, выведите JsMA на одну шкалу со свечами. Сравните значения на трёх последних закрытых барах. Если на втором баре JsMA снизилась по сравнению с первым, а на третьем выросла по сравнению со вторым, линия повернула вверх. Подтвердить поворот можно на закрытии третьего бара.</value>
+  </data>
+  <data name="JsMA.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="JsMA.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="JsMA.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="JsMA.Length.Description" xml:space="preserve">
+    <value>The period controls the amount of smoothing. Choose a value from 5 to 50. The default is 15.</value>
+  </data>
+  <data name="JsMA.Length.Description.en" xml:space="preserve">
+    <value>The period controls the amount of smoothing. Choose a value from 5 to 50. The default is 15.</value>
+  </data>
+  <data name="JsMA.Length.Description.ru" xml:space="preserve">
+    <value>Период задаёт степень сглаживания. Выберите значение от 5 до 50. По умолчанию 15.</value>
+  </data>
+  <data name="JsMA.Length.Effect" xml:space="preserve">
+    <value>A longer period gives the latest bar less weight. The line responds less to short moves and may change direction later.</value>
+  </data>
+  <data name="JsMA.Length.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest bar less weight. The line responds less to short moves and may change direction later.</value>
+  </data>
+  <data name="JsMA.Length.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше влияние последнего бара. Линия слабее реагирует на короткие движения и может позже сменить направление.</value>
+  </data>
 </root>
