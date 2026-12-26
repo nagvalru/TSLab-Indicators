@@ -7062,4 +7062,103 @@
   <data name="ILRS.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше блок учитывает прежние цены. Линия обычно становится плавнее и позже реагирует на разворот цены.</value>
   </data>
+  <data name="JFatl.Name" xml:space="preserve">
+    <value>Smoothed Fast Trend Line (JFatl)</value>
+  </data>
+  <data name="JFatl.Name.en" xml:space="preserve">
+    <value>Smoothed Fast Trend Line (JFatl)</value>
+  </data>
+  <data name="JFatl.Name.ru" xml:space="preserve">
+    <value>Сглаженная быстрая линия тренда (JFatl)</value>
+  </data>
+  <data name="JFatl.Description" xml:space="preserve">
+    <value>JFatl smooths the fast trend line (FATL). JFatl may keep falling during a brief bounce. If the price reverses and keeps rising, JFatl may turn up later than FATL.</value>
+  </data>
+  <data name="JFatl.Description.en" xml:space="preserve">
+    <value>JFatl smooths the fast trend line (FATL). JFatl may keep falling during a brief bounce. If the price reverses and keeps rising, JFatl may turn up later than FATL.</value>
+  </data>
+  <data name="JFatl.Description.ru" xml:space="preserve">
+    <value>JFatl сглаживает быструю линию тренда (FATL). При коротком отскоке JFatl может продолжить снижение. Если цена развернётся и продолжит расти, JFatl может повернуть вверх позже FATL.</value>
+  </data>
+  <data name="JFatl.Formula" xml:space="preserve">
+    <value>The block returns the input for the first 39 bars. Starting on bar 40, FATL combines the current value and 38 previous values with fixed weights. Add the period to 60 to find the last bar before adaptive smoothing begins. With the default period of 5, JFatl matches FATL through bar 65 and starts smoothing it on bar 66. If an input value is missing, the block skips that bar and starts counting again at the next valid value.</value>
+  </data>
+  <data name="JFatl.Formula.en" xml:space="preserve">
+    <value>The block returns the input for the first 39 bars. Starting on bar 40, FATL combines the current value and 38 previous values with fixed weights. Add the period to 60 to find the last bar before adaptive smoothing begins. With the default period of 5, JFatl matches FATL through bar 65 and starts smoothing it on bar 66. If an input value is missing, the block skips that bar and starts counting again at the next valid value.</value>
+  </data>
+  <data name="JFatl.Formula.ru" xml:space="preserve">
+    <value>На первых 39 барах блок показывает входные значения. С 40-го бара FATL складывает текущее и 38 предыдущих значений с заданными весами. Чтобы узнать номер последнего бара перед началом адаптивного сглаживания, прибавьте период к 60. При периоде 5 JFatl повторяет FATL по 65-й бар включительно и начинает сглаживать её значения с 66-го бара. Если на входе нет значения, блок пропускает этот бар и начинает отсчёт заново со следующего значения.</value>
+  </data>
+  <data name="JFatl.Meaning" xml:space="preserve">
+    <value>If FATL turns up while JFatl is still falling, you can wait until both lines are rising. This can help you avoid entering on a brief bounce. If the rally continues, you will miss the start of the move. If the input data, settings, and starting bar stay the same, adding new bars leaves the values on closed bars unchanged.</value>
+  </data>
+  <data name="JFatl.Meaning.en" xml:space="preserve">
+    <value>If FATL turns up while JFatl is still falling, you can wait until both lines are rising. This can help you avoid entering on a brief bounce. If the rally continues, you will miss the start of the move. If the input data, settings, and starting bar stay the same, adding new bars leaves the values on closed bars unchanged.</value>
+  </data>
+  <data name="JFatl.Meaning.ru" xml:space="preserve">
+    <value>Если FATL повернула вверх, а JFatl ещё снижается, можно подождать, пока обе линии начнут расти. Так вы можете избежать входа на коротком отскоке. Если цена продолжит расти, вы пропустите начало движения. Если входные данные, настройки и первый бар расчёта остаются прежними, при добавлении новых баров показания на закрытых барах не меняются.</value>
+  </data>
+  <data name="JFatl.Plot" xml:space="preserve">
+    <value>Connect the same closing prices to FATL and JFatl. Plot both lines on the price scale and compare where they turn.</value>
+  </data>
+  <data name="JFatl.Plot.en" xml:space="preserve">
+    <value>Connect the same closing prices to FATL and JFatl. Plot both lines on the price scale and compare where they turn.</value>
+  </data>
+  <data name="JFatl.Plot.ru" xml:space="preserve">
+    <value>Подключите к FATL и JFatl одни и те же цены закрытия. Выведите обе линии на шкалу цены и сравните, где они меняют направление.</value>
+  </data>
+  <data name="JFatl.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="JFatl.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="JFatl.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="JFatl.Length.Description" xml:space="preserve">
+    <value>Sets the period for the additional smoothing, from 1 to 50 bars. The default is 5. The 39 weights of FATL stay the same.</value>
+  </data>
+  <data name="JFatl.Length.Description.en" xml:space="preserve">
+    <value>Sets the period for the additional smoothing, from 1 to 50 bars. The default is 5. The 39 weights of FATL stay the same.</value>
+  </data>
+  <data name="JFatl.Length.Description.ru" xml:space="preserve">
+    <value>Период дополнительного сглаживания от 1 до 50 баров. По умолчанию 5. Веса 39 значений в расчёте FATL остаются прежними.</value>
+  </data>
+  <data name="JFatl.Length.Effect" xml:space="preserve">
+    <value>A longer period usually smooths out more short moves and delays the turn.</value>
+  </data>
+  <data name="JFatl.Length.Effect.en" xml:space="preserve">
+    <value>A longer period usually smooths out more short moves and delays the turn.</value>
+  </data>
+  <data name="JFatl.Length.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше линия обычно реагирует на короткие движения и тем позже поворачивает.</value>
+  </data>
+  <data name="JFatl.Phase.Name" xml:space="preserve">
+    <value>Phase</value>
+  </data>
+  <data name="JFatl.Phase.Name.en" xml:space="preserve">
+    <value>Phase</value>
+  </data>
+  <data name="JFatl.Phase.Name.ru" xml:space="preserve">
+    <value>Фаза</value>
+  </data>
+  <data name="JFatl.Phase.Description" xml:space="preserve">
+    <value>Sets how strongly JFatl responds to recent deviations of FATL from its smoothed value. The range is −100 to +100. The default is +100.</value>
+  </data>
+  <data name="JFatl.Phase.Description.en" xml:space="preserve">
+    <value>Sets how strongly JFatl responds to recent deviations of FATL from its smoothed value. The range is −100 to +100. The default is +100.</value>
+  </data>
+  <data name="JFatl.Phase.Description.ru" xml:space="preserve">
+    <value>Фаза определяет, насколько сильно JFatl реагирует на последние отклонения FATL от её сглаженного значения. Диапазон от −100 до +100. По умолчанию +100.</value>
+  </data>
+  <data name="JFatl.Phase.Effect" xml:space="preserve">
+    <value>A higher phase can reduce lag. After a sharp move the line can overshoot FATL. Changing the phase does not shift the plot in time.</value>
+  </data>
+  <data name="JFatl.Phase.Effect.en" xml:space="preserve">
+    <value>A higher phase can reduce lag. After a sharp move the line can overshoot FATL. Changing the phase does not shift the plot in time.</value>
+  </data>
+  <data name="JFatl.Phase.Effect.ru" xml:space="preserve">
+    <value>Увеличение фазы может уменьшить запаздывание. После резкого движения JFatl может выйти за уровень FATL. Время каждой точки на графике остаётся прежним.</value>
+  </data>
 </root>
