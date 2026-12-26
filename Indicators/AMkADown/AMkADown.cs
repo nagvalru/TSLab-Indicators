@@ -69,7 +69,7 @@ public sealed class AMkADown : IStreamHandler
         // AMkA allocates a fresh series per call. Reuse it for the output,
         // keeping the previous unfiltered average for the next comparison.
         var result = new AMkA { PeriodAMA = period, NFast = NFast, NSlow = NSlow, Pow = Pow }.Execute(source);
-        var changes = new double[period];
+        var changes = new AdaptiveChangeWindow(period);
         double previous = 0;
         for (int i = 0; i < result.Count; i++)
         {
@@ -80,27 +80,8 @@ public sealed class AMkADown : IStreamHandler
             if (i < period + 2)
                 continue;
 
-            // The original treats any zero change as a vacant slot.
-            int slot = Array.IndexOf(changes, 0.0);
-            if (slot < 0)
-            {
-                Array.Copy(changes, 1, changes, 0, period - 1);
-                slot = period - 1;
-            }
-            changes[slot] = delta;
-            if (delta >= 0)
-                continue;
-
-            double mean = 0;
-            foreach (double change in changes)
-                mean += change;
-            mean /= period;
-            double sum = 0;
-            foreach (double change in changes)
-                sum += Math.Pow(change - mean, 2);
-
-            double threshold = factor * (Math.Sqrt(sum) / period);
-            if (delta < -threshold)
+            changes.Add(delta);
+            if (delta < 0 && delta < -changes.Threshold(factor))
                 result[i] = current;
         }
         return result;

@@ -3489,4 +3489,184 @@
   <data name="AMkADown.Pow.Effect.ru" xml:space="preserve">
     <value>На каждом баре средняя сдвигается от своего предыдущего значения к текущему значению ряда. Чем выше степень, тем меньшую долю этого расстояния она проходит. При степени 1 коэффициент не меняется.</value>
   </data>
+  <data name="AMkASignal.Name" xml:space="preserve">
+    <value>Adaptive Average Direction</value>
+  </data>
+  <data name="AMkASignal.Name.en" xml:space="preserve">
+    <value>Adaptive Average Direction</value>
+  </data>
+  <data name="AMkASignal.Name.ru" xml:space="preserve">
+    <value>Направление адаптивной средней</value>
+  </data>
+  <data name="AMkASignal.Description" xml:space="preserve">
+    <value>The block compares the absolute change in the adaptive average over one bar with a threshold. If the change exceeds the threshold and the average is positive, a positive result indicates a rise and a negative result indicates a decline.</value>
+  </data>
+  <data name="AMkASignal.Description.en" xml:space="preserve">
+    <value>The block compares the absolute change in the adaptive average over one bar with a threshold. If the change exceeds the threshold and the average is positive, a positive result indicates a rise and a negative result indicates a decline.</value>
+  </data>
+  <data name="AMkASignal.Description.ru" xml:space="preserve">
+    <value>Блок сравнивает модуль изменения адаптивной средней за один бар с порогом. Если порог превышен и средняя положительна, плюс на выходе указывает на рост, а минус — на снижение.</value>
+  </data>
+  <data name="AMkASignal.Formula" xml:space="preserve">
+    <value>To calculate the threshold, the block stores N changes in the average, where N is the efficiency period. All N entries start at zero. Each new change replaces the first zero or, if none remain, the oldest change. The block takes the square root of the sum of squared deviations from the mean of all N entries, including zeros, divides by N and applies the threshold multiplier.</value>
+  </data>
+  <data name="AMkASignal.Formula.en" xml:space="preserve">
+    <value>To calculate the threshold, the block stores N changes in the average, where N is the efficiency period. All N entries start at zero. Each new change replaces the first zero or, if none remain, the oldest change. The block takes the square root of the sum of squared deviations from the mean of all N entries, including zeros, divides by N and applies the threshold multiplier.</value>
+  </data>
+  <data name="AMkASignal.Formula.ru" xml:space="preserve">
+    <value>Для расчёта порога блок хранит N изменений средней, где N — период эффективности. Сначала все N значений равны нулю. Разность между текущим и предыдущим значениями средней заменяет первый ноль, а если нулей нет — самую раннюю разность. Блок учитывает все N значений, включая нули. Он берёт корень из суммы квадратов отклонений от их среднего, делит результат на N и умножает на множитель порога.</value>
+  </data>
+  <data name="AMkASignal.Meaning" xml:space="preserve">
+    <value>The block returns zero for the first N + 2 bars, where N is the efficiency period. After that, if the rise exceeds the threshold, the block returns the current average even if it is negative. If the drop exceeds the threshold and the average is positive, the block returns that value with a minus sign. In all other cases it returns zero.</value>
+  </data>
+  <data name="AMkASignal.Meaning.en" xml:space="preserve">
+    <value>The block returns zero for the first N + 2 bars, where N is the efficiency period. After that, if the rise exceeds the threshold, the block returns the current average even if it is negative. If the drop exceeds the threshold and the average is positive, the block returns that value with a minus sign. In all other cases it returns zero.</value>
+  </data>
+  <data name="AMkASignal.Meaning.ru" xml:space="preserve">
+    <value>Первые N + 2 значения равны нулю, где N — период эффективности. Затем при росте сверх порога блок возвращает текущее значение средней, даже если оно отрицательное. Если снижение превышает порог и средняя положительна, блок возвращает её значение со знаком минус. Во всех остальных случаях результат равен нулю.</value>
+  </data>
+  <data name="AMkASignal.Plot" xml:space="preserve">
+    <value>Connect closing prices and plot the output as a histogram in a separate pane. When the average is positive, the length of each visible bar shows the current level of the average. You cannot tell how much the average moved from the bar length alone.</value>
+  </data>
+  <data name="AMkASignal.Plot.en" xml:space="preserve">
+    <value>Connect closing prices and plot the output as a histogram in a separate pane. When the average is positive, the length of each visible bar shows the current level of the average. You cannot tell how much the average moved from the bar length alone.</value>
+  </data>
+  <data name="AMkASignal.Plot.ru" xml:space="preserve">
+    <value>Подключите цены закрытия и выведите результат в виде гистограммы на отдельной панели. Если средняя положительна, длина каждого видимого столбца равна текущему значению средней. По длине столбца нельзя определить величину изменения.</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Name" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Name.en" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Name.ru" xml:space="preserve">
+    <value>Период эффективности</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Description" xml:space="preserve">
+    <value>The number of bar-to-bar changes used to calculate the efficiency ratio.</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Description.en" xml:space="preserve">
+    <value>The number of bar-to-bar changes used to calculate the efficiency ratio.</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Description.ru" xml:space="preserve">
+    <value>Число изменений от бара к бару, по которым индикатор рассчитывает эффективность движения.</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Effect" xml:space="preserve">
+    <value>A longer period includes more changes in the threshold calculation. The block returns zero for the first N + 2 bars, where N is the selected period.</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Effect.en" xml:space="preserve">
+    <value>A longer period includes more changes in the threshold calculation. The block returns zero for the first N + 2 bars, where N is the selected period.</value>
+  </data>
+  <data name="AMkASignal.PeriodAMA.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт порога входит больше изменений. Блок возвращает ноль на первых N + 2 барах, где N — выбранный период.</value>
+  </data>
+  <data name="AMkASignal.NFast.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMkASignal.NFast.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMkASignal.NFast.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="AMkASignal.NFast.Description" xml:space="preserve">
+    <value>For a sustained move in one direction, the smoothing factor approaches 2 / (fast period + 1).</value>
+  </data>
+  <data name="AMkASignal.NFast.Description.en" xml:space="preserve">
+    <value>For a sustained move in one direction, the smoothing factor approaches 2 / (fast period + 1).</value>
+  </data>
+  <data name="AMkASignal.NFast.Description.ru" xml:space="preserve">
+    <value>При движении в одну сторону коэффициент сглаживания приближается к значению 2 / (быстрый период + 1).</value>
+  </data>
+  <data name="AMkASignal.NFast.Effect" xml:space="preserve">
+    <value>A shorter fast period makes the average respond more quickly to a sustained move.</value>
+  </data>
+  <data name="AMkASignal.NFast.Effect.en" xml:space="preserve">
+    <value>A shorter fast period makes the average respond more quickly to a sustained move.</value>
+  </data>
+  <data name="AMkASignal.NFast.Effect.ru" xml:space="preserve">
+    <value>Чем меньше быстрый период, тем быстрее средняя реагирует на устойчивое движение.</value>
+  </data>
+  <data name="AMkASignal.NSlow.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMkASignal.NSlow.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMkASignal.NSlow.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="AMkASignal.NSlow.Description" xml:space="preserve">
+    <value>When the input ends the period where it started, the smoothing factor is 2 / (slow period + 1).</value>
+  </data>
+  <data name="AMkASignal.NSlow.Description.en" xml:space="preserve">
+    <value>When the input ends the period where it started, the smoothing factor is 2 / (slow period + 1).</value>
+  </data>
+  <data name="AMkASignal.NSlow.Description.ru" xml:space="preserve">
+    <value>Если в конце периода значение ряда такое же, как в начале, коэффициент сглаживания равен 2 / (медленный период + 1).</value>
+  </data>
+  <data name="AMkASignal.NSlow.Effect" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth price moves on the average.</value>
+  </data>
+  <data name="AMkASignal.NSlow.Effect.en" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth price moves on the average.</value>
+  </data>
+  <data name="AMkASignal.NSlow.Effect.ru" xml:space="preserve">
+    <value>Чем больше медленный период, тем слабее средняя реагирует на колебания цены с возвратом к исходному уровню.</value>
+  </data>
+  <data name="AMkASignal.Pow.Name" xml:space="preserve">
+    <value>Smoothing exponent</value>
+  </data>
+  <data name="AMkASignal.Pow.Name.en" xml:space="preserve">
+    <value>Smoothing exponent</value>
+  </data>
+  <data name="AMkASignal.Pow.Name.ru" xml:space="preserve">
+    <value>Степень сглаживания</value>
+  </data>
+  <data name="AMkASignal.Pow.Description" xml:space="preserve">
+    <value>The power applied to the smoothing factor before the average updates. The default is 2, which squares the factor.</value>
+  </data>
+  <data name="AMkASignal.Pow.Description.en" xml:space="preserve">
+    <value>The power applied to the smoothing factor before the average updates. The default is 2, which squares the factor.</value>
+  </data>
+  <data name="AMkASignal.Pow.Description.ru" xml:space="preserve">
+    <value>Степень, в которую блок возводит коэффициент перед обновлением средней. По умолчанию блок берёт квадрат коэффициента.</value>
+  </data>
+  <data name="AMkASignal.Pow.Effect" xml:space="preserve">
+    <value>A higher exponent makes the average move a smaller fraction of the way from its previous value toward the current input. An exponent of 1 leaves the factor unchanged.</value>
+  </data>
+  <data name="AMkASignal.Pow.Effect.en" xml:space="preserve">
+    <value>A higher exponent makes the average move a smaller fraction of the way from its previous value toward the current input. An exponent of 1 leaves the factor unchanged.</value>
+  </data>
+  <data name="AMkASignal.Pow.Effect.ru" xml:space="preserve">
+    <value>На каждом баре средняя сдвигается от своего предыдущего значения к текущему значению ряда. Чем выше степень, тем меньшую долю этого расстояния она проходит. При степени 1 коэффициент не меняется.</value>
+  </data>
+  <data name="AMkASignal.dK.Name" xml:space="preserve">
+    <value>Threshold multiplier</value>
+  </data>
+  <data name="AMkASignal.dK.Name.en" xml:space="preserve">
+    <value>Threshold multiplier</value>
+  </data>
+  <data name="AMkASignal.dK.Name.ru" xml:space="preserve">
+    <value>Множитель порога</value>
+  </data>
+  <data name="AMkASignal.dK.Description" xml:space="preserve">
+    <value>The block multiplies the threshold calculated from changes in the average by this number.</value>
+  </data>
+  <data name="AMkASignal.dK.Description.en" xml:space="preserve">
+    <value>The block multiplies the threshold calculated from changes in the average by this number.</value>
+  </data>
+  <data name="AMkASignal.dK.Description.ru" xml:space="preserve">
+    <value>Блок умножает на это число порог, рассчитанный по изменениям средней.</value>
+  </data>
+  <data name="AMkASignal.dK.Effect" xml:space="preserve">
+    <value>A larger multiplier raises the threshold in both directions. The average itself stays the same.</value>
+  </data>
+  <data name="AMkASignal.dK.Effect.en" xml:space="preserve">
+    <value>A larger multiplier raises the threshold in both directions. The average itself stays the same.</value>
+  </data>
+  <data name="AMkASignal.dK.Effect.ru" xml:space="preserve">
+    <value>При увеличении множителя порог растёт в обоих направлениях. Сама средняя остаётся прежней.</value>
+  </data>
 </root>
