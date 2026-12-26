@@ -41,6 +41,7 @@
     <Project Path="tests/FlatOscillator.Tests/FlatOscillator.Tests.csproj" />
     <Project Path="tests/TwoFactorLinearRegression.Tests/TwoFactorLinearRegression.Tests.csproj" />
     <Project Path="tests/TwoPeriodDEMA.Tests/TwoPeriodDEMA.Tests.csproj" />
+    <Project Path="tests/ADXVMA.Tests/ADXVMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />

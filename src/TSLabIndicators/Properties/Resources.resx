@@ -4668,4 +4668,76 @@
   <data name="TwoPeriodDEMA.SmoothPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше второй период, тем медленнее вторая EMA реагирует на изменения первой EMA. Чем больше разница между значениями двух EMA, тем дальше линия индикатора от первой EMA.</value>
   </data>
+  <data name="ADXVMA.Name" xml:space="preserve">
+    <value>ADX Variable Moving Average</value>
+  </data>
+  <data name="ADXVMA.Name.en" xml:space="preserve">
+    <value>ADX Variable Moving Average</value>
+  </data>
+  <data name="ADXVMA.Name.ru" xml:space="preserve">
+    <value>Адаптивная средняя ADXVMA</value>
+  </data>
+  <data name="ADXVMA.Description" xml:space="preserve">
+    <value>The indicator smooths a single numeric series, such as closing prices. When the strength of directional movement is at its lowest for the period, the line stays flat even if the price changes.</value>
+  </data>
+  <data name="ADXVMA.Description.en" xml:space="preserve">
+    <value>The indicator smooths a single numeric series, such as closing prices. When the strength of directional movement is at its lowest for the period, the line stays flat even if the price changes.</value>
+  </data>
+  <data name="ADXVMA.Description.ru" xml:space="preserve">
+    <value>Индикатор сглаживает один числовой ряд, например цены закрытия. Когда сила направленного движения достигает минимума за период, линия остаётся на месте, даже если цена меняется.</value>
+  </data>
+  <data name="ADXVMA.Formula" xml:space="preserve">
+    <value>The indicator compares the strength of upward and downward moves to gauge directional strength. The weight of the current input increases linearly from 0 at the lowest strength over the period to 1/n at the highest, where n is the period in bars. If the two limits coincide, the weight is 0.</value>
+  </data>
+  <data name="ADXVMA.Formula.en" xml:space="preserve">
+    <value>The indicator compares the strength of upward and downward moves to gauge directional strength. The weight of the current input increases linearly from 0 at the lowest strength over the period to 1/n at the highest, where n is the period in bars. If the two limits coincide, the weight is 0.</value>
+  </data>
+  <data name="ADXVMA.Formula.ru" xml:space="preserve">
+    <value>Индикатор оценивает силу направленного движения по тому, насколько рост преобладает над снижением или наоборот. При периоде n баров вес текущего значения входного ряда линейно меняется от 0 на минимуме силы движения за период до 1/n на максимуме. Если минимум и максимум совпадают, вес равен нулю.</value>
+  </data>
+  <data name="ADXVMA.Meaning" xml:space="preserve">
+    <value>For a period of n bars, the indicator ignores the first n input values and returns zero on each of those bars. On the next bar, it measures the first change from zero. The line can therefore rise even if the price has stayed constant. Load earlier bars before interpreting the slope.</value>
+  </data>
+  <data name="ADXVMA.Meaning.en" xml:space="preserve">
+    <value>For a period of n bars, the indicator ignores the first n input values and returns zero on each of those bars. On the next bar, it measures the first change from zero. The line can therefore rise even if the price has stayed constant. Load earlier bars before interpreting the slope.</value>
+  </data>
+  <data name="ADXVMA.Meaning.ru" xml:space="preserve">
+    <value>При периоде n баров индикатор пропускает первые n значений входного ряда и на каждом из этих баров выдаёт ноль. На следующем баре он отсчитывает первое изменение от нуля. Поэтому линия может расти, даже если цена с самого начала не менялась. Прежде чем оценивать наклон линии, загрузите более ранние бары.</value>
+  </data>
+  <data name="ADXVMA.Plot" xml:space="preserve">
+    <value>For closing prices, plot the line on the same scale as the candles and zoom in on a section after the initial rise.</value>
+  </data>
+  <data name="ADXVMA.Plot.en" xml:space="preserve">
+    <value>For closing prices, plot the line on the same scale as the candles and zoom in on a section after the initial rise.</value>
+  </data>
+  <data name="ADXVMA.Plot.ru" xml:space="preserve">
+    <value>Если на вход поданы цены закрытия, выведите линию на одну шкалу со свечами и увеличьте участок после начального подъёма.</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Description" xml:space="preserve">
+    <value>Sets the smoothing period in bars. The indicator also uses this period to find the lowest and highest values of directional strength. The default is 10 bars.</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Description.en" xml:space="preserve">
+    <value>Sets the smoothing period in bars. The indicator also uses this period to find the lowest and highest values of directional strength. The default is 10 bars.</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Description.ru" xml:space="preserve">
+    <value>Задаёт период сглаживания в барах. За этот же период индикатор находит минимум и максимум силы движения. По умолчанию период равен 10 барам.</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Effect" xml:space="preserve">
+    <value>A longer period reduces the maximum weight of the current input and adds more zeros at the start of the series.</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the maximum weight of the current input and adds more zeros at the start of the series.</value>
+  </data>
+  <data name="ADXVMA.AdxVmaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше максимальный вес нового значения и тем больше нулей в начале ряда.</value>
+  </data>
 </root>
