@@ -6792,4 +6792,130 @@
   <data name="GaussianFilter.Order.Effect.ru" xml:space="preserve">
     <value>Чем выше порядок, тем реже линия обычно меняет направление при коротких откатах. Если цена развернётся, линия может повернуть позже.</value>
   </data>
+  <data name="HoltWintersMA.Name" xml:space="preserve">
+    <value>Holt-Winters MA with Acceleration</value>
+  </data>
+  <data name="HoltWintersMA.Name.en" xml:space="preserve">
+    <value>Holt-Winters MA with Acceleration</value>
+  </data>
+  <data name="HoltWintersMA.Name.ru" xml:space="preserve">
+    <value>Средняя Хольта и Уинтерса с ускорением</value>
+  </data>
+  <data name="HoltWintersMA.Description" xml:space="preserve">
+    <value>The line estimates where the smoothed price would be one bar later if its acceleration stayed the same. The estimate appears on the current candle and can change until it closes.</value>
+  </data>
+  <data name="HoltWintersMA.Description.en" xml:space="preserve">
+    <value>The line estimates where the smoothed price would be one bar later if its acceleration stayed the same. The estimate appears on the current candle and can change until it closes.</value>
+  </data>
+  <data name="HoltWintersMA.Description.ru" xml:space="preserve">
+    <value>Линия показывает, где может оказаться сглаженная цена через один бар, если её движение продолжится с прежним ускорением. Результат виден на текущей свече и может меняться до её закрытия.</value>
+  </data>
+  <data name="HoltWintersMA.Formula" xml:space="preserve">
+    <value>The block smooths the price to estimate its level, the rate at which that level changes (velocity), and the change in velocity (acceleration). It adds velocity and half the acceleration to the level. The block returns the first two prices unchanged. On the third bar, it starts with zero values for all three estimates.</value>
+  </data>
+  <data name="HoltWintersMA.Formula.en" xml:space="preserve">
+    <value>The block smooths the price to estimate its level, the rate at which that level changes (velocity), and the change in velocity (acceleration). It adds velocity and half the acceleration to the level. The block returns the first two prices unchanged. On the third bar, it starts with zero values for all three estimates.</value>
+  </data>
+  <data name="HoltWintersMA.Formula.ru" xml:space="preserve">
+    <value>Блок сглаживает цену и оценивает, как быстро меняется её сглаженный уровень. Изменение скорости за бар называют ускорением. К уровню блок прибавляет скорость и половину ускорения. На первых двух барах он возвращает сами цены. На третьем баре блок начинает расчёт с нулевых значений уровня, скорости и ускорения.</value>
+  </data>
+  <data name="HoltWintersMA.Meaning" xml:space="preserve">
+    <value>After a sharp rally, the line can rise faster than the price. A candle can then close below the line even if it closes higher than the previous candle. If the coefficients would cause persistent or growing oscillations even at a constant price, the block returns NaN on every bar. If an input is missing or infinite, the block returns NaN for that bar and keeps the previous estimates.</value>
+  </data>
+  <data name="HoltWintersMA.Meaning.en" xml:space="preserve">
+    <value>After a sharp rally, the line can rise faster than the price. A candle can then close below the line even if it closes higher than the previous candle. If the coefficients would cause persistent or growing oscillations even at a constant price, the block returns NaN on every bar. If an input is missing or infinite, the block returns NaN for that bar and keeps the previous estimates.</value>
+  </data>
+  <data name="HoltWintersMA.Meaning.ru" xml:space="preserve">
+    <value>После резкого роста линия может подниматься быстрее цены. Тогда свеча может закрыться ниже линии, хотя цена закрытия выросла по сравнению с предыдущим баром. Если при выбранных коэффициентах колебания не затухают даже при постоянной цене, блок возвращает NaN на всех барах. Если на входе NaN или бесконечность, блок возвращает NaN на этом баре и сохраняет предыдущие оценки.</value>
+  </data>
+  <data name="HoltWintersMA.Plot" xml:space="preserve">
+    <value>Plot the line on the same scale as the candles. Load more history and compare the line on the same bars. If it shifts, the initial zero values still affect the part of the chart you see.</value>
+  </data>
+  <data name="HoltWintersMA.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same scale as the candles. Load more history and compare the line on the same bars. If it shifts, the initial zero values still affect the part of the chart you see.</value>
+  </data>
+  <data name="HoltWintersMA.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на одну шкалу со свечами. Загрузите более раннюю историю и сравните положение линии на тех же барах. Если линия сместилась, начальные нулевые значения ещё влияют на этот участок графика.</value>
+  </data>
+  <data name="HoltWintersMA.a.Name" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="HoltWintersMA.a.Name.en" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="HoltWintersMA.a.Name.ru" xml:space="preserve">
+    <value>Уровень</value>
+  </data>
+  <data name="HoltWintersMA.a.Description" xml:space="preserve">
+    <value>The coefficient a sets the weight of the current price in the smoothed level. The default is 0.2.</value>
+  </data>
+  <data name="HoltWintersMA.a.Description.en" xml:space="preserve">
+    <value>The coefficient a sets the weight of the current price in the smoothed level. The default is 0.2.</value>
+  </data>
+  <data name="HoltWintersMA.a.Description.ru" xml:space="preserve">
+    <value>Коэффициент a задаёт долю текущей цены при расчёте сглаженного уровня. По умолчанию a = 0,2.</value>
+  </data>
+  <data name="HoltWintersMA.a.Effect" xml:space="preserve">
+    <value>A higher a gives more weight to the new price and less to the previous estimate.</value>
+  </data>
+  <data name="HoltWintersMA.a.Effect.en" xml:space="preserve">
+    <value>A higher a gives more weight to the new price and less to the previous estimate.</value>
+  </data>
+  <data name="HoltWintersMA.a.Effect.ru" xml:space="preserve">
+    <value>Чем больше a, тем сильнее новая цена влияет на уровень и тем меньше вес предыдущей оценки.</value>
+  </data>
+  <data name="HoltWintersMA.b.Name" xml:space="preserve">
+    <value>Velocity</value>
+  </data>
+  <data name="HoltWintersMA.b.Name.en" xml:space="preserve">
+    <value>Velocity</value>
+  </data>
+  <data name="HoltWintersMA.b.Name.ru" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="HoltWintersMA.b.Description" xml:space="preserve">
+    <value>The coefficient b sets the weight of the latest change in level when estimating velocity. The default is 0.1.</value>
+  </data>
+  <data name="HoltWintersMA.b.Description.en" xml:space="preserve">
+    <value>The coefficient b sets the weight of the latest change in level when estimating velocity. The default is 0.1.</value>
+  </data>
+  <data name="HoltWintersMA.b.Description.ru" xml:space="preserve">
+    <value>Коэффициент b задаёт вес последнего изменения уровня при расчёте скорости. По умолчанию b = 0,1.</value>
+  </data>
+  <data name="HoltWintersMA.b.Effect" xml:space="preserve">
+    <value>A higher b makes velocity more sensitive to the latest change in level.</value>
+  </data>
+  <data name="HoltWintersMA.b.Effect.en" xml:space="preserve">
+    <value>A higher b makes velocity more sensitive to the latest change in level.</value>
+  </data>
+  <data name="HoltWintersMA.b.Effect.ru" xml:space="preserve">
+    <value>Чем больше b, тем сильнее скорость реагирует на последнее изменение уровня.</value>
+  </data>
+  <data name="HoltWintersMA.c.Name" xml:space="preserve">
+    <value>Acceleration</value>
+  </data>
+  <data name="HoltWintersMA.c.Name.en" xml:space="preserve">
+    <value>Acceleration</value>
+  </data>
+  <data name="HoltWintersMA.c.Name.ru" xml:space="preserve">
+    <value>Ускорение</value>
+  </data>
+  <data name="HoltWintersMA.c.Description" xml:space="preserve">
+    <value>The coefficient c sets the weight of the latest change in velocity when estimating acceleration. The default is 0.1.</value>
+  </data>
+  <data name="HoltWintersMA.c.Description.en" xml:space="preserve">
+    <value>The coefficient c sets the weight of the latest change in velocity when estimating acceleration. The default is 0.1.</value>
+  </data>
+  <data name="HoltWintersMA.c.Description.ru" xml:space="preserve">
+    <value>Коэффициент c задаёт вес последнего изменения скорости при расчёте ускорения. По умолчанию c = 0,1.</value>
+  </data>
+  <data name="HoltWintersMA.c.Effect" xml:space="preserve">
+    <value>A higher c makes acceleration more sensitive to changes in velocity. With a = 0.2 and b = 0.1, setting c to 0.3 makes the calculation unstable. The block returns NaN on every bar, so the line disappears.</value>
+  </data>
+  <data name="HoltWintersMA.c.Effect.en" xml:space="preserve">
+    <value>A higher c makes acceleration more sensitive to changes in velocity. With a = 0.2 and b = 0.1, setting c to 0.3 makes the calculation unstable. The block returns NaN on every bar, so the line disappears.</value>
+  </data>
+  <data name="HoltWintersMA.c.Effect.ru" xml:space="preserve">
+    <value>Чем больше c, тем сильнее ускорение реагирует на изменение скорости. При a = 0,2 и b = 0,1 значение c = 0,3 делает расчёт неустойчивым. Блок возвращает NaN на всех барах, поэтому линия исчезает.</value>
+  </data>
 </root>
