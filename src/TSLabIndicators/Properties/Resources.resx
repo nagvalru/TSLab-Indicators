@@ -7161,4 +7161,103 @@
   <data name="JFatl.Phase.Effect.ru" xml:space="preserve">
     <value>Увеличение фазы может уменьшить запаздывание. После резкого движения JFatl может выйти за уровень FATL. Время каждой точки на графике остаётся прежним.</value>
   </data>
+  <data name="JMA.Name" xml:space="preserve">
+    <value>Adaptive Moving Average with Phase Control (JMA)</value>
+  </data>
+  <data name="JMA.Name.en" xml:space="preserve">
+    <value>Adaptive Moving Average with Phase Control (JMA)</value>
+  </data>
+  <data name="JMA.Name.ru" xml:space="preserve">
+    <value>Адаптивная средняя с настройкой фазы (JMA)</value>
+  </data>
+  <data name="JMA.Description" xml:space="preserve">
+    <value>JMA smooths a numeric series and adjusts its response to the size of recent moves. Phase lets you change how quickly the line follows price without changing the period.</value>
+  </data>
+  <data name="JMA.Description.en" xml:space="preserve">
+    <value>JMA smooths a numeric series and adjusts its response to the size of recent moves. Phase lets you change how quickly the line follows price without changing the period.</value>
+  </data>
+  <data name="JMA.Description.ru" xml:space="preserve">
+    <value>JMA сглаживает числовой ряд и меняет степень сглаживания в зависимости от величины последних колебаний. Фаза позволяет изменить скорость реакции линии на цену при том же периоде.</value>
+  </data>
+  <data name="JMA.Formula" xml:space="preserve">
+    <value>The block tracks the upper and lower bounds of recent fluctuations. When a move is unusually large, JMA can reduce smoothing. Phase sets the weight of a correction based on recent deviations from the smoothed value. With the default period of 7, JMA returns the input unchanged for the first 67 bars and starts smoothing on bar 68. The count restarts after a gap in the input.</value>
+  </data>
+  <data name="JMA.Formula.en" xml:space="preserve">
+    <value>The block tracks the upper and lower bounds of recent fluctuations. When a move is unusually large, JMA can reduce smoothing. Phase sets the weight of a correction based on recent deviations from the smoothed value. With the default period of 7, JMA returns the input unchanged for the first 67 bars and starts smoothing on bar 68. The count restarts after a gap in the input.</value>
+  </data>
+  <data name="JMA.Formula.ru" xml:space="preserve">
+    <value>Блок отслеживает верхнюю и нижнюю границы недавних колебаний. Если величина колебаний заметно превышает обычную, JMA может ослабить сглаживание. Фаза задаёт вес поправки на последние отклонения от сглаженного значения. При периоде 7 JMA возвращает входные значения без изменений на первых 67 барах и начинает сглаживать их на 68-м. После пропуска в данных отсчёт начинается заново.</value>
+  </data>
+  <data name="JMA.Meaning" xml:space="preserve">
+    <value>After a rally, a candle can close below JMA at phase +100 but above JMA at phase −100. Waiting for a close below the −100 line can help you hold a long position through a pullback, but it can also delay your exit if the decline continues. New bars do not change JMA values on closed bars as long as the input data, settings and starting bar stay the same.</value>
+  </data>
+  <data name="JMA.Meaning.en" xml:space="preserve">
+    <value>After a rally, a candle can close below JMA at phase +100 but above JMA at phase −100. Waiting for a close below the −100 line can help you hold a long position through a pullback, but it can also delay your exit if the decline continues. New bars do not change JMA values on closed bars as long as the input data, settings and starting bar stay the same.</value>
+  </data>
+  <data name="JMA.Meaning.ru" xml:space="preserve">
+    <value>После роста свеча может закрыться ниже JMA с фазой +100, но выше JMA с фазой −100. Если вы ждёте закрытия ниже линии с фазой −100, вы можете удержать длинную позицию на откате. Если падение продолжится, сигнал к выходу может запоздать. При тех же входных данных, настройках и начале расчёта новые бары не меняют показания на закрытых барах.</value>
+  </data>
+  <data name="JMA.Plot" xml:space="preserve">
+    <value>Connect the closing price to two JMA blocks. Use the same period and different phases. Plot both lines on the price scale.</value>
+  </data>
+  <data name="JMA.Plot.en" xml:space="preserve">
+    <value>Connect the closing price to two JMA blocks. Use the same period and different phases. Plot both lines on the price scale.</value>
+  </data>
+  <data name="JMA.Plot.ru" xml:space="preserve">
+    <value>Подайте цены закрытия на два блока JMA. Задайте одинаковый период и разные фазы. Выведите обе линии на шкалу цены.</value>
+  </data>
+  <data name="JMA.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="JMA.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="JMA.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="JMA.Length.Description" xml:space="preserve">
+    <value>The period ranges from 0 to 80 bars and defaults to 7. Add 60 to the period to find how many bars the block passes through unchanged before smoothing starts.</value>
+  </data>
+  <data name="JMA.Length.Description.en" xml:space="preserve">
+    <value>The period ranges from 0 to 80 bars and defaults to 7. Add 60 to the period to find how many bars the block passes through unchanged before smoothing starts.</value>
+  </data>
+  <data name="JMA.Length.Description.ru" xml:space="preserve">
+    <value>Период можно задать от 0 до 80 баров. По умолчанию он равен 7. Прибавьте к периоду 60, чтобы узнать, на скольких первых барах блок возвращает входные значения без изменений.</value>
+  </data>
+  <data name="JMA.Length.Effect" xml:space="preserve">
+    <value>A longer period usually produces a smoother line that turns later. At 0 or 1, JMA tracks the input almost exactly.</value>
+  </data>
+  <data name="JMA.Length.Effect.en" xml:space="preserve">
+    <value>A longer period usually produces a smoother line that turns later. At 0 or 1, JMA tracks the input almost exactly.</value>
+  </data>
+  <data name="JMA.Length.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем плавнее обычно идёт линия и тем позже она поворачивает. При периоде 0 или 1 JMA почти совпадает с входным рядом.</value>
+  </data>
+  <data name="JMA.Phase.Name" xml:space="preserve">
+    <value>Phase</value>
+  </data>
+  <data name="JMA.Phase.Name.en" xml:space="preserve">
+    <value>Phase</value>
+  </data>
+  <data name="JMA.Phase.Name.ru" xml:space="preserve">
+    <value>Фаза</value>
+  </data>
+  <data name="JMA.Phase.Description" xml:space="preserve">
+    <value>Phase sets the weight of the correction for recent deviations from the smoothed value. It ranges from −100 to +100 and defaults to 0.</value>
+  </data>
+  <data name="JMA.Phase.Description.en" xml:space="preserve">
+    <value>Phase sets the weight of the correction for recent deviations from the smoothed value. It ranges from −100 to +100 and defaults to 0.</value>
+  </data>
+  <data name="JMA.Phase.Description.ru" xml:space="preserve">
+    <value>Фаза задаёт вес поправки на недавние отклонения от сглаженного значения. Диапазон от −100 до +100. По умолчанию 0.</value>
+  </data>
+  <data name="JMA.Phase.Effect" xml:space="preserve">
+    <value>Raising the phase can reduce lag. After a sudden reversal, the line may keep moving in its previous direction. Phase does not move points to other bars.</value>
+  </data>
+  <data name="JMA.Phase.Effect.en" xml:space="preserve">
+    <value>Raising the phase can reduce lag. After a sudden reversal, the line may keep moving in its previous direction. Phase does not move points to other bars.</value>
+  </data>
+  <data name="JMA.Phase.Effect.ru" xml:space="preserve">
+    <value>При увеличении фазы линия обычно быстрее догоняет цену. После резкого разворота цены линия может ещё двигаться в прежнем направлении. Фаза не переносит точки на другие бары.</value>
+  </data>
 </root>

@@ -67,6 +67,7 @@
     <Project Path="tests/AcceleratedHullMA.Tests/AcceleratedHullMA.Tests.csproj" />
     <Project Path="tests/ILRS.Tests/ILRS.Tests.csproj" />
     <Project Path="tests/JFatl.Tests/JFatl.Tests.csproj" />
+    <Project Path="tests/JMA.Tests/JMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
