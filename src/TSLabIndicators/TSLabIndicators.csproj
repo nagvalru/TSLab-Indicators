@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.63.0.0</FileVersion>
-    <Version>1.63.0</Version>
+    <FileVersion>1.64.0.0</FileVersion>
+    <Version>1.64.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -80,6 +80,7 @@
     <Compile Include="..\..\Indicators\AtrAdaptiveEMA\AtrAdaptiveEMA.cs" />
     <Compile Include="..\..\Indicators\ExponentialAverageSlope\ExponentialAverageSlope.cs" />
     <Compile Include="..\..\Indicators\StDevAdaptiveEMA\StDevAdaptiveEMA.cs" />
+    <Compile Include="..\..\Indicators\ElasticVolumeWeightedMA\ElasticVolumeWeightedMA.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />

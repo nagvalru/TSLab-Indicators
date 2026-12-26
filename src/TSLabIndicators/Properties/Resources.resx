@@ -6162,4 +6162,76 @@
   <data name="StDevAdaptiveEMA.StDevPeriod2.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше прошлые значения ряда влияют на второе стандартное отклонение. При периоде 1 оно всегда равно нулю. EMA повторяет первые два значения ряда, а затем остаётся на уровне второго значения.</value>
   </data>
+  <data name="ElasticVolumeWeightedMA.Name" xml:space="preserve">
+    <value>Elastic Volume Weighted Moving Average</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Name.en" xml:space="preserve">
+    <value>Elastic Volume Weighted Moving Average</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Name.ru" xml:space="preserve">
+    <value>Эластичная средняя с учётом объёма</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Description" xml:space="preserve">
+    <value>The block moves the average toward the current price. If the bar accounts for a quarter of the total volume over the period, the line covers a quarter of the distance from its previous level to the price.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Description.en" xml:space="preserve">
+    <value>The block moves the average toward the current price. If the bar accounts for a quarter of the total volume over the period, the line covers a quarter of the distance from its previous level to the price.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Description.ru" xml:space="preserve">
+    <value>Линия скользящей средней смещается к текущей цене. Если на бар приходится четверть объёма за период, линия проходит четверть расстояния от своего предыдущего уровня до цены.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Formula" xml:space="preserve">
+    <value>The line starts at the first price, even if volume is zero. On later bars with zero volume, it holds its previous level. When volume is positive, the block divides the current bar’s volume by the total volume over the period, including the current bar. Until a full period is available, the block sums the volume of all bars so far. It then subtracts the previous average from the current price, multiplies the difference by the volume fraction, and adds the result to the previous average.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Formula.en" xml:space="preserve">
+    <value>The line starts at the first price, even if volume is zero. On later bars with zero volume, it holds its previous level. When volume is positive, the block divides the current bar’s volume by the total volume over the period, including the current bar. Until a full period is available, the block sums the volume of all bars so far. It then subtracts the previous average from the current price, multiplies the difference by the volume fraction, and adds the result to the previous average.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Formula.ru" xml:space="preserve">
+    <value>Линия начинается на уровне первой цены даже при нулевом объёме. На последующих барах с нулевым объёмом линия остаётся на прежнем уровне. При положительном объёме блок делит объём текущего бара на суммарный объём за период, включая текущий бар. Пока баров меньше, чем задано в настройках, блок суммирует объём всех доступных баров. Затем блок вычитает из текущей цены предыдущее значение индикатора, умножает разность на полученную долю и прибавляет результат к предыдущему значению индикатора.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Meaning" xml:space="preserve">
+    <value>The larger the current bar’s share of total volume, the more its price affects the average. A missing price, a missing volume or a negative volume creates a gap in the line. The calculation restarts on the next valid bar.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Meaning.en" xml:space="preserve">
+    <value>The larger the current bar’s share of total volume, the more its price affects the average. A missing price, a missing volume or a negative volume creates a gap in the line. The calculation restarts on the next valid bar.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Meaning.ru" xml:space="preserve">
+    <value>Чем больше доля текущего бара в объёме за период, тем сильнее цена этого бара влияет на значение индикатора. При пропуске в любом из двух рядов или отрицательном объёме линия прерывается. Расчёт начинается заново со следующего бара с корректными данными.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Plot" xml:space="preserve">
+    <value>Connect a price series to the first input and bar volumes to the second. Plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Plot.en" xml:space="preserve">
+    <value>Connect a price series to the first input and bar volumes to the second. Plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.Plot.ru" xml:space="preserve">
+    <value>Подключите к первому входу ряд цен, ко второму — объёмы тех же баров. Выведите линию на одну ценовую шкалу со свечами.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Name" xml:space="preserve">
+    <value>Volume period</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Name.en" xml:space="preserve">
+    <value>Volume period</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Name.ru" xml:space="preserve">
+    <value>Период объёма</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Description" xml:space="preserve">
+    <value>Number of bars over which the block sums volume. The default is 30. The range is 10 to 100 bars in steps of 5.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Description.en" xml:space="preserve">
+    <value>Number of bars over which the block sums volume. The default is 30. The range is 10 to 100 bars in steps of 5.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Description.ru" xml:space="preserve">
+    <value>Число баров, за которые блок суммирует объём. По умолчанию 30. Диапазон от 10 до 100 баров с шагом 5.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Effect" xml:space="preserve">
+    <value>Increasing the period keeps a high-volume bar in the calculation longer. While that bar contributes to the total, prices on subsequent low-volume bars have little effect on the average.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps a high-volume bar in the calculation longer. While that bar contributes to the total, prices on subsequent low-volume bars have little effect on the average.</value>
+  </data>
+  <data name="ElasticVolumeWeightedMA.VolumePeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше блок учитывает бар с большим объёмом. Пока этот бар входит в расчёт, цены следующих баров с малым объёмом слабо влияют на значение индикатора.</value>
+  </data>
 </root>
