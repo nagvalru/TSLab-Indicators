@@ -5370,4 +5370,103 @@
   <data name="CorrectedMA.MaMethod.Effect.ru" xml:space="preserve">
     <value>Метод меняет базовую среднюю. Порог во всех случаях зависит от разброса входных значений.</value>
   </data>
+  <data name="TrendAdaptiveMA.Name" xml:space="preserve">
+    <value>Trend-Adaptive Moving Average</value>
+  </data>
+  <data name="TrendAdaptiveMA.Name.en" xml:space="preserve">
+    <value>Trend-Adaptive Moving Average</value>
+  </data>
+  <data name="TrendAdaptiveMA.Name.ru" xml:space="preserve">
+    <value>Средняя с адаптивным периодом</value>
+  </data>
+  <data name="TrendAdaptiveMA.Description" xml:space="preserve">
+    <value>The indicator adjusts the moving average period based on changes in price and its deviation from the average. During the initial period, it returns each input value unchanged.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Description.en" xml:space="preserve">
+    <value>The indicator adjusts the moving average period based on changes in price and its deviation from the average. During the initial period, it returns each input value unchanged.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Description.ru" xml:space="preserve">
+    <value>Индикатор меняет период скользящей средней в зависимости от того, как меняются цена и её отклонение от линии. На протяжении начального периода индикатор повторяет входные значения.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Formula" xml:space="preserve">
+    <value>For each of the two previous bars, the indicator subtracts the moving average calculated with the current period from the price. If the difference goes from positive to negative or vice versa, the indicator restores the initial period. Otherwise, if price and the difference both rise or both fall, it shortens the period by one bar, down to a minimum of two bars.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Formula.en" xml:space="preserve">
+    <value>For each of the two previous bars, the indicator subtracts the moving average calculated with the current period from the price. If the difference goes from positive to negative or vice versa, the indicator restores the initial period. Otherwise, if price and the difference both rise or both fall, it shortens the period by one bar, down to a minimum of two bars.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Formula.ru" xml:space="preserve">
+    <value>Для каждого из двух предыдущих баров индикатор вычитает из цены значение скользящей средней, рассчитанное с текущим периодом. Если разность перешла с плюса на минус или наоборот, индикатор восстанавливает начальный период. В остальных случаях он сокращает период на один бар, если цена и разность вместе выросли или вместе снизились. Минимальный период — два бара.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Meaning" xml:space="preserve">
+    <value>The new period takes effect on the next bar. After a missing input value, the indicator again returns each input unchanged for the full initial period.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Meaning.en" xml:space="preserve">
+    <value>The new period takes effect on the next bar. After a missing input value, the indicator again returns each input unchanged for the full initial period.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Meaning.ru" xml:space="preserve">
+    <value>Новый период действует со следующего бара. После пропуска во входном ряду индикатор снова повторяет входные значения в течение начального периода.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Plot" xml:space="preserve">
+    <value>Plot the line on the price scale. When the initial period is restored, the line can jump even if the price barely moves.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Plot.en" xml:space="preserve">
+    <value>Plot the line on the price scale. When the initial period is restored, the line can jump even if the price barely moves.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на шкалу цены. После возврата к исходному периоду линия может резко сдвинуться даже при небольшом изменении цены.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Name" xml:space="preserve">
+    <value>Initial period</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Name.en" xml:space="preserve">
+    <value>Initial period</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Name.ru" xml:space="preserve">
+    <value>Начальный период</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Description" xml:space="preserve">
+    <value>Initial number of bars for the moving average. The default is 20. The comparison needs two bars, so a setting of 1 works like 2.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Description.en" xml:space="preserve">
+    <value>Initial number of bars for the moving average. The default is 20. The comparison needs two bars, so a setting of 1 works like 2.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Description.ru" xml:space="preserve">
+    <value>Начальное число баров для расчёта скользящей средней. По умолчанию — 20. Для сравнения нужны два бара, поэтому при значении 1 индикатор считает так же, как при 2.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Effect" xml:space="preserve">
+    <value>The period can shorten to two bars. The indicator restores the initial period only if the price is above the moving average on one of the two bars being compared and below it on the other. A price equal to the average does not trigger a reset.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Effect.en" xml:space="preserve">
+    <value>The period can shorten to two bars. The indicator restores the initial period only if the price is above the moving average on one of the two bars being compared and below it on the other. A price equal to the average does not trigger a reset.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Period.Effect.ru" xml:space="preserve">
+    <value>Период может сократиться до двух баров. Индикатор восстанавливает начальный период, только если на одном из двух сравниваемых баров цена выше скользящей средней, а на другом ниже. Если цена совпала со значением скользящей средней, период не восстанавливается.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Name" xml:space="preserve">
+    <value>Averaging method</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Name.en" xml:space="preserve">
+    <value>Averaging method</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Name.ru" xml:space="preserve">
+    <value>Метод расчёта средней</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Description" xml:space="preserve">
+    <value>0 selects a simple average, 1 an exponential average, 2 a smoothed average using the previous window, 3 a linearly weighted average, 4 the linear regression endpoint and 5 a regularized exponential average. The default is 0.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Description.en" xml:space="preserve">
+    <value>0 selects a simple average, 1 an exponential average, 2 a smoothed average using the previous window, 3 a linearly weighted average, 4 the linear regression endpoint and 5 a regularized exponential average. The default is 0.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Description.ru" xml:space="preserve">
+    <value>0 — простая средняя, 1 — экспоненциальная, 2 — сглаженная с учётом предыдущего окна, 3 — линейно-взвешенная, 4 — конечная точка линейной регрессии, 5 — регуляризованная экспоненциальная средняя. По умолчанию 0.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Effect" xml:space="preserve">
+    <value>The method affects both the position of the line and when the period changes.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Effect.en" xml:space="preserve">
+    <value>The method affects both the position of the line and when the period changes.</value>
+  </data>
+  <data name="TrendAdaptiveMA.Method.Effect.ru" xml:space="preserve">
+    <value>Метод влияет и на положение линии, и на то, когда изменится период.</value>
+  </data>
 </root>

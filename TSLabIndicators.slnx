@@ -47,6 +47,7 @@
     <Project Path="tests/AMMA.Tests/AMMA.Tests.csproj" />
     <Project Path="tests/CandleAverage.Tests/CandleAverage.Tests.csproj" />
     <Project Path="tests/CorrectedMA.Tests/CorrectedMA.Tests.csproj" />
+    <Project Path="tests/TrendAdaptiveMA.Tests/TrendAdaptiveMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
