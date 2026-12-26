@@ -28,6 +28,7 @@
     <Project Path="tests/AMkASignal.Tests/AMkASignal.Tests.csproj" />
     <Project Path="tests/AMkAUp.Tests/AMkAUp.Tests.csproj" />
     <Project Path="tests/DailyCloseVWAP.Tests/DailyCloseVWAP.Tests.csproj" />
+    <Project Path="tests/VariablePeriodATR.Tests/VariablePeriodATR.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />

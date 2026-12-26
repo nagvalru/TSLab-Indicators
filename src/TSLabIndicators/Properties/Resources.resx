@@ -3894,4 +3894,49 @@
   <data name="DailyCloseVWAP.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент и выведите линию на шкалу цены. Для полного расчёта за день загрузите внутридневные бары с начала дня.</value>
   </data>
+  <data name="VariablePeriodATR.Name" xml:space="preserve">
+    <value>Variable-Period ATR</value>
+  </data>
+  <data name="VariablePeriodATR.Name.en" xml:space="preserve">
+    <value>Variable-Period ATR</value>
+  </data>
+  <data name="VariablePeriodATR.Name.ru" xml:space="preserve">
+    <value>ATR с переменным периодом</value>
+  </data>
+  <data name="VariablePeriodATR.Description" xml:space="preserve">
+    <value>The block returns the average true range (ATR) in price units. It measures the size of price swings regardless of direction. The second input sets the period for Wilder’s smoothing on each bar.</value>
+  </data>
+  <data name="VariablePeriodATR.Description.en" xml:space="preserve">
+    <value>The block returns the average true range (ATR) in price units. It measures the size of price swings regardless of direction. The second input sets the period for Wilder’s smoothing on each bar.</value>
+  </data>
+  <data name="VariablePeriodATR.Description.ru" xml:space="preserve">
+    <value>Блок показывает средний истинный диапазон (ATR) в единицах цены. Он характеризует размах колебаний цены независимо от направления. На каждом баре второй вход задаёт период сглаживания Уайлдера.</value>
+  </data>
+  <data name="VariablePeriodATR.Formula" xml:space="preserve">
+    <value>The block compares the bar’s high and low with the previous close. True range (TR) is the highest of these prices minus the lowest. On the first bar, TR is the high minus the low. For period n, ATR on each of the first n + 1 bars is the mean of all TR values so far. After that, ATR = ((n − 1) × previous ATR for the same period n + current TR) / n.</value>
+  </data>
+  <data name="VariablePeriodATR.Formula.en" xml:space="preserve">
+    <value>The block compares the bar’s high and low with the previous close. True range (TR) is the highest of these prices minus the lowest. On the first bar, TR is the high minus the low. For period n, ATR on each of the first n + 1 bars is the mean of all TR values so far. After that, ATR = ((n − 1) × previous ATR for the same period n + current TR) / n.</value>
+  </data>
+  <data name="VariablePeriodATR.Formula.ru" xml:space="preserve">
+    <value>Блок сравнивает максимум и минимум бара с предыдущей ценой закрытия. Разность между наибольшей и наименьшей из этих цен — истинный диапазон (TR). На первом баре TR равен разности максимума и минимума. При периоде n на каждом из первых n + 1 баров ATR равен среднему всех TR с начала истории. Далее ATR = ((n − 1) × предыдущий ATR для того же периода n + текущий TR) / n.</value>
+  </data>
+  <data name="VariablePeriodATR.Meaning" xml:space="preserve">
+    <value>The block rounds the period to the nearest integer. If the value is exactly halfway between two integers, it chooses the even one. If the result is below 1, it uses 1. The block calculates a separate ATR series for each period from the start of the price history. When the period changes, it takes the current bar’s value from the new series.</value>
+  </data>
+  <data name="VariablePeriodATR.Meaning.en" xml:space="preserve">
+    <value>The block rounds the period to the nearest integer. If the value is exactly halfway between two integers, it chooses the even one. If the result is below 1, it uses 1. The block calculates a separate ATR series for each period from the start of the price history. When the period changes, it takes the current bar’s value from the new series.</value>
+  </data>
+  <data name="VariablePeriodATR.Meaning.ru" xml:space="preserve">
+    <value>Блок округляет период до ближайшего целого. Если значение ровно посередине между двумя целыми, он выбирает чётное. Если результат меньше 1, блок берёт 1. Для каждого периода блок рассчитывает отдельный ряд ATR с начала истории. При смене периода он берёт значение нового ряда на текущем баре.</value>
+  </data>
+  <data name="VariablePeriodATR.Plot" xml:space="preserve">
+    <value>Connect the instrument to the first input and a series of period values to the second. Plot ATR below the candles. With a fixed period, a rising ATR means the average price range has widened. When the period changes, the line can jump simply because the block switches to another ATR series.</value>
+  </data>
+  <data name="VariablePeriodATR.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the first input and a series of period values to the second. Plot ATR below the candles. With a fixed period, a rising ATR means the average price range has widened. When the period changes, the line can jump simply because the block switches to another ATR series.</value>
+  </data>
+  <data name="VariablePeriodATR.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к первому входу, а числовой ряд периодов — ко второму. Выведите ATR под свечами. При постоянном периоде рост ATR означает, что средний размах колебаний цены увеличился. При смене периода значение может резко измениться из-за перехода на другой ряд ATR.</value>
+  </data>
 </root>
