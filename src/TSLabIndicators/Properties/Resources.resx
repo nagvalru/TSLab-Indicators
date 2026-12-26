@@ -5667,4 +5667,76 @@
   <data name="EhlersLeading.SignalLine.Effect.ru" xml:space="preserve">
     <value>Альфа 1 и Альфа 2 влияют только на основную линию.</value>
   </data>
+  <data name="DoubleSmoothedEMA.Name" xml:space="preserve">
+    <value>Double-Smoothed EMA</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Name.en" xml:space="preserve">
+    <value>Double-Smoothed EMA</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Name.ru" xml:space="preserve">
+    <value>EMA с двойным сглаживанием</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Description" xml:space="preserve">
+    <value>The block applies an exponential moving average (EMA) to the input series, then applies a second EMA to the result. As prices recover after a decline, the line can turn up before a standard EMA with the same period. Even a brief bounce can cause this turn. The reading can change until the bar closes.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Description.en" xml:space="preserve">
+    <value>The block applies an exponential moving average (EMA) to the input series, then applies a second EMA to the result. As prices recover after a decline, the line can turn up before a standard EMA with the same period. Even a brief bounce can cause this turn. The reading can change until the bar closes.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает экспоненциальную скользящую среднюю (EMA) по входному ряду, затем ещё одну EMA по результату первого расчёта. Когда цена восстанавливается после падения, линия может повернуть вверх раньше обычной EMA с тем же периодом. Для такого поворота иногда достаточно короткого отскока. До закрытия бара показание может меняться.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Formula" xml:space="preserve">
+    <value>Both EMAs start at the first input value. Each gives the new value a weight of 2 / (1 + √Period). After a gap, both restart at the next valid input.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Formula.en" xml:space="preserve">
+    <value>Both EMAs start at the first input value. Each gives the new value a weight of 2 / (1 + √Period). After a gap, both restart at the next valid input.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Formula.ru" xml:space="preserve">
+    <value>Обе EMA начинают расчёт с первого значения ряда. Вес нового значения на каждом шаге равен 2 / (1 + √Период). После пропуска обе EMA начинают расчёт заново с первого доступного значения.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Meaning" xml:space="preserve">
+    <value>As prices recover after a decline, the line can turn up before a standard EMA with the same period. A brief bounce can also trigger a turn even if the decline resumes.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Meaning.en" xml:space="preserve">
+    <value>As prices recover after a decline, the line can turn up before a standard EMA with the same period. A brief bounce can also trigger a turn even if the decline resumes.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Meaning.ru" xml:space="preserve">
+    <value>При восстановлении цены после падения линия может повернуть вверх раньше обычной EMA с тем же периодом. Такой поворот возможен и при коротком отскоке, после которого цена снова падает.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Plot" xml:space="preserve">
+    <value>Connect the closing price to this block and to a standard EMA. Set both blocks to the same period and plot both lines on the same price scale as the candles.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Plot.en" xml:space="preserve">
+    <value>Connect the closing price to this block and to a standard EMA. Set both blocks to the same period and plot both lines on the same price scale as the candles.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Plot.ru" xml:space="preserve">
+    <value>Подключите цену закрытия к этому блоку и к штатной EMA. Задайте обоим блокам одинаковый период и выведите обе линии на одну ценовую шкалу со свечами.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Description" xml:space="preserve">
+    <value>Choose a period from 1 to 50. The default is 10. A longer period makes the line less sensitive to brief price swings. Both EMAs use the square root of the setting as their period, without rounding. At 1, the output matches the input. At 49, two 7-bar EMAs in series give the same result on data without gaps.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Description.en" xml:space="preserve">
+    <value>Choose a period from 1 to 50. The default is 10. A longer period makes the line less sensitive to brief price swings. Both EMAs use the square root of the setting as their period, without rounding. At 1, the output matches the input. At 49, two 7-bar EMAs in series give the same result on data without gaps.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Description.ru" xml:space="preserve">
+    <value>Задайте период от 1 до 50. По умолчанию он равен 10. Чем больше период, тем слабее линия реагирует на короткие колебания цены. В качестве периода обеих EMA блок берёт квадратный корень из заданного числа без округления. При периоде 1 блок повторяет входной ряд. При периоде 49 на данных без пропусков вы получите тот же результат, что и с двумя последовательно подключёнными EMA за 7 баров.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of short price swings but can delay a turn in the line.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of short price swings but can delay a turn in the line.</value>
+  </data>
+  <data name="DoubleSmoothedEMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее линия реагирует на короткие колебания цены и тем позже может повернуть вслед за ценой.</value>
+  </data>
 </root>

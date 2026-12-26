@@ -50,6 +50,7 @@
     <Project Path="tests/TrendAdaptiveMA.Tests/TrendAdaptiveMA.Tests.csproj" />
     <Project Path="tests/DoubleSimpleMA.Tests/DoubleSimpleMA.Tests.csproj" />
     <Project Path="tests/EhlersLeading.Tests/EhlersLeading.Tests.csproj" />
+    <Project Path="tests/DoubleSmoothedEMA.Tests/DoubleSmoothedEMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
