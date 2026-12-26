@@ -5469,4 +5469,76 @@
   <data name="TrendAdaptiveMA.Method.Effect.ru" xml:space="preserve">
     <value>Метод влияет и на положение линии, и на то, когда изменится период.</value>
   </data>
+  <data name="DoubleSimpleMA.Name" xml:space="preserve">
+    <value>Double Simple Moving Average</value>
+  </data>
+  <data name="DoubleSimpleMA.Name.en" xml:space="preserve">
+    <value>Double Simple Moving Average</value>
+  </data>
+  <data name="DoubleSimpleMA.Name.ru" xml:space="preserve">
+    <value>Двойная простая скользящая средняя</value>
+  </data>
+  <data name="DoubleSimpleMA.Description" xml:space="preserve">
+    <value>The indicator reduces the lag of a simple moving average when the price rises or falls at a steady rate.</value>
+  </data>
+  <data name="DoubleSimpleMA.Description.en" xml:space="preserve">
+    <value>The indicator reduces the lag of a simple moving average when the price rises or falls at a steady rate.</value>
+  </data>
+  <data name="DoubleSimpleMA.Description.ru" xml:space="preserve">
+    <value>Когда цена равномерно растёт или снижается, индикатор уменьшает запаздывание простой скользящей средней.</value>
+  </data>
+  <data name="DoubleSimpleMA.Formula" xml:space="preserve">
+    <value>The indicator calculates a simple moving average of the input, then averages that line over the same period. It subtracts the second average from twice the first.</value>
+  </data>
+  <data name="DoubleSimpleMA.Formula.en" xml:space="preserve">
+    <value>The indicator calculates a simple moving average of the input, then averages that line over the same period. It subtracts the second average from twice the first.</value>
+  </data>
+  <data name="DoubleSimpleMA.Formula.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает простую скользящую среднюю (SMA) по входному ряду, затем вторую SMA по значениям первой за тот же период. Из удвоенного значения первой SMA он вычитает значение второй.</value>
+  </data>
+  <data name="DoubleSimpleMA.Meaning" xml:space="preserve">
+    <value>With a period of 14, the block returns the first 15 input values unchanged. The calculation restarts after a missing input value. After a jump in price, the line can rise above the new level and then turn down even if the price stays flat.</value>
+  </data>
+  <data name="DoubleSimpleMA.Meaning.en" xml:space="preserve">
+    <value>With a period of 14, the block returns the first 15 input values unchanged. The calculation restarts after a missing input value. After a jump in price, the line can rise above the new level and then turn down even if the price stays flat.</value>
+  </data>
+  <data name="DoubleSimpleMA.Meaning.ru" xml:space="preserve">
+    <value>При периоде 14 блок возвращает первые 15 входных значений без изменений. После пропуска во входном ряду расчёт начинается заново. После скачка цены вверх линия может подняться выше нового уровня и повернуть вниз, даже если цена остаётся на месте.</value>
+  </data>
+  <data name="DoubleSimpleMA.Plot" xml:space="preserve">
+    <value>Plot the indicator and a simple moving average with the same period on the price scale. Compare how far each line trails the price during a steady rise.</value>
+  </data>
+  <data name="DoubleSimpleMA.Plot.en" xml:space="preserve">
+    <value>Plot the indicator and a simple moving average with the same period on the price scale. Compare how far each line trails the price during a steady rise.</value>
+  </data>
+  <data name="DoubleSimpleMA.Plot.ru" xml:space="preserve">
+    <value>Выведите на график цены обе линии — линию индикатора и линию простой скользящей средней за тот же период. Сравните, насколько каждая из них отстаёт от цены при равномерном росте.</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Description" xml:space="preserve">
+    <value>The number of bars for each average. The default is 14 and the range is 3 to 50.</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars for each average. The default is 14 and the range is 3 to 50.</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для каждой из двух средних. По умолчанию 14, допустимы значения от 3 до 50.</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Effect" xml:space="preserve">
+    <value>Increasing the period extends the influence of earlier price moves on the line.</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period extends the influence of earlier price moves on the line.</value>
+  </data>
+  <data name="DoubleSimpleMA.DsmaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше на линию влияет предыдущее движение цены.</value>
+  </data>
 </root>
