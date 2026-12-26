@@ -4920,4 +4920,130 @@
   <data name="AllAverages.MaParam2.Name.ru" xml:space="preserve">
     <value>Параметр 2</value>
   </data>
+  <data name="AMASlope.Name" xml:space="preserve">
+    <value>Adaptive Moving Average Slope</value>
+  </data>
+  <data name="AMASlope.Name.en" xml:space="preserve">
+    <value>Adaptive Moving Average Slope</value>
+  </data>
+  <data name="AMASlope.Name.ru" xml:space="preserve">
+    <value>Наклон адаптивной средней</value>
+  </data>
+  <data name="AMASlope.Description" xml:space="preserve">
+    <value>Shows how much the adaptive moving average rises or falls in one bar, in the same units as the input. The average can keep rising during a price pullback.</value>
+  </data>
+  <data name="AMASlope.Description.en" xml:space="preserve">
+    <value>Shows how much the adaptive moving average rises or falls in one bar, in the same units as the input. The average can keep rising during a price pullback.</value>
+  </data>
+  <data name="AMASlope.Description.ru" xml:space="preserve">
+    <value>Показывает, на сколько выросла или снизилась адаптивная средняя за один бар. Результат выражен в единицах входного ряда. При откате цены средняя ещё может расти.</value>
+  </data>
+  <data name="AMASlope.Formula" xml:space="preserve">
+    <value>The block updates the average, then subtracts the previous value from the new one. If the fast period is shorter than the slow period, a steady move gives the latest price more weight.</value>
+  </data>
+  <data name="AMASlope.Formula.en" xml:space="preserve">
+    <value>The block updates the average, then subtracts the previous value from the new one. If the fast period is shorter than the slow period, a steady move gives the latest price more weight.</value>
+  </data>
+  <data name="AMASlope.Formula.ru" xml:space="preserve">
+    <value>Сначала блок обновляет среднюю, затем вычитает из нового значения предыдущее. Если быстрый период короче медленного, при движении без откатов последняя цена получает больший вес.</value>
+  </data>
+  <data name="AMASlope.Meaning" xml:space="preserve">
+    <value>The first AMAPeriod + 2 readings are zero (22 bars by default). On the next bar, the block updates the average for the first time, starting from the first value in the input series. The slope can therefore be large even if the latest price change was small.</value>
+  </data>
+  <data name="AMASlope.Meaning.en" xml:space="preserve">
+    <value>The first AMAPeriod + 2 readings are zero (22 bars by default). On the next bar, the block updates the average for the first time, starting from the first value in the input series. The slope can therefore be large even if the latest price change was small.</value>
+  </data>
+  <data name="AMASlope.Meaning.ru" xml:space="preserve">
+    <value>Первые AMAPeriod + 2 значения равны нулю. По умолчанию это 22 бара. На следующем баре блок впервые обновляет среднюю. Отсчёт идёт от первого значения входного ряда. Поэтому даже при небольшом изменении цены на этом баре наклон может быть большим.</value>
+  </data>
+  <data name="AMASlope.Plot" xml:space="preserve">
+    <value>Plot a histogram below the price chart. Bars above zero show that the average rose. Bars below zero show that it fell. Shorter positive bars mean the rise is slowing.</value>
+  </data>
+  <data name="AMASlope.Plot.en" xml:space="preserve">
+    <value>Plot a histogram below the price chart. Bars above zero show that the average rose. Bars below zero show that it fell. Shorter positive bars mean the rise is slowing.</value>
+  </data>
+  <data name="AMASlope.Plot.ru" xml:space="preserve">
+    <value>Выведите гистограмму под графиком цены. Столбцы выше нуля показывают рост средней, ниже нуля — снижение. Если положительные столбцы становятся короче, рост замедляется.</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Name" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Name.en" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Name.ru" xml:space="preserve">
+    <value>Период эффективности</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Description" xml:space="preserve">
+    <value>Number of bars over which the block compares the absolute net price change with the sum of the absolute changes from bar to bar.</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars over which the block compares the absolute net price change with the sum of the absolute changes from bar to bar.</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Description.ru" xml:space="preserve">
+    <value>Период в барах. За этот период блок сравнивает абсолютное изменение цены с суммой абсолютных изменений от бара к бару.</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Effect" xml:space="preserve">
+    <value>A longer period keeps earlier pullbacks in the calculation longer and delays the first update.</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period keeps earlier pullbacks in the calculation longer and delays the first update.</value>
+  </data>
+  <data name="AMASlope.AMAPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше прежние откаты влияют на расчёт и тем позже блок впервые обновляет среднюю.</value>
+  </data>
+  <data name="AMASlope.nfast.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMASlope.nfast.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMASlope.nfast.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="AMASlope.nfast.Description" xml:space="preserve">
+    <value>Controls how closely the average follows the price during a steady move in one direction.</value>
+  </data>
+  <data name="AMASlope.nfast.Description.en" xml:space="preserve">
+    <value>Controls how closely the average follows the price during a steady move in one direction.</value>
+  </data>
+  <data name="AMASlope.nfast.Description.ru" xml:space="preserve">
+    <value>Определяет, насколько быстро средняя следует за ценой при движении в одну сторону без откатов.</value>
+  </data>
+  <data name="AMASlope.nfast.Effect" xml:space="preserve">
+    <value>A shorter fast period gives the latest price more weight during a steady rise or fall.</value>
+  </data>
+  <data name="AMASlope.nfast.Effect.en" xml:space="preserve">
+    <value>A shorter fast period gives the latest price more weight during a steady rise or fall.</value>
+  </data>
+  <data name="AMASlope.nfast.Effect.ru" xml:space="preserve">
+    <value>Чем короче быстрый период, тем больше вес последней цены при устойчивом росте или снижении.</value>
+  </data>
+  <data name="AMASlope.nslow.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMASlope.nslow.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMASlope.nslow.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="AMASlope.nslow.Description" xml:space="preserve">
+    <value>Controls how quickly the average responds when price fluctuates and returns to its starting level.</value>
+  </data>
+  <data name="AMASlope.nslow.Description.en" xml:space="preserve">
+    <value>Controls how quickly the average responds when price fluctuates and returns to its starting level.</value>
+  </data>
+  <data name="AMASlope.nslow.Description.ru" xml:space="preserve">
+    <value>Определяет, как быстро средняя реагирует на цену, когда та после колебаний возвращается к исходному уровню.</value>
+  </data>
+  <data name="AMASlope.nslow.Effect" xml:space="preserve">
+    <value>A longer slow period reduces the weight of the latest price when advances and declines largely cancel out.</value>
+  </data>
+  <data name="AMASlope.nslow.Effect.en" xml:space="preserve">
+    <value>A longer slow period reduces the weight of the latest price when advances and declines largely cancel out.</value>
+  </data>
+  <data name="AMASlope.nslow.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее медленный период, тем меньше вес последней цены, если подъёмы и снижения почти уравновешивают друг друга.</value>
+  </data>
 </root>
