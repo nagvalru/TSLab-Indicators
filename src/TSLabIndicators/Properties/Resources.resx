@@ -6234,4 +6234,49 @@
   <data name="ElasticVolumeWeightedMA.VolumePeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше блок учитывает бар с большим объёмом. Пока этот бар входит в расчёт, цены следующих баров с малым объёмом слабо влияют на значение индикатора.</value>
   </data>
+  <data name="FastAdaptiveTrendLine.Name" xml:space="preserve">
+    <value>Fast Adaptive Trend Line (FATL)</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Name.en" xml:space="preserve">
+    <value>Fast Adaptive Trend Line (FATL)</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Name.ru" xml:space="preserve">
+    <value>Быстрая линия тренда FATL</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Description" xml:space="preserve">
+    <value>FATL smooths a numeric series to show the direction of a short-term move. After a sharp rise in price, the line can turn down even if the price stays at its new level.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Description.en" xml:space="preserve">
+    <value>FATL smooths a numeric series to show the direction of a short-term move. After a sharp rise in price, the line can turn down even if the price stays at its new level.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Description.ru" xml:space="preserve">
+    <value>FATL сглаживает числовой ряд и показывает направление краткосрочного движения. После резкого роста цены линия может повернуть вниз, даже если цена остаётся на новом уровне.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Formula" xml:space="preserve">
+    <value>The first 39 values match the input. Starting on bar 40, the block multiplies the current value and the previous 38 values by fixed weights and adds the products.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Formula.en" xml:space="preserve">
+    <value>The first 39 values match the input. Starting on bar 40, the block multiplies the current value and the previous 38 values by fixed weights and adds the products.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Formula.ru" xml:space="preserve">
+    <value>Первые 39 значений повторяют входной ряд. С 40-го бара блок умножает текущее и 38 предыдущих значений на постоянные коэффициенты и складывает произведения.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Meaning" xml:space="preserve">
+    <value>As each new bar arrives, the same value receives a different weight based on its position in the series. Some weights are negative, so FATL can rise above the highest input value in the last 39 bars or fall below the lowest. If an input value is missing, FATL has no point on any bar that requires that value.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Meaning.en" xml:space="preserve">
+    <value>As each new bar arrives, the same value receives a different weight based on its position in the series. Some weights are negative, so FATL can rise above the highest input value in the last 39 bars or fall below the lowest. If an input value is missing, FATL has no point on any bar that requires that value.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Meaning.ru" xml:space="preserve">
+    <value>С каждым новым баром вес одного и того же значения меняется в зависимости от его места в ряду. Часть весов отрицательна, поэтому FATL может подняться выше максимума входного ряда за 39 баров или опуститься ниже минимума. Если значение пропущено, на всех барах, где оно требуется, у FATL нет точки.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Plot" xml:space="preserve">
+    <value>Connect a numeric series to the input. If you use closing prices, plot FATL on the same scale as the candlesticks.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series to the input. If you use closing prices, plot FATL on the same scale as the candlesticks.</value>
+  </data>
+  <data name="FastAdaptiveTrendLine.Plot.ru" xml:space="preserve">
+    <value>Подключите к входу блока числовой ряд. Если вы выбрали цены закрытия, выведите FATL на одну шкалу со свечами.</value>
+  </data>
 </root>
