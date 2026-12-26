@@ -35,7 +35,13 @@ public sealed class FastAdaptiveTrendLine : IStreamHandler, IOneSourceHandler, I
         0.0007860160, 0.0130129076, 0.0040364019,
     ];
 
-    public IList<double> Execute(IList<double> source)
+    public IList<double> Execute(IList<double> source) => Calculate(source);
+
+    internal static IList<double> Calculate(IList<double> source) => Apply(source, Weights);
+
+    // Both trend filters leave the first full window unchanged. The first
+    // weighted sum is on bar 40 for FATL and bar 66 for SATL, counting from 1.
+    internal static IList<double> Apply(IList<double> source, ReadOnlySpan<double> weights)
     {
         ArgumentNullException.ThrowIfNull(source);
         if (source.Count == 0)
@@ -48,10 +54,8 @@ public sealed class FastAdaptiveTrendLine : IStreamHandler, IOneSourceHandler, I
             result[i] = double.IsFinite(sample) ? sample : double.NaN;
         }
 
-        // The original leaves the first 39 bars unchanged, including bar 39.
         // Work backwards on a private copy: every input at i or earlier is still
         // untouched. Each missing value affects only the windows containing it.
-        ReadOnlySpan<double> weights = Weights;
         for (int i = result.Length - 1; i >= weights.Length; i--)
         {
             double sum = 0;

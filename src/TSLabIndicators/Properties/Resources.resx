@@ -6279,4 +6279,76 @@
   <data name="FastAdaptiveTrendLine.Plot.ru" xml:space="preserve">
     <value>Подключите к входу блока числовой ряд. Если вы выбрали цены закрытия, выведите FATL на одну шкалу со свечами.</value>
   </data>
+  <data name="AdaptiveTrendLine.Name" xml:space="preserve">
+    <value>FATL or SATL Trend Line</value>
+  </data>
+  <data name="AdaptiveTrendLine.Name.en" xml:space="preserve">
+    <value>FATL or SATL Trend Line</value>
+  </data>
+  <data name="AdaptiveTrendLine.Name.ru" xml:space="preserve">
+    <value>Линия тренда FATL или SATL</value>
+  </data>
+  <data name="AdaptiveTrendLine.Description" xml:space="preserve">
+    <value>The block smooths a numeric series and returns one line. The fast line (FATL) typically responds more quickly to short moves than the slow line (SATL).</value>
+  </data>
+  <data name="AdaptiveTrendLine.Description.en" xml:space="preserve">
+    <value>The block smooths a numeric series and returns one line. The fast line (FATL) typically responds more quickly to short moves than the slow line (SATL).</value>
+  </data>
+  <data name="AdaptiveTrendLine.Description.ru" xml:space="preserve">
+    <value>Блок сглаживает числовой ряд и выводит одну линию. Быстрая линия FATL обычно реагирует на короткие движения раньше, чем медленная линия SATL.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Formula" xml:space="preserve">
+    <value>FATL follows the input exactly for the first 39 bars. SATL does the same for the first 65 bars. After that, the block multiplies each of the most recent 39 or 65 values by its fixed weight and adds the products.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Formula.en" xml:space="preserve">
+    <value>FATL follows the input exactly for the first 39 bars. SATL does the same for the first 65 bars. After that, the block multiplies each of the most recent 39 or 65 values by its fixed weight and adds the products.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Formula.ru" xml:space="preserve">
+    <value>Линия FATL повторяет входной ряд на первых 39 барах, а SATL — на первых 65. Затем блок умножает каждое из последних 39 или 65 значений на соответствующий постоянный коэффициент и складывает произведения.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Meaning" xml:space="preserve">
+    <value>If FATL turns up while SATL is still falling, the price move could be a brief bounce or the start of a recovery. Waiting for both lines to rise may help you avoid acting on a brief bounce, but you could miss the start of a recovery.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Meaning.en" xml:space="preserve">
+    <value>If FATL turns up while SATL is still falling, the price move could be a brief bounce or the start of a recovery. Waiting for both lines to rise may help you avoid acting on a brief bounce, but you could miss the start of a recovery.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Meaning.ru" xml:space="preserve">
+    <value>FATL может повернуть вверх, пока SATL ещё снижается. Так бывает и при коротком отскоке цены, и в начале восстановления. Если ждать роста обеих линий, можно избежать входа на коротком отскоке, но упустить начало восстановления.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Plot" xml:space="preserve">
+    <value>To compare the lines, feed the same closing prices into two instances of the block. Turn on “Slow line (SATL)” in just one of them. Plot both lines on the same price scale as the candles.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Plot.en" xml:space="preserve">
+    <value>To compare the lines, feed the same closing prices into two instances of the block. Turn on “Slow line (SATL)” in just one of them. Plot both lines on the same price scale as the candles.</value>
+  </data>
+  <data name="AdaptiveTrendLine.Plot.ru" xml:space="preserve">
+    <value>Чтобы сравнить линии, добавьте два таких блока и подайте на их входы одни и те же цены закрытия. Включите параметр «Медленная линия SATL» только в одном блоке. Выведите обе линии на одну шкалу со свечами.</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Name" xml:space="preserve">
+    <value>Slow line (SATL)</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Name.en" xml:space="preserve">
+    <value>Slow line (SATL)</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Name.ru" xml:space="preserve">
+    <value>Медленная линия SATL</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Description" xml:space="preserve">
+    <value>By default, the block plots the fast line, FATL. Enable this setting to plot the slow line, SATL, instead.</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Description.en" xml:space="preserve">
+    <value>By default, the block plots the fast line, FATL. Enable this setting to plot the slow line, SATL, instead.</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит быструю линию FATL. Включите параметр, чтобы вместо неё увидеть медленную линию SATL.</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Effect" xml:space="preserve">
+    <value>SATL is less sensitive to brief price swings than FATL. Both lines use some negative weights, so after a sharp move either line can fall below the lowest price or rise above the highest price used in its calculation.</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Effect.en" xml:space="preserve">
+    <value>SATL is less sensitive to brief price swings than FATL. Both lines use some negative weights, so after a sharp move either line can fall below the lowest price or rise above the highest price used in its calculation.</value>
+  </data>
+  <data name="AdaptiveTrendLine.DrawSATL.Effect.ru" xml:space="preserve">
+    <value>SATL слабее реагирует на кратковременные колебания цены, чем FATL. В расчёте обеих линий есть отрицательные коэффициенты. Поэтому после резкого движения каждая линия может оказаться выше максимальной или ниже минимальной цены за период расчёта.</value>
+  </data>
 </root>
