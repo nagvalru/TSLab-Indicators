@@ -23,6 +23,7 @@
     <Project Path="tests/TenKiHisto.Tests/TenKiHisto.Tests.csproj" />
     <Project Path="tests/SilverSen.Tests/SilverSen.Tests.csproj" />
     <Project Path="tests/IchimokuCloud.Tests/IchimokuCloud.Tests.csproj" />
+    <Project Path="tests/AMkA.Tests/AMkA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />

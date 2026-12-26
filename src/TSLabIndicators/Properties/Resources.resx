@@ -3156,4 +3156,157 @@
   <data name="IchimokuCloud.Plot.ru" xml:space="preserve">
     <value>Подключите Сенкоу А к первому входу, а Сенкоу Б ко второму. Выведите результат точками на той же шкале, что и свечи. Сравнивайте цену с границами облака, когда обе линии уже рассчитаны.</value>
   </data>
+  <data name="AMkA.Name" xml:space="preserve">
+    <value>Adaptive Average with Smoothing Exponent</value>
+  </data>
+  <data name="AMkA.Name.en" xml:space="preserve">
+    <value>Adaptive Average with Smoothing Exponent</value>
+  </data>
+  <data name="AMkA.Name.ru" xml:space="preserve">
+    <value>Адаптивная средняя со степенью сглаживания</value>
+  </data>
+  <data name="AMkA.Description" xml:space="preserve">
+    <value>The average compares the distance between the first and last values in a period with the total distance the input traveled. The smoothing exponent controls how quickly the average responds.</value>
+  </data>
+  <data name="AMkA.Description.en" xml:space="preserve">
+    <value>The average compares the distance between the first and last values in a period with the total distance the input traveled. The smoothing exponent controls how quickly the average responds.</value>
+  </data>
+  <data name="AMkA.Description.ru" xml:space="preserve">
+    <value>Средняя сравнивает расстояние между начальным и конечным значениями ряда за период с суммой всех изменений по модулю. Степень сглаживания определяет, как быстро средняя реагирует на новые данные.</value>
+  </data>
+  <data name="AMkA.Formula" xml:space="preserve">
+    <value>Add 0.000000001 to the sum of absolute bar-to-bar changes. Divide the absolute net change by this total to get the efficiency ratio. At zero efficiency, the indicator uses the slow period’s factor. As efficiency approaches one, the factor approaches the fast period’s factor. Raising it to the selected power gives the fraction of the gap the average closes on each bar.</value>
+  </data>
+  <data name="AMkA.Formula.en" xml:space="preserve">
+    <value>Add 0.000000001 to the sum of absolute bar-to-bar changes. Divide the absolute net change by this total to get the efficiency ratio. At zero efficiency, the indicator uses the slow period’s factor. As efficiency approaches one, the factor approaches the fast period’s factor. Raising it to the selected power gives the fraction of the gap the average closes on each bar.</value>
+  </data>
+  <data name="AMkA.Formula.ru" xml:space="preserve">
+    <value>К сумме модулей изменений от бара к бару прибавьте 0,000000001. Разделите модуль изменения за период на полученную сумму. Это отношение называют эффективностью. При нулевой эффективности индикатор берёт коэффициент медленного периода. Чем ближе эффективность к единице, тем ближе коэффициент к значению для быстрого периода. Коэффициент в заданной степени показывает, какую долю расстояния до текущего значения ряда проходит средняя за один бар.</value>
+  </data>
+  <data name="AMkA.Meaning" xml:space="preserve">
+    <value>With the default settings, the average responds quickly to a sustained rise or fall and more slowly when price swings back toward its starting point. The first 11 values match the input. Smoothing starts on bar 12.</value>
+  </data>
+  <data name="AMkA.Meaning.en" xml:space="preserve">
+    <value>With the default settings, the average responds quickly to a sustained rise or fall and more slowly when price swings back toward its starting point. The first 11 values match the input. Smoothing starts on bar 12.</value>
+  </data>
+  <data name="AMkA.Meaning.ru" xml:space="preserve">
+    <value>При стандартных настройках средняя быстрее реагирует на устойчивый рост или снижение и медленнее — на колебания с возвратом к исходной цене. Первые 11 значений повторяют входной ряд. Сглаживание начинается на 12-м баре.</value>
+  </data>
+  <data name="AMkA.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the average on the same scale as the input. New bars do not affect earlier readings if the starting bar, input values and settings stay the same.</value>
+  </data>
+  <data name="AMkA.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the average on the same scale as the input. New bars do not affect earlier readings if the starting bar, input values and settings stay the same.</value>
+  </data>
+  <data name="AMkA.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите среднюю на ту же шкалу, что и исходный ряд. Новые бары не меняют прежних значений средней, если начало истории, входные данные и настройки остались прежними.</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Name" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Name.en" xml:space="preserve">
+    <value>Efficiency period</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Name.ru" xml:space="preserve">
+    <value>Период эффективности</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Description" xml:space="preserve">
+    <value>The number of bar-to-bar changes used to calculate the efficiency ratio.</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Description.en" xml:space="preserve">
+    <value>The number of bar-to-bar changes used to calculate the efficiency ratio.</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Description.ru" xml:space="preserve">
+    <value>Число изменений от бара к бару, по которым индикатор рассчитывает эффективность движения.</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Effect" xml:space="preserve">
+    <value>A longer period includes earlier moves. To find out how many bars the block copies before smoothing starts, add 2 to the period. For a period of 9, that gives 11 bars.</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Effect.en" xml:space="preserve">
+    <value>A longer period includes earlier moves. To find out how many bars the block copies before smoothing starts, add 2 to the period. For a period of 9, that gives 11 bars.</value>
+  </data>
+  <data name="AMkA.PeriodAMA.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше прошлых изменений учитывает индикатор. Чтобы узнать, сколько первых значений блок скопирует без сглаживания, прибавьте к периоду 2. При периоде 9 получится 11 баров.</value>
+  </data>
+  <data name="AMkA.NFast.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMkA.NFast.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="AMkA.NFast.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="AMkA.NFast.Description" xml:space="preserve">
+    <value>For a sustained move in one direction, the smoothing factor approaches 2 / (fast period + 1).</value>
+  </data>
+  <data name="AMkA.NFast.Description.en" xml:space="preserve">
+    <value>For a sustained move in one direction, the smoothing factor approaches 2 / (fast period + 1).</value>
+  </data>
+  <data name="AMkA.NFast.Description.ru" xml:space="preserve">
+    <value>При движении в одну сторону коэффициент сглаживания приближается к значению 2 / (быстрый период + 1).</value>
+  </data>
+  <data name="AMkA.NFast.Effect" xml:space="preserve">
+    <value>A shorter fast period makes the average respond more quickly to a sustained move.</value>
+  </data>
+  <data name="AMkA.NFast.Effect.en" xml:space="preserve">
+    <value>A shorter fast period makes the average respond more quickly to a sustained move.</value>
+  </data>
+  <data name="AMkA.NFast.Effect.ru" xml:space="preserve">
+    <value>Чем меньше быстрый период, тем быстрее средняя реагирует на устойчивое движение.</value>
+  </data>
+  <data name="AMkA.NSlow.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMkA.NSlow.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="AMkA.NSlow.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="AMkA.NSlow.Description" xml:space="preserve">
+    <value>When the input ends the period where it started, the smoothing factor is 2 / (slow period + 1).</value>
+  </data>
+  <data name="AMkA.NSlow.Description.en" xml:space="preserve">
+    <value>When the input ends the period where it started, the smoothing factor is 2 / (slow period + 1).</value>
+  </data>
+  <data name="AMkA.NSlow.Description.ru" xml:space="preserve">
+    <value>Если в конце периода значение ряда такое же, как в начале, коэффициент сглаживания равен 2 / (медленный период + 1).</value>
+  </data>
+  <data name="AMkA.NSlow.Effect" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth price moves on the average.</value>
+  </data>
+  <data name="AMkA.NSlow.Effect.en" xml:space="preserve">
+    <value>A longer slow period reduces the effect of back-and-forth price moves on the average.</value>
+  </data>
+  <data name="AMkA.NSlow.Effect.ru" xml:space="preserve">
+    <value>Чем больше медленный период, тем слабее средняя реагирует на колебания цены с возвратом к исходному уровню.</value>
+  </data>
+  <data name="AMkA.Pow.Name" xml:space="preserve">
+    <value>Smoothing exponent</value>
+  </data>
+  <data name="AMkA.Pow.Name.en" xml:space="preserve">
+    <value>Smoothing exponent</value>
+  </data>
+  <data name="AMkA.Pow.Name.ru" xml:space="preserve">
+    <value>Степень сглаживания</value>
+  </data>
+  <data name="AMkA.Pow.Description" xml:space="preserve">
+    <value>The power applied to the smoothing factor before the average updates. The default is 2, which squares the factor.</value>
+  </data>
+  <data name="AMkA.Pow.Description.en" xml:space="preserve">
+    <value>The power applied to the smoothing factor before the average updates. The default is 2, which squares the factor.</value>
+  </data>
+  <data name="AMkA.Pow.Description.ru" xml:space="preserve">
+    <value>Степень, в которую блок возводит коэффициент перед обновлением средней. По умолчанию блок берёт квадрат коэффициента.</value>
+  </data>
+  <data name="AMkA.Pow.Effect" xml:space="preserve">
+    <value>A higher exponent makes the average move a smaller fraction of the way from its previous value toward the current input. An exponent of 1 leaves the factor unchanged.</value>
+  </data>
+  <data name="AMkA.Pow.Effect.en" xml:space="preserve">
+    <value>A higher exponent makes the average move a smaller fraction of the way from its previous value toward the current input. An exponent of 1 leaves the factor unchanged.</value>
+  </data>
+  <data name="AMkA.Pow.Effect.ru" xml:space="preserve">
+    <value>На каждом баре средняя сдвигается от своего предыдущего значения к текущему значению ряда. Чем выше степень, тем меньшую долю этого расстояния она проходит. При степени 1 коэффициент не меняется.</value>
+  </data>
 </root>
