@@ -6063,4 +6063,103 @@
   <data name="ExponentialAverageSlope.Sense.Effect.ru" xml:space="preserve">
     <value>Чем выше порог, тем больше изменений блок заменяет нулём. При нулевом пороге после начального участка видно любое изменение EMA.</value>
   </data>
+  <data name="StDevAdaptiveEMA.Name" xml:space="preserve">
+    <value>Standard Deviation Adaptive EMA</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Name.en" xml:space="preserve">
+    <value>Standard Deviation Adaptive EMA</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Name.ru" xml:space="preserve">
+    <value>EMA с адаптацией по стандартному отклонению</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Description" xml:space="preserve">
+    <value>The block compares the variability of the input series over two periods. With the default settings, if the standard deviation of prices over the last 9 bars exceeds that over the last 30, the current price gets more weight than in a regular 9-bar exponential moving average (EMA).</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Description.en" xml:space="preserve">
+    <value>The block compares the variability of the input series over two periods. With the default settings, if the standard deviation of prices over the last 9 bars exceeds that over the last 30, the current price gets more weight than in a regular 9-bar exponential moving average (EMA).</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Description.ru" xml:space="preserve">
+    <value>Блок сравнивает разброс значений входного ряда за два периода. По умолчанию это 9 и 30 баров. Если разброс цен за 9 баров больше, чем за 30, текущая цена получает больший вес, чем в обычной экспоненциальной скользящей средней (EMA) за 9 баров.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Formula" xml:space="preserve">
+    <value>The EMA starts by copying the input for one bar more than the second period (31 bars by default). The block then calculates the sample standard deviation for each period. Weight = 2 / (first period + 1) × (first standard deviation / second standard deviation). EMA = previous EMA + weight × (current input − previous EMA). If the second standard deviation is zero, the EMA retains its previous value.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Formula.en" xml:space="preserve">
+    <value>The EMA starts by copying the input for one bar more than the second period (31 bars by default). The block then calculates the sample standard deviation for each period. Weight = 2 / (first period + 1) × (first standard deviation / second standard deviation). EMA = previous EMA + weight × (current input − previous EMA). If the second standard deviation is zero, the EMA retains its previous value.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Formula.ru" xml:space="preserve">
+    <value>В начале расчёта EMA повторяет входной ряд. Число таких баров на один больше второго периода. По умолчанию это 31 бар. Затем блок вычисляет выборочное стандартное отклонение за каждый период. Вес = 2 / (первый период + 1) × (первое отклонение / второе отклонение). EMA = предыдущая EMA + вес × (текущее значение ряда − предыдущая EMA). Если второе отклонение равно нулю, EMA сохраняет предыдущее значение.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Meaning" xml:space="preserve">
+    <value>Prices can vary more widely both at the start of a trend and during a brief spike. If the weight exceeds one, the line can move past the current price.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Meaning.en" xml:space="preserve">
+    <value>Prices can vary more widely both at the start of a trend and during a brief spike. If the weight exceeds one, the line can move past the current price.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Meaning.ru" xml:space="preserve">
+    <value>Разброс цен может увеличиться и в начале тренда, и при кратком скачке цены. Если вес превысит единицу, линия может перескочить через текущую цену.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Plot" xml:space="preserve">
+    <value>Connect a numeric series. For closing prices, plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series. For closing prices, plot the line on the same price scale as the candles.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд. Для цен закрытия выведите линию на ту же шкалу цены, что и свечи.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Name" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Name.en" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Name.ru" xml:space="preserve">
+    <value>Первый период</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Description" xml:space="preserve">
+    <value>Period in bars for the first standard deviation and the base EMA weight. The default is 9. Choose from 1 to 60.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Description.en" xml:space="preserve">
+    <value>Period in bars for the first standard deviation and the base EMA weight. The default is 9. Choose from 1 to 60.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Description.ru" xml:space="preserve">
+    <value>Период первого стандартного отклонения в барах. Он также определяет базовый вес цены в EMA. По умолчанию 9. Диапазон от 1 до 60.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Effect" xml:space="preserve">
+    <value>A shorter period increases the base weight. A one-bar window has zero deviation, so the line stops moving after the initial bars.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Effect.en" xml:space="preserve">
+    <value>A shorter period increases the base weight. A one-bar window has zero deviation, so the line stops moving after the initial bars.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod1.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем больше базовый вес. При периоде 1 отклонение равно нулю, поэтому после начального участка линия перестаёт двигаться.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Name" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Name.en" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Name.ru" xml:space="preserve">
+    <value>Второй период</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Description" xml:space="preserve">
+    <value>The number of bars used to calculate the second standard deviation. The block divides the first standard deviation by the second. The default is 30. Choose from 1 to 100.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate the second standard deviation. The block divides the first standard deviation by the second. The default is 30. Choose from 1 to 100.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта второго стандартного отклонения. Блок делит первое стандартное отклонение на второе. По умолчанию 30. Диапазон от 1 до 100.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Effect" xml:space="preserve">
+    <value>Increasing this period keeps older values in the calculation longer. If you set this period to 1, the second standard deviation is always zero. The EMA matches the first two input values and then stays at the second value.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Effect.en" xml:space="preserve">
+    <value>Increasing this period keeps older values in the calculation longer. If you set this period to 1, the second standard deviation is always zero. The EMA matches the first two input values and then stays at the second value.</value>
+  </data>
+  <data name="StDevAdaptiveEMA.StDevPeriod2.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прошлые значения ряда влияют на второе стандартное отклонение. При периоде 1 оно всегда равно нулю. EMA повторяет первые два значения ряда, а затем остаётся на уровне второго значения.</value>
+  </data>
 </root>

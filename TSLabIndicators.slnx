@@ -54,6 +54,7 @@
     <Project Path="tests/TrendAdjustedEMA.Tests/TrendAdjustedEMA.Tests.csproj" />
     <Project Path="tests/AtrAdaptiveEMA.Tests/AtrAdaptiveEMA.Tests.csproj" />
     <Project Path="tests/ExponentialAverageSlope.Tests/ExponentialAverageSlope.Tests.csproj" />
+    <Project Path="tests/StDevAdaptiveEMA.Tests/StDevAdaptiveEMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveSMA.Tests/KaufmanAdaptiveSMA.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveLowest.Tests/KaufmanAdaptiveLowest.Tests.csproj" />
     <Project Path="tests/KaufmanAdaptiveHighest.Tests/KaufmanAdaptiveHighest.Tests.csproj" />
