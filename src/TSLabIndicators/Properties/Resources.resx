@@ -9573,4 +9573,76 @@
   <data name="VolatilityMA.Barrier.Effect.ru" xml:space="preserve">
     <value>При пороге 2 период сбрасывается, только если модуль относительного изменения превышает два стандартных отклонения. При точном равенстве период продолжает расти.</value>
   </data>
+  <data name="XMaChange.Name" xml:space="preserve">
+    <value>Moving Average Change Filter</value>
+  </data>
+  <data name="XMaChange.Name.en" xml:space="preserve">
+    <value>Moving Average Change Filter</value>
+  </data>
+  <data name="XMaChange.Name.ru" xml:space="preserve">
+    <value>Фильтр изменений скользящей средней</value>
+  </data>
+  <data name="XMaChange.Description" xml:space="preserve">
+    <value>Connect the output of a moving average. The filter holds its level if the average changes by less than the threshold in one bar. It compares consecutive values of the average. Small changes do not accumulate.</value>
+  </data>
+  <data name="XMaChange.Description.en" xml:space="preserve">
+    <value>Connect the output of a moving average. The filter holds its level if the average changes by less than the threshold in one bar. It compares consecutive values of the average. Small changes do not accumulate.</value>
+  </data>
+  <data name="XMaChange.Description.ru" xml:space="preserve">
+    <value>Подключите выход скользящей средней. Если за один бар она изменилась меньше чем на заданную величину, линия фильтра остаётся на прежнем уровне. Блок сравнивает два соседних значения средней. Мелкие изменения не складываются.</value>
+  </data>
+  <data name="XMaChange.Formula" xml:space="preserve">
+    <value>The line starts at the first value of the average and restarts after a gap. When the absolute change reaches the threshold, the line usually moves to the new average. If the average rises but stays below the line, the filter raises the line by one threshold. If the average falls but stays above the line, the filter lowers the line by the same amount.</value>
+  </data>
+  <data name="XMaChange.Formula.en" xml:space="preserve">
+    <value>The line starts at the first value of the average and restarts after a gap. When the absolute change reaches the threshold, the line usually moves to the new average. If the average rises but stays below the line, the filter raises the line by one threshold. If the average falls but stays above the line, the filter lowers the line by the same amount.</value>
+  </data>
+  <data name="XMaChange.Formula.ru" xml:space="preserve">
+    <value>На первом баре и после пропуска линия начинается со значения средней. Если изменение по модулю достигло порога, линия обычно переходит к новому значению средней. Если средняя выросла, но осталась ниже линии, блок поднимает линию на величину порога. Если средняя снизилась, но осталась выше линии, блок опускает линию на ту же величину.</value>
+  </data>
+  <data name="XMaChange.Meaning" xml:space="preserve">
+    <value>The direction of a step shows which way the average moved. After a reversal, the filter level can fall outside the range of the average.</value>
+  </data>
+  <data name="XMaChange.Meaning.en" xml:space="preserve">
+    <value>The direction of a step shows which way the average moved. After a reversal, the filter level can fall outside the range of the average.</value>
+  </data>
+  <data name="XMaChange.Meaning.ru" xml:space="preserve">
+    <value>По направлению ступеньки видно, в какую сторону изменилась средняя. После разворота уровень фильтра может выйти за диапазон её значений.</value>
+  </data>
+  <data name="XMaChange.Plot" xml:space="preserve">
+    <value>Plot the moving average and the filtered line on the same scale.</value>
+  </data>
+  <data name="XMaChange.Plot.en" xml:space="preserve">
+    <value>Plot the moving average and the filtered line on the same scale.</value>
+  </data>
+  <data name="XMaChange.Plot.ru" xml:space="preserve">
+    <value>Выведите среднюю и результат фильтра на одну шкалу.</value>
+  </data>
+  <data name="XMaChange.FilterSize.Name" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="XMaChange.FilterSize.Name.en" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="XMaChange.FilterSize.Name.ru" xml:space="preserve">
+    <value>Порог</value>
+  </data>
+  <data name="XMaChange.FilterSize.Description" xml:space="preserve">
+    <value>The minimum change in the average over one bar, in the same units as the input. The range is 1 to 50. The default is 5.</value>
+  </data>
+  <data name="XMaChange.FilterSize.Description.en" xml:space="preserve">
+    <value>The minimum change in the average over one bar, in the same units as the input. The range is 1 to 50. The default is 5.</value>
+  </data>
+  <data name="XMaChange.FilterSize.Description.ru" xml:space="preserve">
+    <value>Минимальное изменение средней за один бар в единицах входного ряда. От 1 до 50, по умолчанию 5.</value>
+  </data>
+  <data name="XMaChange.FilterSize.Effect" xml:space="preserve">
+    <value>A higher threshold filters out more changes and can keep the line flat for longer. With a threshold of 5, a change of exactly 5 qualifies.</value>
+  </data>
+  <data name="XMaChange.FilterSize.Effect.en" xml:space="preserve">
+    <value>A higher threshold filters out more changes and can keep the line flat for longer. With a threshold of 5, a change of exactly 5 qualifies.</value>
+  </data>
+  <data name="XMaChange.FilterSize.Effect.ru" xml:space="preserve">
+    <value>Чем выше порог, тем дольше линия может оставаться на одном уровне. При пороге 5 блок учитывает изменение ровно на 5.</value>
+  </data>
 </root>
