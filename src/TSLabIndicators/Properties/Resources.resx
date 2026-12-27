@@ -10482,4 +10482,130 @@
   <data name="BollingerBandWidth.NormPeriod.Effect.ru" xml:space="preserve">
     <value>Блок сравнивает значения ширины в процентах за выбранный период. На шкале от 0 до 100 минимуму соответствует 0, а максимуму — 100. Если минимум и максимум совпадают, блок показывает 50.</value>
   </data>
+  <data name="MovingAverageEnvelope.Name" xml:space="preserve">
+    <value>Moving Average Envelope</value>
+  </data>
+  <data name="MovingAverageEnvelope.Name.en" xml:space="preserve">
+    <value>Moving Average Envelope</value>
+  </data>
+  <data name="MovingAverageEnvelope.Name.ru" xml:space="preserve">
+    <value>Конверт скользящей средней</value>
+  </data>
+  <data name="MovingAverageEnvelope.Description" xml:space="preserve">
+    <value>The block plots one band at a fixed percentage above or below the simple moving average of closing prices.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Description.en" xml:space="preserve">
+    <value>The block plots one band at a fixed percentage above or below the simple moving average of closing prices.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Description.ru" xml:space="preserve">
+    <value>Блок строит одну границу конверта. Она проходит на заданный процент выше или ниже простой скользящей средней цен закрытия.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Formula" xml:space="preserve">
+    <value>The block divides the offset K by 1,000. It multiplies the moving average by 1 + K/1,000 for the upper band and by 1 − K/1,000 for the lower band. When K = 10, the multipliers are 1.01 and 0.99, respectively.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Formula.en" xml:space="preserve">
+    <value>The block divides the offset K by 1,000. It multiplies the moving average by 1 + K/1,000 for the upper band and by 1 − K/1,000 for the lower band. When K = 10, the multipliers are 1.01 and 0.99, respectively.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Formula.ru" xml:space="preserve">
+    <value>Блок делит значение отступа K на 1000. Для верхней границы он умножает среднюю цену на 1 + K/1000, а для нижней границы — на 1 − K/1000. При K = 10 множители равны 1,01 и 0,99 соответственно.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Meaning" xml:space="preserve">
+    <value>When the price moves outside the envelope, it differs from the moving average by more than the percentage you set. In a strong trend, the price can stay outside the envelope for several bars.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Meaning.en" xml:space="preserve">
+    <value>When the price moves outside the envelope, it differs from the moving average by more than the percentage you set. In a strong trend, the price can stay outside the envelope for several bars.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Meaning.ru" xml:space="preserve">
+    <value>Если цена выходит за границу конверта, её отклонение от средней цены превышает заданный процент. При сильном тренде цена может оставаться за границей конверта несколько баров подряд.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Plot" xml:space="preserve">
+    <value>Connect two copies of the block to the same source. Set the same period and offset for both. Select Lower band only on the second copy. Plot both lines on the price chart.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Plot.en" xml:space="preserve">
+    <value>Connect two copies of the block to the same source. Set the same period and offset for both. Select Lower band only on the second copy. Plot both lines on the price chart.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Plot.ru" xml:space="preserve">
+    <value>Подключите к одному источнику два экземпляра блока. Задайте одинаковый период и отступ в обоих блоках. Только во втором установите флажок «Нижняя граница». Выведите обе линии на график цены.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Description" xml:space="preserve">
+    <value>Number of bars used to average closing prices. The default is 14.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to average closing prices. The default is 14.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта средней цены закрытия. По умолчанию 14.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Effect" xml:space="preserve">
+    <value>A longer period makes the bands respond more slowly to price changes.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Effect.en" xml:space="preserve">
+    <value>A longer period makes the bands respond more slowly to price changes.</value>
+  </data>
+  <data name="MovingAverageEnvelope.Period.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем медленнее границы следуют за ценой.</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Name" xml:space="preserve">
+    <value>Offset (0.1% units)</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Name.en" xml:space="preserve">
+    <value>Offset (0.1% units)</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Name.ru" xml:space="preserve">
+    <value>Отступ (в десятых долях процента)</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Description" xml:space="preserve">
+    <value>Distance from the average to each band in tenths of a percent. The default is 10, or 1%.</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Description.en" xml:space="preserve">
+    <value>Distance from the average to each band in tenths of a percent. The default is 10, or 1%.</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Description.ru" xml:space="preserve">
+    <value>Расстояние от средней цены до каждой границы в десятых долях процента. По умолчанию 10, то есть 1 %.</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Effect" xml:space="preserve">
+    <value>At zero offset, both bands coincide with the moving average. A larger offset widens the envelope.</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Effect.en" xml:space="preserve">
+    <value>At zero offset, both bands coincide with the moving average. A larger offset widens the envelope.</value>
+  </data>
+  <data name="MovingAverageEnvelope.K.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе обе границы совпадают с линией скользящей средней. Чем больше отступ, тем шире конверт.</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Name" xml:space="preserve">
+    <value>Lower band</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Name.en" xml:space="preserve">
+    <value>Lower band</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Name.ru" xml:space="preserve">
+    <value>Нижняя граница</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Description" xml:space="preserve">
+    <value>By default, the block plots the upper band.</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Description.en" xml:space="preserve">
+    <value>By default, the block plots the upper band.</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок показывает верхнюю границу конверта.</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Effect" xml:space="preserve">
+    <value>Enable this option to plot the lower band using the same period and offset.</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Effect.en" xml:space="preserve">
+    <value>Enable this option to plot the lower band using the same period and offset.</value>
+  </data>
+  <data name="MovingAverageEnvelope.ShowLowBand.Effect.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы увидеть нижнюю границу конверта. Период и отступ останутся прежними.</value>
+  </data>
 </root>
