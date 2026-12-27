@@ -347,8 +347,59 @@ static double[] Reference21(IList<double> source, int period, double parameter)
     Near(vidya.Execute([huge, -huge, huge])[2], -huge);
 }
 example.MAType = 22;
-Near(example.Execute(ramp)[10], 6.5);
-Near(example.Execute(ramp)[11], 6.5 + (12 - 6.5) / 10);
+Near(example.Execute(ramp)[9], 5.5);
+Near(example.Execute(ramp)[10], 6.05);
+Near(example.Execute(ramp)[11], 6.645);
+
+static double[] Reference22(IList<double> source, int period)
+{
+    int n = Math.Max(1, period);
+    decimal total = 0, average = 0;
+    int first = 0;
+    var result = new double[source.Count];
+    for (int i = 0; i < source.Count; i++)
+    {
+        if (!double.IsFinite(source[i]))
+        {
+            total = 0;
+            first = i + 1;
+            result[i] = double.NaN;
+            continue;
+        }
+        decimal price = (decimal)source[i];
+        if (i - first < n)
+        {
+            total += price;
+            average = total / (i + 1 - first);
+        }
+        else average = ((n - 1) * average + price) / n;
+        result[i] = (double)average;
+    }
+    return result;
+}
+
+{
+    var wilder = new AllAverages { MAType = 22, MaPeriod = 3 };
+    Check(wilder.Execute([4, 10, 4, 10, 2]).Take(3).SequenceEqual([4d, 7, 6]), "Wilder seed");
+    Near(wilder.Execute([4, 10, 4, 10, 2])[3], 22d / 3);
+    Near(wilder.Execute([double.MaxValue, -double.MaxValue])[1], 0);
+    var values = prices.Concat(new[] { double.NaN, 0, 0, 0, 10, double.PositiveInfinity })
+        .Concat(ramp).Concat(Enumerable.Repeat(-1d, 120)).ToArray();
+    foreach (int n in Enumerable.Range(1, 60))
+    {
+        wilder.MaPeriod = n;
+        var y = wilder.Execute(values);
+        var expected = Reference22(values, n);
+        for (int i = 0; i < y.Count; i++) Near(y[i], expected[i]);
+        foreach (int length in new[] { n - 1, n, n + 1, 400, 401, 405, 406, 407, 406 + n })
+            Check(y.Take(length).SequenceEqual(wilder.Execute(values[..length])), "Wilder unchanged prefix");
+        var impulse = new double[n + 2];
+        impulse[0] = 100;
+        var decay = wilder.Execute(impulse);
+        Near(decay[n - 1], 100d / n);
+        Near(decay[n], 100d / n * (n - 1) / n);
+    }
+}
 
 // MEMA uses a coefficient, independent of all period settings. Evaluate
 // the expanded recurrence with decimal arithmetic for the reference.
@@ -775,6 +826,13 @@ if (args.Length != 0)
         block.MaParam2 = row.GetProperty("b").GetDouble();
         var output = block.Execute(samples[key]);
         Check(output.Count == samples[key].Length, key);
+        if (block.MAType == 22)
+        {
+            // The archive drops the first input and propagates missing data forever.
+            var expected = Reference22(samples[key], block.MaPeriod);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
         if (block.MAType == 21)
         {
             // The archive omits early changes and divides by zero after a flat window.

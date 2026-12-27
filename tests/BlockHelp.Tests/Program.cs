@@ -152,6 +152,16 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
                     throw new Exception($"Missing VIDYA help for {field}.{text} ({code})");
         }
 
+        if (type == typeof(AllAverages))
+        {
+            foreach (string text in new[] { "Description", "Effect" })
+            {
+                string help = Read($"AllAverages.MaPeriod.{text}");
+                if (!help.Contains("22") || !help.Contains(code == "ru" ? "Уайлдера" : "Wilder"))
+                    throw new Exception($"Missing Wilder help for MaPeriod.{text} ({code})");
+            }
+        }
+
         // Details filters the native link attributes by the full lower-case locale.
         var links = type.GetCustomAttributes<HelperLinkAttribute>(false).ToList();
         if (links.Count != 2)

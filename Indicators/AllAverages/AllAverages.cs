@@ -639,16 +639,30 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
     private static double[] Wilder(IList<double> x, int n)
     {
         var y = new double[x.Count];
+        int count = 0;
         for (int i = 0; i < y.Length; i++)
         {
-            if (i <= 1) y[i] = x[i];
-            else if (i <= n)
+            double price = x[i];
+            if (!double.IsFinite(price))
             {
-                // Initial averages exclude the first input.
-                for (int j = i; j > 0; j--) y[i] += x[j];
-                y[i] /= i;
+                y[i] = double.NaN;
+                count = 0;
+                continue;
             }
-            else y[i] = y[i - 1] + (x[i] - y[i - 1]) / n;
+
+            // Start with the mean of all available prices, including the first.
+            // From the first full window onward Wilder's weight stays at 1/n.
+            if (count < n) count++;
+            if (count == 1)
+            {
+                y[i] = price;
+                continue;
+            }
+            double previous = y[i - 1];
+            double delta = price - previous;
+            y[i] = double.IsFinite(delta)
+                ? previous + delta / count
+                : previous + (price / count - previous / count);
         }
         return y;
     }
