@@ -9132,4 +9132,76 @@
   <data name="WindowTriangularMA.Period.Effect.ru" xml:space="preserve">
     <value>Чем длиннее окно, тем плавнее линия и тем позже она обычно реагирует на смену направления цены.</value>
   </data>
+  <data name="TripleSimpleMA.Name" xml:space="preserve">
+    <value>Triple Simple Moving Average</value>
+  </data>
+  <data name="TripleSimpleMA.Name.en" xml:space="preserve">
+    <value>Triple Simple Moving Average</value>
+  </data>
+  <data name="TripleSimpleMA.Name.ru" xml:space="preserve">
+    <value>Тройная простая скользящая средняя</value>
+  </data>
+  <data name="TripleSimpleMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. During a steady rise or decline, the Triple Simple Moving Average (TSMA) can track the price with less lag than a simple moving average of the same period.</value>
+  </data>
+  <data name="TripleSimpleMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. During a steady rise or decline, the Triple Simple Moving Average (TSMA) can track the price with less lag than a simple moving average of the same period.</value>
+  </data>
+  <data name="TripleSimpleMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. При устойчивом росте или снижении цены линия тройной простой скользящей средней (TSMA) может отставать от цены меньше, чем линия простой скользящей средней с тем же периодом.</value>
+  </data>
+  <data name="TripleSimpleMA.Formula" xml:space="preserve">
+    <value>The block calculates a simple moving average A of the input series, then averages A to get B and averages B to get C. All three averages use the same period. The result is 3A − 3B + C. At a period of 14, the full window spans 40 bars.</value>
+  </data>
+  <data name="TripleSimpleMA.Formula.en" xml:space="preserve">
+    <value>The block calculates a simple moving average A of the input series, then averages A to get B and averages B to get C. All three averages use the same period. The result is 3A − 3B + C. At a period of 14, the full window spans 40 bars.</value>
+  </data>
+  <data name="TripleSimpleMA.Formula.ru" xml:space="preserve">
+    <value>Блок рассчитывает простую скользящую среднюю A по входному ряду, затем усредняет значения A и получает B. Усреднив значения B, блок получает C. На всех трёх этапах период один и тот же. Результат равен 3A − 3B + C. При периоде 14 полное окно охватывает 40 баров.</value>
+  </data>
+  <data name="TripleSimpleMA.Meaning" xml:space="preserve">
+    <value>Because the formula subtracts 3B, TSMA can rise above all recent closing prices after a sharp rally. If the price closes below TSMA, check whether the price fell or TSMA rose past it.</value>
+  </data>
+  <data name="TripleSimpleMA.Meaning.en" xml:space="preserve">
+    <value>Because the formula subtracts 3B, TSMA can rise above all recent closing prices after a sharp rally. If the price closes below TSMA, check whether the price fell or TSMA rose past it.</value>
+  </data>
+  <data name="TripleSimpleMA.Meaning.ru" xml:space="preserve">
+    <value>Поскольку в формуле вычитается 3B, после резкого роста цены линия TSMA может оказаться выше всех недавних цен закрытия. Если свеча закрылась ниже TSMA, проверьте, снизилась ли цена или сама линия TSMA поднялась выше цены.</value>
+  </data>
+  <data name="TripleSimpleMA.Plot" xml:space="preserve">
+    <value>Plot TSMA on the same scale as the candles. The block uses the available values at each step starting with the first bar. After a gap in the input series, the calculation restarts with the next valid value.</value>
+  </data>
+  <data name="TripleSimpleMA.Plot.en" xml:space="preserve">
+    <value>Plot TSMA on the same scale as the candles. The block uses the available values at each step starting with the first bar. After a gap in the input series, the calculation restarts with the next valid value.</value>
+  </data>
+  <data name="TripleSimpleMA.Plot.ru" xml:space="preserve">
+    <value>Выведите линию TSMA на одну шкалу со свечами. С первого бара блок использует на каждом этапе доступные значения. После пропуска во входном ряду расчёт начинается заново со следующего корректного значения.</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Description" xml:space="preserve">
+    <value>Number of bars in each of the three averages. Choose a value from 1 to 50. The default is 14.</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars in each of the three averages. Choose a value from 1 to 50. The default is 14.</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для каждого из трёх усреднений. Выберите от 1 до 50 баров. По умолчанию 14.</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Effect" xml:space="preserve">
+    <value>At a period of 1, the line follows the input exactly. A longer period generally smooths the line and makes the effect of a sharp price move last longer.</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Effect.en" xml:space="preserve">
+    <value>At a period of 1, the line follows the input exactly. A longer period generally smooths the line and makes the effect of a sharp price move last longer.</value>
+  </data>
+  <data name="TripleSimpleMA.TsmaPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 линия повторяет входной ряд. Чем больше период, тем плавнее обычно становится линия и тем дольше на неё влияет резкий скачок цены.</value>
+  </data>
 </root>
