@@ -10986,4 +10986,184 @@
   <data name="StarcBands.Multiplier.Effect.ru" xml:space="preserve">
     <value>При множителе 2 каждая граница отстоит от средней линии на два ATR. Если уменьшить множитель до 1, расстояние сократится вдвое.</value>
   </data>
+  <data name="StandardErrorBandWidth.Name" xml:space="preserve">
+    <value>Standard Error Band Width</value>
+  </data>
+  <data name="StandardErrorBandWidth.Name.en" xml:space="preserve">
+    <value>Standard Error Band Width</value>
+  </data>
+  <data name="StandardErrorBandWidth.Name.ru" xml:space="preserve">
+    <value>Ширина полос стандартной ошибки</value>
+  </data>
+  <data name="StandardErrorBandWidth.Description" xml:space="preserve">
+    <value>The indicator shows how closely a series follows a straight line. On each bar, it fits a line to the latest values using least squares. At the same price level, smaller deviations from the line mean narrower bands.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Description.en" xml:space="preserve">
+    <value>The indicator shows how closely a series follows a straight line. On each bar, it fits a line to the latest values using least squares. At the same price level, smaller deviations from the line mean narrower bands.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, насколько сильно значения ряда отклоняются от прямой линии. На каждом баре он строит прямую по последним значениям ряда методом наименьших квадратов. Чем меньше отклонения от неё при том же уровне цены, тем уже полосы.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Formula" xml:space="preserve">
+    <value>Over n bars, the indicator adds up the squared deviations from the fitted line, divides the sum by (n − 2), and takes the square root to get the standard error. To express the width as a percentage, it multiplies the standard error by 200 and by the multiplier, then divides by the value of the line on the last bar. If that value is zero or fewer than n bars are available, the indicator returns no value.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Formula.en" xml:space="preserve">
+    <value>Over n bars, the indicator adds up the squared deviations from the fitted line, divides the sum by (n − 2), and takes the square root to get the standard error. To express the width as a percentage, it multiplies the standard error by 200 and by the multiplier, then divides by the value of the line on the last bar. If that value is zero or fewer than n bars are available, the indicator returns no value.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Formula.ru" xml:space="preserve">
+    <value>За период из n баров индикатор суммирует квадраты отклонений от прямой, делит сумму на (n − 2) и извлекает квадратный корень. Так он получает стандартную ошибку. Чтобы выразить ширину в процентах, индикатор умножает стандартную ошибку на 200 и на заданный множитель, затем делит результат на значение прямой на последнем баре. Если это значение равно нулю или данных меньше чем за n баров, индикатор пропускает бар.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Meaning" xml:space="preserve">
+    <value>A steady rise and a steady decline can both produce narrow bands. Read the direction from price.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Meaning.en" xml:space="preserve">
+    <value>A steady rise and a steady decline can both produce narrow bands. Read the direction from price.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Meaning.ru" xml:space="preserve">
+    <value>При равномерном росте и падении полосы могут быть одинаково узкими. Направление движения определяйте по цене.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the width in a separate pane below the candles. To compare it with Bollinger BandWidth, use the same period and multiplier for both.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the width in a separate pane below the candles. To compare it with Bollinger BandWidth, use the same period and multiplier for both.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите ширину на отдельную панель под свечами. Для сравнения с шириной полос Боллинджера задайте одинаковые периоды и множители.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Name" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Name.en" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Name.ru" xml:space="preserve">
+    <value>Период полос</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to fit the line and calculate the standard error. The default is 20.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to fit the line and calculate the standard error. The default is 20.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров, по которым блок строит прямую и рассчитывает стандартную ошибку. По умолчанию 20.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Effect" xml:space="preserve">
+    <value>With a longer period, prices from before a reversal affect the width for longer. After a gap in the input series, the indicator needs a full period of consecutive values to calculate the width again.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Effect.en" xml:space="preserve">
+    <value>With a longer period, prices from before a reversal affect the width for longer. After a gap in the input series, the indicator needs a full period of consecutive values to calculate the width again.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше индикатор учитывает цены до разворота. После пропуска во входном ряду для расчёта снова нужен полный период без пропусков.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Name.ru" xml:space="preserve">
+    <value>Множитель</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Description" xml:space="preserve">
+    <value>The distance from the center line to each band in standard errors. The default is 1.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Description.en" xml:space="preserve">
+    <value>The distance from the center line to each band in standard errors. The default is 1.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Description.ru" xml:space="preserve">
+    <value>Число стандартных ошибок от середины канала до каждой границы. По умолчанию 1.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Effect" xml:space="preserve">
+    <value>A multiplier of 2 doubles the percentage width compared with 1. The multiplier has no effect when normalization is on.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Effect.en" xml:space="preserve">
+    <value>A multiplier of 2 doubles the percentage width compared with 1. The multiplier has no effect when normalization is on.</value>
+  </data>
+  <data name="StandardErrorBandWidth.BandsMultiplier.Effect.ru" xml:space="preserve">
+    <value>При множителе 2 ширина в процентах вдвое больше, чем при 1. Если включено нормирование, множитель не влияет на результат.</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Name" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Name.en" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Name.ru" xml:space="preserve">
+    <value>Период нормирования</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Description" xml:space="preserve">
+    <value>The number of recent bars used to compare the width with its minimum and maximum. At 0, the block keeps the width in percent.</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Description.en" xml:space="preserve">
+    <value>The number of recent bars used to compare the width with its minimum and maximum. At 0, the block keeps the width in percent.</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних баров для сравнения ширины с её минимумом и максимумом. При 0 блок оставляет ширину в процентах.</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Effect" xml:space="preserve">
+    <value>The indicator compares the current width with the values available so far within the selected period. Before smoothing, 0 marks the minimum and 100 the maximum. If only one value is available or all values are equal, the result is 50.</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Effect.en" xml:space="preserve">
+    <value>The indicator compares the current width with the values available so far within the selected period. Before smoothing, 0 marks the minimum and 100 the maximum. If only one value is available or all values are equal, the result is 50.</value>
+  </data>
+  <data name="StandardErrorBandWidth.NormPeriod.Effect.ru" xml:space="preserve">
+    <value>Индикатор сравнивает текущую ширину с уже доступными значениями за выбранный период. До сглаживания минимуму соответствует 0, максимуму — 100. Если доступно только одно значение или все значения одинаковы, результат равен 50.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Description" xml:space="preserve">
+    <value>The period of the adaptive moving average (JMA) in bars. Set it to 0 to turn smoothing off.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Description.en" xml:space="preserve">
+    <value>The period of the adaptive moving average (JMA) in bars. Set it to 0 to turn smoothing off.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной средней JMA в барах. При 0 сглаживание выключено.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Effect" xml:space="preserve">
+    <value>The indicator applies JMA last. The number of values JMA leaves unchanged at the start equals the smoothing period plus 60. For example, with a period of 10, smoothing starts on the 71st value. The count restarts after each gap. With normalization on, the smoothed line can move outside the 0–100 range.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Effect.en" xml:space="preserve">
+    <value>The indicator applies JMA last. The number of values JMA leaves unchanged at the start equals the smoothing period plus 60. For example, with a period of 10, smoothing starts on the 71st value. The count restarts after each gap. With normalization on, the smoothed line can move outside the 0–100 range.</value>
+  </data>
+  <data name="StandardErrorBandWidth.Smooth.Effect.ru" xml:space="preserve">
+    <value>В конце расчёта индикатор применяет JMA. Число первых значений, которые JMA оставляет без изменений, равно периоду сглаживания плюс 60. Например, при периоде 10 сглаживание начинается с 71-го значения. После каждого пропуска отсчёт начинается заново. При включённом нормировании сглаженная линия может выходить за пределы диапазона от 0 до 100.</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Name" xml:space="preserve">
+    <value>Smoothing phase</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Name.en" xml:space="preserve">
+    <value>Smoothing phase</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Name.ru" xml:space="preserve">
+    <value>Фаза сглаживания</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Description" xml:space="preserve">
+    <value>Controls how JMA responds to recent changes in width. The default is 0.</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Description.en" xml:space="preserve">
+    <value>Controls how JMA responds to recent changes in width. The default is 0.</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Description.ru" xml:space="preserve">
+    <value>Настройка реакции JMA на последние изменения ширины. По умолчанию 0.</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Effect" xml:space="preserve">
+    <value>A higher phase setting can make JMA respond faster to changes in width. If the bands widen sharply, JMA may rise above the unsmoothed value. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Effect.en" xml:space="preserve">
+    <value>A higher phase setting can make JMA respond faster to changes in width. If the bands widen sharply, JMA may rise above the unsmoothed value. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="StandardErrorBandWidth.SmoothPhase.Effect.ru" xml:space="preserve">
+    <value>Чем выше фаза, тем быстрее линия JMA может реагировать на изменение ширины. После резкого расширения полос линия может подняться выше несглаженного значения. При выключенном сглаживании фаза не используется.</value>
+  </data>
 </root>
