@@ -11688,4 +11688,157 @@
   <data name="AtrRangePosition.NormPeriod.Effect.ru" xml:space="preserve">
     <value>При коротком периоде прежние крайние значения быстрее выходят из расчёта. При периоде 1 минимум и максимум всегда равны.</value>
   </data>
+  <data name="CloseAboveLowAtr.Name" xml:space="preserve">
+    <value>Low to Close as a Percentage of ATR</value>
+  </data>
+  <data name="CloseAboveLowAtr.Name.en" xml:space="preserve">
+    <value>Low to Close as a Percentage of ATR</value>
+  </data>
+  <data name="CloseAboveLowAtr.Name.ru" xml:space="preserve">
+    <value>От минимума до закрытия в % ATR</value>
+  </data>
+  <data name="CloseAboveLowAtr.Description" xml:space="preserve">
+    <value>The indicator measures the average distance from each bar’s low to its close as a percentage of average true range (ATR).</value>
+  </data>
+  <data name="CloseAboveLowAtr.Description.en" xml:space="preserve">
+    <value>The indicator measures the average distance from each bar’s low to its close as a percentage of average true range (ATR).</value>
+  </data>
+  <data name="CloseAboveLowAtr.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает среднее расстояние от минимума каждой свечи до цены её закрытия в процентах от среднего истинного диапазона (ATR).</value>
+  </data>
+  <data name="CloseAboveLowAtr.Formula" xml:space="preserve">
+    <value>The indicator subtracts each bar’s low from its close and takes the simple average of these differences over the selected period. It then divides the average by ATR and multiplies by 100. By default, it uses Wilder’s method to calculate ATR. If you select Weighted ATR, the indicator uses a linearly weighted average of true ranges. If ATR is zero, the reading before smoothing is 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts each bar’s low from its close and takes the simple average of these differences over the selected period. It then divides the average by ATR and multiplies by 100. By default, it uses Wilder’s method to calculate ATR. If you select Weighted ATR, the indicator uses a linearly weighted average of true ranges. If ATR is zero, the reading before smoothing is 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Formula.ru" xml:space="preserve">
+    <value>Из цены закрытия каждой свечи индикатор вычитает её минимум. Он находит простое среднее этих разностей за период, делит его на ATR и умножает на 100. По умолчанию индикатор рассчитывает ATR по методу Уайлдера. Если вы установите флажок «Взвешенный ATR», индикатор возьмёт линейно взвешенное среднее истинных диапазонов. При нулевом ATR результат до сглаживания линии равен 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Meaning" xml:space="preserve">
+    <value>With line smoothing off, a reading of 50 means the average distance from low to close is half the ATR. The line can rise as prices fall if bars close farther above their lows. Readings can exceed 100 because the indicator uses different averaging methods for the distance and the true range.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Meaning.en" xml:space="preserve">
+    <value>With line smoothing off, a reading of 50 means the average distance from low to close is half the ATR. The line can rise as prices fall if bars close farther above their lows. Readings can exceed 100 because the indicator uses different averaging methods for the distance and the true range.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Meaning.ru" xml:space="preserve">
+    <value>Без сглаживания линии значение 50 означает, что среднее расстояние от минимума до закрытия равно половине ATR. Линия может расти и при падении цены, если свечи закрываются всё дальше от своих минимумов. Индикатор по-разному усредняет расстояние и истинный диапазон, поэтому показания могут превышать 100.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Plot" xml:space="preserve">
+    <value>Plot the line below the price chart on a separate scale. Use automatic scaling to keep readings above 100 in view.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Plot.en" xml:space="preserve">
+    <value>Plot the line below the price chart on a separate scale. Use automatic scaling to keep readings above 100 in view.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Plot.ru" xml:space="preserve">
+    <value>Выведите линию под ценовым графиком на отдельной шкале. Оставьте автоматический масштаб, чтобы видеть значения выше 100.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Description" xml:space="preserve">
+    <value>The period applies to both the average distance from low to close and ATR. It ranges from 5 to 100 bars and defaults to 10.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Description.en" xml:space="preserve">
+    <value>The period applies to both the average distance from low to close and ATR. It ranges from 5 to 100 bars and defaults to 10.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Description.ru" xml:space="preserve">
+    <value>Общий период расчёта среднего расстояния от минимума до закрытия и ATR. От 5 до 100 баров, по умолчанию 10.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Effect" xml:space="preserve">
+    <value>The shorter the period, the more a bar with a long lower wick affects the average distance from low to close.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Effect.en" xml:space="preserve">
+    <value>The shorter the period, the more a bar with a long lower wick affects the average distance from low to close.</value>
+  </data>
+  <data name="CloseAboveLowAtr.Period.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее одна свеча с длинной нижней тенью влияет на среднее расстояние от минимума до закрытия.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Description" xml:space="preserve">
+    <value>Period of the adaptive moving average (JMA) used to smooth the indicator line. The range is 0 to 20. The default is 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Description.en" xml:space="preserve">
+    <value>Period of the adaptive moving average (JMA) used to smooth the indicator line. The range is 0 to 20. The default is 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной скользящей средней (JMA), которая сглаживает линию индикатора. От 0 до 20, по умолчанию 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Effect" xml:space="preserve">
+    <value>Values of 0 and 1 turn smoothing off. For a period of 2 to 20, add 61 to the period to find the first bar where smoothing applies. For example, with a period of 7, JMA leaves the first 67 readings unchanged and starts smoothing the line on bar 68.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Effect.en" xml:space="preserve">
+    <value>Values of 0 and 1 turn smoothing off. For a period of 2 to 20, add 61 to the period to find the first bar where smoothing applies. For example, with a period of 7, JMA leaves the first 67 readings unchanged and starts smoothing the line on bar 68.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smooth.Effect.ru" xml:space="preserve">
+    <value>При значениях 0 и 1 сглаживание выключено. Если вы выберете период от 2 до 20, прибавьте к нему 61, чтобы узнать номер первого бара со сглаживанием. Например, при периоде 7 первые 67 значений останутся без изменений, а с 68-го бара JMA начнёт сглаживать линию.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Name" xml:space="preserve">
+    <value>Smoothing phase</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Name.en" xml:space="preserve">
+    <value>Smoothing phase</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Name.ru" xml:space="preserve">
+    <value>Фаза сглаживания</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Description" xml:space="preserve">
+    <value>JMA phase, from −100 to 100. The default is 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Description.en" xml:space="preserve">
+    <value>JMA phase, from −100 to 100. The default is 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Description.ru" xml:space="preserve">
+    <value>Фаза JMA от −100 до 100. По умолчанию 0.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Effect" xml:space="preserve">
+    <value>A higher phase makes the smoothed line respond faster to changes in the original line but can increase overshoot at turning points. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Effect.en" xml:space="preserve">
+    <value>A higher phase makes the smoothed line respond faster to changes in the original line but can increase overshoot at turning points. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="CloseAboveLowAtr.smoothphase.Effect.ru" xml:space="preserve">
+    <value>При увеличении фазы сглаженная линия быстрее реагирует на движение исходной линии, но на повороте может сильнее отклониться от неё. При выключенном сглаживании фаза не влияет на результат.</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Name" xml:space="preserve">
+    <value>Weighted ATR</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Name.en" xml:space="preserve">
+    <value>Weighted ATR</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Name.ru" xml:space="preserve">
+    <value>Взвешенный ATR</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Description" xml:space="preserve">
+    <value>This setting determines how the indicator averages true range. It’s off by default.</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Description.en" xml:space="preserve">
+    <value>This setting determines how the indicator averages true range. It’s off by default.</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Description.ru" xml:space="preserve">
+    <value>От этого флажка зависит, как индикатор усредняет истинный диапазон. По умолчанию флажок снят.</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Effect" xml:space="preserve">
+    <value>With the box unchecked, the indicator uses Wilder’s method to calculate ATR. If you check the box, the indicator takes a linearly weighted average of true ranges over the selected period. With a period of 10, weighted ATR is 0 for the first 9 bars. Starting on bar 10, the weights for true range increase from 1 for the oldest bar in the period to 10 for the current bar.</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Effect.en" xml:space="preserve">
+    <value>With the box unchecked, the indicator uses Wilder’s method to calculate ATR. If you check the box, the indicator takes a linearly weighted average of true ranges over the selected period. With a period of 10, weighted ATR is 0 for the first 9 bars. Starting on bar 10, the weights for true range increase from 1 for the oldest bar in the period to 10 for the current bar.</value>
+  </data>
+  <data name="CloseAboveLowAtr.WATR.Effect.ru" xml:space="preserve">
+    <value>Если флажок снят, индикатор рассчитывает ATR по методу Уайлдера. Если вы установите флажок, индикатор усреднит истинные диапазоны за выбранный период с линейно возрастающими весами. При периоде 10 взвешенный ATR равен 0 на первых 9 барах. С 10-го бара вес истинного диапазона растёт от 1 у самого старого бара в периоде до 10 у текущего.</value>
+  </data>
 </root>
