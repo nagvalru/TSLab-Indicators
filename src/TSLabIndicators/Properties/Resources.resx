@@ -8592,4 +8592,130 @@
   <data name="StepEma.ERangeWindow.Effect.ru" xml:space="preserve">
     <value>Если период расчёта диапазона больше периода сглаживания, блок делит период сглаживания пополам и округляет результат вниз до целого числа баров. Минимум — один бар. При расчёте по одному бару диапазон равен нулю, и линия повторяет входной ряд.</value>
   </data>
+  <data name="TillsonT3.Name" xml:space="preserve">
+    <value>Tillson T3</value>
+  </data>
+  <data name="TillsonT3.Name.en" xml:space="preserve">
+    <value>Tillson T3</value>
+  </data>
+  <data name="TillsonT3.Name.ru" xml:space="preserve">
+    <value>T3 Тиллсона</value>
+  </data>
+  <data name="TillsonT3.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Tillson T3 smooths the series in three stages. The T3Hot factor controls how much lag the block removes at each stage.</value>
+  </data>
+  <data name="TillsonT3.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Tillson T3 smooths the series in three stages. The T3Hot factor controls how much lag the block removes at each stage.</value>
+  </data>
+  <data name="TillsonT3.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. T3 Тиллсона сглаживает ряд в три этапа. На каждом этапе коэффициент T3Hot определяет, насколько блок уменьшает запаздывание линии.</value>
+  </data>
+  <data name="TillsonT3.Formula" xml:space="preserve">
+    <value>At each stage, the block calculates the exponential moving average (EMA) of the input series to get A, then the EMA of A to get B. The result A + T3Hot × (A − B) feeds into the next stage. The third stage produces the T3 line.</value>
+  </data>
+  <data name="TillsonT3.Formula.en" xml:space="preserve">
+    <value>At each stage, the block calculates the exponential moving average (EMA) of the input series to get A, then the EMA of A to get B. The result A + T3Hot × (A − B) feeds into the next stage. The third stage produces the T3 line.</value>
+  </data>
+  <data name="TillsonT3.Formula.ru" xml:space="preserve">
+    <value>На каждом этапе блок рассчитывает экспоненциальную скользящую среднюю (EMA) по входному ряду и получает ряд A. Затем он рассчитывает EMA по ряду A и получает ряд B. Результат A + T3Hot × (A − B) поступает на следующий этап. На выходе третьего этапа вы получаете линию T3.</value>
+  </data>
+  <data name="TillsonT3.Meaning" xml:space="preserve">
+    <value>The line can turn sooner when you increase the factor. After a sharp move it may keep rising or falling even as the price levels off.</value>
+  </data>
+  <data name="TillsonT3.Meaning.en" xml:space="preserve">
+    <value>The line can turn sooner when you increase the factor. After a sharp move it may keep rising or falling even as the price levels off.</value>
+  </data>
+  <data name="TillsonT3.Meaning.ru" xml:space="preserve">
+    <value>Если увеличить коэффициент, линия может раньше сменить направление. После резкого движения она иногда продолжает расти или снижаться, даже когда цена уже стоит на месте.</value>
+  </data>
+  <data name="TillsonT3.Plot" xml:space="preserve">
+    <value>Plot T3 on the same scale as the input. The first valid value sets the starting level. After a gap, the calculation starts again at the next valid value.</value>
+  </data>
+  <data name="TillsonT3.Plot.en" xml:space="preserve">
+    <value>Plot T3 on the same scale as the input. The first valid value sets the starting level. After a gap, the calculation starts again at the next valid value.</value>
+  </data>
+  <data name="TillsonT3.Plot.ru" xml:space="preserve">
+    <value>Выведите линию T3 и входной ряд на одну шкалу. Линия начинается с первого доступного значения ряда. После пропуска расчёт начинается заново со следующего доступного значения.</value>
+  </data>
+  <data name="TillsonT3.T3Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TillsonT3.T3Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TillsonT3.T3Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="TillsonT3.T3Period.Description" xml:space="preserve">
+    <value>Period in bars for the moving averages at each stage. The default is 14.</value>
+  </data>
+  <data name="TillsonT3.T3Period.Description.en" xml:space="preserve">
+    <value>Period in bars for the moving averages at each stage. The default is 14.</value>
+  </data>
+  <data name="TillsonT3.T3Period.Description.ru" xml:space="preserve">
+    <value>Период скользящих средних на каждом этапе, в барах. По умолчанию 14.</value>
+  </data>
+  <data name="TillsonT3.T3Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest price less weight. The line smooths out more of the short swings but takes longer to turn.</value>
+  </data>
+  <data name="TillsonT3.T3Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest price less weight. The line smooths out more of the short swings but takes longer to turn.</value>
+  </data>
+  <data name="TillsonT3.T3Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес последней цены. Линия слабее реагирует на короткие колебания и позже меняет направление.</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Name" xml:space="preserve">
+    <value>Factor</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Name.en" xml:space="preserve">
+    <value>Factor</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Name.ru" xml:space="preserve">
+    <value>Коэффициент</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Description" xml:space="preserve">
+    <value>Weight of the difference between the two averages at each stage. The default is 0.7.</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Description.en" xml:space="preserve">
+    <value>Weight of the difference between the two averages at each stage. The default is 0.7.</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Description.ru" xml:space="preserve">
+    <value>Вес разности двух скользящих средних на каждом этапе. По умолчанию 0,7.</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Effect" xml:space="preserve">
+    <value>With a factor of zero, the block applies exponential smoothing three times. Increasing the factor reduces lag, but the line may overshoot the price after a sharp rise or drop.</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Effect.en" xml:space="preserve">
+    <value>With a factor of zero, the block applies exponential smoothing three times. Increasing the factor reduces lag, but the line may overshoot the price after a sharp rise or drop.</value>
+  </data>
+  <data name="TillsonT3.T3Hot.Effect.ru" xml:space="preserve">
+    <value>При нулевом коэффициенте блок трижды применяет экспоненциальное сглаживание. Чем больше коэффициент, тем меньше запаздывание. Однако после резкого роста линия может подняться выше цены, а после падения — опуститься ниже.</value>
+  </data>
+  <data name="TillsonT3.T3Original.Name" xml:space="preserve">
+    <value>Original period</value>
+  </data>
+  <data name="TillsonT3.T3Original.Name.en" xml:space="preserve">
+    <value>Original period</value>
+  </data>
+  <data name="TillsonT3.T3Original.Name.ru" xml:space="preserve">
+    <value>Исходный период</value>
+  </data>
+  <data name="TillsonT3.T3Original.Description" xml:space="preserve">
+    <value>Use the period as entered. This option is on by default.</value>
+  </data>
+  <data name="TillsonT3.T3Original.Description.en" xml:space="preserve">
+    <value>Use the period as entered. This option is on by default.</value>
+  </data>
+  <data name="TillsonT3.T3Original.Description.ru" xml:space="preserve">
+    <value>При включённом флажке блок использует заданный период. По умолчанию флажок установлен.</value>
+  </data>
+  <data name="TillsonT3.T3Original.Effect" xml:space="preserve">
+    <value>Clear the checkbox to use (T3Period + 1) / 2 without rounding. For example, if you enter 14, the block uses 7.5, so the line responds faster.</value>
+  </data>
+  <data name="TillsonT3.T3Original.Effect.en" xml:space="preserve">
+    <value>Clear the checkbox to use (T3Period + 1) / 2 without rounding. For example, if you enter 14, the block uses 7.5, so the line responds faster.</value>
+  </data>
+  <data name="TillsonT3.T3Original.Effect.ru" xml:space="preserve">
+    <value>Если снять флажок, блок рассчитывает период по формуле (T3Period + 1) / 2 без округления. Например, при заданном периоде 14 блок использует 7,5, и линия быстрее реагирует на цену.</value>
+  </data>
 </root>

@@ -253,7 +253,16 @@ Near(example.Execute(steady)[12], 100);
 example.MAType = 19;
 Near(example.Execute(steady)[22], 100);
 example.MAType = 20;
-Near(example.Execute(ramp)[2], 2 + Math.Pow(2.0 / 11, 3));
+Near(example.Execute(ramp)[1], 1 + Math.Pow(2.0 / 11, 3));
+double[] gap20 = [20, 21, 22, double.NaN, 13, 14, 17, 15, 20, 0];
+foreach (double v in new[] { 0.0, 0.7, 1.0, 10.0 })
+{
+    var t3 = new AllAverages { MAType = 20, MaPeriod = 14, MaParam1 = v };
+    var y = t3.Execute(gap20);
+    var expected = Reference20(gap20, 14, v);
+    for (int i = 0; i < gap20.Length; ++i) Near(y[i], expected[i]);
+    Check(y[4] == 13 && t3.Execute(steady).All(x => x == 100), "T3 reset and constant");
+}
 example.MAType = 21;
 Check(example.Execute(steady).Skip(30).All(double.IsNaN), "VIDYA on zero CMO denominator");
 example.MAType = 22;
@@ -637,6 +646,37 @@ static double[] Reference11(double[] data, int length, double lambda)
     Near(rema.Execute([m, m, m, m, -m])[4], 0);
 }
 
+// Independent reference: nest three generalized DEMAs in decimal arithmetic.
+// No coefficients or intermediate EMAs are shared with the production code.
+static double[] Reference20(double[] x, int n, double factor, bool original = true)
+{
+    decimal period = Math.Max(1, n), v = (decimal)factor;
+    if (!original) period = (period + 1) / 2;
+    var state = new decimal[6];
+    var result = new double[x.Length];
+    bool first = true;
+    for (int i = 0; i < x.Length; ++i)
+    {
+        if (!double.IsFinite(x[i]))
+        {
+            result[i] = double.NaN;
+            first = true;
+            continue;
+        }
+        decimal value = (decimal)x[i];
+        if (first) Array.Fill(state, value);
+        first = false;
+        for (int j = 0; j < 6; j += 2)
+        {
+            decimal a = state[j] = ((period - 1) * state[j] + 2 * value) / (period + 1);
+            decimal b = state[j + 1] = ((period - 1) * state[j + 1] + 2 * a) / (period + 1);
+            value = (1 + v) * a - v * b;
+        }
+        result[i] = (double)value;
+    }
+    return result;
+}
+
 if (args.Length != 0)
 {
     var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
@@ -699,6 +739,14 @@ if (args.Length != 0)
             var expected = Reference18(samples[key], block.MaPeriod);
             for (int i = 0; i < output.Count; ++i)
                 Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"SineWMA {key} {i}");
+            continue;
+        }
+        if (block.MAType == 20)
+        {
+            // The archive seeds twice and never recovers from missing input.
+            var expected = Reference20(samples[key], block.MaPeriod, block.MaParam1);
+            for (int i = 0; i < output.Count; ++i)
+                Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"T3 {key} {i}");
             continue;
         }
         if (block.MAType == 25)

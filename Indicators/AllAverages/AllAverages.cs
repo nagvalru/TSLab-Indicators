@@ -85,7 +85,7 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
             16 => NonLag(source, n, a, b),
             17 => Quick(source, n),
             18 => Sine(source, n),
-            20 => Tilson(source, n, a),
+            20 => TillsonT3.Calculate(source, n, a),
             21 => Variable(source, n, a == 0 ? 30 : Math.Max(1, Round(a))),
             22 => Wilder(source, n),
             23 => ZeroLag(source, n),
@@ -575,27 +575,6 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
             double scaled = 0;
             for (int lag = 0; lag < n; lag++) scaled += weights[lag] * (x[i - lag] / double.MaxValue);
             y[i] = Math.Clamp(scaled / sum, -1, 1) * double.MaxValue;
-        }
-        return y;
-    }
-
-    private static double[] Tilson(IList<double> x, int n, double v)
-    {
-        Span<double> ema = stackalloc double[6];
-        double k = 2.0 / (n + 1.0), square = 3 * v * v, cube = square * v;
-        double c1 = -v * v * v, c2 = square + cube;
-        double c3 = -6 * v * v - 3 * v - cube, c4 = 1 + 3 * v + v * v * v + square;
-        var y = new double[x.Count];
-        for (int i = 0; i < y.Length; i++)
-        {
-            double input = x[i];
-            if (i < 2) ema.Fill(input);
-            else foreach (ref double level in ema)
-            {
-                level += k * (input - level);
-                input = level;
-            }
-            y[i] = c1 * ema[5] + c2 * ema[4] + c3 * ema[3] + c4 * ema[2];
         }
         return y;
     }
