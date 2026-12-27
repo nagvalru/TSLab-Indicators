@@ -11967,4 +11967,103 @@
   <data name="AtrPercent.WATR.Effect.ru" xml:space="preserve">
     <value>Установите флажок, чтобы придать больший вес недавним значениям истинного диапазона. Пока баров меньше, чем задано в поле «Период», взвешенный ATR равен нулю. При периоде 10 самая ранняя свеча из десяти получает вес 1, а последняя — 10.</value>
   </data>
+  <data name="Camarilla.Name" xml:space="preserve">
+    <value>Camarilla Levels</value>
+  </data>
+  <data name="Camarilla.Name.en" xml:space="preserve">
+    <value>Camarilla Levels</value>
+  </data>
+  <data name="Camarilla.Name.ru" xml:space="preserve">
+    <value>Уровни Камарилья</value>
+  </data>
+  <data name="Camarilla.Description" xml:space="preserve">
+    <value>The block plots one of 13 levels. It stays fixed throughout the day. The block groups bars by calendar date and uses the high, low, and close of the previous day with data. The first day in the loaded history has no levels.</value>
+  </data>
+  <data name="Camarilla.Description.en" xml:space="preserve">
+    <value>The block plots one of 13 levels. It stays fixed throughout the day. The block groups bars by calendar date and uses the high, low, and close of the previous day with data. The first day in the loaded history has no levels.</value>
+  </data>
+  <data name="Camarilla.Description.ru" xml:space="preserve">
+    <value>Блок показывает один из 13 уровней. В течение дня уровень не меняется. Для расчёта блок берёт максимум, минимум и цену закрытия за предыдущий календарный день, для которого в истории есть свечи. В первый день истории уровней ещё нет.</value>
+  </data>
+  <data name="Camarilla.Formula" xml:space="preserve">
+    <value>H and L are the previous day’s high and low. C is the closing price of its last bar. The central pivot is (H + L + C) / 3. For H1 through H4, the block divides 1.1 × (H − L) by 12, 6, 4, and 2, respectively, and adds the result to C. For L1 through L4, it subtracts the same amounts from C. H5 = (H / L) × C and L5 = 2 × C − H5. If L = 0, H5 and L5 are unavailable.</value>
+  </data>
+  <data name="Camarilla.Formula.en" xml:space="preserve">
+    <value>H and L are the previous day’s high and low. C is the closing price of its last bar. The central pivot is (H + L + C) / 3. For H1 through H4, the block divides 1.1 × (H − L) by 12, 6, 4, and 2, respectively, and adds the result to C. For L1 through L4, it subtracts the same amounts from C. H5 = (H / L) × C and L5 = 2 × C − H5. If L = 0, H5 and L5 are unavailable.</value>
+  </data>
+  <data name="Camarilla.Formula.ru" xml:space="preserve">
+    <value>H и L — максимум и минимум предыдущего дня, C — цена закрытия его последней свечи. Центральный уровень равен (H + L + C) / 3. Для H1–H4 блок делит 1,1 × (H − L) на 12, 6, 4 и 2 соответственно и прибавляет результат к C. Для L1–L4 он вычитает те же величины из C. H5 = (H / L) × C, L5 = 2 × C − H5. Если L = 0, уровни H5 и L5 недоступны.</value>
+  </data>
+  <data name="Camarilla.Meaning" xml:space="preserve">
+    <value>If price rises above H3, wait for the candle to close. A close below H3 shows that price failed to hold above the level. A close above H4 can signal further gains. A touch alone tells you little about which way price will move.</value>
+  </data>
+  <data name="Camarilla.Meaning.en" xml:space="preserve">
+    <value>If price rises above H3, wait for the candle to close. A close below H3 shows that price failed to hold above the level. A close above H4 can signal further gains. A touch alone tells you little about which way price will move.</value>
+  </data>
+  <data name="Camarilla.Meaning.ru" xml:space="preserve">
+    <value>Если цена поднялась выше H3, дождитесь закрытия свечи. Закрытие ниже H3 покажет, что цена не удержалась над уровнем. Закрытие выше H4 может указывать на продолжение роста. Одного касания линии недостаточно, чтобы судить о направлении движения.</value>
+  </data>
+  <data name="Camarilla.Plot" xml:space="preserve">
+    <value>Plot the level on the same scale as the candles. Add another block for a second line. Load all bars for the previous day. Missing bars can change the levels.</value>
+  </data>
+  <data name="Camarilla.Plot.en" xml:space="preserve">
+    <value>Plot the level on the same scale as the candles. Add another block for a second line. Load all bars for the previous day. Missing bars can change the levels.</value>
+  </data>
+  <data name="Camarilla.Plot.ru" xml:space="preserve">
+    <value>Выведите уровень на одну шкалу со свечами. Для второй линии добавьте ещё один блок. Загрузите все свечи за предыдущий день. Если часть свечей пропущена, уровни могут измениться.</value>
+  </data>
+  <data name="Camarilla.Output.Name" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="Camarilla.Output.Name.en" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="Camarilla.Output.Name.ru" xml:space="preserve">
+    <value>Уровень</value>
+  </data>
+  <data name="Camarilla.Output.Description" xml:space="preserve">
+    <value>The default is the central pivot (0). Codes 1–5 select L1–L5, 6–10 select H1–H5, 11 selects G1 and 12 selects G2.</value>
+  </data>
+  <data name="Camarilla.Output.Description.en" xml:space="preserve">
+    <value>The default is the central pivot (0). Codes 1–5 select L1–L5, 6–10 select H1–H5, 11 selects G1 and 12 selects G2.</value>
+  </data>
+  <data name="Camarilla.Output.Description.ru" xml:space="preserve">
+    <value>По умолчанию выбран центральный уровень (0). Коды 1–5 соответствуют L1–L5, 6–10 — H1–H5, 11 — G1, 12 — G2.</value>
+  </data>
+  <data name="Camarilla.Output.Effect" xml:space="preserve">
+    <value>To plot H3 and H4 together, select 8 in one block and 9 in another. For L3 and L4, add two more blocks and select 3 and 4, respectively.</value>
+  </data>
+  <data name="Camarilla.Output.Effect.en" xml:space="preserve">
+    <value>To plot H3 and H4 together, select 8 in one block and 9 in another. For L3 and L4, add two more blocks and select 3 and 4, respectively.</value>
+  </data>
+  <data name="Camarilla.Output.Effect.ru" xml:space="preserve">
+    <value>Чтобы увидеть H3 и H4 на одном графике, выберите 8 в одном блоке и 9 в другом. Для L3 и L4 добавьте ещё два блока и выберите 3 и 4 соответственно.</value>
+  </data>
+  <data name="Camarilla.G_coef.Name" xml:space="preserve">
+    <value>G factor</value>
+  </data>
+  <data name="Camarilla.G_coef.Name.en" xml:space="preserve">
+    <value>G factor</value>
+  </data>
+  <data name="Camarilla.G_coef.Name.ru" xml:space="preserve">
+    <value>Коэффициент G</value>
+  </data>
+  <data name="Camarilla.G_coef.Description" xml:space="preserve">
+    <value>Sets the position of G1 between H4 and H5 and of G2 between L4 and L5. The default is 0.2. Other levels are unaffected.</value>
+  </data>
+  <data name="Camarilla.G_coef.Description.en" xml:space="preserve">
+    <value>Sets the position of G1 between H4 and H5 and of G2 between L4 and L5. The default is 0.2. Other levels are unaffected.</value>
+  </data>
+  <data name="Camarilla.G_coef.Description.ru" xml:space="preserve">
+    <value>Задаёт положение G1 между H4 и H5 и G2 между L4 и L5. По умолчанию 0,2. На остальные уровни не влияет.</value>
+  </data>
+  <data name="Camarilla.G_coef.Effect" xml:space="preserve">
+    <value>At 0, G1 equals H4 and G2 equals L4. At 1, G1 equals H5 and G2 equals L5. At 0.2, G1 is one fifth of the way from H4 to H5, and G2 is one fifth of the way from L4 to L5. If the previous day’s low is zero, G1 and G2 are available only when the factor is 0.</value>
+  </data>
+  <data name="Camarilla.G_coef.Effect.en" xml:space="preserve">
+    <value>At 0, G1 equals H4 and G2 equals L4. At 1, G1 equals H5 and G2 equals L5. At 0.2, G1 is one fifth of the way from H4 to H5, and G2 is one fifth of the way from L4 to L5. If the previous day’s low is zero, G1 and G2 are available only when the factor is 0.</value>
+  </data>
+  <data name="Camarilla.G_coef.Effect.ru" xml:space="preserve">
+    <value>При 0 уровень G1 совпадает с H4, а G2 — с L4. При 1 они совпадают с H5 и L5 соответственно. При 0,2 расстояние от H4 до G1 равно пятой части расстояния от H4 до H5. То же правило действует для L4, G2 и L5. Если минимум предыдущего дня равен нулю, G1 и G2 доступны только при коэффициенте 0.</value>
+  </data>
 </root>

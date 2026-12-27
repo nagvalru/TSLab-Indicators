@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.130.0.0</FileVersion>
-    <Version>1.130.0</Version>
+    <FileVersion>1.131.0.0</FileVersion>
+    <Version>1.131.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -115,6 +115,7 @@
     <Compile Include="..\..\Indicators\AtrRangePosition\AtrRangePosition.cs" />
     <Compile Include="..\..\Indicators\CloseAboveLowAtr\CloseAboveLowAtr.cs" />
     <Compile Include="..\..\Indicators\AtrPercent\AtrPercent.cs" />
+    <Compile Include="..\..\Indicators\Camarilla\Camarilla.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
