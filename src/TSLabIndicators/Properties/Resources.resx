@@ -11166,4 +11166,130 @@
   <data name="StandardErrorBandWidth.SmoothPhase.Effect.ru" xml:space="preserve">
     <value>Чем выше фаза, тем быстрее линия JMA может реагировать на изменение ширины. После резкого расширения полос линия может подняться выше несглаженного значения. При выключенном сглаживании фаза не используется.</value>
   </data>
+  <data name="StandardErrorBands.Name" xml:space="preserve">
+    <value>Standard Error Bands</value>
+  </data>
+  <data name="StandardErrorBands.Name.en" xml:space="preserve">
+    <value>Standard Error Bands</value>
+  </data>
+  <data name="StandardErrorBands.Name.ru" xml:space="preserve">
+    <value>Полосы стандартной ошибки</value>
+  </data>
+  <data name="StandardErrorBands.Description" xml:space="preserve">
+    <value>The block plots one of three channel lines. The slope of the middle line shows the direction of the move. The distance between the bands depends on how closely the values follow a straight line.</value>
+  </data>
+  <data name="StandardErrorBands.Description.en" xml:space="preserve">
+    <value>The block plots one of three channel lines. The slope of the middle line shows the direction of the move. The distance between the bands depends on how closely the values follow a straight line.</value>
+  </data>
+  <data name="StandardErrorBands.Description.ru" xml:space="preserve">
+    <value>Блок строит одну из трёх линий канала. Наклон средней линии показывает направление движения, а расстояние между границами зависит от того, насколько близко значения ряда лежат к прямой.</value>
+  </data>
+  <data name="StandardErrorBands.Formula" xml:space="preserve">
+    <value>On each bar, the block fits a straight line to the last n values by least squares, where Length sets the number of bars n. The middle line averages the endpoints of three separate lines fitted on the current bar and the previous two bars. To calculate the standard error, the block divides the sum of squared deviations from the current line by n − 2 and takes the square root. The distance from the middle line to each band equals the current, unsmoothed standard error times the multiplier. With a period of 21, all three lines start on bar 23.</value>
+  </data>
+  <data name="StandardErrorBands.Formula.en" xml:space="preserve">
+    <value>On each bar, the block fits a straight line to the last n values by least squares, where Length sets the number of bars n. The middle line averages the endpoints of three separate lines fitted on the current bar and the previous two bars. To calculate the standard error, the block divides the sum of squared deviations from the current line by n − 2 and takes the square root. The distance from the middle line to each band equals the current, unsmoothed standard error times the multiplier. With a period of 21, all three lines start on bar 23.</value>
+  </data>
+  <data name="StandardErrorBands.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок строит прямую по последним n значениям ряда методом наименьших квадратов. Параметр Length задаёт число баров n. Для средней линии блок усредняет конечные значения трёх прямых, построенных на текущем и двух предыдущих барах. Чтобы найти стандартную ошибку, блок делит сумму квадратов отклонений от текущей прямой на n − 2 и извлекает квадратный корень. Блок умножает текущую ошибку на множитель без дополнительного сглаживания. Полученное расстояние откладывает от средней линии вверх и вниз. При периоде 21 все три линии начинаются на 23-м баре.</value>
+  </data>
+  <data name="StandardErrorBands.Meaning" xml:space="preserve">
+    <value>Even in a steep decline, the bands can stay close together if prices follow a straight line downward. The bands widen as prices stray farther from the line. Either a rebound or a faster decline can cause this.</value>
+  </data>
+  <data name="StandardErrorBands.Meaning.en" xml:space="preserve">
+    <value>Even in a steep decline, the bands can stay close together if prices follow a straight line downward. The bands widen as prices stray farther from the line. Either a rebound or a faster decline can cause this.</value>
+  </data>
+  <data name="StandardErrorBands.Meaning.ru" xml:space="preserve">
+    <value>Даже при резком падении цены канал может оставаться узким, если цены лежат близко к наклонной прямой. Когда отклонения от прямой растут, канал расширяется. Так бывает и при отскоке, и при ускорении падения.</value>
+  </data>
+  <data name="StandardErrorBands.Plot" xml:space="preserve">
+    <value>Connect the same numeric series to three blocks. Use the same period and multiplier in all three. Set BandMode to 0 for the middle line, 1 for the upper band, and 2 for the lower band. Plot all three lines on the same scale as the input series.</value>
+  </data>
+  <data name="StandardErrorBands.Plot.en" xml:space="preserve">
+    <value>Connect the same numeric series to three blocks. Use the same period and multiplier in all three. Set BandMode to 0 for the middle line, 1 for the upper band, and 2 for the lower band. Plot all three lines on the same scale as the input series.</value>
+  </data>
+  <data name="StandardErrorBands.Plot.ru" xml:space="preserve">
+    <value>Подайте один и тот же числовой ряд на три блока. Задайте одинаковый период и множитель. В поле BandMode укажите 0 для средней линии, 1 для верхней границы и 2 для нижней границы. Выведите все три линии на одну шкалу с входным рядом.</value>
+  </data>
+  <data name="StandardErrorBands.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="StandardErrorBands.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="StandardErrorBands.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="StandardErrorBands.Length.Description" xml:space="preserve">
+    <value>Number of bars used to fit the line and calculate the standard error. The default is 21.</value>
+  </data>
+  <data name="StandardErrorBands.Length.Description.en" xml:space="preserve">
+    <value>Number of bars used to fit the line and calculate the standard error. The default is 21.</value>
+  </data>
+  <data name="StandardErrorBands.Length.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта прямой и стандартной ошибки. По умолчанию 21.</value>
+  </data>
+  <data name="StandardErrorBands.Length.Effect" xml:space="preserve">
+    <value>Increasing the period keeps older prices in the slope calculation longer.</value>
+  </data>
+  <data name="StandardErrorBands.Length.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps older prices in the slope calculation longer.</value>
+  </data>
+  <data name="StandardErrorBands.Length.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода предыдущие цены дольше влияют на наклон канала.</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Description" xml:space="preserve">
+    <value>Choose 0 for the middle line, 1 for the upper band, or 2 for the lower band. The default is 1.</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Description.en" xml:space="preserve">
+    <value>Choose 0 for the middle line, 1 for the upper band, or 2 for the lower band. The default is 1.</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Description.ru" xml:space="preserve">
+    <value>0 — средняя линия, 1 — верхняя граница, 2 — нижняя граница. По умолчанию 1.</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Effect" xml:space="preserve">
+    <value>Selects the line the block returns.</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Effect.en" xml:space="preserve">
+    <value>Selects the line the block returns.</value>
+  </data>
+  <data name="StandardErrorBands.BandMode.Effect.ru" xml:space="preserve">
+    <value>Определяет, какую линию блок передаёт на выход.</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Name.ru" xml:space="preserve">
+    <value>Множитель</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Description" xml:space="preserve">
+    <value>Distance from the middle line to each band in standard errors. The default is 2.</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Description.en" xml:space="preserve">
+    <value>Distance from the middle line to each band in standard errors. The default is 2.</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Description.ru" xml:space="preserve">
+    <value>Расстояние от средней линии до каждой границы в единицах стандартной ошибки. По умолчанию 2.</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Effect" xml:space="preserve">
+    <value>Doubling the multiplier doubles the distance between the bands. The middle line stays in place.</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Effect.en" xml:space="preserve">
+    <value>Doubling the multiplier doubles the distance between the bands. The middle line stays in place.</value>
+  </data>
+  <data name="StandardErrorBands.BandsMultiplier.Effect.ru" xml:space="preserve">
+    <value>Если удвоить множитель, расстояние между границами удвоится. Средняя линия останется на месте.</value>
+  </data>
 </root>
