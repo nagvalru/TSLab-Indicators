@@ -10707,4 +10707,130 @@
   <data name="InverseFisherStochastic.MAperiod.Effect.ru" xml:space="preserve">
     <value>При значении 1 сглаживания нет. При увеличении периода линия меньше реагирует на отдельные колебания цены.</value>
   </data>
+  <data name="PercentOffsetSma.Name" xml:space="preserve">
+    <value>SMA with Percentage Offset</value>
+  </data>
+  <data name="PercentOffsetSma.Name.en" xml:space="preserve">
+    <value>SMA with Percentage Offset</value>
+  </data>
+  <data name="PercentOffsetSma.Name.ru" xml:space="preserve">
+    <value>SMA с процентным смещением</value>
+  </data>
+  <data name="PercentOffsetSma.Description" xml:space="preserve">
+    <value>On each bar, the block calculates the simple moving average (SMA) of the input series, including the current value. The offset is a percentage of the SMA.</value>
+  </data>
+  <data name="PercentOffsetSma.Description.en" xml:space="preserve">
+    <value>On each bar, the block calculates the simple moving average (SMA) of the input series, including the current value. The offset is a percentage of the SMA.</value>
+  </data>
+  <data name="PercentOffsetSma.Description.ru" xml:space="preserve">
+    <value>На каждом баре блок рассчитывает простую скользящую среднюю (SMA) входного ряда с учётом текущего значения. Отступ задаётся в процентах от SMA.</value>
+  </data>
+  <data name="PercentOffsetSma.Formula" xml:space="preserve">
+    <value>The block multiplies the SMA by (1 + Sign × K / 100), where Sign is the direction and K is the percentage offset. Until there are enough bars for the full period, the block averages all values from the start of the series.</value>
+  </data>
+  <data name="PercentOffsetSma.Formula.en" xml:space="preserve">
+    <value>The block multiplies the SMA by (1 + Sign × K / 100), where Sign is the direction and K is the percentage offset. Until there are enough bars for the full period, the block averages all values from the start of the series.</value>
+  </data>
+  <data name="PercentOffsetSma.Formula.ru" xml:space="preserve">
+    <value>Блок умножает SMA на (1 + Sign × K / 100), где Sign — направление, а K — отступ в процентах. Пока баров меньше, чем задано в поле «Период», блок усредняет все значения с начала ряда.</value>
+  </data>
+  <data name="PercentOffsetSma.Meaning" xml:space="preserve">
+    <value>With volume as the input, set Direction to 1 and the offset to 50%. The line marks a threshold of 1.5 times the average volume for the period. High volume alone doesn’t tell you which way the price will move.</value>
+  </data>
+  <data name="PercentOffsetSma.Meaning.en" xml:space="preserve">
+    <value>With volume as the input, set Direction to 1 and the offset to 50%. The line marks a threshold of 1.5 times the average volume for the period. High volume alone doesn’t tell you which way the price will move.</value>
+  </data>
+  <data name="PercentOffsetSma.Meaning.ru" xml:space="preserve">
+    <value>Подайте на вход объём, задайте направление 1 и отступ 50 %. Чтобы получить порог, блок умножит средний объём за период на 1,5. Сам по себе высокий объём не показывает, куда пойдёт цена.</value>
+  </data>
+  <data name="PercentOffsetSma.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as volume. Plot the series and the threshold in the same pane on the same scale.</value>
+  </data>
+  <data name="PercentOffsetSma.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as volume. Plot the series and the threshold in the same pane on the same scale.</value>
+  </data>
+  <data name="PercentOffsetSma.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например объём. Выведите ряд и линию порога на одну панель с общей шкалой.</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Description" xml:space="preserve">
+    <value>Number of bars in the SMA, including the current bar. The default is 20.</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Description.en" xml:space="preserve">
+    <value>Number of bars in the SMA, including the current bar. The default is 20.</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта SMA, включая текущий бар. По умолчанию 20.</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Effect" xml:space="preserve">
+    <value>A longer period gives each bar less weight but keeps it in the average longer.</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives each bar less weight but keeps it in the average longer.</value>
+  </data>
+  <data name="PercentOffsetSma.Period.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем меньше вес каждого бара в расчёте SMA и тем дольше он влияет на результат.</value>
+  </data>
+  <data name="PercentOffsetSma.K.Name" xml:space="preserve">
+    <value>Offset, %</value>
+  </data>
+  <data name="PercentOffsetSma.K.Name.en" xml:space="preserve">
+    <value>Offset, %</value>
+  </data>
+  <data name="PercentOffsetSma.K.Name.ru" xml:space="preserve">
+    <value>Отступ, %</value>
+  </data>
+  <data name="PercentOffsetSma.K.Description" xml:space="preserve">
+    <value>Enter the offset as a whole percentage of the SMA. The default is 5%.</value>
+  </data>
+  <data name="PercentOffsetSma.K.Description.en" xml:space="preserve">
+    <value>Enter the offset as a whole percentage of the SMA. The default is 5%.</value>
+  </data>
+  <data name="PercentOffsetSma.K.Description.ru" xml:space="preserve">
+    <value>Укажите отступ в целых процентах от SMA. По умолчанию 5 %.</value>
+  </data>
+  <data name="PercentOffsetSma.K.Effect" xml:space="preserve">
+    <value>With Direction set to 1, a 5% offset multiplies the SMA by 1.05 and a 100% offset doubles it.</value>
+  </data>
+  <data name="PercentOffsetSma.K.Effect.en" xml:space="preserve">
+    <value>With Direction set to 1, a 5% offset multiplies the SMA by 1.05 and a 100% offset doubles it.</value>
+  </data>
+  <data name="PercentOffsetSma.K.Effect.ru" xml:space="preserve">
+    <value>При направлении 1 блок умножает SMA на 1,05 для отступа 5 % и на 2 для отступа 100 %.</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Name" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Name.en" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Name.ru" xml:space="preserve">
+    <value>Направление</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Description" xml:space="preserve">
+    <value>Determines how the block applies the offset. The default is 1.</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Description.en" xml:space="preserve">
+    <value>Determines how the block applies the offset. The default is 1.</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Description.ru" xml:space="preserve">
+    <value>Определяет, как блок учитывает отступ при расчёте. По умолчанию 1.</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Effect" xml:space="preserve">
+    <value>Use 1 to add the offset to the SMA, −1 to subtract it, or 0 to leave the SMA unchanged. If the SMA is −100, a direction of 1 and a 5% offset give you −105.</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Effect.en" xml:space="preserve">
+    <value>Use 1 to add the offset to the SMA, −1 to subtract it, or 0 to leave the SMA unchanged. If the SMA is −100, a direction of 1 and a 5% offset give you −105.</value>
+  </data>
+  <data name="PercentOffsetSma.Sign.Effect.ru" xml:space="preserve">
+    <value>При значении 1 блок прибавляет отступ к SMA, при −1 вычитает его из SMA, а при 0 оставляет SMA без изменений. Если SMA равна −100, при направлении 1 и отступе 5 % вы получите −105.</value>
+  </data>
 </root>
