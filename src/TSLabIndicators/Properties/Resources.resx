@@ -8916,4 +8916,76 @@
   <data name="ThreePoleButterworthFilter.CutoffPeriod.Effect.ru" xml:space="preserve">
     <value>Если увеличить период среза, линия обычно станет плавнее, но при развороте цены позже сменит направление.</value>
   </data>
+  <data name="ThreePoleSuperSmootherFilter.Name" xml:space="preserve">
+    <value>Three-Pole Super Smoother Filter</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Name.en" xml:space="preserve">
+    <value>Three-Pole Super Smoother Filter</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Name.ru" xml:space="preserve">
+    <value>Трёхполюсный фильтр Элерса</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Description" xml:space="preserve">
+    <value>Connect an instrument. The filter smooths the midpoint between each bar’s high and low. The slope of the line helps you see when the direction of the move changes.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Description.en" xml:space="preserve">
+    <value>Connect an instrument. The filter smooths the midpoint between each bar’s high and low. The slope of the line helps you see when the direction of the move changes.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Фильтр сглаживает середину ценового диапазона каждого бара. По наклону линии можно заметить смену направления движения цены.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Formula" xml:space="preserve">
+    <value>The midpoint is (High + Low) / 2. Starting on the fifth bar, the filter combines the current midpoint with its three previous outputs. The cutoff period sets their weights.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Formula.en" xml:space="preserve">
+    <value>The midpoint is (High + Low) / 2. Starting on the fifth bar, the filter combines the current midpoint with its three previous outputs. The cutoff period sets their weights.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Formula.ru" xml:space="preserve">
+    <value>Середина диапазона равна (High + Low) / 2. С пятого бара фильтр учитывает текущую середину диапазона и три предыдущих значения линии. Их веса зависят от периода среза.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Meaning" xml:space="preserve">
+    <value>With both filters set to the same cutoff period, the Super Smoother can turn before the Three-Pole Butterworth Filter. A brief pullback can also make the line turn, so an early turn alone doesn’t confirm a trend reversal.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Meaning.en" xml:space="preserve">
+    <value>With both filters set to the same cutoff period, the Super Smoother can turn before the Three-Pole Butterworth Filter. A brief pullback can also make the line turn, so an early turn alone doesn’t confirm a trend reversal.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Meaning.ru" xml:space="preserve">
+    <value>При одинаковом периоде среза линия фильтра Элерса может повернуть раньше линии трёхполюсного фильтра Баттерворта. Сам по себе ранний поворот ещё не подтверждает смену тренда. Линия может повернуть и при коротком откате.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Plot" xml:space="preserve">
+    <value>Plot the line on the same price scale as the candles. On each of the first four bars the filter returns the midpoint without smoothing. If a high or low is missing or the high is below the low, the calculation restarts on the next valid bar.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same price scale as the candles. On each of the first four bars the filter returns the midpoint without smoothing. If a high or low is missing or the high is below the low, the calculation restarts on the next valid bar.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на одну шкалу со свечами. На первых четырёх барах фильтр показывает середину диапазона каждого бара без сглаживания. Если максимум или минимум не задан либо максимум ниже минимума, со следующего бара с корректными ценами расчёт начинается заново.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Name" xml:space="preserve">
+    <value>Cutoff period</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Name.en" xml:space="preserve">
+    <value>Cutoff period</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Name.ru" xml:space="preserve">
+    <value>Период среза</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Description" xml:space="preserve">
+    <value>The cutoff period is measured in bars. The filter dampens cycles shorter than this period more than longer ones. The default is 15.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Description.en" xml:space="preserve">
+    <value>The cutoff period is measured in bars. The filter dampens cycles shorter than this period more than longer ones. The default is 15.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Description.ru" xml:space="preserve">
+    <value>Период среза задают в барах. Фильтр сильнее сглаживает колебания, у которых полный цикл короче этого периода. По умолчанию период среза равен 15 барам.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Effect" xml:space="preserve">
+    <value>A longer cutoff period usually gives you a smoother line that turns later when the price reverses.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Effect.en" xml:space="preserve">
+    <value>A longer cutoff period usually gives you a smoother line that turns later when the price reverses.</value>
+  </data>
+  <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Effect.ru" xml:space="preserve">
+    <value>Если увеличить период среза, линия обычно станет плавнее, но при развороте цены позже сменит направление.</value>
+  </data>
 </root>
