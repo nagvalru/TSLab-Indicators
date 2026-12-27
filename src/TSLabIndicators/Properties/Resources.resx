@@ -10176,4 +10176,184 @@
   <data name="BollingerBandsThreeInputs.PeriodK.Effect.ru" xml:space="preserve">
     <value>При положительном периоде блок отбрасывает дробную часть произведения и берёт минимум один бар. Например, при периоде 21 и множителе 1,5 получается 31,5. Когда накопится достаточно данных, блок будет использовать 31 бар. Период скользящей средней остаётся прежним.</value>
   </data>
+  <data name="HighLowBands.Name" xml:space="preserve">
+    <value>High-Low Bands (BBand HL)</value>
+  </data>
+  <data name="HighLowBands.Name.en" xml:space="preserve">
+    <value>High-Low Bands (BBand HL)</value>
+  </data>
+  <data name="HighLowBands.Name.ru" xml:space="preserve">
+    <value>Канал по размаху свечей (BBand HL)</value>
+  </data>
+  <data name="HighLowBands.Description" xml:space="preserve">
+    <value>Connect the high, low, and close series in that order. The channel centers on the moving average of closing prices. Each bar’s range is its high minus its low.</value>
+  </data>
+  <data name="HighLowBands.Description.en" xml:space="preserve">
+    <value>Connect the high, low, and close series in that order. The channel centers on the moving average of closing prices. Each bar’s range is its high minus its low.</value>
+  </data>
+  <data name="HighLowBands.Description.ru" xml:space="preserve">
+    <value>Подключите по порядку три ряда — максимумы, минимумы и цены закрытия. Блок строит канал вокруг средней цены закрытия. Размах свечи равен разности её максимума и минимума.</value>
+  </data>
+  <data name="HighLowBands.Formula" xml:space="preserve">
+    <value>For each bar in the range period, the block subtracts that bar’s smoothed range from the current moving average of closing prices. It averages the squared differences, takes the square root, and multiplies it by the width factor. The result is the distance from the moving average to each band.</value>
+  </data>
+  <data name="HighLowBands.Formula.en" xml:space="preserve">
+    <value>For each bar in the range period, the block subtracts that bar’s smoothed range from the current moving average of closing prices. It averages the squared differences, takes the square root, and multiplies it by the width factor. The result is the distance from the moving average to each band.</value>
+  </data>
+  <data name="HighLowBands.Formula.ru" xml:space="preserve">
+    <value>Для каждого бара за выбранный период блок берёт сглаженный размах свечи и вычитает его из одной и той же величины — текущей средней цены закрытия. Затем блок усредняет квадраты разностей, извлекает квадратный корень и умножает его на множитель ширины. Так получается расстояние от средней цены до каждой границы.</value>
+  </data>
+  <data name="HighLowBands.Meaning" xml:space="preserve">
+    <value>When the moving average of closing prices is much larger than all the smoothed ranges in the period, a width factor of 0.002 places each band about 0.2% from the moving average. Wider bar ranges can narrow the channel even when the moving average stays flat.</value>
+  </data>
+  <data name="HighLowBands.Meaning.en" xml:space="preserve">
+    <value>When the moving average of closing prices is much larger than all the smoothed ranges in the period, a width factor of 0.002 places each band about 0.2% from the moving average. Wider bar ranges can narrow the channel even when the moving average stays flat.</value>
+  </data>
+  <data name="HighLowBands.Meaning.ru" xml:space="preserve">
+    <value>Если средняя цена закрытия намного больше всех сглаженных значений размаха за период, при множителе 0,002 каждая граница отстоит от средней цены примерно на 0,2 %. Если размах свечей растёт, а средняя цена остаётся прежней, канал может сузиться.</value>
+  </data>
+  <data name="HighLowBands.Plot" xml:space="preserve">
+    <value>To plot the entire channel, connect the same three input series to three copies of the block. Set Line to 0, 1, and 2, respectively. Keep the other settings identical and plot all three lines on the price chart. If the price follows the upper band, look for a move back inside the channel before assessing a pullback.</value>
+  </data>
+  <data name="HighLowBands.Plot.en" xml:space="preserve">
+    <value>To plot the entire channel, connect the same three input series to three copies of the block. Set Line to 0, 1, and 2, respectively. Keep the other settings identical and plot all three lines on the price chart. If the price follows the upper band, look for a move back inside the channel before assessing a pullback.</value>
+  </data>
+  <data name="HighLowBands.Plot.ru" xml:space="preserve">
+    <value>Чтобы увидеть весь канал, добавьте на схему три блока с одинаковыми входными рядами. В поле «Линия» укажите 0 для первого блока, 1 для второго и 2 для третьего. Остальные настройки оставьте одинаковыми. Выведите все три линии на график цены. Если цена движется вдоль верхней границы, дождитесь возврата внутрь канала, прежде чем оценивать откат.</value>
+  </data>
+  <data name="HighLowBands.BandMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="HighLowBands.BandMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="HighLowBands.BandMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="HighLowBands.BandMode.Description" xml:space="preserve">
+    <value>Select the line to plot. The default is 1.</value>
+  </data>
+  <data name="HighLowBands.BandMode.Description.en" xml:space="preserve">
+    <value>Select the line to plot. The default is 1.</value>
+  </data>
+  <data name="HighLowBands.BandMode.Description.ru" xml:space="preserve">
+    <value>Выберите линию канала. По умолчанию 1.</value>
+  </data>
+  <data name="HighLowBands.BandMode.Effect" xml:space="preserve">
+    <value>Select 0 for the moving average of closing prices, 1 for the upper band, or 2 for the lower band.</value>
+  </data>
+  <data name="HighLowBands.BandMode.Effect.en" xml:space="preserve">
+    <value>Select 0 for the moving average of closing prices, 1 for the upper band, or 2 for the lower band.</value>
+  </data>
+  <data name="HighLowBands.BandMode.Effect.ru" xml:space="preserve">
+    <value>0 — средняя цена закрытия, 1 — верхняя граница, 2 — нижняя граница.</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Name" xml:space="preserve">
+    <value>Price period</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Name.en" xml:space="preserve">
+    <value>Price period</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Name.ru" xml:space="preserve">
+    <value>Период цены</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Description" xml:space="preserve">
+    <value>The moving average period for closing prices, in bars. Range 10 to 20 in steps of 1. The default is 10.</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Description.en" xml:space="preserve">
+    <value>The moving average period for closing prices, in bars. Range 10 to 20 in steps of 1. The default is 10.</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Description.ru" xml:space="preserve">
+    <value>Период усреднения цен закрытия в барах. От 10 до 20 с шагом 1. По умолчанию 10.</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of a single price jump on the moving average.</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of a single price jump on the moving average.</value>
+  </data>
+  <data name="HighLowBands.BaseMaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем плавнее средняя цена реагирует на отдельный скачок.</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Name" xml:space="preserve">
+    <value>Range period</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Name.en" xml:space="preserve">
+    <value>Range period</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Name.ru" xml:space="preserve">
+    <value>Период размаха</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Description" xml:space="preserve">
+    <value>The smoothing period for bar ranges, in bars. Range 10 to 40 in steps of 1. The default is 30.</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Description.en" xml:space="preserve">
+    <value>The smoothing period for bar ranges, in bars. Range 10 to 40 in steps of 1. The default is 30.</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Description.ru" xml:space="preserve">
+    <value>Период усреднения размаха свечей в барах. От 10 до 40 с шагом 1. По умолчанию 30.</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Effect" xml:space="preserve">
+    <value>This period also determines how many smoothed ranges the block compares with the current average price.</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Effect.en" xml:space="preserve">
+    <value>This period also determines how many smoothed ranges the block compares with the current average price.</value>
+  </data>
+  <data name="HighLowBands.HLvoltyMAperiod.Effect.ru" xml:space="preserve">
+    <value>Этот же период задаёт число сглаженных размахов, с которыми блок сравнивает текущую среднюю цену.</value>
+  </data>
+  <data name="HighLowBands.Factor.Name" xml:space="preserve">
+    <value>Width factor</value>
+  </data>
+  <data name="HighLowBands.Factor.Name.en" xml:space="preserve">
+    <value>Width factor</value>
+  </data>
+  <data name="HighLowBands.Factor.Name.ru" xml:space="preserve">
+    <value>Множитель ширины</value>
+  </data>
+  <data name="HighLowBands.Factor.Description" xml:space="preserve">
+    <value>Scales the distance from the moving average to each band. Range 0.001 to 0.01 in steps of 0.001. The default is 0.002.</value>
+  </data>
+  <data name="HighLowBands.Factor.Description.en" xml:space="preserve">
+    <value>Scales the distance from the moving average to each band. Range 0.001 to 0.01 in steps of 0.001. The default is 0.002.</value>
+  </data>
+  <data name="HighLowBands.Factor.Description.ru" xml:space="preserve">
+    <value>Множитель задаёт расстояние от средней цены до каждой границы. От 0,001 до 0,01 с шагом 0,001. По умолчанию 0,002.</value>
+  </data>
+  <data name="HighLowBands.Factor.Effect" xml:space="preserve">
+    <value>Doubling the factor doubles the distance from the moving average to each band.</value>
+  </data>
+  <data name="HighLowBands.Factor.Effect.en" xml:space="preserve">
+    <value>Doubling the factor doubles the distance from the moving average to each band.</value>
+  </data>
+  <data name="HighLowBands.Factor.Effect.ru" xml:space="preserve">
+    <value>Если увеличить множитель вдвое, расстояние от средней цены до каждой границы удвоится.</value>
+  </data>
+  <data name="HighLowBands.MaMode.Name" xml:space="preserve">
+    <value>Average type</value>
+  </data>
+  <data name="HighLowBands.MaMode.Name.en" xml:space="preserve">
+    <value>Average type</value>
+  </data>
+  <data name="HighLowBands.MaMode.Name.ru" xml:space="preserve">
+    <value>Метод усреднения</value>
+  </data>
+  <data name="HighLowBands.MaMode.Description" xml:space="preserve">
+    <value>The averaging method for both the close and the high-low range. The default is 1.</value>
+  </data>
+  <data name="HighLowBands.MaMode.Description.en" xml:space="preserve">
+    <value>The averaging method for both the close and the high-low range. The default is 1.</value>
+  </data>
+  <data name="HighLowBands.MaMode.Description.ru" xml:space="preserve">
+    <value>Способ усреднения цены закрытия и размаха свечи. По умолчанию 1.</value>
+  </data>
+  <data name="HighLowBands.MaMode.Effect" xml:space="preserve">
+    <value>0 uses a simple moving average with equal weights. 1 uses an exponential moving average that gives more weight to recent bars.</value>
+  </data>
+  <data name="HighLowBands.MaMode.Effect.en" xml:space="preserve">
+    <value>0 uses a simple moving average with equal weights. 1 uses an exponential moving average that gives more weight to recent bars.</value>
+  </data>
+  <data name="HighLowBands.MaMode.Effect.ru" xml:space="preserve">
+    <value>При значении 0 блок рассчитывает простую скользящую среднюю с равными весами. При значении 1 блок рассчитывает экспоненциальную скользящую среднюю и придаёт больший вес последним барам.</value>
+  </data>
 </root>
