@@ -8718,4 +8718,130 @@
   <data name="TillsonT3.T3Original.Effect.ru" xml:space="preserve">
     <value>Если снять флажок, блок рассчитывает период по формуле (T3Period + 1) / 2 без округления. Например, при заданном периоде 14 блок использует 7,5, и линия быстрее реагирует на цену.</value>
   </data>
+  <data name="ThirdGenerationMA.Name" xml:space="preserve">
+    <value>Third Generation Moving Average</value>
+  </data>
+  <data name="ThirdGenerationMA.Name.en" xml:space="preserve">
+    <value>Third Generation Moving Average</value>
+  </data>
+  <data name="ThirdGenerationMA.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя третьего поколения</value>
+  </data>
+  <data name="ThirdGenerationMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block smooths the input, then smooths the result. It uses the difference between the two moving averages to calculate an adjustment and adds it to the first moving average.</value>
+  </data>
+  <data name="ThirdGenerationMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block smooths the input, then smooths the result. It uses the difference between the two moving averages to calculate an adjustment and adds it to the first moving average.</value>
+  </data>
+  <data name="ThirdGenerationMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок сглаживает входной ряд, затем сглаживает полученные значения. По разности двух скользящих средних он рассчитывает поправку и прибавляет её к первой скользящей средней.</value>
+  </data>
+  <data name="ThirdGenerationMA.Formula" xml:space="preserve">
+    <value>A is the n-bar moving average of the input. B is the m-bar moving average of A. The result is A + (n − 1) / (m − 1) × (A − B).</value>
+  </data>
+  <data name="ThirdGenerationMA.Formula.en" xml:space="preserve">
+    <value>A is the n-bar moving average of the input. B is the m-bar moving average of A. The result is A + (n − 1) / (m − 1) × (A − B).</value>
+  </data>
+  <data name="ThirdGenerationMA.Formula.ru" xml:space="preserve">
+    <value>A — скользящая средняя входного ряда за n баров. B — скользящая средняя значений A за m баров. Результат равен A + (n − 1) / (m − 1) × (A − B).</value>
+  </data>
+  <data name="ThirdGenerationMA.Meaning" xml:space="preserve">
+    <value>When A is above B, the indicator line is above A. When A is below B, the line is below A. During a steady uptrend, the adjustment reduces lag. When the price stops rising, the line may keep climbing and move above the price.</value>
+  </data>
+  <data name="ThirdGenerationMA.Meaning.en" xml:space="preserve">
+    <value>When A is above B, the indicator line is above A. When A is below B, the line is below A. During a steady uptrend, the adjustment reduces lag. When the price stops rising, the line may keep climbing and move above the price.</value>
+  </data>
+  <data name="ThirdGenerationMA.Meaning.ru" xml:space="preserve">
+    <value>Если A выше B, линия индикатора проходит выше A. Если A ниже B, линия проходит ниже A. При устойчивом росте поправка уменьшает отставание от цены. Когда цена перестаёт расти, линия может продолжить подъём и оказаться выше цены.</value>
+  </data>
+  <data name="ThirdGenerationMA.Plot" xml:space="preserve">
+    <value>Plot the line on the same scale as the input. Method 1 leaves the first m + floor(m/2) bars blank. The other methods start at the first input value. The calculation restarts after a gap in the input.</value>
+  </data>
+  <data name="ThirdGenerationMA.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same scale as the input. Method 1 leaves the first m + floor(m/2) bars blank. The other methods start at the first input value. The calculation restarts after a gap in the input.</value>
+  </data>
+  <data name="ThirdGenerationMA.Plot.ru" xml:space="preserve">
+    <value>Постройте линию на той же шкале, что и входной ряд. При методе 1 на первых m + ⌊m/2⌋ барах значений нет. Блок округляет m/2 вниз. При остальных методах линия начинается с первого значения ряда. После пропуска расчёт начинается заново.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Name" xml:space="preserve">
+    <value>Method</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Name.en" xml:space="preserve">
+    <value>Method</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Name.ru" xml:space="preserve">
+    <value>Метод</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Description" xml:space="preserve">
+    <value>Choose the moving average for both stages. Use 0 for a simple moving average, 1 for a delayed simple moving average, 2 for an exponential moving average (default), or 3 for a linearly weighted moving average.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Description.en" xml:space="preserve">
+    <value>Choose the moving average for both stages. Use 0 for a simple moving average, 1 for a delayed simple moving average, 2 for an exponential moving average (default), or 3 for a linearly weighted moving average.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Description.ru" xml:space="preserve">
+    <value>Выберите тип скользящей средней для обоих этапов. 0 — простая средняя, 1 — простая средняя с задержкой, 2 — экспоненциальная средняя (по умолчанию), 3 — линейно взвешенная средняя.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Effect" xml:space="preserve">
+    <value>Method 1 delays the first moving average A by m bars and the second moving average B by an additional m/2 bars, rounded down. Methods 2 and 3 give more weight to recent values.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Effect.en" xml:space="preserve">
+    <value>Method 1 delays the first moving average A by m bars and the second moving average B by an additional m/2 bars, rounded down. Methods 2 and 3 give more weight to recent values.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Method.Effect.ru" xml:space="preserve">
+    <value>Метод 1 задерживает первый ряд A на m баров, а второй ряд B — ещё на половину m с округлением вниз. Методы 2 и 3 придают больший вес последним значениям.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Name" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Name.en" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Name.ru" xml:space="preserve">
+    <value>Первый период</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Description" xml:space="preserve">
+    <value>The period n of the first moving average A, in bars. The default is 220.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Description.en" xml:space="preserve">
+    <value>The period n of the first moving average A, in bars. The default is 220.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Description.ru" xml:space="preserve">
+    <value>Период n первой скользящей средней A в барах. По умолчанию 220.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Effect" xml:space="preserve">
+    <value>Increasing n smooths A more and increases the coefficient applied to A − B.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Effect.en" xml:space="preserve">
+    <value>Increasing n smooths A more and increases the coefficient applied to A − B.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше n, тем плавнее меняется A и тем больше коэффициент, на который блок умножает разность A − B.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Name" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Name.en" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Name.ru" xml:space="preserve">
+    <value>Второй период</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Description" xml:space="preserve">
+    <value>The period m, in bars, used to smooth A to obtain B. The default is 50.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Description.en" xml:space="preserve">
+    <value>The period m, in bars, used to smooth A to obtain B. The default is 50.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Description.ru" xml:space="preserve">
+    <value>Период m в барах, за который блок сглаживает значения A, чтобы получить ряд B. По умолчанию 50.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Effect" xml:space="preserve">
+    <value>Increasing m makes B respond more slowly to changes in A and reduces the coefficient applied to A − B. With method 1, m also determines both delays.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Effect.en" xml:space="preserve">
+    <value>Increasing m makes B respond more slowly to changes in A and reduces the coefficient applied to A − B. With method 1, m also determines both delays.</value>
+  </data>
+  <data name="ThirdGenerationMA.MA_Sampling_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше m, тем медленнее B реагирует на изменения A и тем меньше коэффициент при разности A − B. При методе 1 от m зависят и обе задержки.</value>
+  </data>
 </root>
