@@ -11391,4 +11391,130 @@
   <data name="BodyATR.Smooth.Effect.ru" xml:space="preserve">
     <value>Если Smooth больше 0, JMA оставляет первые Smooth + 60 значений простого среднего без изменений. Например, при Smooth = 7 сглаживание начинается с 68-й свечи.</value>
   </data>
+  <data name="AdxBandWidth.Name" xml:space="preserve">
+    <value>ADX Weighted by Bollinger Band Width</value>
+  </data>
+  <data name="AdxBandWidth.Name.en" xml:space="preserve">
+    <value>ADX Weighted by Bollinger Band Width</value>
+  </data>
+  <data name="AdxBandWidth.Name.ru" xml:space="preserve">
+    <value>ADX с учётом ширины полос Боллинджера</value>
+  </data>
+  <data name="AdxBandWidth.Description" xml:space="preserve">
+    <value>The indicator multiplies ADX, a measure of trend strength, by the distance between the Bollinger Bands in price units. As the bands widen, the line can move farther from zero even if ADX stays the same.</value>
+  </data>
+  <data name="AdxBandWidth.Description.en" xml:space="preserve">
+    <value>The indicator multiplies ADX, a measure of trend strength, by the distance between the Bollinger Bands in price units. As the bands widen, the line can move farther from zero even if ADX stays the same.</value>
+  </data>
+  <data name="AdxBandWidth.Description.ru" xml:space="preserve">
+    <value>Индикатор умножает показатель силы тренда ADX на расстояние между полосами Боллинджера в единицах цены. Если полосы расширяются, линия может удаляться от нуля даже при неизменном ADX.</value>
+  </data>
+  <data name="AdxBandWidth.Formula" xml:space="preserve">
+    <value>The distance between the bands is four times the standard deviation of closing prices. By default, the indicator reverses the sign of the product when the negative directional indicator (−DI) exceeds the positive directional indicator (+DI).</value>
+  </data>
+  <data name="AdxBandWidth.Formula.en" xml:space="preserve">
+    <value>The distance between the bands is four times the standard deviation of closing prices. By default, the indicator reverses the sign of the product when the negative directional indicator (−DI) exceeds the positive directional indicator (+DI).</value>
+  </data>
+  <data name="AdxBandWidth.Formula.ru" xml:space="preserve">
+    <value>Расстояние между полосами равно четырём стандартным отклонениям цен закрытия. По умолчанию индикатор меняет знак произведения, если показатель движения вниз (−DI) больше показателя движения вверх (+DI).</value>
+  </data>
+  <data name="AdxBandWidth.Meaning" xml:space="preserve">
+    <value>After a breakout from a tight range, check the candles to see whether price holds outside the range. Even after price returns to the range, the bands may stay wide and the indicator line may remain far from zero.</value>
+  </data>
+  <data name="AdxBandWidth.Meaning.en" xml:space="preserve">
+    <value>After a breakout from a tight range, check the candles to see whether price holds outside the range. Even after price returns to the range, the bands may stay wide and the indicator line may remain far from zero.</value>
+  </data>
+  <data name="AdxBandWidth.Meaning.ru" xml:space="preserve">
+    <value>После пробоя узкого диапазона проверьте по свечам, держится ли цена за его границей. Даже если цена уже вернулась в диапазон, полосы могут оставаться широкими, а линия индикатора — далеко от нуля.</value>
+  </data>
+  <data name="AdxBandWidth.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block’s input and plot the line in a separate pane below the price chart. In mode 0, a reading below zero means downward movement dominates.</value>
+  </data>
+  <data name="AdxBandWidth.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block’s input and plot the line in a separate pane below the price chart. In mode 0, a reading below zero means downward movement dominates.</value>
+  </data>
+  <data name="AdxBandWidth.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию на отдельную панель под графиком цены. В режиме 0 линия ниже нуля указывает на преобладание движения вниз.</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Name" xml:space="preserve">
+    <value>ADX period</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Name.en" xml:space="preserve">
+    <value>ADX period</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Name.ru" xml:space="preserve">
+    <value>Период ADX</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Description" xml:space="preserve">
+    <value>You can set the smoothing period for ADX, +DI and −DI to 10–20 bars. The default is 14 bars.</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Description.en" xml:space="preserve">
+    <value>You can set the smoothing period for ADX, +DI and −DI to 10–20 bars. The default is 14 bars.</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания ADX, +DI и −DI можно задать от 10 до 20 свечей. По умолчанию он равен 14 свечам.</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Effect" xml:space="preserve">
+    <value>With a longer period, recent changes in highs and lows carry less weight. In mode 0, the line may change sign later.</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Effect.en" xml:space="preserve">
+    <value>With a longer period, recent changes in highs and lows carry less weight. In mode 0, the line may change sign later.</value>
+  </data>
+  <data name="AdxBandWidth.ADXperiod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде недавние изменения максимумов и минимумов слабее влияют на результат. В режиме 0 линия может позже сменить знак.</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Name" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Name.en" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Name.ru" xml:space="preserve">
+    <value>Период полос</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Description" xml:space="preserve">
+    <value>Choose 10–20 bars to calculate the distance between the bands. The block returns NaN until it has enough closing prices. With the default period of 20 bars, the first reading appears on bar 20.</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Description.en" xml:space="preserve">
+    <value>Choose 10–20 bars to calculate the distance between the bands. The block returns NaN until it has enough closing prices. With the default period of 20 bars, the first reading appears on bar 20.</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Description.ru" xml:space="preserve">
+    <value>Для расчёта ширины полос выберите от 10 до 20 свечей. Пока цен закрытия не хватает, блок возвращает NaN. При стандартном периоде в 20 свечей первое значение появляется на 20-й свече.</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Effect" xml:space="preserve">
+    <value>With a shorter period, prices from before a sharp move drop out of the calculation sooner. If price settles at a new level, the bands narrow sooner.</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, prices from before a sharp move drop out of the calculation sooner. If price settles at a new level, the bands narrow sooner.</value>
+  </data>
+  <data name="AdxBandWidth.BandsPeriod.Effect.ru" xml:space="preserve">
+    <value>При меньшем периоде цены до резкого движения раньше выходят из расчёта. Если цена остановилась на новом уровне, полосы сужаются быстрее.</value>
+  </data>
+  <data name="AdxBandWidth.Output.Name" xml:space="preserve">
+    <value>Output mode</value>
+  </data>
+  <data name="AdxBandWidth.Output.Name.en" xml:space="preserve">
+    <value>Output mode</value>
+  </data>
+  <data name="AdxBandWidth.Output.Name.ru" xml:space="preserve">
+    <value>Режим выхода</value>
+  </data>
+  <data name="AdxBandWidth.Output.Description" xml:space="preserve">
+    <value>Mode 0 (the default) returns the product when +DI ≥ −DI and reverses its sign when +DI &lt; −DI. Mode 1 returns the product only when +DI ≥ −DI. Mode 2 returns it only when +DI &lt; −DI. Modes 1 and 2 return zero when their respective conditions are false.</value>
+  </data>
+  <data name="AdxBandWidth.Output.Description.en" xml:space="preserve">
+    <value>Mode 0 (the default) returns the product when +DI ≥ −DI and reverses its sign when +DI &lt; −DI. Mode 1 returns the product only when +DI ≥ −DI. Mode 2 returns it only when +DI &lt; −DI. Modes 1 and 2 return zero when their respective conditions are false.</value>
+  </data>
+  <data name="AdxBandWidth.Output.Description.ru" xml:space="preserve">
+    <value>В режиме 0 (по умолчанию) блок возвращает произведение при +DI ≥ −DI и меняет его знак при +DI &lt; −DI. В режиме 1 блок возвращает произведение только при +DI ≥ −DI, в режиме 2 — только при +DI &lt; −DI. Если условие выбранного режима 1 или 2 не выполнено, блок возвращает ноль.</value>
+  </data>
+  <data name="AdxBandWidth.Output.Effect" xml:space="preserve">
+    <value>To highlight periods when downward movement dominates, select mode 2. The parts of the line that were below zero in mode 0 now appear above zero.</value>
+  </data>
+  <data name="AdxBandWidth.Output.Effect.en" xml:space="preserve">
+    <value>To highlight periods when downward movement dominates, select mode 2. The parts of the line that were below zero in mode 0 now appear above zero.</value>
+  </data>
+  <data name="AdxBandWidth.Output.Effect.ru" xml:space="preserve">
+    <value>Чтобы выделить участки, где преобладает движение вниз, выберите режим 2. Те части линии, которые в режиме 0 были ниже нуля, вы увидите над нулём.</value>
+  </data>
 </root>
