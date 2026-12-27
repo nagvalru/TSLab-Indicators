@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.87.0.0</FileVersion>
-    <Version>1.87.0</Version>
+    <FileVersion>1.88.0.0</FileVersion>
+    <Version>1.88.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -101,6 +101,7 @@
     <Compile Include="..\..\Indicators\McGinleyDynamic\McGinleyDynamic.cs" />
     <Compile Include="..\..\Indicators\NavelEma\NavelEma.cs" />
     <Compile Include="..\..\Indicators\NavelSma\NavelSma.cs" />
+    <Compile Include="..\..\Indicators\NEMA\NEMA.cs" />
     <Compile Include="..\..\Indicators\KaufmanEfficiencyRatio\EfficiencySmoothing.cs" />
     <Compile Include="..\..\Indicators\ExponentialAlphaSmoother\ExponentialAlphaSmoother.cs" />
     <Compile Include="..\..\Indicators\FractalSwing\SwingWindow.cs" />

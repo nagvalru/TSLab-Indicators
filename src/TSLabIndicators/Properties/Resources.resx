@@ -7890,4 +7890,103 @@
   <data name="NavelSma.SmaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше каждая свеча влияет на значение SMA. При периоде 1 линия показывает взвешенную цену каждой свечи.</value>
   </data>
+  <data name="NEMA.Name" xml:space="preserve">
+    <value>N-Tuple Exponential Moving Average (NEMA)</value>
+  </data>
+  <data name="NEMA.Name.en" xml:space="preserve">
+    <value>N-Tuple Exponential Moving Average (NEMA)</value>
+  </data>
+  <data name="NEMA.Name.ru" xml:space="preserve">
+    <value>Многократная экспоненциальная средняя (NEMA)</value>
+  </data>
+  <data name="NEMA.Description" xml:space="preserve">
+    <value>Depth sets the number of stages. The first stage calculates an exponential moving average (EMA) of the input series. Each additional stage calculates an EMA of the difference between the input and the line from the previous stage, then adds that EMA to the line. After a missing input, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="NEMA.Description.en" xml:space="preserve">
+    <value>Depth sets the number of stages. The first stage calculates an exponential moving average (EMA) of the input series. Each additional stage calculates an EMA of the difference between the input and the line from the previous stage, then adds that EMA to the line. After a missing input, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="NEMA.Description.ru" xml:space="preserve">
+    <value>Параметр «Глубина» задаёт число ступеней расчёта. На первой ступени индикатор рассчитывает экспоненциальную скользящую среднюю (EMA) по входному ряду. На каждой следующей ступени он находит разницу между входным рядом и линией предыдущей ступени, затем прибавляет к этой линии EMA полученной разницы. После пропуска во входном ряду расчёт начинается заново с первого доступного значения.</value>
+  </data>
+  <data name="NEMA.Formula" xml:space="preserve">
+    <value>Subtract the EMA of the input series from the series itself. At each subsequent stage, calculate the EMA of the remaining difference using the same period, then subtract that EMA from the difference. Subtract the final difference from the original series to get NEMA.</value>
+  </data>
+  <data name="NEMA.Formula.en" xml:space="preserve">
+    <value>Subtract the EMA of the input series from the series itself. At each subsequent stage, calculate the EMA of the remaining difference using the same period, then subtract that EMA from the difference. Subtract the final difference from the original series to get NEMA.</value>
+  </data>
+  <data name="NEMA.Formula.ru" xml:space="preserve">
+    <value>Вычтите из входного ряда его EMA. Полученную разницу назовём остатком. На каждой следующей ступени вычитайте из остатка его EMA с тем же периодом. Чтобы получить NEMA, вычтите последний остаток из исходного ряда.</value>
+  </data>
+  <data name="NEMA.Meaning" xml:space="preserve">
+    <value>Increasing the depth can make the line turn up sooner after a price drop. But even a brief bounce can turn the line up before the decline resumes.</value>
+  </data>
+  <data name="NEMA.Meaning.en" xml:space="preserve">
+    <value>Increasing the depth can make the line turn up sooner after a price drop. But even a brief bounce can turn the line up before the decline resumes.</value>
+  </data>
+  <data name="NEMA.Meaning.ru" xml:space="preserve">
+    <value>Если увеличить глубину, линия может раньше повернуть вверх после падения цены. Но для такого поворота бывает достаточно и короткого отскока, после которого цена снова падает.</value>
+  </data>
+  <data name="NEMA.Plot" xml:space="preserve">
+    <value>Use the same closing prices and period for NEMA and the triple exponential moving average (TEMA). Plot both lines on the same scale as the bars. Set NEMA’s depth to 3. The lines will overlap. Increase the depth to 10 and check whether NEMA turns up while TEMA is still falling during a bounce.</value>
+  </data>
+  <data name="NEMA.Plot.en" xml:space="preserve">
+    <value>Use the same closing prices and period for NEMA and the triple exponential moving average (TEMA). Plot both lines on the same scale as the bars. Set NEMA’s depth to 3. The lines will overlap. Increase the depth to 10 and check whether NEMA turns up while TEMA is still falling during a bounce.</value>
+  </data>
+  <data name="NEMA.Plot.ru" xml:space="preserve">
+    <value>Подключите один ряд цен закрытия к NEMA и тройной экспоненциальной средней (TEMA). Задайте одинаковый период и выведите обе линии на одной шкале со свечами. Задайте для NEMA глубину 3. Линии совпадут. Увеличьте глубину до 10 и посмотрите, есть ли на графике отскоки, на которых NEMA уже растёт, а TEMA ещё снижается.</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Description" xml:space="preserve">
+    <value>The EMA period in bars, shared by all stages. Enter an integer from 1 to 50. The default is 10.</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Description.en" xml:space="preserve">
+    <value>The EMA period in bars, shared by all stages. Enter an integer from 1 to 50. The default is 10.</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Description.ru" xml:space="preserve">
+    <value>Период EMA в барах. Он одинаков на всех ступенях. Введите целое число от 1 до 50. По умолчанию 10.</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest value less weight in each EMA. With a period of 1, NEMA matches the input series at any depth.</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest value less weight in each EMA. With a period of 1, NEMA matches the input series at any depth.</value>
+  </data>
+  <data name="NEMA.NemaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес нового значения в каждой EMA. При периоде 1 NEMA повторяет входной ряд при любой глубине.</value>
+  </data>
+  <data name="NEMA.NemaDepth.Name" xml:space="preserve">
+    <value>Depth</value>
+  </data>
+  <data name="NEMA.NemaDepth.Name.en" xml:space="preserve">
+    <value>Depth</value>
+  </data>
+  <data name="NEMA.NemaDepth.Name.ru" xml:space="preserve">
+    <value>Глубина</value>
+  </data>
+  <data name="NEMA.NemaDepth.Description" xml:space="preserve">
+    <value>The number of calculation stages. Enter an integer from 1 to 50. The default is 10.</value>
+  </data>
+  <data name="NEMA.NemaDepth.Description.en" xml:space="preserve">
+    <value>The number of calculation stages. Enter an integer from 1 to 50. The default is 10.</value>
+  </data>
+  <data name="NEMA.NemaDepth.Description.ru" xml:space="preserve">
+    <value>Число ступеней расчёта. Введите целое число от 1 до 50. По умолчанию 10.</value>
+  </data>
+  <data name="NEMA.NemaDepth.Effect" xml:space="preserve">
+    <value>A depth of 1 gives you an exponential moving average (EMA). Set the depth to 2 for a double exponential moving average (DEMA) or 3 for a triple exponential moving average (TEMA). At a depth of 10, NEMA can turn up before TEMA even on a brief bounce.</value>
+  </data>
+  <data name="NEMA.NemaDepth.Effect.en" xml:space="preserve">
+    <value>A depth of 1 gives you an exponential moving average (EMA). Set the depth to 2 for a double exponential moving average (DEMA) or 3 for a triple exponential moving average (TEMA). At a depth of 10, NEMA can turn up before TEMA even on a brief bounce.</value>
+  </data>
+  <data name="NEMA.NemaDepth.Effect.ru" xml:space="preserve">
+    <value>При глубине 1 вы получите экспоненциальную скользящую среднюю (EMA), при глубине 2 — двойную экспоненциальную среднюю (DEMA), а при глубине 3 — тройную экспоненциальную среднюю (TEMA). При глубине 10 линия NEMA может повернуть вверх раньше TEMA даже на коротком отскоке.</value>
+  </data>
 </root>
