@@ -8844,4 +8844,76 @@
   <data name="ThirdGenerationMA.MA_Sampling_Period.Effect.ru" xml:space="preserve">
     <value>Чем больше m, тем медленнее B реагирует на изменения A и тем меньше коэффициент при разности A − B. При методе 1 от m зависят и обе задержки.</value>
   </data>
+  <data name="ThreePoleButterworthFilter.Name" xml:space="preserve">
+    <value>Three-Pole Butterworth Filter</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Name.en" xml:space="preserve">
+    <value>Three-Pole Butterworth Filter</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Name.ru" xml:space="preserve">
+    <value>Трёхполюсный фильтр Баттерворта</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Description" xml:space="preserve">
+    <value>Connect an instrument. The filter smooths the midpoint between each bar’s high and low so you can see the overall price direction more clearly.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Description.en" xml:space="preserve">
+    <value>Connect an instrument. The filter smooths the midpoint between each bar’s high and low so you can see the overall price direction more clearly.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Для каждого бара фильтр находит середину диапазона цен. Он сглаживает этот ряд, чтобы за короткими колебаниями было легче увидеть общее направление движения цены.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Formula" xml:space="preserve">
+    <value>Each midpoint is (High + Low) / 2. Starting with the fifth bar, the filter combines the four most recent midpoints, with relative weights of 1, 3, 3 and 1, and its three previous values. The cutoff period determines the coefficients.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Formula.en" xml:space="preserve">
+    <value>Each midpoint is (High + Low) / 2. Starting with the fifth bar, the filter combines the four most recent midpoints, with relative weights of 1, 3, 3 and 1, and its three previous values. The cutoff period determines the coefficients.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Formula.ru" xml:space="preserve">
+    <value>Середина диапазона равна (High + Low) / 2. С пятого бара фильтр берёт эти значения за последние четыре бара с относительными весами 1, 3, 3 и 1. В расчёт также входят три предыдущих значения фильтра. Коэффициенты зависят от периода среза.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Meaning" xml:space="preserve">
+    <value>The line can keep rising during a brief pullback. If the decline continues, waiting for the line to turn down may delay your exit from a long position.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Meaning.en" xml:space="preserve">
+    <value>The line can keep rising during a brief pullback. If the decline continues, waiting for the line to turn down may delay your exit from a long position.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Meaning.ru" xml:space="preserve">
+    <value>При коротком откате линия может продолжать расти. Если снижение продолжится, вы рискуете закрыть длинную позицию с опозданием, пока ждёте поворота линии вниз.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Plot" xml:space="preserve">
+    <value>Plot the line on the same price scale as the candles. On each of the first four bars, the filter returns the midpoint without smoothing. If a bar’s high or low is missing or the high is below the low, the calculation restarts on the next bar.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same price scale as the candles. On each of the first four bars, the filter returns the midpoint without smoothing. If a bar’s high or low is missing or the high is below the low, the calculation restarts on the next bar.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на одну шкалу со свечами. На первых четырёх барах фильтр показывает середину диапазона каждого бара без сглаживания. Если максимум или минимум не указан либо максимум ниже минимума, со следующего бара расчёт начинается заново.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Name" xml:space="preserve">
+    <value>Cutoff period</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Name.en" xml:space="preserve">
+    <value>Cutoff period</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Name.ru" xml:space="preserve">
+    <value>Период среза</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Description" xml:space="preserve">
+    <value>The cutoff period is measured in bars. The filter dampens cycles shorter than this period more than longer ones. The default is 15.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Description.en" xml:space="preserve">
+    <value>The cutoff period is measured in bars. The filter dampens cycles shorter than this period more than longer ones. The default is 15.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Description.ru" xml:space="preserve">
+    <value>Период среза задают в барах. Фильтр сильнее сглаживает колебания, у которых полный цикл короче этого периода. По умолчанию период среза равен 15 барам.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Effect" xml:space="preserve">
+    <value>A longer cutoff period usually gives you a smoother line that turns later when the price reverses.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Effect.en" xml:space="preserve">
+    <value>A longer cutoff period usually gives you a smoother line that turns later when the price reverses.</value>
+  </data>
+  <data name="ThreePoleButterworthFilter.CutoffPeriod.Effect.ru" xml:space="preserve">
+    <value>Если увеличить период среза, линия обычно станет плавнее, но при развороте цены позже сменит направление.</value>
+  </data>
 </root>
