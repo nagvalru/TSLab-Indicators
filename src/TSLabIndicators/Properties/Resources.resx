@@ -10608,4 +10608,103 @@
   <data name="MovingAverageEnvelope.ShowLowBand.Effect.ru" xml:space="preserve">
     <value>Установите флажок, чтобы увидеть нижнюю границу конверта. Период и отступ останутся прежними.</value>
   </data>
+  <data name="InverseFisherStochastic.Name" xml:space="preserve">
+    <value>Inverse Fisher Stochastic</value>
+  </data>
+  <data name="InverseFisherStochastic.Name.en" xml:space="preserve">
+    <value>Inverse Fisher Stochastic</value>
+  </data>
+  <data name="InverseFisherStochastic.Name.ru" xml:space="preserve">
+    <value>Стохастик с обратным преобразованием Фишера</value>
+  </data>
+  <data name="InverseFisherStochastic.Description" xml:space="preserve">
+    <value>The indicator shows where candles tend to close within the recent price range. When candles close near the top of the range, the line approaches +1. When they close near the bottom, it approaches −1.</value>
+  </data>
+  <data name="InverseFisherStochastic.Description.en" xml:space="preserve">
+    <value>The indicator shows where candles tend to close within the recent price range. When candles close near the top of the range, the line approaches +1. When they close near the bottom, it approaches −1.</value>
+  </data>
+  <data name="InverseFisherStochastic.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, в какой части недавнего ценового диапазона держатся цены закрытия. Когда свечи закрываются у верхней границы, линия приближается к +1, а когда у нижней — к −1.</value>
+  </data>
+  <data name="InverseFisherStochastic.Formula" xml:space="preserve">
+    <value>On each bar, stochastic %K expresses the close on a scale from 0 at the lowest low to 100 at the highest high for the period. The block subtracts 50 from %K and divides the result by 10. It then calculates a linearly weighted moving average of these values and applies the hyperbolic tangent to that average. The block returns 0 until it has enough bars to calculate the average. With a smoothing period of 9, the first eight values are zero.</value>
+  </data>
+  <data name="InverseFisherStochastic.Formula.en" xml:space="preserve">
+    <value>On each bar, stochastic %K expresses the close on a scale from 0 at the lowest low to 100 at the highest high for the period. The block subtracts 50 from %K and divides the result by 10. It then calculates a linearly weighted moving average of these values and applies the hyperbolic tangent to that average. The block returns 0 until it has enough bars to calculate the average. With a smoothing period of 9, the first eight values are zero.</value>
+  </data>
+  <data name="InverseFisherStochastic.Formula.ru" xml:space="preserve">
+    <value>На каждом баре стохастик %K показывает положение цены закрытия на шкале от 0 до 100, где 0 соответствует минимуму за период, а 100 — максимуму. Блок вычитает 50 из %K и делит разность на 10. Затем он вычисляет линейно-взвешенную скользящую среднюю полученных значений и применяет к ней гиперболический тангенс. Пока баров меньше, чем задано в периоде сглаживания, блок возвращает 0. При периоде 9 это первые восемь баров.</value>
+  </data>
+  <data name="InverseFisherStochastic.Meaning" xml:space="preserve">
+    <value>In a sustained move the line can stay near either extreme. If the high and low over the period are equal, %K is 0. The line can therefore approach −1 even when the price is flat.</value>
+  </data>
+  <data name="InverseFisherStochastic.Meaning.en" xml:space="preserve">
+    <value>In a sustained move the line can stay near either extreme. If the high and low over the period are equal, %K is 0. The line can therefore approach −1 even when the price is flat.</value>
+  </data>
+  <data name="InverseFisherStochastic.Meaning.ru" xml:space="preserve">
+    <value>При устойчивом движении линия может долго держаться у края шкалы. Если максимум и минимум за период совпали, %K равен 0. Поэтому линия может приблизиться к −1 даже при неизменной цене.</value>
+  </data>
+  <data name="InverseFisherStochastic.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the line below the price chart. When the line crosses zero, compare each recent close with the midpoint of the price range ending on that bar.</value>
+  </data>
+  <data name="InverseFisherStochastic.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the line below the price chart. When the line crosses zero, compare each recent close with the midpoint of the price range ending on that bar.</value>
+  </data>
+  <data name="InverseFisherStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию под графиком цены. Когда линия пересечёт ноль, сравните цены закрытия последних свечей с серединой диапазона. Для каждой свечи берите диапазон, который заканчивается на ней.</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Description" xml:space="preserve">
+    <value>The block finds the highest high and lowest low over this many bars, including the current bar. The default is 50 bars.</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Description.en" xml:space="preserve">
+    <value>The block finds the highest high and lowest low over this many bars, including the current bar. The default is 50 bars.</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Description.ru" xml:space="preserve">
+    <value>Блок ищет максимум и минимум цены за указанное число последних баров, включая текущий. По умолчанию период составляет 50 баров.</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Effect" xml:space="preserve">
+    <value>A longer period lets earlier highs and lows influence the midpoint of the range for more bars.</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Effect.en" xml:space="preserve">
+    <value>A longer period lets earlier highs and lows influence the midpoint of the range for more bars.</value>
+  </data>
+  <data name="InverseFisherStochastic.NBars.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше прежние максимумы и минимумы могут влиять на положение середины диапазона.</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Description" xml:space="preserve">
+    <value>Number of values used to calculate the weighted average. The default is 9. The latest bar has the greatest weight.</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Description.en" xml:space="preserve">
+    <value>Number of values used to calculate the weighted average. The default is 9. The latest bar has the greatest weight.</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Description.ru" xml:space="preserve">
+    <value>Число значений для расчёта взвешенной средней. По умолчанию 9. Последний бар получает наибольший вес.</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Effect" xml:space="preserve">
+    <value>Set this to 1 to turn smoothing off. A longer period makes the line less sensitive to individual price swings.</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Effect.en" xml:space="preserve">
+    <value>Set this to 1 to turn smoothing off. A longer period makes the line less sensitive to individual price swings.</value>
+  </data>
+  <data name="InverseFisherStochastic.MAperiod.Effect.ru" xml:space="preserve">
+    <value>При значении 1 сглаживания нет. При увеличении периода линия меньше реагирует на отдельные колебания цены.</value>
+  </data>
 </root>
