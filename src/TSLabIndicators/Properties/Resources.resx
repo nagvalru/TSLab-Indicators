@@ -8394,4 +8394,76 @@
   <data name="OptimalTrackingFilter.SlowingPeriod.Effect.ru" xml:space="preserve">
     <value>При значениях 0 и 1 блок берёт максимум и минимум текущего бара. При значениях от 2 до 20 он находит самую высокую и самую низкую цену за указанное число последних баров, включая текущий.</value>
   </data>
+  <data name="ReferenceTrendLine.Name" xml:space="preserve">
+    <value>RFTL or RSTL Reference Trend Line</value>
+  </data>
+  <data name="ReferenceTrendLine.Name.en" xml:space="preserve">
+    <value>RFTL or RSTL Reference Trend Line</value>
+  </data>
+  <data name="ReferenceTrendLine.Name.ru" xml:space="preserve">
+    <value>Опорная линия тренда RFTL или RSTL</value>
+  </data>
+  <data name="ReferenceTrendLine.Description" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The block smooths the last 45 values for the fast line (RFTL) or the last 99 for the slow line (RSTL). RFTL matches the input for the first 44 bars and RSTL for the first 98.</value>
+  </data>
+  <data name="ReferenceTrendLine.Description.en" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The block smooths the last 45 values for the fast line (RFTL) or the last 99 for the slow line (RSTL). RFTL matches the input for the first 44 bars and RSTL for the first 98.</value>
+  </data>
+  <data name="ReferenceTrendLine.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Для быстрой линии RFTL блок сглаживает последние 45 значений, для медленной линии RSTL — последние 99. RFTL повторяет входной ряд на первых 44 барах, а RSTL — на первых 98.</value>
+  </data>
+  <data name="ReferenceTrendLine.Formula" xml:space="preserve">
+    <value>The block multiplies each value by its fixed weight, adds the products and divides by the sum of the weights. The window includes the current bar.</value>
+  </data>
+  <data name="ReferenceTrendLine.Formula.en" xml:space="preserve">
+    <value>The block multiplies each value by its fixed weight, adds the products and divides by the sum of the weights. The window includes the current bar.</value>
+  </data>
+  <data name="ReferenceTrendLine.Formula.ru" xml:space="preserve">
+    <value>Блок умножает каждое значение на соответствующий вес, складывает произведения и делит результат на сумму весов. В расчёт входит текущий бар.</value>
+  </data>
+  <data name="ReferenceTrendLine.Meaning" xml:space="preserve">
+    <value>The fast line can cross above the slow line while the slow line is still falling. To see whether RSTL has turned up, compare its current value with its value on the previous bar.</value>
+  </data>
+  <data name="ReferenceTrendLine.Meaning.en" xml:space="preserve">
+    <value>The fast line can cross above the slow line while the slow line is still falling. To see whether RSTL has turned up, compare its current value with its value on the previous bar.</value>
+  </data>
+  <data name="ReferenceTrendLine.Meaning.ru" xml:space="preserve">
+    <value>Быстрая линия RFTL может пересечь медленную линию RSTL снизу вверх, пока RSTL ещё снижается. Чтобы понять, начала ли RSTL расти, сравните её значение на текущем баре со значением на предыдущем.</value>
+  </data>
+  <data name="ReferenceTrendLine.Plot" xml:space="preserve">
+    <value>Connect the same price series to two copies of the block. Select DrawRSTL only on the second block and plot both lines on the price chart. Check for crossovers starting on bar 100, when both lines have smoothed values on two consecutive bars.</value>
+  </data>
+  <data name="ReferenceTrendLine.Plot.en" xml:space="preserve">
+    <value>Connect the same price series to two copies of the block. Select DrawRSTL only on the second block and plot both lines on the price chart. Check for crossovers starting on bar 100, when both lines have smoothed values on two consecutive bars.</value>
+  </data>
+  <data name="ReferenceTrendLine.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд цен к двум таким блокам. Только во втором блоке установите флажок DrawRSTL. Выведите обе линии на график цены. Проверяйте пересечения со 100-го бара. К этому моменту у обеих линий есть сглаженные значения на двух соседних барах.</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Name" xml:space="preserve">
+    <value>Slow line (RSTL)</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Name.en" xml:space="preserve">
+    <value>Slow line (RSTL)</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Name.ru" xml:space="preserve">
+    <value>Медленная линия RSTL</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Description" xml:space="preserve">
+    <value>Select this option to plot the slow reference line. The fast line is selected by default.</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Description.en" xml:space="preserve">
+    <value>Select this option to plot the slow reference line. The fast line is selected by default.</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Description.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы вывести медленную опорную линию. По умолчанию блок строит быструю линию.</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Effect" xml:space="preserve">
+    <value>The first smoothed value appears on bar 45 for RFTL or bar 99 for RSTL.</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Effect.en" xml:space="preserve">
+    <value>The first smoothed value appears on bar 45 for RFTL or bar 99 for RSTL.</value>
+  </data>
+  <data name="ReferenceTrendLine.DrawRSTL.Effect.ru" xml:space="preserve">
+    <value>Первое сглаженное значение появляется на 45-м баре для RFTL и на 99-м для RSTL.</value>
+  </data>
 </root>

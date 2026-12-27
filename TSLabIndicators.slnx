@@ -62,6 +62,7 @@
     <Project Path="tests/FractalAdaptiveSma.Tests/FractalAdaptiveSma.Tests.csproj" />
     <Project Path="tests/FastTrendMomentum.Tests/FastTrendMomentum.Tests.csproj" />
     <Project Path="tests/TrendLineMomentum.Tests/TrendLineMomentum.Tests.csproj" />
+    <Project Path="tests/ReferenceTrendLine.Tests/ReferenceTrendLine.Tests.csproj" />
     <Project Path="tests/GaussianFilter.Tests/GaussianFilter.Tests.csproj" />
     <Project Path="tests/HoltWintersMA.Tests/HoltWintersMA.Tests.csproj" />
     <Project Path="tests/AcceleratedHullMA.Tests/AcceleratedHullMA.Tests.csproj" />
