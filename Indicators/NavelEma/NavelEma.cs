@@ -57,7 +57,7 @@ public sealed class NavelEma : IBar2DoubleHandler, IStreamHandler
                 continue;
             }
 
-            double price = WeightedPrice(o, h, l, c);
+            double price = NavelPrice.Calculate(o, h, l, c);
             double delta = price - previous;
             // A jump between opposite extremes can overflow the difference.
             previous = alpha == 1 ? price : double.IsFinite(delta)
@@ -66,18 +66,5 @@ public sealed class NavelEma : IBar2DoubleHandler, IStreamHandler
             output[i] = previous;
         }
         return output;
-    }
-
-    private static double WeightedPrice(double open, double high, double low, double close)
-    {
-        if (open == close && high == close && low == close) return close;
-        double sum = 5 * close + 2 * open + high + low;
-        if (double.IsFinite(sum)) return sum / 9;
-        // Scale all four inputs by the same power of two before adding.
-        // Bound the last rounding step by the range of the finite inputs.
-        double scaled = (5 * (close / 16) + open / 8 + high / 16 + low / 16) / 9;
-        double min = Math.Min(Math.Min(open, close), Math.Min(high, low));
-        double max = Math.Max(Math.Max(open, close), Math.Max(high, low));
-        return Math.Clamp(scaled * 16, min, max);
     }
 }

@@ -7818,4 +7818,76 @@
   <data name="NavelEma.EmaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше вес новой свечи. При периоде 1 линия со второй свечи совпадает со взвешенной ценой.</value>
   </data>
+  <data name="NavelSma.Name" xml:space="preserve">
+    <value>SMA of Weighted Bar Prices</value>
+  </data>
+  <data name="NavelSma.Name.en" xml:space="preserve">
+    <value>SMA of Weighted Bar Prices</value>
+  </data>
+  <data name="NavelSma.Name.ru" xml:space="preserve">
+    <value>SMA взвешенной цены свечи</value>
+  </data>
+  <data name="NavelSma.Description" xml:space="preserve">
+    <value>The block calculates a simple moving average (Navel SMA) of weighted bar prices. Until a full period is available, it averages the bars so far. If any of a bar’s four prices is missing, the line has a gap for as long as that bar remains in the calculation.</value>
+  </data>
+  <data name="NavelSma.Description.en" xml:space="preserve">
+    <value>The block calculates a simple moving average (Navel SMA) of weighted bar prices. Until a full period is available, it averages the bars so far. If any of a bar’s four prices is missing, the line has a gap for as long as that bar remains in the calculation.</value>
+  </data>
+  <data name="NavelSma.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает простую скользящую среднюю (Navel SMA) по взвешенным ценам свечей. Пока свечей меньше, чем задано в параметре «Период», блок усредняет взвешенные цены всех имеющихся свечей. Если у свечи нет хотя бы одной из четырёх цен, линия прерывается, пока эта свеча входит в расчёт.</value>
+  </data>
+  <data name="NavelSma.Formula" xml:space="preserve">
+    <value>The weighted price is P = (5 × C + 2 × O + H + L) / 9, where C is the close, O is the open, H is the high and L is the low. The block adds the values of P over the selected period and divides the sum by the number of bars included.</value>
+  </data>
+  <data name="NavelSma.Formula.en" xml:space="preserve">
+    <value>The weighted price is P = (5 × C + 2 × O + H + L) / 9, where C is the close, O is the open, H is the high and L is the low. The block adds the values of P over the selected period and divides the sum by the number of bars included.</value>
+  </data>
+  <data name="NavelSma.Formula.ru" xml:space="preserve">
+    <value>Взвешенная цена P = (5 × C + 2 × O + H + L) / 9. C — цена закрытия, O — цена открытия, H — максимум, L — минимум свечи. Блок складывает значения P за выбранный период и делит сумму на число свечей в расчёте.</value>
+  </data>
+  <data name="NavelSma.Meaning" xml:space="preserve">
+    <value>Once a full period is available, each new bar replaces the oldest one. The SMA rises if the new bar’s weighted price is higher than that of the bar it replaces. This can happen even if the weighted price has fallen since the previous bar.</value>
+  </data>
+  <data name="NavelSma.Meaning.en" xml:space="preserve">
+    <value>Once a full period is available, each new bar replaces the oldest one. The SMA rises if the new bar’s weighted price is higher than that of the bar it replaces. This can happen even if the weighted price has fallen since the previous bar.</value>
+  </data>
+  <data name="NavelSma.Meaning.ru" xml:space="preserve">
+    <value>Когда набирается полный период, каждая следующая свеча заменяет в расчёте самую старую. Линия SMA поднимается, если взвешенная цена новой свечи выше, чем у выбывшей. При этом взвешенная цена новой свечи может быть ниже, чем у предыдущей свечи.</value>
+  </data>
+  <data name="NavelSma.Plot" xml:space="preserve">
+    <value>Plot the line on the same scale as the bars. Add EMA of Weighted Bar Prices with the same period. If the SMA turns up while the EMA is still falling, compare the weighted prices of the new bar and the bar that just dropped out.</value>
+  </data>
+  <data name="NavelSma.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same scale as the bars. Add EMA of Weighted Bar Prices with the same period. If the SMA turns up while the EMA is still falling, compare the weighted prices of the new bar and the bar that just dropped out.</value>
+  </data>
+  <data name="NavelSma.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на одной шкале со свечами. Добавьте EMA взвешенной цены свечи с тем же периодом. Если SMA повернула вверх, а EMA ещё снижается, сравните взвешенные цены новой и выбывшей свечей.</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Description" xml:space="preserve">
+    <value>The number of bars to average. Choose an integer from 1 to 60. The default is 20.</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars to average. Choose an integer from 1 to 60. The default is 20.</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних свечей для расчёта SMA. Выберите целое число от 1 до 60. По умолчанию 20.</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Effect" xml:space="preserve">
+    <value>Increasing the period keeps each bar in the calculation longer. With a period of 1, the line shows each bar’s weighted price.</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps each bar in the calculation longer. With a period of 1, the line shows each bar’s weighted price.</value>
+  </data>
+  <data name="NavelSma.SmaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше каждая свеча влияет на значение SMA. При периоде 1 линия показывает взвешенную цену каждой свечи.</value>
+  </data>
 </root>
