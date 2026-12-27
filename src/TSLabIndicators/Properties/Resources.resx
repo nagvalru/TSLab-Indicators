@@ -12066,4 +12066,130 @@
   <data name="Camarilla.G_coef.Effect.ru" xml:space="preserve">
     <value>При 0 уровень G1 совпадает с H4, а G2 — с L4. При 1 они совпадают с H5 и L5 соответственно. При 0,2 расстояние от H4 до G1 равно пятой части расстояния от H4 до H5. То же правило действует для L4, G2 и L5. Если минимум предыдущего дня равен нулю, G1 и G2 доступны только при коэффициенте 0.</value>
   </data>
+  <data name="ChoppyMarketIndex.Name" xml:space="preserve">
+    <value>Choppy Market Index (CMI)</value>
+  </data>
+  <data name="ChoppyMarketIndex.Name.en" xml:space="preserve">
+    <value>Choppy Market Index (CMI)</value>
+  </data>
+  <data name="ChoppyMarketIndex.Name.ru" xml:space="preserve">
+    <value>Индекс направленности движения (CMI)</value>
+  </data>
+  <data name="ChoppyMarketIndex.Description" xml:space="preserve">
+    <value>The indicator measures the distance between two closes as a percentage of the price range and smooths the result. With the CMI period set to 60, the first value appears on bar 61.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Description.en" xml:space="preserve">
+    <value>The indicator measures the distance between two closes as a percentage of the price range and smooths the result. With the CMI period set to 60, the first value appears on bar 61.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Description.ru" xml:space="preserve">
+    <value>Индикатор выражает расстояние между двумя ценами закрытия в процентах от размаха цен и сглаживает результат. При периоде CMI 60 первое значение появляется на 61-м баре.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Formula" xml:space="preserve">
+    <value>N is the CMI period. The indicator finds the lowest low and highest high of the last N bars. If the close N bars ago falls outside this range, the indicator extends the range to include it. It then divides the absolute difference between the two closes by the width of the range and multiplies by 100. If the range is zero, the moving average uses zero for that bar.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Formula.en" xml:space="preserve">
+    <value>N is the CMI period. The indicator finds the lowest low and highest high of the last N bars. If the close N bars ago falls outside this range, the indicator extends the range to include it. It then divides the absolute difference between the two closes by the width of the range and multiplies by 100. If the range is zero, the moving average uses zero for that bar.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Formula.ru" xml:space="preserve">
+    <value>N — период CMI. Индикатор находит минимум и максимум последних N баров. Если цена закрытия N баров назад выходит за эти границы, индикатор расширяет диапазон до этой цены. Затем он делит модуль разности текущей и начальной цен закрытия на ширину диапазона и умножает на 100. При нулевой ширине в расчёт скользящей средней поступает ноль.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Meaning" xml:space="preserve">
+    <value>CMI does not show direction. It can be high in a rally or a decline. If the price returns to its starting level, the unsmoothed value is zero, but the smoothed line may still be high.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Meaning.en" xml:space="preserve">
+    <value>CMI does not show direction. It can be high in a rally or a decline. If the price returns to its starting level, the unsmoothed value is zero, but the smoothed line may still be high.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Meaning.ru" xml:space="preserve">
+    <value>CMI не показывает направление движения. Он может быть высоким и при росте, и при падении. Если цена вернулась к исходному уровню, значение до сглаживания равно нулю, но сглаженное значение может оставаться высоким.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Plot" xml:space="preserve">
+    <value>Plot CMI below the price chart. By default, the line shows a 10-bar simple moving average of CMI values.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Plot.en" xml:space="preserve">
+    <value>Plot CMI below the price chart. By default, the line shows a 10-bar simple moving average of CMI values.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Plot.ru" xml:space="preserve">
+    <value>Выведите CMI под свечами. По умолчанию линия показывает простую скользящую среднюю значений CMI за 10 баров.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Name" xml:space="preserve">
+    <value>CMI period</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Name.en" xml:space="preserve">
+    <value>CMI period</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Name.ru" xml:space="preserve">
+    <value>Период CMI</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Description" xml:space="preserve">
+    <value>Number of bars between the two closes. The default is 60.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Description.en" xml:space="preserve">
+    <value>Number of bars between the two closes. The default is 60.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Description.ru" xml:space="preserve">
+    <value>Число баров между ценами закрытия. По умолчанию 60.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Effect" xml:space="preserve">
+    <value>If you shorten the period from 60 to 30, the indicator uses the close 30 bars ago as its starting point and includes that price in the range of the last 30 bars.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Effect.en" xml:space="preserve">
+    <value>If you shorten the period from 60 to 30, the indicator uses the close 30 bars ago as its starting point and includes that price in the range of the last 30 bars.</value>
+  </data>
+  <data name="ChoppyMarketIndex.Period.Effect.ru" xml:space="preserve">
+    <value>Если вы уменьшите период с 60 до 30, индикатор возьмёт за точку отсчёта цену закрытия 30 баров назад и рассчитает размах по последним 30 барам с учётом этой цены.</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Description" xml:space="preserve">
+    <value>Moving average period in bars. The default is 10.</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Description.en" xml:space="preserve">
+    <value>Moving average period in bars. The default is 10.</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Период скользящей средней в барах. По умолчанию 10.</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Effect" xml:space="preserve">
+    <value>A longer simple moving average gives each new CMI value less weight and tends to turn later.</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer simple moving average gives each new CMI value less weight and tends to turn later.</value>
+  </data>
+  <data name="ChoppyMarketIndex.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период простой скользящей средней, тем меньше вес каждого нового значения CMI. Поэтому линия обычно поворачивает позже.</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Name" xml:space="preserve">
+    <value>Smoothing method</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Name.en" xml:space="preserve">
+    <value>Smoothing method</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Name.ru" xml:space="preserve">
+    <value>Метод сглаживания</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Description" xml:space="preserve">
+    <value>0 = SMA (default), 1 = EMA, 2 = SMMA, 3 = LWMA, 4 = LRMA, 5 = REMA, 6 = SineWMA, 7 = ZLEMA, 8 = HullMA.</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Description.en" xml:space="preserve">
+    <value>0 = SMA (default), 1 = EMA, 2 = SMMA, 3 = LWMA, 4 = LRMA, 5 = REMA, 6 = SineWMA, 7 = ZLEMA, 8 = HullMA.</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Description.ru" xml:space="preserve">
+    <value>0 — SMA (по умолчанию), 1 — EMA, 2 — SMMA, 3 — LWMA, 4 — LRMA, 5 — REMA, 6 — SineWMA, 7 — ZLEMA, 8 — HullMA.</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Effect" xml:space="preserve">
+    <value>The simple average (0) gives each value equal weight. The linearly weighted average (3) favors recent values. Methods 4, 5, 7 and 8 can produce values below 0 or above 100.</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Effect.en" xml:space="preserve">
+    <value>The simple average (0) gives each value equal weight. The linearly weighted average (3) favors recent values. Methods 4, 5, 7 and 8 can produce values below 0 or above 100.</value>
+  </data>
+  <data name="ChoppyMarketIndex.mamethod.Effect.ru" xml:space="preserve">
+    <value>Простая скользящая средняя (0) учитывает все значения периода с одинаковым весом. Линейно взвешенная средняя (3) придаёт больший вес последним значениям. При методах 4, 5, 7 и 8 сглаженная линия может опускаться ниже 0 или подниматься выше 100.</value>
+  </data>
 </root>
