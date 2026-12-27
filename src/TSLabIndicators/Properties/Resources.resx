@@ -8988,4 +8988,76 @@
   <data name="ThreePoleSuperSmootherFilter.CutoffPeriod.Effect.ru" xml:space="preserve">
     <value>Если увеличить период среза, линия обычно станет плавнее, но при развороте цены позже сменит направление.</value>
   </data>
+  <data name="TriangularMA.Name" xml:space="preserve">
+    <value>Triangular Moving Average</value>
+  </data>
+  <data name="TriangularMA.Name.en" xml:space="preserve">
+    <value>Triangular Moving Average</value>
+  </data>
+  <data name="TriangularMA.Name.ru" xml:space="preserve">
+    <value>Треугольная скользящая средняя</value>
+  </data>
+  <data name="TriangularMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates a simple moving average (SMA) of the series, then averages the SMA values over the same period. Once the window is full, the middle value carries the most weight.</value>
+  </data>
+  <data name="TriangularMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates a simple moving average (SMA) of the series, then averages the SMA values over the same period. Once the window is full, the middle value carries the most weight.</value>
+  </data>
+  <data name="TriangularMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок рассчитывает простую скользящую среднюю (SMA) этого ряда, затем усредняет значения SMA за тот же период. Когда окно заполнено, наибольший вес получает значение в его середине.</value>
+  </data>
+  <data name="TriangularMA.Formula" xml:space="preserve">
+    <value>With a period of N for each SMA, the full window spans 2N − 1 bars. For N = 3, multiply the five prices by 1, 2, 3, 2 and 1 in order, add the products and divide by 9.</value>
+  </data>
+  <data name="TriangularMA.Formula.en" xml:space="preserve">
+    <value>With a period of N for each SMA, the full window spans 2N − 1 bars. For N = 3, multiply the five prices by 1, 2, 3, 2 and 1 in order, add the products and divide by 9.</value>
+  </data>
+  <data name="TriangularMA.Formula.ru" xml:space="preserve">
+    <value>Если период каждой SMA равен N, в полное окно входят 2N − 1 баров. При N = 3 блок умножает пять цен по порядку на 1, 2, 3, 2 и 1, складывает результаты и делит сумму на 9.</value>
+  </data>
+  <data name="TriangularMA.Meaning" xml:space="preserve">
+    <value>For comparison, plot a single SMA using the same closing prices and period. When the price rises above the SMA, the triangular average may still be falling. Waiting for it to turn up can help you avoid buying on a brief bounce. If the rally continues, however, the price may already be near its peak by the time the line turns up.</value>
+  </data>
+  <data name="TriangularMA.Meaning.en" xml:space="preserve">
+    <value>For comparison, plot a single SMA using the same closing prices and period. When the price rises above the SMA, the triangular average may still be falling. Waiting for it to turn up can help you avoid buying on a brief bounce. If the rally continues, however, the price may already be near its peak by the time the line turns up.</value>
+  </data>
+  <data name="TriangularMA.Meaning.ru" xml:space="preserve">
+    <value>Для сравнения выведите на график ещё и линию SMA с тем же периодом по тем же ценам закрытия. Когда цена поднимается выше SMA, линия треугольной скользящей средней может по-прежнему снижаться. Если ждать её поворота вверх, можно избежать покупки на коротком отскоке. Но если рост продолжится, к моменту поворота линии цена может оказаться уже у вершины.</value>
+  </data>
+  <data name="TriangularMA.Plot" xml:space="preserve">
+    <value>If you use closing prices, plot the line on the price scale. Until each SMA has a full period of data, it averages the available values. After a missing input (NaN), both calculations restart with the next valid value.</value>
+  </data>
+  <data name="TriangularMA.Plot.en" xml:space="preserve">
+    <value>If you use closing prices, plot the line on the price scale. Until each SMA has a full period of data, it averages the available values. After a missing input (NaN), both calculations restart with the next valid value.</value>
+  </data>
+  <data name="TriangularMA.Plot.ru" xml:space="preserve">
+    <value>Если вы подключили цены закрытия, выведите линию на одну шкалу с ценой. Пока данных меньше, чем задаёт период, каждая SMA усредняет только доступные значения. Если на входе нет значения (NaN), блок начнёт оба расчёта заново со следующего корректного значения.</value>
+  </data>
+  <data name="TriangularMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TriangularMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TriangularMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="TriangularMA.Period.Description" xml:space="preserve">
+    <value>Number of bars in each SMA. With the default period of 20, the full window spans 39 bars.</value>
+  </data>
+  <data name="TriangularMA.Period.Description.en" xml:space="preserve">
+    <value>Number of bars in each SMA. With the default period of 20, the full window spans 39 bars.</value>
+  </data>
+  <data name="TriangularMA.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для каждой из двух SMA. При периоде 20, заданном по умолчанию, полное окно охватывает 39 баров.</value>
+  </data>
+  <data name="TriangularMA.Period.Effect" xml:space="preserve">
+    <value>A longer period smooths the line and usually delays its response to a reversal. With a period of 1, the output matches the input.</value>
+  </data>
+  <data name="TriangularMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period smooths the line and usually delays its response to a reversal. With a period of 1, the output matches the input.</value>
+  </data>
+  <data name="TriangularMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем плавнее линия и тем позже она обычно реагирует на разворот цены. При периоде 1 блок повторяет входной ряд.</value>
+  </data>
 </root>
