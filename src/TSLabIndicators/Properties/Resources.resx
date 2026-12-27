@@ -10356,4 +10356,130 @@
   <data name="HighLowBands.MaMode.Effect.ru" xml:space="preserve">
     <value>При значении 0 блок рассчитывает простую скользящую среднюю с равными весами. При значении 1 блок рассчитывает экспоненциальную скользящую среднюю и придаёт больший вес последним барам.</value>
   </data>
+  <data name="BollingerBandWidth.Name" xml:space="preserve">
+    <value>Bollinger BandWidth</value>
+  </data>
+  <data name="BollingerBandWidth.Name.en" xml:space="preserve">
+    <value>Bollinger BandWidth</value>
+  </data>
+  <data name="BollingerBandWidth.Name.ru" xml:space="preserve">
+    <value>Ширина полос Боллинджера</value>
+  </data>
+  <data name="BollingerBandWidth.Description" xml:space="preserve">
+    <value>The block measures the distance between the Bollinger Bands as a percentage of the moving average. With normalization enabled, it shows where the current width falls within its recent range.</value>
+  </data>
+  <data name="BollingerBandWidth.Description.en" xml:space="preserve">
+    <value>The block measures the distance between the Bollinger Bands as a percentage of the moving average. With normalization enabled, it shows where the current width falls within its recent range.</value>
+  </data>
+  <data name="BollingerBandWidth.Description.ru" xml:space="preserve">
+    <value>Блок показывает расстояние между полосами Боллинджера в процентах от средней цены. Если включить нормирование, вы увидите, насколько близка текущая ширина к минимуму или максимуму за выбранный период.</value>
+  </data>
+  <data name="BollingerBandWidth.Formula" xml:space="preserve">
+    <value>To find the standard deviation, the block averages the squared differences between prices and their mean, then takes the square root. BandWidth as a percentage equals 200 × multiplier × standard deviation / mean price. If the mean price is zero, the block leaves a gap.</value>
+  </data>
+  <data name="BollingerBandWidth.Formula.en" xml:space="preserve">
+    <value>To find the standard deviation, the block averages the squared differences between prices and their mean, then takes the square root. BandWidth as a percentage equals 200 × multiplier × standard deviation / mean price. If the mean price is zero, the block leaves a gap.</value>
+  </data>
+  <data name="BollingerBandWidth.Formula.ru" xml:space="preserve">
+    <value>Чтобы найти стандартное отклонение, блок делит сумму квадратов отклонений цен от средней цены на число цен и извлекает квадратный корень. Ширина в процентах равна 200 × множитель × стандартное отклонение / средняя цена. Если средняя цена равна нулю, блок оставляет пропуск.</value>
+  </data>
+  <data name="BollingerBandWidth.Meaning" xml:space="preserve">
+    <value>The less prices vary around their mean, the closer the bands are to each other. After a squeeze, the price can break above the upper band or below the lower band.</value>
+  </data>
+  <data name="BollingerBandWidth.Meaning.en" xml:space="preserve">
+    <value>The less prices vary around their mean, the closer the bands are to each other. After a squeeze, the price can break above the upper band or below the lower band.</value>
+  </data>
+  <data name="BollingerBandWidth.Meaning.ru" xml:space="preserve">
+    <value>Чем меньше разброс цен вокруг средней цены, тем ближе полосы друг к другу. После сжатия цена может пробить верхнюю или нижнюю полосу.</value>
+  </data>
+  <data name="BollingerBandWidth.Plot" xml:space="preserve">
+    <value>Connect closing prices to the block and plot BandWidth below the price chart. To check the direction of a breakout, add both Bollinger Bands to the price chart using the same period and multiplier. Look for a close above the upper band or below the lower band.</value>
+  </data>
+  <data name="BollingerBandWidth.Plot.en" xml:space="preserve">
+    <value>Connect closing prices to the block and plot BandWidth below the price chart. To check the direction of a breakout, add both Bollinger Bands to the price chart using the same period and multiplier. Look for a close above the upper band or below the lower band.</value>
+  </data>
+  <data name="BollingerBandWidth.Plot.ru" xml:space="preserve">
+    <value>Подключите к блоку цены закрытия и выведите ширину полос под графиком цены. Чтобы определить направление пробоя, добавьте на график цены обе полосы Боллинджера с тем же периодом и множителем. Посмотрите, за какой полосой закрылась свеча.</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Name" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Name.en" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Name.ru" xml:space="preserve">
+    <value>Период полос</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the moving average and standard deviation. The default is 20.</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the moving average and standard deviation. The default is 20.</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта средней цены и стандартного отклонения. По умолчанию 20.</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Effect" xml:space="preserve">
+    <value>A longer period keeps a price spike in the calculation for more bars.</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period keeps a price spike in the calculation for more bars.</value>
+  </data>
+  <data name="BollingerBandWidth.BBPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше отдельный скачок цены влияет на ширину полос.</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Name.ru" xml:space="preserve">
+    <value>Множитель</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Description" xml:space="preserve">
+    <value>Number of standard deviations from the moving average to each band. The default is 2.</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Description.en" xml:space="preserve">
+    <value>Number of standard deviations from the moving average to each band. The default is 2.</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Description.ru" xml:space="preserve">
+    <value>Число стандартных отклонений от средней цены до каждой полосы. По умолчанию 2.</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Effect" xml:space="preserve">
+    <value>Doubling the multiplier doubles the width in percent. The normalized reading stays the same.</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Effect.en" xml:space="preserve">
+    <value>Doubling the multiplier doubles the width in percent. The normalized reading stays the same.</value>
+  </data>
+  <data name="BollingerBandWidth.StdDeviation.Effect.ru" xml:space="preserve">
+    <value>Если удвоить множитель, ширина в процентах удвоится. При нормировании результат останется прежним.</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Name" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Name.en" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Name.ru" xml:space="preserve">
+    <value>Период нормирования</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Description" xml:space="preserve">
+    <value>At the default setting of 0, the block shows width as a percentage of the moving average. Enter a positive number of bars to compare the current width with its low and high over that period.</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Description.en" xml:space="preserve">
+    <value>At the default setting of 0, the block shows width as a percentage of the moving average. Enter a positive number of bars to compare the current width with its low and high over that period.</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Description.ru" xml:space="preserve">
+    <value>По умолчанию период равен 0, и блок показывает ширину в процентах от средней цены. Укажите число баров больше нуля, чтобы сравнить текущую ширину с её минимумом и максимумом за эти бары.</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Effect" xml:space="preserve">
+    <value>On the 0–100 scale, 0 marks the lowest percentage width over the selected period and 100 marks the highest. If the low and high are equal, the block shows 50.</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Effect.en" xml:space="preserve">
+    <value>On the 0–100 scale, 0 marks the lowest percentage width over the selected period and 100 marks the highest. If the low and high are equal, the block shows 50.</value>
+  </data>
+  <data name="BollingerBandWidth.NormPeriod.Effect.ru" xml:space="preserve">
+    <value>Блок сравнивает значения ширины в процентах за выбранный период. На шкале от 0 до 100 минимуму соответствует 0, а максимуму — 100. Если минимум и максимум совпадают, блок показывает 50.</value>
+  </data>
 </root>
