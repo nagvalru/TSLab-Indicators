@@ -143,6 +143,14 @@ foreach (var (culture, language, code) in new[] { ("ru-RU", "ru-ru", "ru"), ("en
             parameters++;
         }
 
+        if (type == typeof(AllAverages))
+        {
+            foreach (string field in new[] { "MaPeriod", "MaParam1" })
+            foreach (string text in new[] { "Description", "Effect" })
+                if (!Read($"AllAverages.{field}.{text}").Contains("VIDYA"))
+                    throw new Exception($"Missing VIDYA help for {field}.{text} ({code})");
+        }
+
         // Details filters the native link attributes by the full lower-case locale.
         var links = type.GetCustomAttributes<HelperLinkAttribute>(false).ToList();
         if (links.Count != 2)

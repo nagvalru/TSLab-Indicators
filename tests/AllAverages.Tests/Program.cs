@@ -264,7 +264,88 @@ foreach (double v in new[] { 0.0, 0.7, 1.0, 10.0 })
     Check(y[4] == 13 && t3.Execute(steady).All(x => x == 100), "T3 reset and constant");
 }
 example.MAType = 21;
-Check(example.Execute(steady).Skip(30).All(double.IsNaN), "VIDYA on zero CMO denominator");
+Check(example.Execute(steady).SequenceEqual(steady), "VIDYA flat input");
+
+static double[] Reference21(IList<double> source, int period, double parameter)
+{
+    int n = Math.Max(1, period);
+    int length = parameter == 0 ? 30 : Math.Max(1, (int)Math.Round(parameter));
+    var result = new double[source.Count];
+    int first = 0;
+    for (int i = 0; i < source.Count; i++)
+    {
+        if (!double.IsFinite(source[i]))
+        {
+            first = i + 1;
+            result[i] = double.NaN;
+        }
+        else if (i - first < n || i - first < length)
+            result[i] = source[i];
+        else
+        {
+            double gains = 0, losses = 0;
+            for (int j = i; j > i - n; j--)
+            {
+                double diff = source[j] - source[j - 1];
+                if (diff > 0) gains += diff;
+                else losses -= diff;
+            }
+            double ratio = gains + losses == 0 ? 0 : Math.Abs(gains - losses) / (gains + losses);
+            double a = 2 * ratio / (length + 1.0);
+            result[i] = a * source[i] + (1 - a) * result[i - 1];
+        }
+    }
+    return result;
+}
+{
+    var vidya = new AllAverages { MAType = 21, MaPeriod = 3, MaParam1 = 1 };
+    // First complete window has gains of 6 and losses of 4. Using only
+    // the latest move would give 12 instead of 10 + 2/5.
+    Near(vidya.Execute([10, 14, 10, 12])[3], 10 + 2.0 / 5);
+    vidya.MaParam1 = 3;
+    double[] pause = [10, 10, 10, 18, 18, 18, 18, 18, 20, 18, 18];
+    var series = vidya.Execute(pause);
+    Near(series[5], 17);
+    Near(series[7], 17);
+    Near(series[8], 18.5);
+    Near(series[9], 18.5);
+    Near(series[10], 18.5);
+    double[] split = [.. prices[..78], .. pause, .. Enumerable.Repeat(18d, 62),
+        20, -4, 0, double.NaN, .. prices[..80], double.PositiveInfinity,
+        double.NegativeInfinity, .. prices[90..171]];
+    for (int n = 1; n <= 60; ++n)
+    for (int length = 1; length <= 60; ++length)
+    {
+        vidya.MaPeriod = n;
+        vidya.MaParam1 = length;
+        var a = vidya.Execute(split);
+        var r = Reference21(split, n, length);
+        for (int i = 0; i < a.Count; ++i) Near(a[i], r[i]);
+        if (length == 30)
+        {
+            vidya.MaParam1 = 0;
+            Check(a.SequenceEqual(vidya.Execute(split)), "VIDYA implicit EMA period");
+        }
+    }
+    vidya.MaPeriod = 9;
+    foreach (double value in new[] { 0.1, 2.5, 3.5, 29.5, 60d })
+    {
+        vidya.MaParam1 = value;
+        var y = vidya.Execute(split);
+        var expected = Reference21(split, 9, value);
+        for (int i = 0; i < y.Count; ++i) Near(y[i], expected[i]);
+        for (int i = 0; i <= split.Length; i++)
+            Check(vidya.Execute(split[..i]).SequenceEqual(y.Take(i)), "VIDYA history");
+    }
+    vidya.MaPeriod = int.MaxValue;
+    Check(vidya.Execute(prices).SequenceEqual(prices), "VIDYA insufficient data");
+    vidya.MaPeriod = 2;
+    vidya.MaParam1 = 1;
+    Near(vidya.Execute([1e25, 0, 0, 1, 2])[3], 1);
+    double huge = double.MaxValue;
+    Near(vidya.Execute([-huge, 0, huge])[2], huge);
+    Near(vidya.Execute([huge, -huge, huge])[2], -huge);
+}
 example.MAType = 22;
 Near(example.Execute(ramp)[10], 6.5);
 Near(example.Execute(ramp)[11], 6.5 + (12 - 6.5) / 10);
@@ -694,6 +775,13 @@ if (args.Length != 0)
         block.MaParam2 = row.GetProperty("b").GetDouble();
         var output = block.Execute(samples[key]);
         Check(output.Count == samples[key].Length, key);
+        if (block.MAType == 21)
+        {
+            // The archive omits early changes and divides by zero after a flat window.
+            var expected = Reference21(samples[key], block.MaPeriod, block.MaParam1);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
         if (row.GetProperty("problem").ValueKind != JsonValueKind.Null) { recovered++; continue; }
         var original = row.GetProperty("r").Deserialize<double[]>(options)!;
         Check(original.Length == output.Count, key);

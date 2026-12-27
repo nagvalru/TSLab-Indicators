@@ -582,26 +582,56 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
     private static double[] Variable(IList<double> x, int n, int length)
     {
         var y = new double[x.Count];
-        double gains = 0, losses = 0, k = 2.0 / (length + 1.0);
-        for (int i = 0; i < y.Length; ++i)
+        int warmup = Math.Max(n, length);
+        double k = 2.0 / (length + 1.0);
+        // Sum the absolute changes in two parts. Rebuild the trailing part
+        // once per n bars so a large move leaving the window cannot cancel
+        // the smaller moves that remain. Only earlier prices are read here.
+        var tail = warmup < x.Count ? new double[n] : Array.Empty<double>();
+        int start = 0, slot = 0;
+        double recent = 0;
+        for (int i = 0; i < y.Length; i++)
         {
-            double cmo = 0;
-            if (i >= n)
+            double price = x[i];
+            if (!double.IsFinite(price))
             {
-                double change = x[i] - x[i - 1];
-                if (change > 0) gains += change;
-                if (change < 0) losses -= change;
-                // This CMO starts accumulating only at index n.
-                if (i - n >= n)
-                {
-                    double old = x[i - n] - x[i - n - 1];
-                    if (old > 0) gains -= old;
-                    if (old < 0) losses += old;
-                }
-                cmo = (gains - losses) / (gains + losses) * 100;
+                start = i + 1;
+                slot = 0;
+                y[i] = double.NaN;
+                continue;
             }
-            double ratio = Math.Abs(cmo / 100);
-            y[i] = i < length ? x[i] : x[i] * k * ratio + y[i - 1] * (1 - k * ratio);
+            if (i - start < warmup)
+            {
+                y[i] = price;
+                continue;
+            }
+            if (slot == 0)
+            {
+                recent = 0;
+                for (int j = n - 1; j > 0; --j)
+                    tail[j - 1] = tail[j] + Math.Abs(x[i - n + j] - x[i - n + j - 1]);
+            }
+            recent += Math.Abs(price - x[i - 1]);
+            double total = recent + tail[slot];
+            if (++slot == n) slot = 0;
+
+            // Up - down telescopes to the net change. No movement means CMO = 0.
+            double net = Math.Abs(price - x[i - n]);
+            if (double.IsInfinity(total))
+            {
+                double scale = 0;
+                for (int j = i - n; j <= i; j++) scale = Math.Max(scale, Math.Abs(x[j]));
+                net = Math.Abs(price / scale - x[i - n] / scale);
+                total = 0;
+                for (int j = i - n + 1; j <= i; j++)
+                    total += Math.Abs(x[j] / scale - x[j - 1] / scale);
+            }
+            double weight = total == 0 ? 0 : k * Math.Min(1, net / total);
+            double previous = y[i - 1];
+            double difference = price - previous;
+            y[i] = weight == 1 ? price : double.IsFinite(difference)
+                ? previous + weight * difference
+                : previous * (1 - weight) + weight * price;
         }
         return y;
     }
