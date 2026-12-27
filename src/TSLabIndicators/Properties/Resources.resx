@@ -12192,4 +12192,265 @@
   <data name="ChoppyMarketIndex.mamethod.Effect.ru" xml:space="preserve">
     <value>Простая скользящая средняя (0) учитывает все значения периода с одинаковым весом. Линейно взвешенная средняя (3) придаёт больший вес последним значениям. При методах 4, 5, 7 и 8 сглаженная линия может опускаться ниже 0 или подниматься выше 100.</value>
   </data>
+  <data name="CrsOscillator.Name" xml:space="preserve">
+    <value>CRS Oscillator</value>
+  </data>
+  <data name="CrsOscillator.Name.en" xml:space="preserve">
+    <value>CRS Oscillator</value>
+  </data>
+  <data name="CrsOscillator.Name.ru" xml:space="preserve">
+    <value>Осциллятор CRS</value>
+  </data>
+  <data name="CrsOscillator.Description" xml:space="preserve">
+    <value>CRS combines three readings. Stochastic %K shows where the bar closed within the high–low range for the selected period. RSI compares average gains and losses in closing prices, and CCI measures how far typical price is from its average.</value>
+  </data>
+  <data name="CrsOscillator.Description.en" xml:space="preserve">
+    <value>CRS combines three readings. Stochastic %K shows where the bar closed within the high–low range for the selected period. RSI compares average gains and losses in closing prices, and CCI measures how far typical price is from its average.</value>
+  </data>
+  <data name="CrsOscillator.Description.ru" xml:space="preserve">
+    <value>CRS объединяет три показателя. Стохастик %K показывает, где закрылась свеча относительно минимума и максимума за выбранный период. RSI сравнивает средний рост и среднее падение цены закрытия, а CCI измеряет отклонение типичной цены от её среднего значения.</value>
+  </data>
+  <data name="CrsOscillator.Formula" xml:space="preserve">
+    <value>The block subtracts 50 from both RSI and %K. It weights the two differences and CCI, adds the results, and smooths the sum with a linearly weighted moving average. With the default settings, the main line starts on bar 33 and the signal line on bar 30.</value>
+  </data>
+  <data name="CrsOscillator.Formula.en" xml:space="preserve">
+    <value>The block subtracts 50 from both RSI and %K. It weights the two differences and CCI, adds the results, and smooths the sum with a linearly weighted moving average. With the default settings, the main line starts on bar 33 and the signal line on bar 30.</value>
+  </data>
+  <data name="CrsOscillator.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает 50 из RSI и из %K. Затем он умножает обе разности и CCI на их веса, складывает результаты и сглаживает сумму линейно взвешенной скользящей средней. По умолчанию основная линия начинается на 33-м баре, сигнальная — на 30-м.</value>
+  </data>
+  <data name="CrsOscillator.Meaning" xml:space="preserve">
+    <value>A CRS reading near zero can mean that the components offset each other. CCI can rise above 100 or fall below −100, so it can have a large effect even with a small weight.</value>
+  </data>
+  <data name="CrsOscillator.Meaning.en" xml:space="preserve">
+    <value>A CRS reading near zero can mean that the components offset each other. CCI can rise above 100 or fall below −100, so it can have a large effect even with a small weight.</value>
+  </data>
+  <data name="CrsOscillator.Meaning.ru" xml:space="preserve">
+    <value>Если CRS близок к нулю, вклады трёх индикаторов могут компенсировать друг друга. CCI может подняться выше 100 или опуститься ниже −100, поэтому даже при небольшом весе он может заметно повлиять на результат.</value>
+  </data>
+  <data name="CrsOscillator.Plot" xml:space="preserve">
+    <value>Plot CRS below the price chart. To compare the main and signal lines, connect a second instance to the same source and enable the signal line on that instance.</value>
+  </data>
+  <data name="CrsOscillator.Plot.en" xml:space="preserve">
+    <value>Plot CRS below the price chart. To compare the main and signal lines, connect a second instance to the same source and enable the signal line on that instance.</value>
+  </data>
+  <data name="CrsOscillator.Plot.ru" xml:space="preserve">
+    <value>Выведите CRS под графиком цены. Чтобы сравнить основную и сигнальную линии, подключите к тому же источнику второй экземпляр блока и включите в нём сигнальную линию.</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Name" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Name.en" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Name.ru" xml:space="preserve">
+    <value>Период CCI</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Description" xml:space="preserve">
+    <value>Number of bars used to average typical price and calculate its mean absolute deviation. The default is 21.</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to average typical price and calculate its mean absolute deviation. The default is 21.</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта средней типичной цены и среднего абсолютного отклонения. По умолчанию 21.</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Effect" xml:space="preserve">
+    <value>If typical price is the same on every bar in the period, CCI contributes zero. This is always the case with a period of 1.</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Effect.en" xml:space="preserve">
+    <value>If typical price is the same on every bar in the period, CCI contributes zero. This is always the case with a period of 1.</value>
+  </data>
+  <data name="CrsOscillator.CCIperiod.Effect.ru" xml:space="preserve">
+    <value>Если типичная цена одинакова на всех барах периода, вклад CCI равен нулю. При периоде 1 это условие выполняется всегда.</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Description" xml:space="preserve">
+    <value>Period for exponential smoothing of gains and losses in closing prices. The default is 21.</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Description.en" xml:space="preserve">
+    <value>Period for exponential smoothing of gains and losses in closing prices. The default is 21.</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Период экспоненциального сглаживания роста и падения цен закрытия. По умолчанию 21.</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Effect" xml:space="preserve">
+    <value>A shorter period gives the latest price change more influence on RSI. When average gains equal average losses, RSI is 50 and contributes zero.</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Effect.en" xml:space="preserve">
+    <value>A shorter period gives the latest price change more influence on RSI. When average gains equal average losses, RSI is 50 and contributes zero.</value>
+  </data>
+  <data name="CrsOscillator.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее на RSI влияет последнее изменение цены. Если средний рост равен среднему падению, RSI равен 50 и его вклад в сумму равен нулю.</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low. The default is 24.</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low. The default is 24.</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Description.ru" xml:space="preserve">
+    <value>Число баров, на которых блок ищет максимум и минимум цены. По умолчанию 24.</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Effect" xml:space="preserve">
+    <value>A period of 1 measures where the close falls within a single bar. The stochastic component contributes zero if the range is zero.</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Effect.en" xml:space="preserve">
+    <value>A period of 1 measures where the close falls within a single bar. The stochastic component contributes zero if the range is zero.</value>
+  </data>
+  <data name="CrsOscillator.StochK_period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок оценивает положение цены закрытия в пределах одной свечи. При нулевом диапазоне вклад стохастика равен нулю.</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Name" xml:space="preserve">
+    <value>CCI weight</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Name.en" xml:space="preserve">
+    <value>CCI weight</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Name.ru" xml:space="preserve">
+    <value>Вес CCI</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Description" xml:space="preserve">
+    <value>Multiplier for CCI. The default is 0.1.</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Description.en" xml:space="preserve">
+    <value>Multiplier for CCI. The default is 0.1.</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Description.ru" xml:space="preserve">
+    <value>Коэффициент при CCI. По умолчанию 0,1.</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Effect" xml:space="preserve">
+    <value>Raising the CCI weight by 0.1 reduces the stochastic weight by 0.1.</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Effect.en" xml:space="preserve">
+    <value>Raising the CCI weight by 0.1 reduces the stochastic weight by 0.1.</value>
+  </data>
+  <data name="CrsOscillator.CCIweight.Effect.ru" xml:space="preserve">
+    <value>Увеличение веса CCI на 0,1 уменьшает вес стохастика на 0,1.</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Name" xml:space="preserve">
+    <value>RSI weight</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Name.en" xml:space="preserve">
+    <value>RSI weight</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Name.ru" xml:space="preserve">
+    <value>Вес RSI</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Description" xml:space="preserve">
+    <value>Multiplier for RSI minus 50. The default is 0.1.</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Description.en" xml:space="preserve">
+    <value>Multiplier for RSI minus 50. The default is 0.1.</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Description.ru" xml:space="preserve">
+    <value>Коэффициент при разности между RSI и 50. По умолчанию 0,1.</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Effect" xml:space="preserve">
+    <value>The stochastic weight is one minus the sum of the RSI and CCI weights. If they add up to one, the block excludes the stochastic oscillator. If they add up to more than one, the stochastic weight is negative.</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Effect.en" xml:space="preserve">
+    <value>The stochastic weight is one minus the sum of the RSI and CCI weights. If they add up to one, the block excludes the stochastic oscillator. If they add up to more than one, the stochastic weight is negative.</value>
+  </data>
+  <data name="CrsOscillator.RSIweight.Effect.ru" xml:space="preserve">
+    <value>Чтобы найти вес стохастика, блок вычитает из единицы сумму весов RSI и CCI. Если сумма равна единице, блок исключает стохастик из расчёта. Если сумма больше единицы, вес стохастика отрицательный.</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Name" xml:space="preserve">
+    <value>Main line period</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Name.en" xml:space="preserve">
+    <value>Main line period</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Name.ru" xml:space="preserve">
+    <value>Период основной линии</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Description" xml:space="preserve">
+    <value>Number of values in the linearly weighted moving average for the main line. The default is 10.</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Description.en" xml:space="preserve">
+    <value>Number of values in the linearly weighted moving average for the main line. The default is 10.</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Description.ru" xml:space="preserve">
+    <value>Число значений в линейно взвешенной средней для основной линии. По умолчанию 10.</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Effect" xml:space="preserve">
+    <value>At 1, the main line shows the unsmoothed sum.</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Effect.en" xml:space="preserve">
+    <value>At 1, the main line shows the unsmoothed sum.</value>
+  </data>
+  <data name="CrsOscillator.FastMA.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 основная линия показывает сумму без сглаживания.</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Name" xml:space="preserve">
+    <value>Signal line period</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Name.en" xml:space="preserve">
+    <value>Signal line period</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Description" xml:space="preserve">
+    <value>Number of values in the linearly weighted moving average for the signal line. The default is 7.</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Description.en" xml:space="preserve">
+    <value>Number of values in the linearly weighted moving average for the signal line. The default is 7.</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Description.ru" xml:space="preserve">
+    <value>Число значений в линейно взвешенной средней для сигнальной линии. По умолчанию 7.</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Effect" xml:space="preserve">
+    <value>Both lines smooth the same sum. By default, the signal line has a shorter period, so it responds faster to changes in the sum.</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Effect.en" xml:space="preserve">
+    <value>Both lines smooth the same sum. By default, the signal line has a shorter period, so it responds faster to changes in the sum.</value>
+  </data>
+  <data name="CrsOscillator.SlowMA.Effect.ru" xml:space="preserve">
+    <value>Обе линии сглаживают одну и ту же сумму. По умолчанию период сигнальной линии короче, поэтому она быстрее реагирует на изменения суммы.</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Description" xml:space="preserve">
+    <value>Selects the output line. Off by default.</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Description.en" xml:space="preserve">
+    <value>Selects the output line. Off by default.</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Description.ru" xml:space="preserve">
+    <value>Выбор линии на выходе блока. По умолчанию выключено.</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Effect" xml:space="preserve">
+    <value>Turn this on to output the signal line instead of the main line.</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Effect.en" xml:space="preserve">
+    <value>Turn this on to output the signal line instead of the main line.</value>
+  </data>
+  <data name="CrsOscillator.SignalLine.Effect.ru" xml:space="preserve">
+    <value>Включите, чтобы получить сигнальную линию вместо основной.</value>
+  </data>
 </root>

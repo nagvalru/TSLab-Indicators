@@ -124,6 +124,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [ATR as a Percentage of the Bar Midpoint](Indicators/AtrPercent/AtrPercent.cs) lets you compare volatility across instruments that trade at different prices.
 - [Camarilla Levels](Indicators/Camarilla/Camarilla.cs) help you see whether price held above a level calculated from the previous day’s prices.
 - The [Choppy Market Index (CMI)](Indicators/ChoppyMarketIndex/ChoppyMarketIndex.cs) shows how far the price has moved from its starting level relative to the price range.
+- The [CRS Oscillator](Indicators/CrsOscillator/CrsOscillator.cs) combines CCI, RSI and stochastic %K in a single smoothed line.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
