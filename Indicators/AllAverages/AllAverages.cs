@@ -238,10 +238,41 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
     private static double[] Regularized(IList<double> x, int n, double lambda)
     {
         var y = new double[x.Count];
-        double k = 2.0 / (n + 1.0);
+        // Keep the original seed on each uninterrupted segment. Writing the
+        // recurrence as a change preserves a constant price exactly.
+        int seed = Math.Max(4, n), start = 0;
+        double alpha = 2.0 / (n + 1.0);
+        double divisor = 1.0 + lambda;
         for (int i = 0; i < y.Length; i++)
-            y[i] = i < n || i <= 3 ? x[i] :
-                (y[i - 1] * (1 + 2 * lambda) + k * (x[i] - y[i - 1]) - lambda * y[i - 2]) / (1 + lambda);
+        {
+            double price = x[i];
+            if (!double.IsFinite(price))
+            {
+                y[i] = double.NaN;
+                start = i + 1;
+                continue;
+            }
+            if (i - start < seed || (n == 1 && lambda == 0))
+            {
+                y[i] = price;
+                continue;
+            }
+            double last = y[i - 1], prior = y[i - 2];
+            double change = (alpha * (price - last) + lambda * (last - prior)) / divisor;
+            y[i] = last + change;
+            if (double.IsFinite(y[i])) continue;
+
+            // An intermediate difference may overflow even for a finite result.
+            double scale = Math.Max(Math.Abs(price), Math.Max(Math.Abs(last), Math.Abs(prior)));
+            double normalized = (alpha * (price / scale) + (1 + 2 * lambda - alpha) * (last / scale)
+                                 - lambda * (prior / scale)) / divisor;
+            y[i] = normalized * scale;
+            if (!double.IsFinite(y[i]))
+            {
+                y[i] = double.NaN;
+                start = i + 1;
+            }
+        }
         return y;
     }
 

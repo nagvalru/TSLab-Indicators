@@ -523,6 +523,63 @@ static double[] Reference17(double[] data, int length)
     }
 }
 
+static double[] Reference11(double[] data, int length, double lambda)
+{
+    // Use the three direct coefficients with decimal arithmetic.
+    int n = Math.Max(1, length);
+    decimal l = (decimal)lambda, a = 2m / (n + 1m);
+    var result = new double[data.Length];
+    decimal prev = 0, prior = 0;
+    int count = 0;
+    for (int i = 0; i < data.Length; i++)
+    {
+        if (!double.IsFinite(data[i]))
+        {
+            result[i] = double.NaN;
+            count = 0;
+            continue;
+        }
+        decimal x = (decimal)data[i];
+        decimal value = count < Math.Max(4, n) ? x :
+            (a * x + (1 + 2 * l - a) * prev - l * prior) / (1 + l);
+        prior = prev;
+        prev = value;
+        result[i] = (double)value;
+        count++;
+    }
+    return result;
+}
+
+{
+    var rema = new AllAverages { MAType = 11, MaPeriod = 3, MaParam1 = .5 };
+    double[] jump11 = [50, 50, 50, 50, 59, 50, 50];
+    var impulse = rema.Execute(jump11);
+    Near(impulse[4], 53);
+    Near(impulse[5], 53);
+    Near(impulse[6], 52);
+    var interrupted = prices.Take(70).Concat([double.NaN, double.PositiveInfinity])
+        .Concat(prices).Concat([double.NegativeInfinity]).Concat(jump11).ToArray();
+    foreach (int n in Enumerable.Range(1, 30).Concat([50, 100, 200, int.MaxValue]))
+    foreach (double l in new[] { 0, .1, .5, .99, 1, 10 })
+    {
+        rema.MaPeriod = n;
+        rema.MaParam1 = l;
+        var line = rema.Execute(interrupted);
+        var expected = Reference11(interrupted, n, l);
+        for (int i = 0; i < line.Count; i++) Near(line[i], expected[i]);
+        Check(line.Skip(72).Take(prices.Length).SequenceEqual(rema.Execute(prices)), "REMA restarts after gap");
+        Check(rema.Execute(Enumerable.Repeat(50000.3, 500).ToArray()).All(y => y == 50000.3), "REMA constant");
+        foreach (int size in new[] { 0, 1, 2, 4, 5, 14, 15, 16, 70, 71, 72, 73, 100, 399 })
+            Check(line.Take(size).SequenceEqual(rema.Execute(interrupted[..size])), "REMA prefix");
+    }
+    rema.MaPeriod = 1;
+    rema.MaParam1 = 0;
+    Check(rema.Execute(prices).SequenceEqual(prices), "REMA identity at period one and lambda zero");
+    rema.MaPeriod = 3;
+    double m = double.MaxValue;
+    Near(rema.Execute([m, m, m, m, -m])[4], 0);
+}
+
 if (args.Length != 0)
 {
     var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
@@ -547,6 +604,12 @@ if (args.Length != 0)
             || samples[key].Any(v => !double.IsFinite(v))))
         {
             var expected = Reference14(samples[key], block.MaParam1);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
+        if (block.MAType == 11 && samples[key].Any(v => !double.IsFinite(v)))
+        {
+            var expected = Reference11(samples[key], block.MaPeriod, block.MaParam1);
             for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
             continue;
         }
