@@ -9276,4 +9276,76 @@
   <data name="TwoPoleButterworthFilter.CutoffPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем плавнее обычно идёт линия и тем позже она меняет направление. При меньшем периоде линия обычно быстрее реагирует даже на короткие отскоки.</value>
   </data>
+  <data name="UllMA.Name" xml:space="preserve">
+    <value>Ultra Low Lag Moving Average (ULLMA)</value>
+  </data>
+  <data name="UllMA.Name.en" xml:space="preserve">
+    <value>Ultra Low Lag Moving Average (ULLMA)</value>
+  </data>
+  <data name="UllMA.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя с малым запаздыванием (ULLMA)</value>
+  </data>
+  <data name="UllMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. ULLMA smooths out fluctuations and tracks the price closely during a steady rise or decline.</value>
+  </data>
+  <data name="UllMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. ULLMA smooths out fluctuations and tracks the price closely during a steady rise or decline.</value>
+  </data>
+  <data name="UllMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Скользящая средняя ULLMA сглаживает колебания и при равномерном росте или снижении следует за ценой с небольшим запаздыванием.</value>
+  </data>
+  <data name="UllMA.Formula" xml:space="preserve">
+    <value>The block returns the input values for the first 38 bars. From bar 39 onward, it multiplies the current value and the previous 38 values by their weights and adds the products. The weights sum to one. Some are negative.</value>
+  </data>
+  <data name="UllMA.Formula.en" xml:space="preserve">
+    <value>The block returns the input values for the first 38 bars. From bar 39 onward, it multiplies the current value and the previous 38 values by their weights and adds the products. The weights sum to one. Some are negative.</value>
+  </data>
+  <data name="UllMA.Formula.ru" xml:space="preserve">
+    <value>На первых 38 барах блок возвращает входные значения. С 39-го бара он умножает текущее и 38 предыдущих значений на их веса и складывает результаты. Сумма весов равна единице. Часть весов отрицательна.</value>
+  </data>
+  <data name="UllMA.Meaning" xml:space="preserve">
+    <value>Because some weights are negative, the line can fall below all 39 closing prices after a sharp drop. If a candle closes above the line, compare its close with the previous close. The price may have kept falling while the average fell even faster.</value>
+  </data>
+  <data name="UllMA.Meaning.en" xml:space="preserve">
+    <value>Because some weights are negative, the line can fall below all 39 closing prices after a sharp drop. If a candle closes above the line, compare its close with the previous close. The price may have kept falling while the average fell even faster.</value>
+  </data>
+  <data name="UllMA.Meaning.ru" xml:space="preserve">
+    <value>Из-за отрицательных весов после резкого падения линия может опуститься ниже всех 39 цен закрытия. Если свеча закрылась выше линии, сравните цены закрытия двух последних свечей. Возможно, цена продолжила падать, а линия ULLMA опустилась ещё быстрее.</value>
+  </data>
+  <data name="UllMA.Plot" xml:space="preserve">
+    <value>If you use closing prices, plot ULLMA on the same scale as the candles. If any of the 39 values is missing, the calculation resumes once 39 consecutive values are available again.</value>
+  </data>
+  <data name="UllMA.Plot.en" xml:space="preserve">
+    <value>If you use closing prices, plot ULLMA on the same scale as the candles. If any of the 39 values is missing, the calculation resumes once 39 consecutive values are available again.</value>
+  </data>
+  <data name="UllMA.Plot.ru" xml:space="preserve">
+    <value>Для цен закрытия выведите линию ULLMA на одну шкалу со свечами. Если среди последних 39 значений есть пропуск, расчёт возобновится, когда блок получит 39 значений подряд без пропусков.</value>
+  </data>
+  <data name="UllMA.Type.Name" xml:space="preserve">
+    <value>Filter type</value>
+  </data>
+  <data name="UllMA.Type.Name.en" xml:space="preserve">
+    <value>Filter type</value>
+  </data>
+  <data name="UllMA.Type.Name.ru" xml:space="preserve">
+    <value>Тип фильтра</value>
+  </data>
+  <data name="UllMA.Type.Description" xml:space="preserve">
+    <value>Choose one of four sets of weights. Enter a whole number from 0 to 3. The default is 1. All four types use 39 values.</value>
+  </data>
+  <data name="UllMA.Type.Description.en" xml:space="preserve">
+    <value>Choose one of four sets of weights. Enter a whole number from 0 to 3. The default is 1. All four types use 39 values.</value>
+  </data>
+  <data name="UllMA.Type.Description.ru" xml:space="preserve">
+    <value>Выберите один из четырёх наборов весов. Допустимы целые числа от 0 до 3. По умолчанию выбран тип 1. Во всех случаях блок использует 39 значений.</value>
+  </data>
+  <data name="UllMA.Type.Effect" xml:space="preserve">
+    <value>Higher type numbers give the latest value more weight. Its weight is about 19% for type 0 and 67% for type 3. If the closing price jumps after 39 identical closes, the line moves more on that bar with type 3 than with type 0.</value>
+  </data>
+  <data name="UllMA.Type.Effect.en" xml:space="preserve">
+    <value>Higher type numbers give the latest value more weight. Its weight is about 19% for type 0 and 67% for type 3. If the closing price jumps after 39 identical closes, the line moves more on that bar with type 3 than with type 0.</value>
+  </data>
+  <data name="UllMA.Type.Effect.ru" xml:space="preserve">
+    <value>Чем больше номер типа, тем сильнее на линию влияет последнее значение. При типе 0 его вес около 19 %, при типе 3 — около 67 %. Если 39 свечей подряд закрылись по одной цене, а на следующей свече цена резко изменилась, линия ULLMA на этой свече сдвинется сильнее при типе 3, чем при типе 0.</value>
+  </data>
 </root>
