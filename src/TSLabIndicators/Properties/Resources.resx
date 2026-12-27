@@ -8169,4 +8169,130 @@
   <data name="NRMA.Smooth.Effect.ru" xml:space="preserve">
     <value>При большем периоде линия становится плавнее и может позже повернуть. На первых барах блок усредняет доступные значения.</value>
   </data>
+  <data name="OMA.Name" xml:space="preserve">
+    <value>One More Average (OMA)</value>
+  </data>
+  <data name="OMA.Name.en" xml:space="preserve">
+    <value>One More Average (OMA)</value>
+  </data>
+  <data name="OMA.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя OMA</value>
+  </data>
+  <data name="OMA.Description" xml:space="preserve">
+    <value>One More Average (OMA) smooths a series of numbers. Connect closing prices to see how the average responds to a price move.</value>
+  </data>
+  <data name="OMA.Description.en" xml:space="preserve">
+    <value>One More Average (OMA) smooths a series of numbers. Connect closing prices to see how the average responds to a price move.</value>
+  </data>
+  <data name="OMA.Description.ru" xml:space="preserve">
+    <value>Скользящая средняя OMA сглаживает числовой ряд. Чтобы увидеть, как она реагирует на изменение цены, подключите к входу цены закрытия.</value>
+  </data>
+  <data name="OMA.Formula" xml:space="preserve">
+    <value>The block smooths the series in three stages. At each stage, it calculates an exponential moving average (EMA) of the input and then an EMA of that first EMA. It subtracts the second EMA from the first and adds half the difference to the first EMA. The output of each of the first two stages becomes the input to the next.</value>
+  </data>
+  <data name="OMA.Formula.en" xml:space="preserve">
+    <value>The block smooths the series in three stages. At each stage, it calculates an exponential moving average (EMA) of the input and then an EMA of that first EMA. It subtracts the second EMA from the first and adds half the difference to the first EMA. The output of each of the first two stages becomes the input to the next.</value>
+  </data>
+  <data name="OMA.Formula.ru" xml:space="preserve">
+    <value>Блок сглаживает ряд в три этапа. На каждом этапе он рассчитывает экспоненциальную скользящую среднюю по входным значениям и тем же способом сглаживает полученный ряд. Затем блок вычитает вторую скользящую среднюю из первой и прибавляет половину разности к первой скользящей средней. Результат каждого из первых двух этапов поступает на следующий.</value>
+  </data>
+  <data name="OMA.Meaning" xml:space="preserve">
+    <value>You can adjust how quickly the line responds without changing the period. A faster line can turn sooner when the price changes direction, but it also reacts more often to brief pullbacks.</value>
+  </data>
+  <data name="OMA.Meaning.en" xml:space="preserve">
+    <value>You can adjust how quickly the line responds without changing the period. A faster line can turn sooner when the price changes direction, but it also reacts more often to brief pullbacks.</value>
+  </data>
+  <data name="OMA.Meaning.ru" xml:space="preserve">
+    <value>Вы можете менять скорость реакции линии, сохраняя один и тот же период. Быстрая линия может раньше повернуть вслед за ценой, но чаще реагирует и на короткие откаты.</value>
+  </data>
+  <data name="OMA.Plot" xml:space="preserve">
+    <value>Connect the same closing prices to two OMA blocks. Leave the period at 15 on both and increase the speed on one. Plot both lines on the price chart and compare how they respond to brief pullbacks.</value>
+  </data>
+  <data name="OMA.Plot.en" xml:space="preserve">
+    <value>Connect the same closing prices to two OMA blocks. Leave the period at 15 on both and increase the speed on one. Plot both lines on the price chart and compare how they respond to brief pullbacks.</value>
+  </data>
+  <data name="OMA.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд цен закрытия к двум блокам OMA. Оставьте период 15 в обоих блоках и увеличьте скорость в одном из них. Выведите обе линии на график цены и сравните, как они реагируют на короткие откаты.</value>
+  </data>
+  <data name="OMA.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="OMA.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="OMA.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="OMA.Length.Description" xml:space="preserve">
+    <value>Base period in bars. Enter an integer from 1 to 50. The default is 15.</value>
+  </data>
+  <data name="OMA.Length.Description.en" xml:space="preserve">
+    <value>Base period in bars. Enter an integer from 1 to 50. The default is 15.</value>
+  </data>
+  <data name="OMA.Length.Description.ru" xml:space="preserve">
+    <value>Базовый период в барах. Введите целое число от 1 до 50. По умолчанию 15.</value>
+  </data>
+  <data name="OMA.Length.Effect" xml:space="preserve">
+    <value>When Adaptive period is off, increasing the period makes the line respond more slowly to changes in the input. With a period of 1, the block returns the input series regardless of the other settings.</value>
+  </data>
+  <data name="OMA.Length.Effect.en" xml:space="preserve">
+    <value>When Adaptive period is off, increasing the period makes the line respond more slowly to changes in the input. With a period of 1, the block returns the input series regardless of the other settings.</value>
+  </data>
+  <data name="OMA.Length.Effect.ru" xml:space="preserve">
+    <value>Если флажок «Адаптивный период» снят, увеличение периода замедляет реакцию линии на изменения входного ряда. При периоде 1 блок повторяет входной ряд независимо от настроек.</value>
+  </data>
+  <data name="OMA.Speed.Name" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="OMA.Speed.Name.en" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="OMA.Speed.Name.ru" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="OMA.Speed.Description" xml:space="preserve">
+    <value>Response speed. Enter a value from −1.5 to 10 in steps of 0.1. The default is 0.5.</value>
+  </data>
+  <data name="OMA.Speed.Description.en" xml:space="preserve">
+    <value>Response speed. Enter a value from −1.5 to 10 in steps of 0.1. The default is 0.5.</value>
+  </data>
+  <data name="OMA.Speed.Description.ru" xml:space="preserve">
+    <value>Скорость реакции линии OMA. Введите число от −1,5 до 10 с шагом 0,1. По умолчанию 0,5.</value>
+  </data>
+  <data name="OMA.Speed.Effect" xml:space="preserve">
+    <value>A higher speed gives the latest value more weight at each smoothing step. Speed has no effect when the period is 1.</value>
+  </data>
+  <data name="OMA.Speed.Effect.en" xml:space="preserve">
+    <value>A higher speed gives the latest value more weight at each smoothing step. Speed has no effect when the period is 1.</value>
+  </data>
+  <data name="OMA.Speed.Effect.ru" xml:space="preserve">
+    <value>Чем выше скорость, тем больший вес получает новое значение при сглаживании. При периоде 1 скорость не влияет на результат.</value>
+  </data>
+  <data name="OMA.ERadaptive.Name" xml:space="preserve">
+    <value>Adaptive period</value>
+  </data>
+  <data name="OMA.ERadaptive.Name.en" xml:space="preserve">
+    <value>Adaptive period</value>
+  </data>
+  <data name="OMA.ERadaptive.Name.ru" xml:space="preserve">
+    <value>Адаптивный период</value>
+  </data>
+  <data name="OMA.ERadaptive.Description" xml:space="preserve">
+    <value>Select this option to recalculate the period on each bar. By default the period stays fixed.</value>
+  </data>
+  <data name="OMA.ERadaptive.Description.en" xml:space="preserve">
+    <value>Select this option to recalculate the period on each bar. By default the period stays fixed.</value>
+  </data>
+  <data name="OMA.ERadaptive.Description.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы блок пересчитывал период на каждом баре. По умолчанию период постоянный.</value>
+  </data>
+  <data name="OMA.ERadaptive.Effect" xml:space="preserve">
+    <value>The block divides the absolute change over the lookback interval by the sum of the absolute differences between each intermediate value and the current value. It adds 10⁻¹¹ to the sum to avoid dividing by zero. Once the full interval is available, a higher ratio gives a longer period and a slower response.</value>
+  </data>
+  <data name="OMA.ERadaptive.Effect.en" xml:space="preserve">
+    <value>The block divides the absolute change over the lookback interval by the sum of the absolute differences between each intermediate value and the current value. It adds 10⁻¹¹ to the sum to avoid dividing by zero. Once the full interval is available, a higher ratio gives a longer period and a slower response.</value>
+  </data>
+  <data name="OMA.ERadaptive.Effect.ru" xml:space="preserve">
+    <value>Блок делит модуль изменения за расчётный интервал на сумму модулей отклонений промежуточных значений от текущего. Чтобы избежать деления на ноль, блок добавляет к сумме 10⁻¹¹. Когда данных хватает на весь интервал, рост этого отношения удлиняет период и замедляет реакцию линии OMA.</value>
+  </data>
 </root>
