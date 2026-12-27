@@ -9645,4 +9645,157 @@
   <data name="XMaChange.FilterSize.Effect.ru" xml:space="preserve">
     <value>Чем выше порог, тем дольше линия может оставаться на одном уровне. При пороге 5 блок учитывает изменение ровно на 5.</value>
   </data>
+  <data name="XMaSlope.Name" xml:space="preserve">
+    <value>Moving Average Slope</value>
+  </data>
+  <data name="XMaSlope.Name.en" xml:space="preserve">
+    <value>Moving Average Slope</value>
+  </data>
+  <data name="XMaSlope.Name.ru" xml:space="preserve">
+    <value>Наклон скользящей средней</value>
+  </data>
+  <data name="XMaSlope.Description" xml:space="preserve">
+    <value>Connect the output of a moving average. The block shows how far the average has risen or fallen over the selected number of bars. Use the threshold to filter out small moves.</value>
+  </data>
+  <data name="XMaSlope.Description.en" xml:space="preserve">
+    <value>Connect the output of a moving average. The block shows how far the average has risen or fallen over the selected number of bars. Use the threshold to filter out small moves.</value>
+  </data>
+  <data name="XMaSlope.Description.ru" xml:space="preserve">
+    <value>Подключите выход скользящей средней. Блок показывает, на сколько она выросла или снизилась за выбранное число баров. Порог позволяет пропустить слабые движения.</value>
+  </data>
+  <data name="XMaSlope.Formula" xml:space="preserve">
+    <value>The block subtracts the value of the average N bars ago from its current value. If the absolute difference is at or below the threshold, the block replaces it with zero. Each series starts with N zeros, including after a gap. Optional JMA smoothing applies to the resulting series.</value>
+  </data>
+  <data name="XMaSlope.Formula.en" xml:space="preserve">
+    <value>The block subtracts the value of the average N bars ago from its current value. If the absolute difference is at or below the threshold, the block replaces it with zero. Each series starts with N zeros, including after a gap. Optional JMA smoothing applies to the resulting series.</value>
+  </data>
+  <data name="XMaSlope.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает из текущего значения средней её значение N баров назад. Если модуль разности не превышает порога, блок заменяет разность нулём. В начале ряда и после пропуска блок выдаёт N нулей. Если включить сглаживание, блок применит JMA к полученному ряду.</value>
+  </data>
+  <data name="XMaSlope.Meaning" xml:space="preserve">
+    <value>Without smoothing, a positive value indicates a rise and a negative value indicates a decline. With a threshold of 3, a move of exactly 3 in either direction gives zero. Smoothing can delay a change of sign.</value>
+  </data>
+  <data name="XMaSlope.Meaning.en" xml:space="preserve">
+    <value>Without smoothing, a positive value indicates a rise and a negative value indicates a decline. With a threshold of 3, a move of exactly 3 in either direction gives zero. Smoothing can delay a change of sign.</value>
+  </data>
+  <data name="XMaSlope.Meaning.ru" xml:space="preserve">
+    <value>Без сглаживания положительное значение означает рост средней, отрицательное — снижение. При пороге 3 изменение ровно на 3 в любую сторону даёт ноль. После сглаживания знак может измениться позже.</value>
+  </data>
+  <data name="XMaSlope.Plot" xml:space="preserve">
+    <value>Plot the moving average on the price chart and its slope as a histogram in a separate pane with a zero line.</value>
+  </data>
+  <data name="XMaSlope.Plot.en" xml:space="preserve">
+    <value>Plot the moving average on the price chart and its slope as a histogram in a separate pane with a zero line.</value>
+  </data>
+  <data name="XMaSlope.Plot.ru" xml:space="preserve">
+    <value>Выведите скользящую среднюю на график цены, а её наклон — на отдельную гистограмму с нулевой линией.</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Name" xml:space="preserve">
+    <value>Bars to compare</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Name.en" xml:space="preserve">
+    <value>Bars to compare</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Name.ru" xml:space="preserve">
+    <value>Число баров</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Description" xml:space="preserve">
+    <value>How many bars to look back for the comparison. The range is 1 to 10. The default is 1.</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Description.en" xml:space="preserve">
+    <value>How many bars to look back for the comparison. The range is 1 to 10. The default is 1.</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Description.ru" xml:space="preserve">
+    <value>Расстояние в барах между двумя значениями средней. От 1 до 10, по умолчанию 1.</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Effect" xml:space="preserve">
+    <value>A setting of 5 gives the full change over five bars. The block does not divide the change by five.</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Effect.en" xml:space="preserve">
+    <value>A setting of 5 gives the full change over five bars. The block does not divide the change by five.</value>
+  </data>
+  <data name="XMaSlope.BarsNumber.Effect.ru" xml:space="preserve">
+    <value>При значении 5 блок показывает всё изменение за пять баров. Он не делит его на пять.</value>
+  </data>
+  <data name="XMaSlope.Sense.Name" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="XMaSlope.Sense.Name.en" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="XMaSlope.Sense.Name.ru" xml:space="preserve">
+    <value>Порог</value>
+  </data>
+  <data name="XMaSlope.Sense.Description" xml:space="preserve">
+    <value>The threshold uses the same units as the input series. The range is 0 to 20 in steps of 0.1. The default is 3.</value>
+  </data>
+  <data name="XMaSlope.Sense.Description.en" xml:space="preserve">
+    <value>The threshold uses the same units as the input series. The range is 0 to 20 in steps of 0.1. The default is 3.</value>
+  </data>
+  <data name="XMaSlope.Sense.Description.ru" xml:space="preserve">
+    <value>Величина в единицах входного ряда. От 0 до 20 с шагом 0,1. По умолчанию 3.</value>
+  </data>
+  <data name="XMaSlope.Sense.Effect" xml:space="preserve">
+    <value>At zero, every change counts. A higher threshold replaces more differences with zero before smoothing.</value>
+  </data>
+  <data name="XMaSlope.Sense.Effect.en" xml:space="preserve">
+    <value>At zero, every change counts. A higher threshold replaces more differences with zero before smoothing.</value>
+  </data>
+  <data name="XMaSlope.Sense.Effect.ru" xml:space="preserve">
+    <value>При нулевом пороге блок учитывает любое изменение. Чем выше порог, тем больше разностей блок заменяет нулём до сглаживания.</value>
+  </data>
+  <data name="XMaSlope.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="XMaSlope.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="XMaSlope.Smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="XMaSlope.Smooth.Description" xml:space="preserve">
+    <value>The JMA period in bars, from 0 to 20. The default is 0, which turns smoothing off.</value>
+  </data>
+  <data name="XMaSlope.Smooth.Description.en" xml:space="preserve">
+    <value>The JMA period in bars, from 0 to 20. The default is 0, which turns smoothing off.</value>
+  </data>
+  <data name="XMaSlope.Smooth.Description.ru" xml:space="preserve">
+    <value>Период JMA в барах от 0 до 20. По умолчанию 0, сглаживание выключено.</value>
+  </data>
+  <data name="XMaSlope.Smooth.Effect" xml:space="preserve">
+    <value>With a positive period, JMA leaves the first 60 bars plus the selected period unchanged. It then smooths the fluctuations. A bar may still appear on the histogram even when the current change falls within the threshold.</value>
+  </data>
+  <data name="XMaSlope.Smooth.Effect.en" xml:space="preserve">
+    <value>With a positive period, JMA leaves the first 60 bars plus the selected period unchanged. It then smooths the fluctuations. A bar may still appear on the histogram even when the current change falls within the threshold.</value>
+  </data>
+  <data name="XMaSlope.Smooth.Effect.ru" xml:space="preserve">
+    <value>При периоде 7 JMA оставляет первые 67 значений без изменений (60 плюс период сглаживания). Даже если текущее изменение по модулю не превышает порога, на гистограмме может остаться столбик.</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Name" xml:space="preserve">
+    <value>Smoothing phase</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Name.en" xml:space="preserve">
+    <value>Smoothing phase</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Name.ru" xml:space="preserve">
+    <value>Фаза сглаживания</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Description" xml:space="preserve">
+    <value>The JMA phase ranges from −100 to 100. The default is 0.</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Description.en" xml:space="preserve">
+    <value>The JMA phase ranges from −100 to 100. The default is 0.</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Description.ru" xml:space="preserve">
+    <value>Фаза JMA от −100 до 100. По умолчанию 0.</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Effect" xml:space="preserve">
+    <value>A higher phase gives the previous move more influence on JMA. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Effect.en" xml:space="preserve">
+    <value>A higher phase gives the previous move more influence on JMA. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="XMaSlope.SmoothPhase.Effect.ru" xml:space="preserve">
+    <value>Чем выше фаза, тем сильнее JMA учитывает предыдущее движение. При выключенном сглаживании фаза на результат не влияет.</value>
+  </data>
 </root>
