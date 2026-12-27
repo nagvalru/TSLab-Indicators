@@ -9897,4 +9897,157 @@
   <data name="ErrorCorrectingEma.GainLimit.Effect.ru" xml:space="preserve">
     <value>При значении 50 блок выбирает коэффициент от −5 до +5 с шагом 0,1. Чем шире диапазон, тем сильнее EC может отреагировать на короткое движение цены.</value>
   </data>
+  <data name="AccelerationBands.Name" xml:space="preserve">
+    <value>Acceleration Bands</value>
+  </data>
+  <data name="AccelerationBands.Name.en" xml:space="preserve">
+    <value>Acceleration Bands</value>
+  </data>
+  <data name="AccelerationBands.Name.ru" xml:space="preserve">
+    <value>Полосы ускорения</value>
+  </data>
+  <data name="AccelerationBands.Description" xml:space="preserve">
+    <value>Connect an instrument source. The block plots one band. It averages bar highs for the upper band or bar lows for the lower band. Before averaging, it adjusts each price based on the range of that bar.</value>
+  </data>
+  <data name="AccelerationBands.Description.en" xml:space="preserve">
+    <value>Connect an instrument source. The block plots one band. It averages bar highs for the upper band or bar lows for the lower band. Before averaging, it adjusts each price based on the range of that bar.</value>
+  </data>
+  <data name="AccelerationBands.Description.ru" xml:space="preserve">
+    <value>Подключите источник инструмента. Блок строит одну границу канала. Для верхней границы он усредняет максимумы свечей, для нижней — минимумы. Перед усреднением блок корректирует каждую цену с учётом размаха свечи.</value>
+  </data>
+  <data name="AccelerationBands.Formula" xml:space="preserve">
+    <value>Let H and L be the high and low of a bar. To calculate k, the block multiplies the range H − L by the width factor and divides the result by (H + L) / 2. It averages H × (1 + k) for the upper band and L × (1 − k) for the lower band. If H + L is zero or negligible relative to the prices themselves, the block uses k = 0.</value>
+  </data>
+  <data name="AccelerationBands.Formula.en" xml:space="preserve">
+    <value>Let H and L be the high and low of a bar. To calculate k, the block multiplies the range H − L by the width factor and divides the result by (H + L) / 2. It averages H × (1 + k) for the upper band and L × (1 − k) for the lower band. If H + L is zero or negligible relative to the prices themselves, the block uses k = 0.</value>
+  </data>
+  <data name="AccelerationBands.Formula.ru" xml:space="preserve">
+    <value>Пусть H и L — максимум и минимум свечи. Чтобы получить коэффициент k, блок умножает размах свечи H − L на множитель ширины и делит результат на (H + L) / 2. Для верхней границы блок усредняет H × (1 + k), для нижней — L × (1 − k). Если сумма H и L равна нулю или пренебрежимо мала по сравнению с самими ценами, блок принимает k равным нулю.</value>
+  </data>
+  <data name="AccelerationBands.Meaning" xml:space="preserve">
+    <value>If a bar closes above the upper band, check whether the next bar also closes above it. By then, the price may be back inside the channel or much of the upward move may be over.</value>
+  </data>
+  <data name="AccelerationBands.Meaning.en" xml:space="preserve">
+    <value>If a bar closes above the upper band, check whether the next bar also closes above it. By then, the price may be back inside the channel or much of the upward move may be over.</value>
+  </data>
+  <data name="AccelerationBands.Meaning.ru" xml:space="preserve">
+    <value>Если свеча закрылась выше верхней границы, проверьте, закроется ли следующая свеча выше этой линии. За это время цена может вернуться в канал или пройти значительную часть пути вверх.</value>
+  </data>
+  <data name="AccelerationBands.Plot" xml:space="preserve">
+    <value>Connect two copies of the block to the same source. Set BandMode to 1 for the upper band and 2 for the lower band. Link the average period (MaPeriod), average type (MaMode), and width factor (Factor) across the two blocks. Plot both lines on the price chart.</value>
+  </data>
+  <data name="AccelerationBands.Plot.en" xml:space="preserve">
+    <value>Connect two copies of the block to the same source. Set BandMode to 1 for the upper band and 2 for the lower band. Link the average period (MaPeriod), average type (MaMode), and width factor (Factor) across the two blocks. Plot both lines on the price chart.</value>
+  </data>
+  <data name="AccelerationBands.Plot.ru" xml:space="preserve">
+    <value>Подключите два блока к одному источнику. В поле BandMode задайте 1 для верхней границы и 2 для нижней. Свяжите у обоих блоков период средней (MaPeriod), метод усреднения (MaMode) и множитель ширины (Factor). Выведите обе линии на график цены.</value>
+  </data>
+  <data name="AccelerationBands.Factor.Name" xml:space="preserve">
+    <value>Width factor</value>
+  </data>
+  <data name="AccelerationBands.Factor.Name.en" xml:space="preserve">
+    <value>Width factor</value>
+  </data>
+  <data name="AccelerationBands.Factor.Name.ru" xml:space="preserve">
+    <value>Множитель ширины</value>
+  </data>
+  <data name="AccelerationBands.Factor.Description" xml:space="preserve">
+    <value>The block divides the bar’s range by the midpoint between its high and low, then multiplies the result by this factor. Values range from 1 to 3 in steps of 0.1. The default is 2.</value>
+  </data>
+  <data name="AccelerationBands.Factor.Description.en" xml:space="preserve">
+    <value>The block divides the bar’s range by the midpoint between its high and low, then multiplies the result by this factor. Values range from 1 to 3 in steps of 0.1. The default is 2.</value>
+  </data>
+  <data name="AccelerationBands.Factor.Description.ru" xml:space="preserve">
+    <value>Блок умножает размах свечи на заданный множитель и делит результат на среднее арифметическое максимума и минимума свечи. От 1 до 3 с шагом 0,1. По умолчанию 2.</value>
+  </data>
+  <data name="AccelerationBands.Factor.Effect" xml:space="preserve">
+    <value>A larger factor generally widens the channel, so fewer bars close outside it.</value>
+  </data>
+  <data name="AccelerationBands.Factor.Effect.en" xml:space="preserve">
+    <value>A larger factor generally widens the channel, so fewer bars close outside it.</value>
+  </data>
+  <data name="AccelerationBands.Factor.Effect.ru" xml:space="preserve">
+    <value>Чем больше множитель, тем шире обычно канал и тем реже цена закрывается за его границами.</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Description" xml:space="preserve">
+    <value>Select the band to plot. The default is 1.</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Description.en" xml:space="preserve">
+    <value>Select the band to plot. The default is 1.</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Description.ru" xml:space="preserve">
+    <value>Выберите границу канала. По умолчанию 1.</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Effect" xml:space="preserve">
+    <value>Select 1 for the upper band or 2 for the lower band.</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Effect.en" xml:space="preserve">
+    <value>Select 1 for the upper band or 2 for the lower band.</value>
+  </data>
+  <data name="AccelerationBands.BandMode.Effect.ru" xml:space="preserve">
+    <value>При значении 1 блок выводит верхнюю границу, при 2 — нижнюю.</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Name" xml:space="preserve">
+    <value>Average type</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Name.en" xml:space="preserve">
+    <value>Average type</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Name.ru" xml:space="preserve">
+    <value>Метод усреднения</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Description" xml:space="preserve">
+    <value>Smoothing method. 0 = SMA, 1 = EMA, 2 = Wilder’s smoothing (SMMA), 3 = WMA, 4 = LSMA, 5 = REMA, 6 = SineWMA, 7 = ZLEMA, 8 = HMA. The default is 2.</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Description.en" xml:space="preserve">
+    <value>Smoothing method. 0 = SMA, 1 = EMA, 2 = Wilder’s smoothing (SMMA), 3 = WMA, 4 = LSMA, 5 = REMA, 6 = SineWMA, 7 = ZLEMA, 8 = HMA. The default is 2.</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Description.ru" xml:space="preserve">
+    <value>Метод сглаживания границы. 0 — SMA, 1 — EMA, 2 — SMMA по Уайлдеру, 3 — WMA, 4 — LSMA, 5 — REMA, 6 — SineWMA, 7 — ZLEMA, 8 — HMA. По умолчанию 2.</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Effect" xml:space="preserve">
+    <value>The method determines how quickly the band responds to a new bar. Once a full period of data is available, the EMA gives each new bar more weight than Wilder’s smoothing does for the same period.</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Effect.en" xml:space="preserve">
+    <value>The method determines how quickly the band responds to a new bar. Once a full period of data is available, the EMA gives each new bar more weight than Wilder’s smoothing does for the same period.</value>
+  </data>
+  <data name="AccelerationBands.MaMode.Effect.ru" xml:space="preserve">
+    <value>Метод определяет, как быстро граница реагирует на новую свечу. Когда для расчёта уже есть полный период, EMA придаёт новой свече больший вес, чем SMMA с тем же периодом.</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Name" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Name.en" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период средней</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Description" xml:space="preserve">
+    <value>Averaging period in bars, from 10 to 20. The default is 20.</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Description.en" xml:space="preserve">
+    <value>Averaging period in bars, from 10 to 20. The default is 20.</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Период усреднения в барах. От 10 до 20, по умолчанию 20.</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Effect" xml:space="preserve">
+    <value>With Wilder’s smoothing, a longer period reduces the effect of each new bar on the band.</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Effect.en" xml:space="preserve">
+    <value>With Wilder’s smoothing, a longer period reduces the effect of each new bar on the band.</value>
+  </data>
+  <data name="AccelerationBands.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>При сглаживании по Уайлдеру увеличение периода уменьшает влияние каждой новой свечи на границу.</value>
+  </data>
 </root>
