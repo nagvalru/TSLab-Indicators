@@ -8295,4 +8295,103 @@
   <data name="OMA.ERadaptive.Effect.ru" xml:space="preserve">
     <value>Блок делит модуль изменения за расчётный интервал на сумму модулей отклонений промежуточных значений от текущего. Чтобы избежать деления на ноль, блок добавляет к сумме 10⁻¹¹. Когда данных хватает на весь интервал, рост этого отношения удлиняет период и замедляет реакцию линии OMA.</value>
   </data>
+  <data name="OptimalTrackingFilter.Name" xml:space="preserve">
+    <value>Optimal Tracking Filter</value>
+  </data>
+  <data name="OptimalTrackingFilter.Name.en" xml:space="preserve">
+    <value>Optimal Tracking Filter</value>
+  </data>
+  <data name="OptimalTrackingFilter.Name.ru" xml:space="preserve">
+    <value>Оптимальный следящий фильтр Элерса</value>
+  </data>
+  <data name="OptimalTrackingFilter.Description" xml:space="preserve">
+    <value>On each bar, the filter smooths the midpoint of the price range. By default, it uses the average of that bar’s high and low.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Description.en" xml:space="preserve">
+    <value>On each bar, the filter smooths the midpoint of the price range. By default, it uses the average of that bar’s high and low.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Description.ru" xml:space="preserve">
+    <value>На каждом баре фильтр сглаживает середину ценового диапазона. По умолчанию блок берёт среднее между максимумом и минимумом этого бара.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Formula" xml:space="preserve">
+    <value>The filter smooths the signed change in the midpoint and half the width of the range separately. The larger the absolute value of the smoothed change relative to the smoothed half-width, the more weight the filter gives the new midpoint.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Formula.en" xml:space="preserve">
+    <value>The filter smooths the signed change in the midpoint and half the width of the range separately. The larger the absolute value of the smoothed change relative to the smoothed half-width, the more weight the filter gives the new midpoint.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Formula.ru" xml:space="preserve">
+    <value>Фильтр сглаживает изменение середины диапазона с учётом знака и отдельно сглаживает половину ширины диапазона. Чем больше модуль сглаженного изменения по сравнению со сглаженной половиной ширины, тем больший вес фильтр придаёт новой середине диапазона.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Meaning" xml:space="preserve">
+    <value>When the midpoint repeatedly switches direction, increases and decreases tend to cancel each other out. The line can flatten even if individual bars span a wide price range.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Meaning.en" xml:space="preserve">
+    <value>When the midpoint repeatedly switches direction, increases and decreases tend to cancel each other out. The line can flatten even if individual bars span a wide price range.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Meaning.ru" xml:space="preserve">
+    <value>Если середина диапазона часто меняет направление, при сглаживании рост и снижение частично компенсируют друг друга. Поэтому линия может почти не двигаться даже при большом размахе цен внутри каждой свечи.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Plot" xml:space="preserve">
+    <value>Connect the same source to two filters and plot both lines on the price chart. Leave the slowing period at 0 on the first filter and set it to 10 on the second. Find a bar with a sharp upward spike and count ten bars after it. The second filter now excludes the spike, so the midpoint of the ten-bar range can fall even without a new low. See how the second line responds.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Plot.en" xml:space="preserve">
+    <value>Connect the same source to two filters and plot both lines on the price chart. Leave the slowing period at 0 on the first filter and set it to 10 on the second. Find a bar with a sharp upward spike and count ten bars after it. The second filter now excludes the spike, so the midpoint of the ten-bar range can fall even without a new low. See how the second line responds.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Plot.ru" xml:space="preserve">
+    <value>Подключите один источник к двум фильтрам и выведите обе линии на график цены. У первого фильтра оставьте период замедления 0, у второго задайте 10. Найдите свечу с резким скачком цены вверх и отсчитайте после неё десять свечей. Теперь второй фильтр определяет границы диапазона уже без свечи со скачком. Середина диапазона может снизиться даже без нового минимума. Проследите, как на это реагирует вторая линия.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Description" xml:space="preserve">
+    <value>Smoothing period in bars. Enter an integer from 5 to 40. The default is 12.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Description.en" xml:space="preserve">
+    <value>Smoothing period in bars. Enter an integer from 5 to 40. The default is 12.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Description.ru" xml:space="preserve">
+    <value>Период сглаживания в барах. Введите целое число от 5 до 40. По умолчанию 12.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest bar less weight when the filter smooths the change in the midpoint and half the width of the range.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest bar less weight when the filter smooths the change in the midpoint and half the width of the range.</value>
+  </data>
+  <data name="OptimalTrackingFilter.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес последнего бара при сглаживании изменения середины диапазона и половины его ширины.</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Name" xml:space="preserve">
+    <value>Slowing period</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Name.en" xml:space="preserve">
+    <value>Slowing period</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Name.ru" xml:space="preserve">
+    <value>Период замедления</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to find the high and low of the range. Enter an integer from 0 to 20. The default is 0.</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the high and low of the range. Enter an integer from 0 to 20. The default is 0.</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для определения границ диапазона. Введите целое число от 0 до 20. По умолчанию 0.</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Effect" xml:space="preserve">
+    <value>At 0 or 1, the block uses the current bar’s high and low. At 2 or above, it uses the highest high and lowest low over the specified number of bars, including the current bar.</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Effect.en" xml:space="preserve">
+    <value>At 0 or 1, the block uses the current bar’s high and low. At 2 or above, it uses the highest high and lowest low over the specified number of bars, including the current bar.</value>
+  </data>
+  <data name="OptimalTrackingFilter.SlowingPeriod.Effect.ru" xml:space="preserve">
+    <value>При значениях 0 и 1 блок берёт максимум и минимум текущего бара. При значениях от 2 до 20 он находит самую высокую и самую низкую цену за указанное число последних баров, включая текущий.</value>
+  </data>
 </root>
