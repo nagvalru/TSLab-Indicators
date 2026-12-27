@@ -11292,4 +11292,103 @@
   <data name="StandardErrorBands.BandsMultiplier.Effect.ru" xml:space="preserve">
     <value>Если удвоить множитель, расстояние между границами удвоится. Средняя линия останется на месте.</value>
   </data>
+  <data name="BodyATR.Name" xml:space="preserve">
+    <value>Body ATR</value>
+  </data>
+  <data name="BodyATR.Name.en" xml:space="preserve">
+    <value>Body ATR</value>
+  </data>
+  <data name="BodyATR.Name.ru" xml:space="preserve">
+    <value>ATR по телам свечей</value>
+  </data>
+  <data name="BodyATR.Description" xml:space="preserve">
+    <value>Body ATR measures the average size of candle bodies, accounting for price gaps. A candle’s body spans the distance between its open and close. The indicator ignores the wicks.</value>
+  </data>
+  <data name="BodyATR.Description.en" xml:space="preserve">
+    <value>Body ATR measures the average size of candle bodies, accounting for price gaps. A candle’s body spans the distance between its open and close. The indicator ignores the wicks.</value>
+  </data>
+  <data name="BodyATR.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает средний размер тел свечей с учётом ценовых разрывов. Тело свечи ограничено ценами открытия и закрытия. Тени в расчёт не входят.</value>
+  </data>
+  <data name="BodyATR.Formula" xml:space="preserve">
+    <value>For the first candle, Body ATR uses the size of the body. For each subsequent candle, it compares three prices — the open, the close, and the previous candle’s close. It subtracts the lowest from the highest and calculates a simple moving average of these ranges over the selected period. Until there are enough candles for a full period, it uses all available candles.</value>
+  </data>
+  <data name="BodyATR.Formula.en" xml:space="preserve">
+    <value>For the first candle, Body ATR uses the size of the body. For each subsequent candle, it compares three prices — the open, the close, and the previous candle’s close. It subtracts the lowest from the highest and calculates a simple moving average of these ranges over the selected period. Until there are enough candles for a full period, it uses all available candles.</value>
+  </data>
+  <data name="BodyATR.Formula.ru" xml:space="preserve">
+    <value>На первой свече диапазон равен размеру её тела. Для каждой следующей свечи индикатор находит разность между наибольшей и наименьшей из трёх цен — открытия, закрытия и предыдущего закрытия. Затем он вычисляет простое среднее полученных диапазонов за выбранный период. Пока свечей не хватает для полного периода, индикатор учитывает все доступные свечи.</value>
+  </data>
+  <data name="BodyATR.Meaning" xml:space="preserve">
+    <value>If simple ATR rises while Body ATR barely changes, look at the wicks. Price can move far from the open and still close near it. Simple ATR includes those swings. Body size alone tells you nothing about the direction of the move.</value>
+  </data>
+  <data name="BodyATR.Meaning.en" xml:space="preserve">
+    <value>If simple ATR rises while Body ATR barely changes, look at the wicks. Price can move far from the open and still close near it. Simple ATR includes those swings. Body size alone tells you nothing about the direction of the move.</value>
+  </data>
+  <data name="BodyATR.Meaning.ru" xml:space="preserve">
+    <value>Если простой ATR растёт, а ATR по телам свечей почти не меняется, посмотрите на тени. Цена может далеко уйти от цены открытия, а к закрытию вернуться почти на тот же уровень. Простой ATR учитывает и такие колебания. Направление движения по размеру тела определить нельзя.</value>
+  </data>
+  <data name="BodyATR.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block’s input and plot the result in a separate pane below the price chart. To see how wicks affect ATR, add simple ATR to the same pane. Use the same period for both indicators and leave Smooth at 0 for Body ATR.</value>
+  </data>
+  <data name="BodyATR.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block’s input and plot the result in a separate pane below the price chart. To see how wicks affect ATR, add simple ATR to the same pane. Use the same period for both indicators and leave Smooth at 0 for Body ATR.</value>
+  </data>
+  <data name="BodyATR.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите результат на отдельную панель под графиком цены. Чтобы увидеть, как тени влияют на показания ATR, добавьте на ту же панель простой ATR с таким же периодом. У блока «ATR по телам свечей» оставьте Smooth равным 0.</value>
+  </data>
+  <data name="BodyATR.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="BodyATR.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="BodyATR.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="BodyATR.Period.Description" xml:space="preserve">
+    <value>The number of candles in the simple moving average. Choose a value from 5 to 100 in increments of 5. The default is 10.</value>
+  </data>
+  <data name="BodyATR.Period.Description.en" xml:space="preserve">
+    <value>The number of candles in the simple moving average. Choose a value from 5 to 100 in increments of 5. The default is 10.</value>
+  </data>
+  <data name="BodyATR.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта простого среднего. Выберите от 5 до 100 свечей с шагом 5. По умолчанию — 10.</value>
+  </data>
+  <data name="BodyATR.Period.Effect" xml:space="preserve">
+    <value>A longer period gives a candle with a large body less weight but keeps it in the average longer.</value>
+  </data>
+  <data name="BodyATR.Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives a candle with a large body less weight but keeps it in the average longer.</value>
+  </data>
+  <data name="BodyATR.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее свеча с крупным телом влияет на среднее и тем дольше она остаётся в расчёте.</value>
+  </data>
+  <data name="BodyATR.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="BodyATR.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="BodyATR.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="BodyATR.Smooth.Description" xml:space="preserve">
+    <value>The default value of 0 turns off additional smoothing. Values from 1 to 20 set the period of JMA, an adaptive moving average. Its phase is fixed at 0.</value>
+  </data>
+  <data name="BodyATR.Smooth.Description.en" xml:space="preserve">
+    <value>The default value of 0 turns off additional smoothing. Values from 1 to 20 set the period of JMA, an adaptive moving average. Its phase is fixed at 0.</value>
+  </data>
+  <data name="BodyATR.Smooth.Description.ru" xml:space="preserve">
+    <value>По умолчанию Smooth равен 0, и дополнительное сглаживание выключено. Значения от 1 до 20 задают период адаптивной скользящей средней JMA. Её фаза равна 0.</value>
+  </data>
+  <data name="BodyATR.Smooth.Effect" xml:space="preserve">
+    <value>When Smooth is greater than 0, JMA leaves the first Smooth + 60 values of the simple moving average unchanged. For example, with Smooth set to 7, smoothing starts on the 68th candle.</value>
+  </data>
+  <data name="BodyATR.Smooth.Effect.en" xml:space="preserve">
+    <value>When Smooth is greater than 0, JMA leaves the first Smooth + 60 values of the simple moving average unchanged. For example, with Smooth set to 7, smoothing starts on the 68th candle.</value>
+  </data>
+  <data name="BodyATR.Smooth.Effect.ru" xml:space="preserve">
+    <value>Если Smooth больше 0, JMA оставляет первые Smooth + 60 значений простого среднего без изменений. Например, при Smooth = 7 сглаживание начинается с 68-й свечи.</value>
+  </data>
 </root>

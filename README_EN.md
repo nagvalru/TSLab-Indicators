@@ -116,6 +116,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [STARC Bands](Indicators/StarcBands/StarcBands.cs) form a channel around an exponential moving average of closing prices. The distance to each band depends on the average true range (ATR).
 - [Standard Error Band Width](Indicators/StandardErrorBandWidth/StandardErrorBandWidth.cs) measures the spread of values around a linear regression line. The bands can stay narrow during a steady rally.
 - [Standard Error Bands](Indicators/StandardErrorBands/StandardErrorBands.cs) show the direction of a price move and how far prices stray from a fitted straight line.
+- [Body ATR](Indicators/BodyATR/BodyATR.cs) measures average candle body size including price gaps and excluding wicks.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
