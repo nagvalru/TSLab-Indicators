@@ -11589,4 +11589,103 @@
   <data name="Skewness.AsPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше индикатор учитывает резкое изменение цены. Когда бар с этим движением выходит за пределы периода, линия индикатора может резко сдвинуться, даже если цена почти не изменилась.</value>
   </data>
+  <data name="AtrRangePosition.Name" xml:space="preserve">
+    <value>Min-Max Normalized ATR</value>
+  </data>
+  <data name="AtrRangePosition.Name.en" xml:space="preserve">
+    <value>Min-Max Normalized ATR</value>
+  </data>
+  <data name="AtrRangePosition.Name.ru" xml:space="preserve">
+    <value>Нормированный ATR</value>
+  </data>
+  <data name="AtrRangePosition.Description" xml:space="preserve">
+    <value>The indicator shows where the average true range (ATR) stands between its lowest and highest values over the selected period. It helps you judge how large recent price swings are relative to earlier ones.</value>
+  </data>
+  <data name="AtrRangePosition.Description.en" xml:space="preserve">
+    <value>The indicator shows where the average true range (ATR) stands between its lowest and highest values over the selected period. It helps you judge how large recent price swings are relative to earlier ones.</value>
+  </data>
+  <data name="AtrRangePosition.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, где находится средний истинный диапазон (ATR) между своим минимумом и максимумом за выбранный период. По линии видно, насколько велик недавний размах движения цены по сравнению с предыдущими барами.</value>
+  </data>
+  <data name="AtrRangePosition.Formula" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices — the bar’s high, its low, and the previous close. On the first bar, the block uses the high minus the low. ATR is the simple average of true range over the ATR period. To calculate the score, the block subtracts the lowest ATR in the normalization window from the current ATR, divides by the difference between the highest and lowest ATR in that window, and multiplies by 100. If the high and low are equal or the normalization period is 0, the block returns 0.</value>
+  </data>
+  <data name="AtrRangePosition.Formula.en" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices — the bar’s high, its low, and the previous close. On the first bar, the block uses the high minus the low. ATR is the simple average of true range over the ATR period. To calculate the score, the block subtracts the lowest ATR in the normalization window from the current ATR, divides by the difference between the highest and lowest ATR in that window, and multiplies by 100. If the high and low are equal or the normalization period is 0, the block returns 0.</value>
+  </data>
+  <data name="AtrRangePosition.Formula.ru" xml:space="preserve">
+    <value>Истинный диапазон бара охватывает максимум и минимум бара, а также цену закрытия предыдущего бара. Блок вычитает наименьшую из этих трёх цен из наибольшей. На первом баре он берёт разность между максимумом и минимумом бара. ATR равен простому среднему истинных диапазонов за период ATR. Чтобы получить оценку, блок вычитает из текущего ATR минимум ATR за период нормировки, делит результат на разность между максимумом и минимумом ATR за тот же период и умножает на 100. Если минимум и максимум совпадают или период нормировки равен 0, блок возвращает 0.</value>
+  </data>
+  <data name="AtrRangePosition.Meaning" xml:space="preserve">
+    <value>When the lowest and highest ATR values differ, 0 marks the low, 100 the high, and 50 the midpoint. When an old peak drops out of the window, the new high may be closer to the current ATR. The score can then rise even as ATR falls. Use price to judge the direction of the move.</value>
+  </data>
+  <data name="AtrRangePosition.Meaning.en" xml:space="preserve">
+    <value>When the lowest and highest ATR values differ, 0 marks the low, 100 the high, and 50 the midpoint. When an old peak drops out of the window, the new high may be closer to the current ATR. The score can then rise even as ATR falls. Use price to judge the direction of the move.</value>
+  </data>
+  <data name="AtrRangePosition.Meaning.ru" xml:space="preserve">
+    <value>Если минимум и максимум ATR различаются, 0 соответствует минимуму, 100 — максимуму, а 50 — середине между ними. Когда прежний максимум выходит из расчёта, новый максимум может оказаться ближе к текущему ATR. Тогда оценка может вырасти, даже если сам ATR снизился. Направление движения определяйте по цене.</value>
+  </data>
+  <data name="AtrRangePosition.Plot" xml:space="preserve">
+    <value>Plot the line below the price chart on a separate scale from 0 to 100.</value>
+  </data>
+  <data name="AtrRangePosition.Plot.en" xml:space="preserve">
+    <value>Plot the line below the price chart on a separate scale from 0 to 100.</value>
+  </data>
+  <data name="AtrRangePosition.Plot.ru" xml:space="preserve">
+    <value>Выведите линию под ценовым графиком на отдельной шкале от 0 до 100.</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to average true range. The range is 1 to 100, with a default of 5. At the start of the series, the block averages the available values.</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to average true range. The range is 1 to 100, with a default of 5. At the start of the series, the block averages the available values.</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта среднего истинного диапазона. От 1 до 100, по умолчанию 5. В начале ряда блок усредняет доступные значения.</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives a single wide bar less weight but keeps it in the average for longer.</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives a single wide bar less weight but keeps it in the average for longer.</value>
+  </data>
+  <data name="AtrRangePosition.AtrPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде отдельная широкая свеча слабее влияет на среднее, но дольше участвует в расчёте.</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Name" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Name.en" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Name.ru" xml:space="preserve">
+    <value>Период нормировки</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Description" xml:space="preserve">
+    <value>Number of ATR values used to find the low and high, including the current value. The range is 0 to 100, with a default of 100. The block uses the available values at the start. If both bounds are equal or the period is 0, the result is 0.</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Description.en" xml:space="preserve">
+    <value>Number of ATR values used to find the low and high, including the current value. The range is 0 to 100, with a default of 100. The block uses the available values at the start. If both bounds are equal or the period is 0, the result is 0.</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних значений ATR для поиска минимума и максимума, включая текущее. От 0 до 100, по умолчанию 100. В начале ряда блок учитывает доступные значения. Если минимум и максимум совпадают или период равен 0, блок возвращает 0.</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Effect" xml:space="preserve">
+    <value>A shorter window drops old highs and lows sooner. With a period of 1, the high and low are always equal.</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter window drops old highs and lows sooner. With a period of 1, the high and low are always equal.</value>
+  </data>
+  <data name="AtrRangePosition.NormPeriod.Effect.ru" xml:space="preserve">
+    <value>При коротком периоде прежние крайние значения быстрее выходят из расчёта. При периоде 1 минимум и максимум всегда равны.</value>
+  </data>
 </root>
