@@ -7746,4 +7746,76 @@
   <data name="McGinleyDynamic.Power.Effect.ru" xml:space="preserve">
     <value>Если цена ниже линии, при увеличении степени вес текущей цены растёт, пока не достигнет единицы. Если цена выше линии, её вес уменьшается.</value>
   </data>
+  <data name="NavelEma.Name" xml:space="preserve">
+    <value>EMA of Weighted Bar Prices</value>
+  </data>
+  <data name="NavelEma.Name.en" xml:space="preserve">
+    <value>EMA of Weighted Bar Prices</value>
+  </data>
+  <data name="NavelEma.Name.ru" xml:space="preserve">
+    <value>EMA взвешенной цены свечи</value>
+  </data>
+  <data name="NavelEma.Description" xml:space="preserve">
+    <value>The block calculates an exponential moving average (Navel EMA) of weighted bar prices. The first value is the first bar’s close. If a bar is missing any of its four prices, the calculation restarts at the close of the next bar with all four prices.</value>
+  </data>
+  <data name="NavelEma.Description.en" xml:space="preserve">
+    <value>The block calculates an exponential moving average (Navel EMA) of weighted bar prices. The first value is the first bar’s close. If a bar is missing any of its four prices, the calculation restarts at the close of the next bar with all four prices.</value>
+  </data>
+  <data name="NavelEma.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает экспоненциальную скользящую среднюю (Navel EMA) по взвешенным ценам свечей. Первое значение равно цене закрытия первой свечи. Если у свечи отсутствует хотя бы одна из четырёх цен, блок начинает расчёт заново с цены закрытия следующей свечи, у которой есть все четыре цены.</value>
+  </data>
+  <data name="NavelEma.Formula" xml:space="preserve">
+    <value>The weighted price is P = (5 × C + 2 × O + H + L) / 9, where C is the close, O is the open, H is the high and L is the low. Starting with the second bar, each new EMA value equals the previous EMA plus 2 / (EmaPeriod + 1) × (P − previous EMA).</value>
+  </data>
+  <data name="NavelEma.Formula.en" xml:space="preserve">
+    <value>The weighted price is P = (5 × C + 2 × O + H + L) / 9, where C is the close, O is the open, H is the high and L is the low. Starting with the second bar, each new EMA value equals the previous EMA plus 2 / (EmaPeriod + 1) × (P − previous EMA).</value>
+  </data>
+  <data name="NavelEma.Formula.ru" xml:space="preserve">
+    <value>Взвешенная цена P = (5 × C + 2 × O + H + L) / 9. C — цена закрытия, O — цена открытия, H — максимум, L — минимум свечи. Со второй свечи блок прибавляет к предыдущему значению EMA разность между P и этим значением, умноженную на 2 / (EmaPeriod + 1).</value>
+  </data>
+  <data name="NavelEma.Meaning" xml:space="preserve">
+    <value>During a rebound, a bar can close above the EMA line. If the bar’s weighted price is still below the previous EMA value, the line will continue to fall.</value>
+  </data>
+  <data name="NavelEma.Meaning.en" xml:space="preserve">
+    <value>During a rebound, a bar can close above the EMA line. If the bar’s weighted price is still below the previous EMA value, the line will continue to fall.</value>
+  </data>
+  <data name="NavelEma.Meaning.ru" xml:space="preserve">
+    <value>На отскоке свеча может закрыться выше линии EMA. Если взвешенная цена свечи при этом ниже предыдущего значения EMA, линия продолжит снижаться.</value>
+  </data>
+  <data name="NavelEma.Plot" xml:space="preserve">
+    <value>Plot the line on the same scale as the bars. Add an EMA of closing prices with the same period. After a decline, check which bar marks the upward turn in each line.</value>
+  </data>
+  <data name="NavelEma.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same scale as the bars. Add an EMA of closing prices with the same period. After a decline, check which bar marks the upward turn in each line.</value>
+  </data>
+  <data name="NavelEma.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на одной шкале со свечами. Добавьте EMA по ценам закрытия с тем же периодом. Посмотрите, на какой свече каждая линия поворачивает вверх после снижения.</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Description" xml:space="preserve">
+    <value>The smoothing period in bars. Choose an integer from 1 to 60. The default is 20.</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Description.en" xml:space="preserve">
+    <value>The smoothing period in bars. Choose an integer from 1 to 60. The default is 20.</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания в барах. Выберите целое число от 1 до 60. По умолчанию 20.</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives each new bar less weight. With a period of 1, the line shows each bar’s weighted price starting with the second bar.</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives each new bar less weight. With a period of 1, the line shows each bar’s weighted price starting with the second bar.</value>
+  </data>
+  <data name="NavelEma.EmaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес новой свечи. При периоде 1 линия со второй свечи совпадает со взвешенной ценой.</value>
+  </data>
 </root>
