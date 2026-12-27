@@ -245,7 +245,7 @@ Check(example.Execute(ramp).Take(2).All(v => v == 0), "Gaussian order");
 example.MAType = 14;
 Near(example.Execute(ramp)[2], 0.1 + (1 - Math.Sqrt(0.1)) + 2);
 example.MAType = 15;
-Check(example.Execute(steady).All(v => v == 0), "NMA on flat input");
+Check(example.Execute(steady).All(v => v == 100), "NMA on flat input");
 example.MAType = 16;
 Check(example.Execute(ramp).Skip(1).Take(48).SequenceEqual(ramp.Skip(1).Take(48)), "NonLagMA seed");
 example.MAType = 17;
@@ -334,6 +334,78 @@ static double[] Reference14(IList<double> x, double a)
         "MEMA restart after unrepresentable result");
 }
 
+// NMA uses the relative size and age of one-bar moves, independent
+// of their direction. A direct, chronological calculation is the oracle.
+static double[] Reference15(double[] x, int period, double smoothing)
+{
+    int s = smoothing <= 0 ? 1 : (int)Math.Round(smoothing);
+    int[] weights = s switch { <= 0 => [1], 1 => [1,1,1], 2 => [1,2,2,1], _ => [1,2,3,3,2,1] };
+    var raw = new double[x.Length];
+    var result = new double[x.Length];
+    int start = 0;
+    for (int i = 0; i < x.Length; ++i)
+    {
+        if (x[i] <= 0 || !double.IsFinite(x[i]))
+        {
+            result[i] = double.NaN;
+            start = i + 1;
+            continue;
+        }
+        double numerator = 0, denominator = 0;
+        for (int j = Math.Max(start + 1, i - period + 1); j <= i; j++)
+        {
+            double move = Math.Abs(Math.Log(x[j] / x[j-1]));
+            numerator += move * (Math.Sqrt(i-j+1) - Math.Sqrt(i-j));
+            denominator += move;
+        }
+        double a = denominator > 0 ? numerator / denominator : 0;
+        raw[i] = i == start ? x[i] : a * x[i] + (1-a) * raw[i-1];
+        double sum = 0;
+        int divisor = 0;
+        for (int j = 0; j < weights.Length && j <= i - start; j++)
+        {
+            sum += raw[i-j] * weights[j];
+            divisor += weights[j];
+        }
+        result[i] = sum / divisor;
+    }
+    return result;
+}
+
+{
+    var m = new AllAverages { MAType = 15, MaPeriod = 1, MaParam1 = 1 };
+    double[] tiny = [50004.7, 50004.7, 50004.7, 50004.8, 50005, 50005.2];
+    var actual = m.Execute(tiny);
+    for (int i = 0; i < tiny.Length; ++i)
+        Near(actual[i], tiny.Skip(Math.Max(i - 2, 0)).Take(3).Average());
+    foreach (int k in new[] {1,2,3,9})
+    {
+        m.MaParam1 = k;
+        foreach (double value in new[] {100d, double.Epsilon, double.MaxValue})
+            Check(m.Execute(Enumerable.Repeat(value, 80).ToArray()).All(y => y == value), "NMA constant");
+        Check(m.Execute([double.MaxValue, double.Epsilon, 3, double.MaxValue, 2]).All(double.IsFinite), "NMA extreme prices");
+        double[] input = [100, 103, 107, 108, 104, 100, 105, 100, 100, 100, 100, 100, 100];
+        foreach (double gap in new[] {0d, -5d, double.NaN, double.NegativeInfinity, double.PositiveInfinity})
+        {
+            double[] interrupted = [10, 11, 12, 14, gap, .. input];
+            var y = m.Execute(interrupted);
+            Check(double.IsNaN(y[4]) && y.Skip(5).SequenceEqual(m.Execute(input)), "NMA fresh start");
+        }
+    }
+    double[] series = [100, 100, 100, 100, 100.0001, 103, 103, 99, 99, 99, 98, 97, 81, 110, 0, 27, 24, 21, .. prices[..100]];
+    for (int n = 1; n <= 60; n++)
+    foreach (double s in new double[] {0, 0.5, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 9})
+    {
+        m.MaPeriod = n;
+        m.MaParam1 = s;
+        var y = m.Execute(series);
+        var target = Reference15(series, n, s);
+        for (int i = 0; i < y.Count; i++) Near(y[i], target[i]);
+        foreach (int len in new[] { 1, 2, n, n+1, 15, 16, 17, 100 })
+            Check(m.Execute(series[..len]).SequenceEqual(y.Take(len)), "NMA prefix");
+    }
+}
+
 if (args.Length != 0)
 {
     var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
@@ -359,6 +431,14 @@ if (args.Length != 0)
         {
             var expected = Reference14(samples[key], block.MaParam1);
             for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
+        if (block.MAType == 15)
+        {
+            // The archive seeds with zero and can divide by a rounded zero.
+            var expected = Reference15(samples[key], block.MaPeriod, block.MaParam1);
+            for (int i = 0; i < output.Count; ++i)
+                Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"NMA {key} {i}");
             continue;
         }
         if (block.MAType == 25)

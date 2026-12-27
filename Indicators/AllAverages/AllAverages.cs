@@ -333,32 +333,74 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
     private static double[] Natural(IList<double> x, int n, int smooth)
     {
         var y = new double[x.Count];
-        if (n >= y.Length - 1) return y;
-        var weights = new double[n];
-        for (int k = 0; k < n; k++) weights[k] = Math.Sqrt(k + 1) - Math.Sqrt(k);
-        Span<double> state = stackalloc double[6];
-        state.Clear();
-        for (int i = n + 1; i < y.Length; i++)
+        int width = Math.Min(n, x.Count);
+        var weights = new double[width];
+        var moves = new double[width];
+        for (int k = 0; k < width; k++)
+            weights[k] = 1 / (Math.Sqrt(k + 1) + Math.Sqrt(k));
+
+        // Smooth the raw NMA with the original 3-, 4- or 6-bar kernel.
+        ReadOnlySpan<int> kernel = smooth switch
         {
-            double path = 0, weighted = 0, price = Math.Log(x[i]) * 100000;
-            for (int k = 0; k < n; k++)
+            <= 0 => [1],
+            1 => [1, 1, 1],
+            2 => [1, 2, 2, 1],
+            _ => [1, 2, 3, 3, 2, 1]
+        };
+        Span<double> recent = stackalloc double[6];
+        int count = 0, head = 0;
+        double previous = 0, level = 0;
+        for (int i = 0; i < x.Count; i++)
+        {
+            double price = x[i];
+            if (!(price > 0) || !double.IsFinite(price))
             {
-                double prior = Math.Log(x[i - k - 1]) * 100000;
-                double change = Math.Abs(price - prior);
-                path += change;
-                weighted += change * weights[k];
-                price = prior;
+                y[i] = double.NaN;
+                count = head = 0;
+                continue;
             }
-            double alpha = path == 0 ? 0 : Math.Round(weighted) / Math.Round(path);
-            state[..5].CopyTo(state[1..]);
-            state[0] += alpha * (x[i] - state[0]);
-            y[i] = smooth switch
+
+            if (count == 0) level = price;
+            else
             {
-                <= 0 => state[0],
-                1 => (state[0] + state[1] + state[2]) / 3,
-                2 => (state[0] + 2 * state[1] + 2 * state[2] + state[3]) / 6,
-                _ => (state[0] + 2 * state[1] + 3 * state[2] + 3 * state[3] + 2 * state[4] + state[5]) / 12
-            };
+                // For nearby prices, subtracting logarithms can erase the move.
+                // Evaluate log(high/low) via atanh without overflowing high + low.
+                double high = Math.Max(price, previous), low = Math.Min(price, previous);
+                double fraction = (high - low) / high;
+                moves[head] = fraction < 0.5
+                    ? 2 * Math.Atanh(fraction / (2 - fraction))
+                    : Math.Log(high) - Math.Log(low);
+
+                double total = 0, weighted = 0;
+                int index = head;
+                for (int k = 0; k < Math.Min(count, width); k++)
+                {
+                    double move = moves[index];
+                    total += move;
+                    weighted += move * weights[k];
+                    if (--index < 0) index = width - 1;
+                }
+                if (++head == width) head = 0;
+                // The latest move has weight one. Never round either sum.
+                // A window with no change holds the last raw value.
+                if (total > 0)
+                    level = weighted == total ? price : level + (price - level) * (weighted / total);
+            }
+            previous = price;
+            count++;
+            int used = Math.Min(count, kernel.Length);
+            recent[..(used - 1)].CopyTo(recent[1..]);
+            recent[0] = level;
+            // Normalize only the available samples. An incremental mean
+            // also avoids overflow when the input approaches double.MaxValue.
+            double mean = level;
+            int sum = kernel[0];
+            for (int j = 1; j < used; j++)
+            {
+                sum += kernel[j];
+                mean += (recent[j] - mean) * ((double)kernel[j] / sum);
+            }
+            y[i] = mean;
         }
         return y;
     }
