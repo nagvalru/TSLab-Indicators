@@ -11517,4 +11517,76 @@
   <data name="AdxBandWidth.Output.Effect.ru" xml:space="preserve">
     <value>Чтобы выделить участки, где преобладает движение вниз, выберите режим 2. Те части линии, которые в режиме 0 были ниже нуля, вы увидите над нулём.</value>
   </data>
+  <data name="Skewness.Name" xml:space="preserve">
+    <value>Skewness</value>
+  </data>
+  <data name="Skewness.Name.en" xml:space="preserve">
+    <value>Skewness</value>
+  </data>
+  <data name="Skewness.Name.ru" xml:space="preserve">
+    <value>Асимметрия</value>
+  </data>
+  <data name="Skewness.Description" xml:space="preserve">
+    <value>Skewness shows whether deviations above or below the mean for the period carry more weight. Both the number and size of the deviations matter. If you use price changes as the input, one sharp drop can outweigh several small gains.</value>
+  </data>
+  <data name="Skewness.Description.en" xml:space="preserve">
+    <value>Skewness shows whether deviations above or below the mean for the period carry more weight. Both the number and size of the deviations matter. If you use price changes as the input, one sharp drop can outweigh several small gains.</value>
+  </data>
+  <data name="Skewness.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, какие отклонения от среднего значения за период перевешивают — вверх или вниз. Важны и число отклонений, и их величина. Если на вход подать изменения цены, одно резкое падение может перевесить несколько небольших подъёмов.</value>
+  </data>
+  <data name="Skewness.Formula" xml:space="preserve">
+    <value>The indicator subtracts the mean for the period from each value and cubes each deviation. A deviation twice as large contributes eight times as much to the sum. The indicator divides the mean of the cubed deviations by the cube of the standard deviation. To calculate the standard deviation, it divides the sum of the squared deviations by the number of values in the period and takes the square root.</value>
+  </data>
+  <data name="Skewness.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the mean for the period from each value and cubes each deviation. A deviation twice as large contributes eight times as much to the sum. The indicator divides the mean of the cubed deviations by the cube of the standard deviation. To calculate the standard deviation, it divides the sum of the squared deviations by the number of values in the period and takes the square root.</value>
+  </data>
+  <data name="Skewness.Formula.ru" xml:space="preserve">
+    <value>Индикатор вычитает среднее значение за период из каждого значения ряда. Затем он возводит каждое отклонение в куб, поэтому вдвое большее отклонение даёт в восемь раз больший вклад в сумму. Индикатор делит среднее кубов отклонений на куб стандартного отклонения. Для расчёта стандартного отклонения он делит сумму квадратов отклонений на число значений за период и извлекает квадратный корень.</value>
+  </data>
+  <data name="Skewness.Meaning" xml:space="preserve">
+    <value>Skewness is positive when deviations above the mean carry more weight and negative when deviations below the mean carry more weight. At zero, the two sides balance. The sign does not predict the next price move.</value>
+  </data>
+  <data name="Skewness.Meaning.en" xml:space="preserve">
+    <value>Skewness is positive when deviations above the mean carry more weight and negative when deviations below the mean carry more weight. At zero, the two sides balance. The sign does not predict the next price move.</value>
+  </data>
+  <data name="Skewness.Meaning.ru" xml:space="preserve">
+    <value>Если перевешивают отклонения вверх от среднего значения, асимметрия положительна. Если перевешивают отклонения вниз, она отрицательна. При нулевой асимметрии их вклады уравновешивают друг друга. По знаку асимметрии нельзя определить направление следующего движения цены.</value>
+  </data>
+  <data name="Skewness.Plot" xml:space="preserve">
+    <value>Connect a numeric series to Skewness and plot the result in a separate pane. To compare close-to-close price changes, connect Close to Momentum and set the Momentum period to 1. Connect the output of Momentum to Skewness. On the first bar, Momentum treats the price change as zero.</value>
+  </data>
+  <data name="Skewness.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series to Skewness and plot the result in a separate pane. To compare close-to-close price changes, connect Close to Momentum and set the Momentum period to 1. Connect the output of Momentum to Skewness. On the first bar, Momentum treats the price change as zero.</value>
+  </data>
+  <data name="Skewness.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд к блоку «Асимметрия» и выведите результат на отдельную панель графика. Чтобы сравнить изменения цены от закрытия к закрытию, соедините «Закрытие» с блоком «Моментум» и задайте ему период 1. Подключите выход блока «Моментум» к блоку «Асимметрия». На первом баре «Моментум» принимает изменение цены равным нулю.</value>
+  </data>
+  <data name="Skewness.AsPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Skewness.AsPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Skewness.AsPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="Skewness.AsPeriod.Description" xml:space="preserve">
+    <value>The number of recent values the indicator uses on each bar. Choose a value from 5 to 60. The default is 15. The indicator returns NaN if there are too few values, any value in the period is missing, or all values are equal.</value>
+  </data>
+  <data name="Skewness.AsPeriod.Description.en" xml:space="preserve">
+    <value>The number of recent values the indicator uses on each bar. Choose a value from 5 to 60. The default is 15. The indicator returns NaN if there are too few values, any value in the period is missing, or all values are equal.</value>
+  </data>
+  <data name="Skewness.AsPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних значений, которые индикатор учитывает на каждом баре. Задайте период от 5 до 60. По умолчанию он равен 15. Если данных пока недостаточно, за период есть хотя бы один пропуск или все значения одинаковы, индикатор возвращает NaN.</value>
+  </data>
+  <data name="Skewness.AsPeriod.Effect" xml:space="preserve">
+    <value>A longer period keeps a large price move in the calculation for more bars. When that move drops out of the calculation, skewness can change sharply even if the price barely moves.</value>
+  </data>
+  <data name="Skewness.AsPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period keeps a large price move in the calculation for more bars. When that move drops out of the calculation, skewness can change sharply even if the price barely moves.</value>
+  </data>
+  <data name="Skewness.AsPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше индикатор учитывает резкое изменение цены. Когда бар с этим движением выходит за пределы периода, линия индикатора может резко сдвинуться, даже если цена почти не изменилась.</value>
+  </data>
 </root>
