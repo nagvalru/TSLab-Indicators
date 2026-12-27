@@ -410,12 +410,22 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
     private static double[] NonLag(IList<double> x, int n, double filter, double deviation)
     {
         var y = new double[x.Count];
-        int width = (int)Math.Min(y.Length, 5L * n - 1);
-        for (int i = 1; i < width; ++i) y[i] = x[i];
-        if (width == y.Length) return y;
-        var w = new double[width];
+        // The cosine's initial phase spans n - 2 steps. With no positive
+        // span the non-lag average passes the input through unchanged.
+        long warmup = 5L * n - 1;
+        if (n < 3 || warmup >= x.Count)
+        {
+            for (int i = 0; i < y.Length; i++)
+                y[i] = double.IsFinite(x[i]) ? x[i] : double.NaN;
+            return y;
+        }
+
+        // The dynamic-filter variant uses 5*n-2 nonzero weight slots.
+        // Its first calculated value follows 5*n-1 input values.
+        int width = (int)warmup;
+        var w = new double[width - 1];
         double sum = 0;
-        for (int j = 0; j < width - 1; ++j)
+        for (int j = 0; j < w.Length; ++j)
         {
             double t = j <= n - 2 ? (double)j / (n - 2) : 1 + (j - n + 2) * 7.0 / (4.0 * n - 1);
             double scale = t <= 0.5 ? 1 : 1 / (3 * WindowPi * t + 1);
@@ -423,18 +433,35 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
         }
         var changes = filter > 0 ? new double[n] : Array.Empty<double>();
         var errors = filter > 0 ? new double[n] : Array.Empty<double>();
-        for (int i = width; i < y.Length; ++i)
+        int start = 0;
+        for (int i = 0; i < y.Length; i++)
         {
+            double price = x[i];
+            if (!double.IsFinite(price))
+            {
+                y[i] = double.NaN;
+                start = i + 1;
+                continue;
+            }
+            if (i - start < width)
+            {
+                y[i] = price;
+                continue;
+            }
+
+            // Center on the current price so a flat input stays exactly flat.
             double total = 0;
-            for (int j = 0; j < width; j++) total += w[j] * x[i - j];
-            if (sum > 0) y[i] = (1 + deviation / 100) * total / sum;
-            if (filter <= 0) continue;
+            for (int j = 1; j < w.Length; j++) total += w[j] * (x[i - j] - price);
+            y[i] = (1 + deviation / 100) * (price + total / sum);
+            if (!(filter > 0)) continue;
             // Each residual uses the mean that was available on its own bar.
+            // Ignore slots from before a gap until all n have been replaced.
+            int used = Math.Min(n, i - start - width + 1);
             double diff = Math.Abs(y[i] - y[i - 1]), mean = 0, variance = 0;
             changes[i % n] = diff;
-            for (int j = 0; j < n; j++) mean += changes[(i - j) % n];
+            for (int j = 0; j < used; j++) mean += changes[(i - j) % n];
             errors[i % n] = Math.Pow(diff - mean / n, 2);
-            for (int j = 0; j < n; j++) variance += errors[(i - j) % n];
+            for (int j = 0; j < used; j++) variance += errors[(i - j) % n];
             if (diff < filter * Math.Sqrt(variance / n)) y[i] = y[i - 1];
         }
         return y;

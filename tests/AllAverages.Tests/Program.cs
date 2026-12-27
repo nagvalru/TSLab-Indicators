@@ -406,6 +406,73 @@ static double[] Reference15(double[] x, int period, double smoothing)
     }
 }
 
+// Evaluate each uninterrupted stretch with a direct weighted sum and
+// full-length histories for the filter, independent of the circular buffers.
+static double[] Reference16(double[] x, int n, double filter, double deviation)
+{
+    var y = x.Select(v => double.IsFinite(v) ? v : double.NaN).ToArray();
+    if (n < 3 || 5L*n - 1 >= x.Length) return y;
+    const double pi = 3.1415926535;
+    int length = 5*n - 1;
+    var weights = new double[length - 1];
+    for (int lag = 0; lag < weights.Length; lag++)
+    {
+        double phase = lag < n - 1 ? lag / (n - 2d) : 1 + 7d * (lag - n + 2) / (4*n - 1);
+        weights[lag] = Math.Cos(phase * pi) / (phase <= .5 ? 1 : 1 + 3*pi*phase);
+    }
+    double weight = weights.Sum();
+    var moves = new double[x.Length];
+    var residuals = new double[x.Length];
+    int first = 0;
+    for (int i = 0; i < x.Length; i++)
+    {
+        if (!double.IsFinite(x[i])) { first = i + 1; continue; }
+        if (i - first < length) continue;
+        double total = 0;
+        for (int j = 0; j < weights.Length; j++) total += weights[j] * x[i-j];
+        y[i] = total / weight * (1 + deviation / 100);
+        if (filter <= 0) continue;
+        moves[i] = Math.Abs(y[i] - y[i-1]);
+        var delta = moves[i] - moves[(i-n+1)..(i+1)].Average();
+        residuals[i] = delta * delta;
+        var threshold = filter * Math.Sqrt(residuals[(i-n+1)..(i+1)].Average());
+        if (moves[i] < threshold) y[i] = y[i-1];
+    }
+    return y;
+}
+
+{
+    var m = new AllAverages { MAType = 16 };
+    double[] data = [.. prices, .. prices.Reverse()];
+    var flat = Enumerable.Repeat(100d, data.Length).ToArray();
+    foreach (int n in Enumerable.Range(1, 100))
+    {
+        m.MaPeriod = n;
+        m.MaParam1 = m.MaParam2 = 0;
+        Check(m.Execute(flat).SequenceEqual(flat), $"NonLagMA flat n={n}");
+        foreach (var (f, d) in new[] { (0d, 0d), (.1, 0), (1, .1), (10, 5) })
+        {
+            m.MaParam1 = f;
+            m.MaParam2 = d;
+            var expected = Reference16(data, n, f, d);
+            var output = m.Execute(data);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            foreach (int len in new[] { 1, 5*n-2, 5*n-1, 5*n, 5*n+1 })
+                Check(m.Execute(data[..len]).SequenceEqual(output.Take(len)), "NonLagMA prefix");
+        }
+    }
+    foreach (int n in new[] { 1, 2, 3, 14, 50, 100 })
+    foreach (double missing in new[] { double.NaN, double.PositiveInfinity, double.NegativeInfinity })
+    {
+        m.MaPeriod = n;
+        m.MaParam1 = 1;
+        m.MaParam2 = .1;
+        var output = m.Execute([.. data, missing, .. data]);
+        Check(double.IsNaN(output[data.Length]), "NonLagMA gap");
+        Check(output.Skip(data.Length + 1).SequenceEqual(m.Execute(data)), "NonLagMA restart");
+    }
+}
+
 if (args.Length != 0)
 {
     var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
@@ -441,6 +508,13 @@ if (args.Length != 0)
                 Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"NMA {key} {i}");
             continue;
         }
+        if (block.MAType == 16 && (block.MaPeriod < 3 || samples[key].Any(v => !double.IsFinite(v))))
+        {
+            var expected = Reference16(samples[key], block.MaPeriod, block.MaParam1, block.MaParam2);
+            for (int i = 0; i < output.Count; ++i) Near(output[i], expected[i]);
+            continue;
+        }
+        if (block.MAType == 16 && output.Count > 0) Near(output[0], samples[key][0]);
         if (block.MAType == 25)
         {
             // The archive uses a zero seed and an unbounded weight. Compare to the corrected definition.
@@ -452,6 +526,7 @@ if (args.Length != 0)
         bool reported = false;
         for (int i = 0; i < output.Count; ++i)
         {
+            if (block.MAType == 16 && i == 0) continue; // Corrected first price checked above.
             if (i < skip) { Check(double.IsNaN(output[i]), "missing seed"); masked++; continue; }
             double diff = original[i].Equals(output[i]) ? 0 : Math.Abs(original[i] - output[i]);
             if (!(diff <= 1e-8))
