@@ -8466,4 +8466,130 @@
   <data name="ReferenceTrendLine.DrawRSTL.Effect.ru" xml:space="preserve">
     <value>Первое сглаженное значение появляется на 45-м баре для RFTL и на 99-м для RSTL.</value>
   </data>
+  <data name="StepEma.Name" xml:space="preserve">
+    <value>Step EMA</value>
+  </data>
+  <data name="StepEma.Name.en" xml:space="preserve">
+    <value>Step EMA</value>
+  </data>
+  <data name="StepEma.Name.ru" xml:space="preserve">
+    <value>Ступенчатая EMA</value>
+  </data>
+  <data name="StepEma.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Step EMA limits the distance between the exponential moving average and the current input value. The limit is the smoothed range of recent input values.</value>
+  </data>
+  <data name="StepEma.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Step EMA limits the distance between the exponential moving average and the current input value. The limit is the smoothed range of recent input values.</value>
+  </data>
+  <data name="StepEma.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок ограничивает расстояние между экспоненциальной скользящей средней и текущим значением ряда. Предел равен сглаженному диапазону последних значений.</value>
+  </data>
+  <data name="StepEma.Formula" xml:space="preserve">
+    <value>The block subtracts the lowest input value in the range window from the highest and smooths the difference with an EMA. It calculates the next EMA value from the previous Step EMA value and the current input. If the distance from this new value to the input exceeds the smoothed range, the block moves the point toward the input until the distance equals that range.</value>
+  </data>
+  <data name="StepEma.Formula.en" xml:space="preserve">
+    <value>The block subtracts the lowest input value in the range window from the highest and smooths the difference with an EMA. It calculates the next EMA value from the previous Step EMA value and the current input. If the distance from this new value to the input exceeds the smoothed range, the block moves the point toward the input until the distance equals that range.</value>
+  </data>
+  <data name="StepEma.Formula.ru" xml:space="preserve">
+    <value>Блок находит разность между максимумом и минимумом входного ряда за период расчёта диапазона и сглаживает её с помощью EMA. По предыдущему значению ступенчатой EMA и текущему значению ряда блок рассчитывает новую точку EMA. Если расстояние от этой точки до текущего значения ряда превышает сглаженный диапазон, блок сокращает это расстояние до величины сглаженного диапазона.</value>
+  </data>
+  <data name="StepEma.Meaning" xml:space="preserve">
+    <value>A sharp move after a quiet spell can pull the line toward the price in a single step. When the range is wide, the same move may have little effect.</value>
+  </data>
+  <data name="StepEma.Meaning.en" xml:space="preserve">
+    <value>A sharp move after a quiet spell can pull the line toward the price in a single step. When the range is wide, the same move may have little effect.</value>
+  </data>
+  <data name="StepEma.Meaning.ru" xml:space="preserve">
+    <value>После затишья резкое движение цены может за одну свечу подтянуть линию к цене. Если диапазон уже широкий, такое же движение может вызвать лишь плавный изгиб.</value>
+  </data>
+  <data name="StepEma.Plot" xml:space="preserve">
+    <value>Plot the line on the same scale as the input series. The line starts at the first valid value. After a missing or infinite value, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="StepEma.Plot.en" xml:space="preserve">
+    <value>Plot the line on the same scale as the input series. The line starts at the first valid value. After a missing or infinite value, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="StepEma.Plot.ru" xml:space="preserve">
+    <value>Постройте линию на одной шкале с входным рядом. Линия начинается с первого доступного значения. Если в ряду встретится пропуск или бесконечность, блок начнёт расчёт заново со следующего конечного числа.</value>
+  </data>
+  <data name="StepEma.EMAperiod.Name" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="StepEma.EMAperiod.Name.en" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="StepEma.EMAperiod.Name.ru" xml:space="preserve">
+    <value>Период EMA</value>
+  </data>
+  <data name="StepEma.EMAperiod.Description" xml:space="preserve">
+    <value>Number of bars used to set the weight of the latest input. The default is 30.</value>
+  </data>
+  <data name="StepEma.EMAperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to set the weight of the latest input. The default is 30.</value>
+  </data>
+  <data name="StepEma.EMAperiod.Description.ru" xml:space="preserve">
+    <value>Период в барах, от которого зависит вес текущего значения. По умолчанию 30.</value>
+  </data>
+  <data name="StepEma.EMAperiod.Effect" xml:space="preserve">
+    <value>A longer period gives the current input less weight. The smoothed range still limits the distance between the line and the input. With a period of 1, the line matches the input.</value>
+  </data>
+  <data name="StepEma.EMAperiod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the current input less weight. The smoothed range still limits the distance between the line and the input. With a period of 1, the line matches the input.</value>
+  </data>
+  <data name="StepEma.EMAperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес текущего значения ряда. Сглаженный диапазон по-прежнему ограничивает расстояние от линии до этого значения. При периоде 1 линия повторяет входной ряд.</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Name" xml:space="preserve">
+    <value>Range smoothing period</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Name.en" xml:space="preserve">
+    <value>Range smoothing period</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания диапазона</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Description" xml:space="preserve">
+    <value>EMA period in bars for smoothing the difference between the highest and lowest input values. The default is 14.</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Description.en" xml:space="preserve">
+    <value>EMA period in bars for smoothing the difference between the highest and lowest input values. The default is 14.</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Description.ru" xml:space="preserve">
+    <value>Период EMA в барах для сглаживания разности между максимумом и минимумом ряда. По умолчанию 14.</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Effect" xml:space="preserve">
+    <value>With the same range window, a longer smoothing period makes the distance limit respond more slowly to changes in the range. With a smoothing period of 1, the block uses a one-bar window and the line matches the input.</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Effect.en" xml:space="preserve">
+    <value>With the same range window, a longer smoothing period makes the distance limit respond more slowly to changes in the range. With a smoothing period of 1, the block uses a one-bar window and the line matches the input.</value>
+  </data>
+  <data name="StepEma.ERangePeriod.Effect.ru" xml:space="preserve">
+    <value>Если число баров для расчёта диапазона остаётся прежним, при увеличении периода сглаживания допустимое расстояние между линией и входным рядом меняется медленнее. При периоде сглаживания 1 блок рассчитывает диапазон по одному бару, и линия повторяет входной ряд.</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Name" xml:space="preserve">
+    <value>Range window</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Name.en" xml:space="preserve">
+    <value>Range window</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Name.ru" xml:space="preserve">
+    <value>Период расчёта диапазона</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Description" xml:space="preserve">
+    <value>Number of bars in which the block finds the highest and lowest input values, including the current bar. The default is 8.</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Description.en" xml:space="preserve">
+    <value>Number of bars in which the block finds the highest and lowest input values, including the current bar. The default is 8.</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Description.ru" xml:space="preserve">
+    <value>Число баров, на которых блок ищет максимум и минимум входного ряда. Текущий бар входит в расчёт. По умолчанию 8.</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Effect" xml:space="preserve">
+    <value>If the window exceeds the range smoothing period, the block uses half the smoothing period, rounded down to a whole number of bars. The minimum is one bar. With a one-bar window, the range is zero and the line matches the input.</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Effect.en" xml:space="preserve">
+    <value>If the window exceeds the range smoothing period, the block uses half the smoothing period, rounded down to a whole number of bars. The minimum is one bar. With a one-bar window, the range is zero and the line matches the input.</value>
+  </data>
+  <data name="StepEma.ERangeWindow.Effect.ru" xml:space="preserve">
+    <value>Если период расчёта диапазона больше периода сглаживания, блок делит период сглаживания пополам и округляет результат вниз до целого числа баров. Минимум — один бар. При расчёте по одному бару диапазон равен нулю, и линия повторяет входной ряд.</value>
+  </data>
 </root>
