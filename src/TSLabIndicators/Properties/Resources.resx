@@ -10833,4 +10833,157 @@
   <data name="PercentOffsetSma.Sign.Effect.ru" xml:space="preserve">
     <value>При значении 1 блок прибавляет отступ к SMA, при −1 вычитает его из SMA, а при 0 оставляет SMA без изменений. Если SMA равна −100, при направлении 1 и отступе 5 % вы получите −105.</value>
   </data>
+  <data name="StarcBands.Name" xml:space="preserve">
+    <value>STARC Bands</value>
+  </data>
+  <data name="StarcBands.Name.en" xml:space="preserve">
+    <value>STARC Bands</value>
+  </data>
+  <data name="StarcBands.Name.ru" xml:space="preserve">
+    <value>Полосы STARC</value>
+  </data>
+  <data name="StarcBands.Description" xml:space="preserve">
+    <value>The block plots one of three STARC lines. The center line is an exponential moving average (EMA) of closing prices. The distance to each band depends on the average true range (ATR), which accounts for candle ranges and price gaps.</value>
+  </data>
+  <data name="StarcBands.Description.en" xml:space="preserve">
+    <value>The block plots one of three STARC lines. The center line is an exponential moving average (EMA) of closing prices. The distance to each band depends on the average true range (ATR), which accounts for candle ranges and price gaps.</value>
+  </data>
+  <data name="StarcBands.Description.ru" xml:space="preserve">
+    <value>Блок строит одну из трёх линий канала STARC. В центре проходит экспоненциальная скользящая средняя (EMA) цен закрытия. Расстояние от неё до каждой границы зависит от среднего истинного диапазона (ATR), который учитывает размах свечей и разрывы цены.</value>
+  </data>
+  <data name="StarcBands.Formula" xml:space="preserve">
+    <value>The upper band is the EMA plus the ATR times the multiplier. The lower band is the EMA minus the same amount. On the first bar, the EMA equals the closing price and the ATR equals the high minus the low.</value>
+  </data>
+  <data name="StarcBands.Formula.en" xml:space="preserve">
+    <value>The upper band is the EMA plus the ATR times the multiplier. The lower band is the EMA minus the same amount. On the first bar, the EMA equals the closing price and the ATR equals the high minus the low.</value>
+  </data>
+  <data name="StarcBands.Formula.ru" xml:space="preserve">
+    <value>Блок умножает ATR на заданный множитель. Чтобы получить верхнюю границу, блок прибавляет результат к EMA, а чтобы получить нижнюю границу, вычитает его из EMA. На первом баре EMA равна цене закрытия, а ATR — разности максимума и минимума.</value>
+  </data>
+  <data name="StarcBands.Meaning" xml:space="preserve">
+    <value>The channel widens as ATR rises. A touch of the upper band alone does not signal a reversal. Price can keep rising along the band.</value>
+  </data>
+  <data name="StarcBands.Meaning.en" xml:space="preserve">
+    <value>The channel widens as ATR rises. A touch of the upper band alone does not signal a reversal. Price can keep rising along the band.</value>
+  </data>
+  <data name="StarcBands.Meaning.ru" xml:space="preserve">
+    <value>При росте ATR канал расширяется. Касание верхней границы само по себе не указывает на разворот. Цена может продолжить рост вдоль этой границы.</value>
+  </data>
+  <data name="StarcBands.Plot" xml:space="preserve">
+    <value>To plot the full channel, connect three blocks to the same instrument source. Set Line to 0, 1, and 2, respectively. Keep the other settings the same and plot all three lines on the same price scale as the candles.</value>
+  </data>
+  <data name="StarcBands.Plot.en" xml:space="preserve">
+    <value>To plot the full channel, connect three blocks to the same instrument source. Set Line to 0, 1, and 2, respectively. Keep the other settings the same and plot all three lines on the same price scale as the candles.</value>
+  </data>
+  <data name="StarcBands.Plot.ru" xml:space="preserve">
+    <value>Чтобы увидеть весь канал, подключите три блока к одному источнику инструмента. Задайте для параметра «Линия» значения 0, 1 и 2 соответственно. Оставьте остальные настройки одинаковыми и выведите все три линии на одну шкалу со свечами.</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Description" xml:space="preserve">
+    <value>The number of bars used to smooth the true range. The default is 15.</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Description.en" xml:space="preserve">
+    <value>The number of bars used to smooth the true range. The default is 15.</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания истинного диапазона в барах. По умолчанию 15.</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Effect" xml:space="preserve">
+    <value>The calculation matches the legacy ATR block. With a period of 15, the block averages all available true ranges on each of the first 16 bars. From bar 17 on, each new true range has a weight of 1/15. A longer period makes the channel width respond more slowly to changes in true range.</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Effect.en" xml:space="preserve">
+    <value>The calculation matches the legacy ATR block. With a period of 15, the block averages all available true ranges on each of the first 16 bars. From bar 17 on, each new true range has a weight of 1/15. A longer period makes the channel width respond more slowly to changes in true range.</value>
+  </data>
+  <data name="StarcBands.ATRperiod.Effect.ru" xml:space="preserve">
+    <value>Блок рассчитывает ATR так же, как «ATR (старый)». При периоде 15 на каждом из первых 16 баров блок усредняет все доступные значения истинного диапазона. С 17-го бара вес нового значения равен 1/15. Чем больше период, тем медленнее ширина канала реагирует на изменения истинного диапазона.</value>
+  </data>
+  <data name="StarcBands.BandMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="StarcBands.BandMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="StarcBands.BandMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="StarcBands.BandMode.Description" xml:space="preserve">
+    <value>Select the channel line to plot.</value>
+  </data>
+  <data name="StarcBands.BandMode.Description.en" xml:space="preserve">
+    <value>Select the channel line to plot.</value>
+  </data>
+  <data name="StarcBands.BandMode.Description.ru" xml:space="preserve">
+    <value>Выберите, какую линию канала построить.</value>
+  </data>
+  <data name="StarcBands.BandMode.Effect" xml:space="preserve">
+    <value>Use 0 for the center line, 1 for the upper band or 2 for the lower band. The default is the upper band.</value>
+  </data>
+  <data name="StarcBands.BandMode.Effect.en" xml:space="preserve">
+    <value>Use 0 for the center line, 1 for the upper band or 2 for the lower band. The default is the upper band.</value>
+  </data>
+  <data name="StarcBands.BandMode.Effect.ru" xml:space="preserve">
+    <value>0 — средняя линия, 1 — верхняя граница, 2 — нижняя граница. По умолчанию блок строит верхнюю границу.</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Name" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Name.en" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Name.ru" xml:space="preserve">
+    <value>Период EMA</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Description" xml:space="preserve">
+    <value>The period of the exponential moving average of closing prices, in bars. The default is 10.</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Description.en" xml:space="preserve">
+    <value>The period of the exponential moving average of closing prices, in bars. The default is 10.</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней цен закрытия в барах. По умолчанию 10.</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Effect" xml:space="preserve">
+    <value>A longer period makes the center line respond more slowly to changes in the closing price. Both bands shift with the center line. The EMA period has no effect on channel width.</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period makes the center line respond more slowly to changes in the closing price. Both bands shift with the center line. The EMA period has no effect on channel width.</value>
+  </data>
+  <data name="StarcBands.BandsPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее средняя линия реагирует на изменение цены закрытия. Обе границы смещаются вместе со средней линией. Ширина канала от периода EMA не зависит.</value>
+  </data>
+  <data name="StarcBands.Multiplier.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="StarcBands.Multiplier.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="StarcBands.Multiplier.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="StarcBands.Multiplier.Description" xml:space="preserve">
+    <value>The distance from the center line to each band in units of ATR. The default is 2.</value>
+  </data>
+  <data name="StarcBands.Multiplier.Description.en" xml:space="preserve">
+    <value>The distance from the center line to each band in units of ATR. The default is 2.</value>
+  </data>
+  <data name="StarcBands.Multiplier.Description.ru" xml:space="preserve">
+    <value>Расстояние от средней линии до каждой границы в единицах ATR. По умолчанию 2.</value>
+  </data>
+  <data name="StarcBands.Multiplier.Effect" xml:space="preserve">
+    <value>With a multiplier of 2, each band lies two ATRs from the center line. Reducing the multiplier to 1 halves that distance.</value>
+  </data>
+  <data name="StarcBands.Multiplier.Effect.en" xml:space="preserve">
+    <value>With a multiplier of 2, each band lies two ATRs from the center line. Reducing the multiplier to 1 halves that distance.</value>
+  </data>
+  <data name="StarcBands.Multiplier.Effect.ru" xml:space="preserve">
+    <value>При множителе 2 каждая граница отстоит от средней линии на два ATR. Если уменьшить множитель до 1, расстояние сократится вдвое.</value>
+  </data>
 </root>

@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.121.0.0</FileVersion>
-    <Version>1.121.0</Version>
+    <FileVersion>1.122.0.0</FileVersion>
+    <Version>1.122.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -106,6 +106,7 @@
     <Compile Include="..\..\Indicators\MovingAverageEnvelope\MovingAverageEnvelope.cs" />
     <Compile Include="..\..\Indicators\InverseFisherStochastic\InverseFisherStochastic.cs" />
     <Compile Include="..\..\Indicators\PercentOffsetSma\PercentOffsetSma.cs" />
+    <Compile Include="..\..\Indicators\StarcBands\StarcBands.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
     <Compile Include="..\..\Indicators\WindowTriangularMA\WindowTriangularMA.cs" />
