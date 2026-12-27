@@ -7989,4 +7989,184 @@
   <data name="NEMA.NemaDepth.Effect.ru" xml:space="preserve">
     <value>При глубине 1 вы получите экспоненциальную скользящую среднюю (EMA), при глубине 2 — двойную экспоненциальную среднюю (DEMA), а при глубине 3 — тройную экспоненциальную среднюю (TEMA). При глубине 10 линия NEMA может повернуть вверх раньше TEMA даже на коротком отскоке.</value>
   </data>
+  <data name="NRMA.Name" xml:space="preserve">
+    <value>Adaptive Moving Average (NRMA)</value>
+  </data>
+  <data name="NRMA.Name.en" xml:space="preserve">
+    <value>Adaptive Moving Average (NRMA)</value>
+  </data>
+  <data name="NRMA.Name.ru" xml:space="preserve">
+    <value>Адаптивная средняя (NRMA)</value>
+  </data>
+  <data name="NRMA.Description" xml:space="preserve">
+    <value>Connect an instrument. By default, the block returns the adaptive moving average (NRMA), which starts at the first closing price. You can switch the output to the reversal level (NRTR).</value>
+  </data>
+  <data name="NRMA.Description.en" xml:space="preserve">
+    <value>Connect an instrument. By default, the block returns the adaptive moving average (NRMA), which starts at the first closing price. You can switch the output to the reversal level (NRTR).</value>
+  </data>
+  <data name="NRMA.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. По умолчанию блок выводит адаптивную среднюю NRMA. Её первое значение равно цене закрытия первой свечи. Вы можете переключить выход блока на уровень разворота NRTR.</value>
+  </data>
+  <data name="NRMA.Formula" xml:space="preserve">
+    <value>If the first bar closes above its open, NRTR starts below the close. Otherwise it starts above the close. During an upswing, NRTR trails the highest close by the specified percentage. During a downswing, it stays the same percentage above the lowest close. When a bar closes beyond the previous bar’s level, NRTR switches sides and the block measures the offset from the new close.</value>
+  </data>
+  <data name="NRMA.Formula.en" xml:space="preserve">
+    <value>If the first bar closes above its open, NRTR starts below the close. Otherwise it starts above the close. During an upswing, NRTR trails the highest close by the specified percentage. During a downswing, it stays the same percentage above the lowest close. When a bar closes beyond the previous bar’s level, NRTR switches sides and the block measures the offset from the new close.</value>
+  </data>
+  <data name="NRMA.Formula.ru" xml:space="preserve">
+    <value>Если первая свеча закрывается выше цены открытия, блок откладывает отступ вниз от цены закрытия. В остальных случаях он откладывает отступ вверх. При росте блок отсчитывает заданный процент вниз от самой высокой цены закрытия с начала движения, при снижении — вверх от самой низкой. Если свеча закрывается по другую сторону уровня предыдущей свечи, блок отсчитывает отступ от новой цены закрытия в обратную сторону.</value>
+  </data>
+  <data name="NRMA.Meaning" xml:space="preserve">
+    <value>As the close approaches NRTR during a pullback, it carries less weight in the moving average. If the bar closes exactly at NRTR, the close has zero weight before smoothing. The plotted line can still move because smoothing includes earlier values.</value>
+  </data>
+  <data name="NRMA.Meaning.en" xml:space="preserve">
+    <value>As the close approaches NRTR during a pullback, it carries less weight in the moving average. If the bar closes exactly at NRTR, the close has zero weight before smoothing. The plotted line can still move because smoothing includes earlier values.</value>
+  </data>
+  <data name="NRMA.Meaning.ru" xml:space="preserve">
+    <value>Когда цена на откате приближается к уровню NRTR, вес цены закрытия в расчёте NRMA уменьшается. Если свеча закрывается точно на уровне, до сглаживания вес цены закрытия равен нулю. На графике линия NRMA может продолжить движение, поскольку при сглаживании блок учитывает и предыдущие значения.</value>
+  </data>
+  <data name="NRMA.Plot" xml:space="preserve">
+    <value>To plot both lines, connect the same instrument to two NRMA blocks. Set the same percentage offset on both and select Show reversal level (NRTR) only on the second block. A close exactly at the previous bar’s level leaves NRTR on the same side.</value>
+  </data>
+  <data name="NRMA.Plot.en" xml:space="preserve">
+    <value>To plot both lines, connect the same instrument to two NRMA blocks. Set the same percentage offset on both and select Show reversal level (NRTR) only on the second block. A close exactly at the previous bar’s level leaves NRTR on the same side.</value>
+  </data>
+  <data name="NRMA.Plot.ru" xml:space="preserve">
+    <value>Чтобы увидеть обе линии на графике, подключите один инструмент к двум блокам NRMA. Задайте одинаковый отступ в процентах и только во втором блоке установите флажок «Показать уровень разворота (NRTR)». Если свеча закрывается точно на уровне предыдущей свечи, NRTR остаётся с прежней стороны.</value>
+  </data>
+  <data name="NRMA.K.Name" xml:space="preserve">
+    <value>Offset, %</value>
+  </data>
+  <data name="NRMA.K.Name.en" xml:space="preserve">
+    <value>Offset, %</value>
+  </data>
+  <data name="NRMA.K.Name.ru" xml:space="preserve">
+    <value>Отступ, %</value>
+  </data>
+  <data name="NRMA.K.Description" xml:space="preserve">
+    <value>Percentage offset from the highest or lowest close since the last change of direction. Range 0.1 to 10 in steps of 0.1. The default is 0.5.</value>
+  </data>
+  <data name="NRMA.K.Description.en" xml:space="preserve">
+    <value>Percentage offset from the highest or lowest close since the last change of direction. Range 0.1 to 10 in steps of 0.1. The default is 0.5.</value>
+  </data>
+  <data name="NRMA.K.Description.ru" xml:space="preserve">
+    <value>Отступ уровня от наивысшей или наименьшей цены закрытия с момента смены направления, в процентах. От 0,1 до 10 с шагом 0,1. По умолчанию 0,5.</value>
+  </data>
+  <data name="NRMA.K.Effect" xml:space="preserve">
+    <value>A larger offset requires a deeper pullback for the level to switch sides. It also affects how quickly the average moves.</value>
+  </data>
+  <data name="NRMA.K.Effect.en" xml:space="preserve">
+    <value>A larger offset requires a deeper pullback for the level to switch sides. It also affects how quickly the average moves.</value>
+  </data>
+  <data name="NRMA.K.Effect.ru" xml:space="preserve">
+    <value>При большем отступе нужен более глубокий откат, чтобы уровень сменил сторону. От отступа также зависит, как быстро линия NRMA реагирует на изменение цены.</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Name" xml:space="preserve">
+    <value>Minimum period</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Name.en" xml:space="preserve">
+    <value>Minimum period</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Name.ru" xml:space="preserve">
+    <value>Минимальный период</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Description" xml:space="preserve">
+    <value>Starting on the second bar, this period sets the maximum weight of the closing price before smoothing. The maximum weight is 2/3 for a period of 2 and 1/2 for a period of 3. Enter a whole number from 2 to 20 bars. The default is 2.</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Description.en" xml:space="preserve">
+    <value>Starting on the second bar, this period sets the maximum weight of the closing price before smoothing. The maximum weight is 2/3 for a period of 2 and 1/2 for a period of 3. Enter a whole number from 2 to 20 bars. The default is 2.</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Description.ru" xml:space="preserve">
+    <value>Со второго бара этот период задаёт максимальный вес цены закрытия до сглаживания. При периоде 2 вес не превышает 2/3, при периоде 3 — 1/2. Введите целое число от 2 до 20 баров. По умолчанию 2.</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Effect" xml:space="preserve">
+    <value>A longer period slows the average’s response to price changes. It leaves the NRTR level unchanged.</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period slows the average’s response to price changes. It leaves the NRTR level unchanged.</value>
+  </data>
+  <data name="NRMA.MaMinPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде линия NRMA медленнее реагирует на изменение цены. Уровень NRTR остаётся прежним.</value>
+  </data>
+  <data name="NRMA.Sharp.Name" xml:space="preserve">
+    <value>Exponent</value>
+  </data>
+  <data name="NRMA.Sharp.Name.en" xml:space="preserve">
+    <value>Exponent</value>
+  </data>
+  <data name="NRMA.Sharp.Name.ru" xml:space="preserve">
+    <value>Степень</value>
+  </data>
+  <data name="NRMA.Sharp.Description" xml:space="preserve">
+    <value>The block divides the distance from the close to the level by the offset calculated from that close and raises the result to this power. Choose 2 or 3. The default is 2.</value>
+  </data>
+  <data name="NRMA.Sharp.Description.en" xml:space="preserve">
+    <value>The block divides the distance from the close to the level by the offset calculated from that close and raises the result to this power. Choose 2 or 3. The default is 2.</value>
+  </data>
+  <data name="NRMA.Sharp.Description.ru" xml:space="preserve">
+    <value>Блок делит расстояние от цены закрытия до уровня на величину отступа, рассчитанную от этой цены, и возводит результат в указанную степень. Выберите 2 или 3. По умолчанию 2.</value>
+  </data>
+  <data name="NRMA.Sharp.Effect" xml:space="preserve">
+    <value>An exponent of 3 reduces the average’s response to a pullback toward the level. At the level itself, the weight of the close before smoothing is zero with either setting.</value>
+  </data>
+  <data name="NRMA.Sharp.Effect.en" xml:space="preserve">
+    <value>An exponent of 3 reduces the average’s response to a pullback toward the level. At the level itself, the weight of the close before smoothing is zero with either setting.</value>
+  </data>
+  <data name="NRMA.Sharp.Effect.ru" xml:space="preserve">
+    <value>При степени 3 линия NRMA слабее реагирует на откат к уровню, чем при степени 2. Если свеча закрывается точно на уровне, при обеих настройках вес цены закрытия до сглаживания равен нулю.</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Name" xml:space="preserve">
+    <value>Show reversal level (NRTR)</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Name.en" xml:space="preserve">
+    <value>Show reversal level (NRTR)</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Name.ru" xml:space="preserve">
+    <value>Показать уровень разворота (NRTR)</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Description" xml:space="preserve">
+    <value>By default, the block returns the NRMA moving average. Select this check box to return the NRTR reversal level instead.</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Description.en" xml:space="preserve">
+    <value>By default, the block returns the NRMA moving average. Select this check box to return the NRTR reversal level instead.</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит линию скользящей средней NRMA. Установите флажок, чтобы вместо неё вывести уровень разворота NRTR.</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Effect" xml:space="preserve">
+    <value>The level depends on the instrument’s prices and the offset. The minimum period, exponent and smoothing affect only the average.</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Effect.en" xml:space="preserve">
+    <value>The level depends on the instrument’s prices and the offset. The minimum period, exponent and smoothing affect only the average.</value>
+  </data>
+  <data name="NRMA.ShowNRTR.Effect.ru" xml:space="preserve">
+    <value>Уровень зависит от цен инструмента и отступа. Минимальный период, степень и период сглаживания влияют только на линию NRMA.</value>
+  </data>
+  <data name="NRMA.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="NRMA.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="NRMA.Smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="NRMA.Smooth.Description" xml:space="preserve">
+    <value>Number of recent NRMA values used to calculate the simple moving average shown on the chart. Enter an integer from 2 to 10. The default is 3.</value>
+  </data>
+  <data name="NRMA.Smooth.Description.en" xml:space="preserve">
+    <value>Number of recent NRMA values used to calculate the simple moving average shown on the chart. Enter an integer from 2 to 10. The default is 3.</value>
+  </data>
+  <data name="NRMA.Smooth.Description.ru" xml:space="preserve">
+    <value>Число последних значений NRMA, по которым блок рассчитывает простую среднюю для вывода на график. Введите целое число от 2 до 10. По умолчанию 3.</value>
+  </data>
+  <data name="NRMA.Smooth.Effect" xml:space="preserve">
+    <value>A longer period makes the line smoother and can delay a turn. On the first bars the block averages the values available so far.</value>
+  </data>
+  <data name="NRMA.Smooth.Effect.en" xml:space="preserve">
+    <value>A longer period makes the line smoother and can delay a turn. On the first bars the block averages the values available so far.</value>
+  </data>
+  <data name="NRMA.Smooth.Effect.ru" xml:space="preserve">
+    <value>При большем периоде линия становится плавнее и может позже повернуть. На первых барах блок усредняет доступные значения.</value>
+  </data>
 </root>
