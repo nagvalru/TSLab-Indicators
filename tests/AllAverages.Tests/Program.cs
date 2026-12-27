@@ -248,11 +248,6 @@ example.MAType = 15;
 Check(example.Execute(steady).All(v => v == 100), "NMA on flat input");
 example.MAType = 16;
 Check(example.Execute(ramp).Skip(1).Take(48).SequenceEqual(ramp.Skip(1).Take(48)), "NonLagMA seed");
-example.MAType = 17;
-var altered = prices.ToArray();
-altered[^1] = -1;
-altered[^2] = -2;
-Check(example.Execute(altered)[^1] == example.Execute(prices)[^1], "QuickMA uses a delayed window");
 example.MAType = 18;
 Near(example.Execute(steady)[12], 100);
 example.MAType = 19;
@@ -473,6 +468,61 @@ static double[] Reference16(double[] x, int n, double filter, double deviation)
     }
 }
 
+// Scale both sides of the triangular kernel to integer weights.
+// k=1 is the newest price. Compute each window independently in decimal.
+static double[] Reference17(double[] data, int length)
+{
+    int n = Math.Max(1, length);
+    var result = new double[data.Length];
+    int first = 0;
+    for (int i = 0; i < data.Length; i++)
+    {
+        if (!double.IsFinite(data[i]))
+        {
+            result[i] = double.NaN;
+            first = i + 1;
+        }
+        else if (i - first + 1 < n) result[i] = data[i];
+        else
+        {
+            decimal total = 0, sum = 0;
+            for (int j = i - n + 1; j <= i; j++)
+            {
+                int k = i - j + 1;
+                decimal w = Math.Min(k * (2m * n + 3), (decimal)n * (n + 1 - k));
+                total += (decimal)data[j] * w;
+                sum += w;
+            }
+            result[i] = (double)(total / sum);
+        }
+    }
+    return result;
+}
+
+{
+    var quick = new AllAverages { MAType = 17, MaPeriod = 3 };
+    double[] spike = [0, 0, 0, 0, 0, 0, 0, 9, 0, 0, 0];
+    double[] expected = [0, 0, 0, 0, 0, 0, 0, 4.5, 3, 1.5, 0];
+    var line = quick.Execute(spike);
+    for (int i = 0; i < line.Count; i++) Near(line[i], expected[i]);
+    Near(quick.Execute([2, 4, 6])[2], 14.0 / 3);
+    quick.MaPeriod = 2;
+    Near(quick.Execute([-double.MaxValue, double.MaxValue])[1] / double.MaxValue, 1.0 / 3);
+    double[] test = [.. prices, 0, 5, -12, 0, double.NaN, .. ramp, double.PositiveInfinity,
+                     .. ramp.Reverse(), double.NegativeInfinity, .. prices];
+    foreach (int n in Enumerable.Range(0, 21).Concat([50, 100, 200, int.MaxValue]))
+    {
+        quick.MaPeriod = n;
+        var reference = Reference17(test, n);
+        var output = quick.Execute(test);
+        for (int i = 0; i < test.Length; i++) Near(output[i], reference[i]);
+        if (n <= 1) Check(quick.Execute(prices).SequenceEqual(prices), "QuickMA identity");
+        Check(quick.Execute(steady).All(v => v == 100), "QuickMA constant");
+        foreach (int length in new[] { 0, 1, 2, 3, 13, 14, 15, 20, 100, 405, 407, 506 })
+            Check(quick.Execute(test[..length]).SequenceEqual(output.Take(length)), "QuickMA prefix");
+    }
+}
+
 if (args.Length != 0)
 {
     var options = new JsonSerializerOptions { NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals };
@@ -515,6 +565,14 @@ if (args.Length != 0)
             continue;
         }
         if (block.MAType == 16 && output.Count > 0) Near(output[0], samples[key][0]);
+        if (block.MAType == 17)
+        {
+            // The archive samples prices two bars late, including at period one.
+            var expected = Reference17(samples[key], block.MaPeriod);
+            for (int i = 0; i < output.Count; ++i)
+                Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"QuickMA {key} {i}");
+            continue;
+        }
         if (block.MAType == 25)
         {
             // The archive uses a zero seed and an unbounded weight. Compare to the corrected definition.

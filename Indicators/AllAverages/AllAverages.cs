@@ -470,17 +470,50 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
     private static double[] Quick(IList<double> x, int n)
     {
         var y = new double[x.Count];
-        int start = (int)Math.Min(y.Length, n + 2L);
-        for (int i = 0; i < start; i++) y[i] = x[i];
-        if (start == y.Length) return y;
-        double peak = n / 3.0, sum = 0;
-        var w = new double[n + 2];
-        for (int j = 1; j <= n + 1; j++) sum += w[j] = j <= peak ? j / peak : (n + 1 - j) / (n + 1 - peak);
-        for (int i = start; i < y.Length; i++)
+        if (n == 1 || n > y.Length)
         {
-            // The latest sampled value is two bars back.
-            for (int j = 1; j <= n + 1; j++) y[i] += x[i - j - 1] * w[j];
-            y[i] = sum != 0 ? y[i] / sum : 0;
+            for (int i = 0; i < y.Length; i++)
+                y[i] = double.IsFinite(x[i]) ? x[i] : double.NaN;
+            return y;
+        }
+
+        // The triangle peaks at n/3. Its first weight belongs to the current bar.
+        double peak = n / 3.0, sum = 0;
+        var weights = new double[n];
+        for (int lag = 0; lag < n; lag++)
+        {
+            double k = lag + 1;
+            double weight = k <= peak ? k / peak : (n + 1.0 - k) / (n + 1.0 - peak);
+            weights[lag] = weight;
+            sum += weight;
+        }
+
+        int start = 0;
+        for (int i = 0; i < y.Length; i++)
+        {
+            double price = x[i];
+            if (!double.IsFinite(price))
+            {
+                y[i] = double.NaN;
+                start = i + 1;
+                continue;
+            }
+            if (i - start < n - 1)
+            {
+                y[i] = price;
+                continue;
+            }
+
+            // Accumulate deviations to preserve a constant input exactly.
+            double delta = 0;
+            for (int lag = 1; lag < n; lag++) delta += weights[lag] * (x[i - lag] - price);
+            y[i] = price + delta / sum;
+            if (double.IsFinite(y[i])) continue;
+
+            // Opposite signs at the limits of double can overflow the difference.
+            double scaled = 0;
+            for (int lag = 0; lag < n; lag++) scaled += weights[lag] * (x[i - lag] / double.MaxValue);
+            y[i] = Math.Clamp(scaled / sum, -1, 1) * double.MaxValue;
         }
         return y;
     }
