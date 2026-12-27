@@ -9447,4 +9447,130 @@
   <data name="VaMA.DoubleSmooth.Effect.ru" xml:space="preserve">
     <value>Период второй EMA равен четверти основного периода без дробной части, но не меньше 1. Если основной период не превышает 7, двойное сглаживание не меняет линию.</value>
   </data>
+  <data name="VolatilityMA.Name" xml:space="preserve">
+    <value>Volatility Reset Moving Average</value>
+  </data>
+  <data name="VolatilityMA.Name.en" xml:space="preserve">
+    <value>Volatility Reset Moving Average</value>
+  </data>
+  <data name="VolatilityMA.Name.ru" xml:space="preserve">
+    <value>Скользящая средняя со сбросом периода по волатильности</value>
+  </data>
+  <data name="VolatilityMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. When the input changes sharply, the block resets the period of the simple moving average to the number of bars you specify. The period then grows by one bar at a time until the next reset.</value>
+  </data>
+  <data name="VolatilityMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. When the input changes sharply, the block resets the period of the simple moving average to the number of bars you specify. The period then grows by one bar at a time until the next reset.</value>
+  </data>
+  <data name="VolatilityMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. При резком изменении входного значения блок сбрасывает период простой скользящей средней до заданного числа баров. До следующего сброса период растёт на один бар с каждой новой свечой.</value>
+  </data>
+  <data name="VolatilityMA.Formula" xml:space="preserve">
+    <value>To find the relative change, the block subtracts the previous value from the current value and divides the difference by the current value. If that value is zero, the block includes it in the moving average but skips the change when measuring volatility. It multiplies the standard deviation of recent relative changes, including the current one, by the threshold. If the magnitude of the current change exceeds this product, the block resets the averaging period. It uses the available bars at the start. On the first bar, the average equals the input value.</value>
+  </data>
+  <data name="VolatilityMA.Formula.en" xml:space="preserve">
+    <value>To find the relative change, the block subtracts the previous value from the current value and divides the difference by the current value. If that value is zero, the block includes it in the moving average but skips the change when measuring volatility. It multiplies the standard deviation of recent relative changes, including the current one, by the threshold. If the magnitude of the current change exceeds this product, the block resets the averaging period. It uses the available bars at the start. On the first bar, the average equals the input value.</value>
+  </data>
+  <data name="VolatilityMA.Formula.ru" xml:space="preserve">
+    <value>Чтобы найти относительное изменение, блок вычитает предыдущее значение из текущего и делит разность на текущее значение. Если оно равно нулю, блок учитывает ноль в скользящей средней, но пропускает это изменение при оценке волатильности. Блок умножает стандартное отклонение последних относительных изменений, включая текущее, на порог. Если модуль текущего изменения больше полученного числа, блок сбрасывает период усреднения. В начале расчёта блок использует доступные бары. На первом баре скользящая средняя равна входному значению.</value>
+  </data>
+  <data name="VolatilityMA.Meaning" xml:space="preserve">
+    <value>When the period resets to one bar, the average equals the current input value. If you use closing prices, the bar closes exactly on the line. An exit rule that requires a close below the line cannot trigger on that bar.</value>
+  </data>
+  <data name="VolatilityMA.Meaning.en" xml:space="preserve">
+    <value>When the period resets to one bar, the average equals the current input value. If you use closing prices, the bar closes exactly on the line. An exit rule that requires a close below the line cannot trigger on that bar.</value>
+  </data>
+  <data name="VolatilityMA.Meaning.ru" xml:space="preserve">
+    <value>При сбросе периода до одного бара скользящая средняя равна текущему входному значению. Если вы подключили цены закрытия, свеча закроется точно на линии. Условие выхода по закрытию ниже линии на этом баре не выполнится.</value>
+  </data>
+  <data name="VolatilityMA.Plot" xml:space="preserve">
+    <value>Plot the moving average of closing prices on the same scale as the candles. After a missing input value, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="VolatilityMA.Plot.en" xml:space="preserve">
+    <value>Plot the moving average of closing prices on the same scale as the candles. After a missing input value, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="VolatilityMA.Plot.ru" xml:space="preserve">
+    <value>Выведите линию скользящей средней по ценам закрытия на одну шкалу со свечами. Если в ряду пропущено значение, расчёт начнётся заново с первого доступного значения после пропуска.</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Name" xml:space="preserve">
+    <value>Volatility period</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Name.en" xml:space="preserve">
+    <value>Volatility period</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Name.ru" xml:space="preserve">
+    <value>Период оценки волатильности</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Description" xml:space="preserve">
+    <value>The number of recent price changes used to measure volatility. The range is 10 to 200. The default is 100.</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Description.en" xml:space="preserve">
+    <value>The number of recent price changes used to measure volatility. The range is 10 to 200. The default is 100.</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Description.ru" xml:space="preserve">
+    <value>Сколько последних изменений цены учитывать при оценке их разброса. От 10 до 200, по умолчанию 100.</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Effect" xml:space="preserve">
+    <value>With a shorter period, a price jump drops out of the volatility calculation sooner. The averaging period can grow beyond the volatility period.</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Effect.en" xml:space="preserve">
+    <value>With a shorter period, a price jump drops out of the volatility calculation sooner. The averaging period can grow beyond the volatility period.</value>
+  </data>
+  <data name="VolatilityMA.Lookback.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше скачок цены перестанет влиять на оценку разброса. Период усреднения может превысить период оценки волатильности.</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Name" xml:space="preserve">
+    <value>Period after reset</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Name.en" xml:space="preserve">
+    <value>Period after reset</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Name.ru" xml:space="preserve">
+    <value>Период после сброса</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Description" xml:space="preserve">
+    <value>The number of bars to average at a reset, including the current bar. The range is 1 to 15. The default is 1.</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars to average at a reset, including the current bar. The range is 1 to 15. The default is 1.</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Description.ru" xml:space="preserve">
+    <value>Сколько баров включить в среднюю при сбросе, считая текущий. От 1 до 15, по умолчанию 1.</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Effect" xml:space="preserve">
+    <value>With a setting of 4, the block averages the price on the reset bar with prices from up to three preceding bars. After a sharp drop, the line may stay above the current price.</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Effect.en" xml:space="preserve">
+    <value>With a setting of 4, the block averages the price on the reset bar with prices from up to three preceding bars. After a sharp drop, the line may stay above the current price.</value>
+  </data>
+  <data name="VolatilityMA.InitialPeriod.Effect.ru" xml:space="preserve">
+    <value>При значении 4 в расчёт на баре сброса входят текущая цена и цены трёх предыдущих баров, если они уже есть. После резкого падения цены линия может остаться выше неё.</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Name" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Name.en" xml:space="preserve">
+    <value>Threshold</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Name.ru" xml:space="preserve">
+    <value>Порог</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Description" xml:space="preserve">
+    <value>The standard deviation multiplier. The range is 1 to 3. The default is 2.</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Description.en" xml:space="preserve">
+    <value>The standard deviation multiplier. The range is 1 to 3. The default is 2.</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Description.ru" xml:space="preserve">
+    <value>Множитель стандартного отклонения. От 1 до 3, по умолчанию 2.</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Effect" xml:space="preserve">
+    <value>With a threshold of 2, the period resets only if the magnitude of the relative change exceeds two standard deviations. If it equals two standard deviations, the period keeps growing.</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Effect.en" xml:space="preserve">
+    <value>With a threshold of 2, the period resets only if the magnitude of the relative change exceeds two standard deviations. If it equals two standard deviations, the period keeps growing.</value>
+  </data>
+  <data name="VolatilityMA.Barrier.Effect.ru" xml:space="preserve">
+    <value>При пороге 2 период сбрасывается, только если модуль относительного изменения превышает два стандартных отклонения. При точном равенстве период продолжает расти.</value>
+  </data>
 </root>
