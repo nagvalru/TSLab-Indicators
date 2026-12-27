@@ -519,6 +519,36 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
             sum += weight;
         }
 
+        return ApplyPositiveWeights(x, y, weights, sum);
+    }
+
+    private static double[] Sine(IList<double> x, int n)
+    {
+        var y = new double[x.Count];
+        if (n == 1 || n > y.Length)
+        {
+            for (int i = 0; i < y.Length; i++)
+                y[i] = double.IsFinite(x[i]) ? x[i] : double.NaN;
+            return y;
+        }
+
+        // sin(pi * k / (n + 1)), k = 1..n. The two endpoints have
+        // equal nonzero weights. Mirror the first half to keep exact symmetry.
+        var weights = new double[n];
+        double sum = 0;
+        for (int j = 0; j <= (n - 1) / 2; j++)
+        {
+            double weight = double.SinPi((j + 1.0) / (n + 1.0));
+            int mirror = n - 1 - j;
+            weights[j] = weights[mirror] = weight;
+            sum += j == mirror ? weight : 2 * weight;
+        }
+        return ApplyPositiveWeights(x, y, weights, sum);
+    }
+
+    private static double[] ApplyPositiveWeights(IList<double> x, double[] y, double[] weights, double sum)
+    {
+        int n = weights.Length;
         int start = 0;
         for (int i = 0; i < y.Length; i++)
         {
@@ -545,22 +575,6 @@ public sealed class AllAverages : IStreamHandler, IOneSourceHandler, IDoubleRetu
             double scaled = 0;
             for (int lag = 0; lag < n; lag++) scaled += weights[lag] * (x[i - lag] / double.MaxValue);
             y[i] = Math.Clamp(scaled / sum, -1, 1) * double.MaxValue;
-        }
-        return y;
-    }
-
-    private static double[] Sine(IList<double> x, int n)
-    {
-        var y = new double[x.Count];
-        for (int i = 0; i < Math.Min(n, y.Length); i++) y[i] = x[i];
-        if (n >= y.Length) return y;
-        var w = new double[n - 1];
-        double sum = 0;
-        for (int j = 0; j < w.Length; j++) sum += w[j] = Math.Sin(WindowPi * (j + 1) / (n + 1));
-        for (int i = n; i < y.Length; i++)
-        {
-            for (int j = 0; j < w.Length; j++) y[i] += x[i - j] * w[j];
-            y[i] = sum > 0 ? y[i] / sum : 0;
         }
         return y;
     }

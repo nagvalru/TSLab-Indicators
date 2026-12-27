@@ -523,6 +523,63 @@ static double[] Reference17(double[] data, int length)
     }
 }
 
+static double[] Reference18(double[] data, int length)
+{
+    int n = Math.Max(1, length);
+    var result = new double[data.Length];
+    int first = 0;
+    for (int i = 0; i < data.Length; i++)
+    {
+        if (!double.IsFinite(data[i]))
+        {
+            result[i] = double.NaN;
+            first = i + 1;
+        }
+        else if (i - first + 1 < n) result[i] = data[i];
+        else
+        {
+            // Sum oldest first. Use cosine about the window centre.
+            decimal total = 0, sum = 0;
+            for (int k = 0; k < n; k++)
+            {
+                decimal w = (decimal)Math.Cos(Math.PI * (k - (n - 1) * 0.5) / (n + 1.0));
+                total += (decimal)data[i - n + 1 + k] * w;
+                sum += w;
+            }
+            result[i] = (double)(total / sum);
+        }
+    }
+    return result;
+}
+
+{
+    var sine = new AllAverages { MAType = 18, MaPeriod = 1 };
+    Check(sine.Execute(prices).SequenceEqual(prices), "SineWMA one bar");
+    sine.MaPeriod = 2;
+    Check(sine.Execute([2,4,8,10]).SequenceEqual([2d,3,6,9]), "SineWMA two bars");
+    Near(sine.Execute([double.MaxValue,-double.MaxValue])[1], 0);
+    sine.MaPeriod = 5;
+    var impulse = sine.Execute([0,0,0,0,1,0,0,0,0,0]);
+    double[] kernel = [0.5, Math.Sqrt(3) / 2, 1, Math.Sqrt(3) / 2, 0.5];
+    for (int k = 0; k < 5; k++) Near(impulse[4+k], kernel[k] / (2 + Math.Sqrt(3)));
+    Near(impulse[9], 0);
+    Near(sine.Execute([1,2,3,4,5])[4], 3);
+    foreach (int n in Enumerable.Range(1,30).Concat(new[] {31,32,49,50,51,100,101,150,199,200}))
+    {
+        sine.MaPeriod = n;
+        var flat = Enumerable.Repeat(50_000.3, 440).ToArray();
+        Check(sine.Execute(flat).SequenceEqual(flat), $"SineWMA flat {n}");
+        var series = prices.Concat(new[] {double.NaN, 0, -8, 4, double.PositiveInfinity}).Concat(prices).ToArray();
+        var expected = Reference18(series,n);
+        var actual = sine.Execute(series);
+        for (int i = 0; i < actual.Count; i++) Near(actual[i],expected[i]);
+        var straight = sine.Execute(ramp);
+        for (int i = n - 1; i < ramp.Length; i++) Near(straight[i], ramp[i] - (n - 1) * 0.5);
+    }
+    sine.MaPeriod = int.MaxValue;
+    Check(sine.Execute(prices).SequenceEqual(prices), "SineWMA period longer than data");
+}
+
 static double[] Reference11(double[] data, int length, double lambda)
 {
     // Use the three direct coefficients with decimal arithmetic.
@@ -634,6 +691,14 @@ if (args.Length != 0)
             var expected = Reference17(samples[key], block.MaPeriod);
             for (int i = 0; i < output.Count; ++i)
                 Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"QuickMA {key} {i}");
+            continue;
+        }
+        if (block.MAType == 18)
+        {
+            // The archive omits the oldest weight and returns zero at n = 1.
+            var expected = Reference18(samples[key], block.MaPeriod);
+            for (int i = 0; i < output.Count; ++i)
+                Check(output[i].Equals(expected[i]) || Math.Abs(output[i] - expected[i]) < 1e-8, $"SineWMA {key} {i}");
             continue;
         }
         if (block.MAType == 25)
