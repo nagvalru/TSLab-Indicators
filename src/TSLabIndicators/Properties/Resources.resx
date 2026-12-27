@@ -11841,4 +11841,130 @@
   <data name="CloseAboveLowAtr.WATR.Effect.ru" xml:space="preserve">
     <value>Если флажок снят, индикатор рассчитывает ATR по методу Уайлдера. Если вы установите флажок, индикатор усреднит истинные диапазоны за выбранный период с линейно возрастающими весами. При периоде 10 взвешенный ATR равен 0 на первых 9 барах. С 10-го бара вес истинного диапазона растёт от 1 у самого старого бара в периоде до 10 у текущего.</value>
   </data>
+  <data name="AtrPercent.Name" xml:space="preserve">
+    <value>ATR as a Percentage of the Bar Midpoint</value>
+  </data>
+  <data name="AtrPercent.Name.en" xml:space="preserve">
+    <value>ATR as a Percentage of the Bar Midpoint</value>
+  </data>
+  <data name="AtrPercent.Name.ru" xml:space="preserve">
+    <value>ATR в процентах от середины диапазона</value>
+  </data>
+  <data name="AtrPercent.Description" xml:space="preserve">
+    <value>The indicator expresses the average true range (ATR) as a percentage of the midpoint between the current bar’s high and low.</value>
+  </data>
+  <data name="AtrPercent.Description.en" xml:space="preserve">
+    <value>The indicator expresses the average true range (ATR) as a percentage of the midpoint between the current bar’s high and low.</value>
+  </data>
+  <data name="AtrPercent.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает средний истинный диапазон (ATR) в процентах от середины между максимумом и минимумом текущей свечи.</value>
+  </data>
+  <data name="AtrPercent.Formula" xml:space="preserve">
+    <value>The block averages the bar’s high and low, divides ATR by this midpoint and multiplies the result by 100. If the midpoint is zero, the result is undefined (NaN) for that bar.</value>
+  </data>
+  <data name="AtrPercent.Formula.en" xml:space="preserve">
+    <value>The block averages the bar’s high and low, divides ATR by this midpoint and multiplies the result by 100. If the midpoint is zero, the result is undefined (NaN) for that bar.</value>
+  </data>
+  <data name="AtrPercent.Formula.ru" xml:space="preserve">
+    <value>Блок складывает максимум и минимум свечи и делит сумму пополам. Затем он делит ATR на полученную цену и умножает результат на 100. Если середина диапазона равна нулю, результат на этом баре не определён (NaN).</value>
+  </data>
+  <data name="AtrPercent.Meaning" xml:space="preserve">
+    <value>When the midpoint is 100 and ATR is 2, the line reads 2%. A rising line indicates wider swings relative to price. Check the price chart for direction.</value>
+  </data>
+  <data name="AtrPercent.Meaning.en" xml:space="preserve">
+    <value>When the midpoint is 100 and ATR is 2, the line reads 2%. A rising line indicates wider swings relative to price. Check the price chart for direction.</value>
+  </data>
+  <data name="AtrPercent.Meaning.ru" xml:space="preserve">
+    <value>Если середина диапазона равна 100, а ATR равен 2, линия показывает 2 %. Чем выше линия, тем больше размах колебаний относительно цены. Направление движения определяйте по графику цены.</value>
+  </data>
+  <data name="AtrPercent.Plot" xml:space="preserve">
+    <value>Plot the line below the price chart on its own scale. Use the same block settings and bar interval for all instruments you compare.</value>
+  </data>
+  <data name="AtrPercent.Plot.en" xml:space="preserve">
+    <value>Plot the line below the price chart on its own scale. Use the same block settings and bar interval for all instruments you compare.</value>
+  </data>
+  <data name="AtrPercent.Plot.ru" xml:space="preserve">
+    <value>Выведите линию под ценовым графиком на отдельной шкале. Чтобы сравнить инструменты, задайте для них одинаковые настройки блока и один и тот же интервал свечей.</value>
+  </data>
+  <data name="AtrPercent.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AtrPercent.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AtrPercent.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="AtrPercent.Period.Description" xml:space="preserve">
+    <value>Number of bars used to calculate ATR. The range is 5 to 100. The default is 10.</value>
+  </data>
+  <data name="AtrPercent.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate ATR. The range is 5 to 100. The default is 10.</value>
+  </data>
+  <data name="AtrPercent.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта ATR. От 5 до 100, по умолчанию 10.</value>
+  </data>
+  <data name="AtrPercent.Period.Effect" xml:space="preserve">
+    <value>With a shorter period, a single wide bar has more influence on ATR.</value>
+  </data>
+  <data name="AtrPercent.Period.Effect.en" xml:space="preserve">
+    <value>With a shorter period, a single wide bar has more influence on ATR.</value>
+  </data>
+  <data name="AtrPercent.Period.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее одна широкая свеча влияет на ATR.</value>
+  </data>
+  <data name="AtrPercent.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="AtrPercent.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="AtrPercent.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="AtrPercent.Smooth.Description" xml:space="preserve">
+    <value>The default value of 0 turns off additional smoothing. Values from 1 to 20 set the period of the adaptive moving average (JMA).</value>
+  </data>
+  <data name="AtrPercent.Smooth.Description.en" xml:space="preserve">
+    <value>The default value of 0 turns off additional smoothing. Values from 1 to 20 set the period of the adaptive moving average (JMA).</value>
+  </data>
+  <data name="AtrPercent.Smooth.Description.ru" xml:space="preserve">
+    <value>При значении 0 (по умолчанию) дополнительное сглаживание выключено. Значения от 1 до 20 задают период адаптивной скользящей средней JMA.</value>
+  </data>
+  <data name="AtrPercent.Smooth.Effect" xml:space="preserve">
+    <value>The block smooths ATR using JMA (phase 0) before dividing by the bar midpoint. JMA leaves ATR unchanged for the first 60 bars plus the smoothing period. For example, with a period of 7, smoothing starts on bar 68.</value>
+  </data>
+  <data name="AtrPercent.Smooth.Effect.en" xml:space="preserve">
+    <value>The block smooths ATR using JMA (phase 0) before dividing by the bar midpoint. JMA leaves ATR unchanged for the first 60 bars plus the smoothing period. For example, with a period of 7, smoothing starts on bar 68.</value>
+  </data>
+  <data name="AtrPercent.Smooth.Effect.ru" xml:space="preserve">
+    <value>Блок применяет JMA (фаза 0) к ATR до деления на середину диапазона свечи. Число первых баров, на которых JMA оставляет ATR без изменений, равно 60 плюс период сглаживания. При периоде 7 сглаживание начинается с 68-го бара.</value>
+  </data>
+  <data name="AtrPercent.WATR.Name" xml:space="preserve">
+    <value>Weighted ATR</value>
+  </data>
+  <data name="AtrPercent.WATR.Name.en" xml:space="preserve">
+    <value>Weighted ATR</value>
+  </data>
+  <data name="AtrPercent.WATR.Name.ru" xml:space="preserve">
+    <value>Взвешенный ATR</value>
+  </data>
+  <data name="AtrPercent.WATR.Description" xml:space="preserve">
+    <value>By default, the checkbox is cleared and the block uses Wilder’s smoothing. TSLab keeps this setting fixed during optimization.</value>
+  </data>
+  <data name="AtrPercent.WATR.Description.en" xml:space="preserve">
+    <value>By default, the checkbox is cleared and the block uses Wilder’s smoothing. TSLab keeps this setting fixed during optimization.</value>
+  </data>
+  <data name="AtrPercent.WATR.Description.ru" xml:space="preserve">
+    <value>По умолчанию флажок снят. Блок рассчитывает ATR со сглаживанием Уайлдера. При оптимизации TSLab не меняет положение флажка.</value>
+  </data>
+  <data name="AtrPercent.WATR.Effect" xml:space="preserve">
+    <value>Select the checkbox to give more weight to recent true range values. Weighted ATR is zero until a full period is available. With a period of 10, the oldest of the 10 bars has a weight of 1 and the newest has a weight of 10.</value>
+  </data>
+  <data name="AtrPercent.WATR.Effect.en" xml:space="preserve">
+    <value>Select the checkbox to give more weight to recent true range values. Weighted ATR is zero until a full period is available. With a period of 10, the oldest of the 10 bars has a weight of 1 and the newest has a weight of 10.</value>
+  </data>
+  <data name="AtrPercent.WATR.Effect.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы придать больший вес недавним значениям истинного диапазона. Пока баров меньше, чем задано в поле «Период», взвешенный ATR равен нулю. При периоде 10 самая ранняя свеча из десяти получает вес 1, а последняя — 10.</value>
+  </data>
 </root>
