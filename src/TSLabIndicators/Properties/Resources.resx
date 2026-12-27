@@ -10050,4 +10050,130 @@
   <data name="AccelerationBands.MaPeriod.Effect.ru" xml:space="preserve">
     <value>При сглаживании по Уайлдеру увеличение периода уменьшает влияние каждой новой свечи на границу.</value>
   </data>
+  <data name="BollingerBandsThreeInputs.Name" xml:space="preserve">
+    <value>Bollinger Bands with an External Average</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Name.en" xml:space="preserve">
+    <value>Bollinger Bands with an External Average</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Name.ru" xml:space="preserve">
+    <value>Полосы Боллинджера с заданной средней</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Description" xml:space="preserve">
+    <value>Connect the price, the moving average and the period in bars, in that order. The block measures how far recent prices are from the current value of the moving average and plots one line of the channel.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Description.en" xml:space="preserve">
+    <value>Connect the price, the moving average and the period in bars, in that order. The block measures how far recent prices are from the current value of the moving average and plots one line of the channel.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Description.ru" xml:space="preserve">
+    <value>На первый вход подайте цены, на второй — значения скользящей средней, на третий — период в барах. Блок измеряет, насколько последние цены отклоняются от текущего значения скользящей средней, и строит одну линию канала.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Formula" xml:space="preserve">
+    <value>The block subtracts the moving average on the current bar from each price in the calculation period. It averages the squared differences, takes the square root, and multiplies the result by the width factor. It adds this distance to the current moving average for the upper band or subtracts it for the lower band. Until there are enough bars for the full period, the block uses all available bars.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Formula.en" xml:space="preserve">
+    <value>The block subtracts the moving average on the current bar from each price in the calculation period. It averages the squared differences, takes the square root, and multiplies the result by the width factor. It adds this distance to the current moving average for the upper band or subtracts it for the lower band. Until there are enough bars for the full period, the block uses all available bars.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Formula.ru" xml:space="preserve">
+    <value>Из каждой цены за выбранный период блок вычитает одно и то же значение скользящей средней на текущем баре. Затем он усредняет квадраты разностей, извлекает квадратный корень и умножает результат на множитель ширины. Для верхней полосы блок прибавляет это расстояние к текущему значению скользящей средней, а для нижней полосы вычитает его. Пока баров меньше, чем нужно для расчёта, блок использует все доступные бары.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Meaning" xml:space="preserve">
+    <value>After a sharp drop, prices may trade in a narrow range well below the moving average. The bands can stay wide until the average catches up.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Meaning.en" xml:space="preserve">
+    <value>After a sharp drop, prices may trade in a narrow range well below the moving average. The bands can stay wide until the average catches up.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Meaning.ru" xml:space="preserve">
+    <value>После резкого падения цены могут колебаться в узком диапазоне заметно ниже скользящей средней. Пока её линия не приблизится к ценам, канал может оставаться широким.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Plot" xml:space="preserve">
+    <value>Connect the same three series to two copies of the block. Set BandMode to 1 for the upper band and 2 for the lower band. Plot both bands and the moving average on the price chart.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Plot.en" xml:space="preserve">
+    <value>Connect the same three series to two copies of the block. Set BandMode to 1 for the upper band and 2 for the lower band. Plot both bands and the moving average on the price chart.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.Plot.ru" xml:space="preserve">
+    <value>Подключите одни и те же три ряда к двум экземплярам блока. В поле BandMode задайте 1 для верхней полосы и 2 для нижней. Выведите обе полосы и скользящую среднюю на график цены.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Name" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Name.en" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Name.ru" xml:space="preserve">
+    <value>Линия</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Description" xml:space="preserve">
+    <value>Select the line to plot. The default is 1.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Description.en" xml:space="preserve">
+    <value>Select the line to plot. The default is 1.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Description.ru" xml:space="preserve">
+    <value>Выберите линию канала. По умолчанию 1.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Effect" xml:space="preserve">
+    <value>Select 0 for the moving average from the second input, 1 for the upper band or 2 for the lower band.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Effect.en" xml:space="preserve">
+    <value>Select 0 for the moving average from the second input, 1 for the upper band or 2 for the lower band.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandMode.Effect.ru" xml:space="preserve">
+    <value>При значении 0 блок выводит скользящую среднюю со второго входа, при 1 — верхнюю полосу, при 2 — нижнюю.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Name" xml:space="preserve">
+    <value>Width factor</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Name.en" xml:space="preserve">
+    <value>Width factor</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Name.ru" xml:space="preserve">
+    <value>Множитель ширины</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Description" xml:space="preserve">
+    <value>The block multiplies the calculated deviation by this factor. Values range from 0.5 to 3 in steps of 0.1. The default is 2.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Description.en" xml:space="preserve">
+    <value>The block multiplies the calculated deviation by this factor. Values range from 0.5 to 3 in steps of 0.1. The default is 2.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Description.ru" xml:space="preserve">
+    <value>Блок умножает рассчитанное отклонение на это число. Вы можете задать значение от 0,5 до 3 с шагом 0,1. По умолчанию множитель равен 2.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Effect" xml:space="preserve">
+    <value>Doubling the factor doubles the distance from the band to the moving average.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Effect.en" xml:space="preserve">
+    <value>Doubling the factor doubles the distance from the band to the moving average.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.BandsDeviation.Effect.ru" xml:space="preserve">
+    <value>Если удвоить множитель, расстояние от полосы до линии скользящей средней удвоится.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Name" xml:space="preserve">
+    <value>Period factor</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Name.en" xml:space="preserve">
+    <value>Period factor</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Name.ru" xml:space="preserve">
+    <value>Множитель периода</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Description" xml:space="preserve">
+    <value>The block multiplies the period from the third input by this factor. Values range from 1 to 9 in steps of 0.5. The default is 1.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Description.en" xml:space="preserve">
+    <value>The block multiplies the period from the third input by this factor. Values range from 1 to 9 in steps of 0.5. The default is 1.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Description.ru" xml:space="preserve">
+    <value>Блок умножает период с третьего входа на это число. Вы можете задать значение от 1 до 9 с шагом 0,5. По умолчанию множитель равен 1.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Effect" xml:space="preserve">
+    <value>For a positive period, the block drops the fractional part of the product and uses at least one bar. For example, 21 × 1.5 gives 31.5, so the block uses 31 bars once enough history is available. The moving average keeps its own period.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Effect.en" xml:space="preserve">
+    <value>For a positive period, the block drops the fractional part of the product and uses at least one bar. For example, 21 × 1.5 gives 31.5, so the block uses 31 bars once enough history is available. The moving average keeps its own period.</value>
+  </data>
+  <data name="BollingerBandsThreeInputs.PeriodK.Effect.ru" xml:space="preserve">
+    <value>При положительном периоде блок отбрасывает дробную часть произведения и берёт минимум один бар. Например, при периоде 21 и множителе 1,5 получается 31,5. Когда накопится достаточно данных, блок будет использовать 31 бар. Период скользящей средней остаётся прежним.</value>
+  </data>
 </root>
