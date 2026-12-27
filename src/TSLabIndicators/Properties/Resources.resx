@@ -9798,4 +9798,103 @@
   <data name="XMaSlope.SmoothPhase.Effect.ru" xml:space="preserve">
     <value>Чем выше фаза, тем сильнее JMA учитывает предыдущее движение. При выключенном сглаживании фаза на результат не влияет.</value>
   </data>
+  <data name="ErrorCorrectingEma.Name" xml:space="preserve">
+    <value>Error-Correcting EMA (EC)</value>
+  </data>
+  <data name="ErrorCorrectingEma.Name.en" xml:space="preserve">
+    <value>Error-Correcting EMA (EC)</value>
+  </data>
+  <data name="ErrorCorrectingEma.Name.ru" xml:space="preserve">
+    <value>EMA с коррекцией ошибки (EC)</value>
+  </data>
+  <data name="ErrorCorrectingEma.Description" xml:space="preserve">
+    <value>Connect closing prices or another numeric series. The block calculates an exponential moving average (EMA). On each subsequent bar, it uses the difference between the current input and the previous EC value to adjust the line. It chooses the adjustment that puts EC closest to the current input within the specified gain limit.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Description.en" xml:space="preserve">
+    <value>Connect closing prices or another numeric series. The block calculates an exponential moving average (EMA). On each subsequent bar, it uses the difference between the current input and the previous EC value to adjust the line. It chooses the adjustment that puts EC closest to the current input within the specified gain limit.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Description.ru" xml:space="preserve">
+    <value>Подключите цены закрытия или другой числовой ряд. Блок рассчитывает экспоненциальную скользящую среднюю (EMA). Со второго бара он вычисляет разность между текущим входным значением и предыдущим значением EC. По этой разности блок подбирает поправку так, чтобы при заданном пределе усиления линия EC оказалась как можно ближе к текущему входному значению.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Formula" xml:space="preserve">
+    <value>On the first bar and after a gap, EMA and EC both equal the current input x. On subsequent bars, let EC₁ be the previous EC value and a = 2 / (Period + 1). The block chooses the allowed gain g that minimizes the distance between x and EC = EC₁ + a × (EMA − EC₁ + g × (x − EC₁)).</value>
+  </data>
+  <data name="ErrorCorrectingEma.Formula.en" xml:space="preserve">
+    <value>On the first bar and after a gap, EMA and EC both equal the current input x. On subsequent bars, let EC₁ be the previous EC value and a = 2 / (Period + 1). The block chooses the allowed gain g that minimizes the distance between x and EC = EC₁ + a × (EMA − EC₁ + g × (x − EC₁)).</value>
+  </data>
+  <data name="ErrorCorrectingEma.Formula.ru" xml:space="preserve">
+    <value>На первом баре и после пропуска EMA и EC равны текущему входному значению x. На следующих барах EC₁ обозначает предыдущее значение EC. Коэффициент сглаживания a = 2 / (Период + 1). Из допустимых коэффициентов g блок выбирает тот, при котором EC = EC₁ + a × (EMA − EC₁ + g × (x − EC₁)) ближе всего к x.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Meaning" xml:space="preserve">
+    <value>When the price rebounds above the EMA, check whether EC also crosses above the EMA. If the rebound is brief, EC may stay below the EMA throughout the move.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Meaning.en" xml:space="preserve">
+    <value>When the price rebounds above the EMA, check whether EC also crosses above the EMA. If the rebound is brief, EC may stay below the EMA throughout the move.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Meaning.ru" xml:space="preserve">
+    <value>Если после снижения цена снова поднялась выше EMA, посмотрите, пересекла ли линия EC линию EMA снизу вверх. При коротком отскоке EC может так и остаться ниже EMA.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Plot" xml:space="preserve">
+    <value>Plot EC and the built-in EMA on the price chart. Use the same input and period for both.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Plot.en" xml:space="preserve">
+    <value>Plot EC and the built-in EMA on the price chart. Use the same input and period for both.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Plot.ru" xml:space="preserve">
+    <value>Выведите EC и штатную EMA на график цены. Подключите к ним один и тот же ряд и задайте одинаковый период.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Description" xml:space="preserve">
+    <value>EMA period in bars, from 1 to 100. The default is 20.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Description.en" xml:space="preserve">
+    <value>EMA period in bars, from 1 to 100. The default is 20.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Description.ru" xml:space="preserve">
+    <value>Период EMA в барах. От 1 до 100, по умолчанию 20.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Effect" xml:space="preserve">
+    <value>A longer period gives the latest input less weight in the EMA calculation. With a period of 1, EC follows the input exactly.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest input less weight in the EMA calculation. With a period of 1, EC follows the input exactly.</value>
+  </data>
+  <data name="ErrorCorrectingEma.Length.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес нового значения в расчёте EMA. При периоде 1 линия EC совпадает с входным рядом.</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Name" xml:space="preserve">
+    <value>Gain limit</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Name.en" xml:space="preserve">
+    <value>Gain limit</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Name.ru" xml:space="preserve">
+    <value>Предел усиления</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Description" xml:space="preserve">
+    <value>The maximum absolute value of the gain, expressed in tenths. Enter a value from 1 to 100. The default is 50.</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Description.en" xml:space="preserve">
+    <value>The maximum absolute value of the gain, expressed in tenths. Enter a value from 1 to 100. The default is 50.</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Description.ru" xml:space="preserve">
+    <value>Максимальный по модулю коэффициент поправки в десятых долях единицы. Укажите число от 1 до 100. По умолчанию задано 50.</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Effect" xml:space="preserve">
+    <value>At 50 the block chooses a gain from −5 to +5 in steps of 0.1. A wider range lets EC respond more strongly to brief price moves.</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Effect.en" xml:space="preserve">
+    <value>At 50 the block chooses a gain from −5 to +5 in steps of 0.1. A wider range lets EC respond more strongly to brief price moves.</value>
+  </data>
+  <data name="ErrorCorrectingEma.GainLimit.Effect.ru" xml:space="preserve">
+    <value>При значении 50 блок выбирает коэффициент от −5 до +5 с шагом 0,1. Чем шире диапазон, тем сильнее EC может отреагировать на короткое движение цены.</value>
+  </data>
 </root>
