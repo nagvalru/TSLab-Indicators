@@ -9060,4 +9060,76 @@
   <data name="TriangularMA.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем плавнее линия и тем позже она обычно реагирует на разворот цены. При периоде 1 блок повторяет входной ряд.</value>
   </data>
+  <data name="WindowTriangularMA.Name" xml:space="preserve">
+    <value>Triangular Moving Average by Window Length</value>
+  </data>
+  <data name="WindowTriangularMA.Name.en" xml:space="preserve">
+    <value>Triangular Moving Average by Window Length</value>
+  </data>
+  <data name="WindowTriangularMA.Name.ru" xml:space="preserve">
+    <value>Треугольная средняя по длине окна</value>
+  </data>
+  <data name="WindowTriangularMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block averages the values over the selected number of bars. Prices near the middle of the window carry more weight than those at either end.</value>
+  </data>
+  <data name="WindowTriangularMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block averages the values over the selected number of bars. Prices near the middle of the window carry more weight than those at either end.</value>
+  </data>
+  <data name="WindowTriangularMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок рассчитывает среднее за выбранное число баров. Цены ближе к середине этого отрезка влияют на результат сильнее, чем цены по краям.</value>
+  </data>
+  <data name="WindowTriangularMA.Formula" xml:space="preserve">
+    <value>The block averages the input series, then averages those results. In a full window, the weights increase toward the middle. A five-bar window uses weights of 1, 2, 3, 2, 1. A six-bar window uses 1, 2, 3, 3, 2, 1. To get the same result, multiply each value by its weight, add the products, and divide by the sum of the weights.</value>
+  </data>
+  <data name="WindowTriangularMA.Formula.en" xml:space="preserve">
+    <value>The block averages the input series, then averages those results. In a full window, the weights increase toward the middle. A five-bar window uses weights of 1, 2, 3, 2, 1. A six-bar window uses 1, 2, 3, 3, 2, 1. To get the same result, multiply each value by its weight, add the products, and divide by the sum of the weights.</value>
+  </data>
+  <data name="WindowTriangularMA.Formula.ru" xml:space="preserve">
+    <value>Блок усредняет входные значения, затем усредняет полученные результаты. В полном окне веса растут от краёв к середине. Для пяти баров веса равны 1, 2, 3, 2, 1, а для шести — 1, 2, 3, 3, 2, 1. Чтобы получить тот же результат, умножьте каждое значение на его вес и разделите сумму произведений на сумму весов.</value>
+  </data>
+  <data name="WindowTriangularMA.Meaning" xml:space="preserve">
+    <value>With Period set to 14, this block uses a 14-bar window. Triangular Moving Average uses 14 bars at each step, covering 27 bars in all. The shorter window can help you spot a decline sooner, but a brief pullback can also turn the line down.</value>
+  </data>
+  <data name="WindowTriangularMA.Meaning.en" xml:space="preserve">
+    <value>With Period set to 14, this block uses a 14-bar window. Triangular Moving Average uses 14 bars at each step, covering 27 bars in all. The shorter window can help you spot a decline sooner, but a brief pullback can also turn the line down.</value>
+  </data>
+  <data name="WindowTriangularMA.Meaning.ru" xml:space="preserve">
+    <value>При периоде 14 этот блок учитывает всего 14 баров. Блок «Треугольная скользящая средняя» при той же настройке дважды применяет простую скользящую среднюю за 14 баров, поэтому его окно охватывает 27 баров. С более коротким окном вы можете раньше заметить снижение цены, но линия иногда поворачивает вниз и на кратком откате.</value>
+  </data>
+  <data name="WindowTriangularMA.Plot" xml:space="preserve">
+    <value>If you use prices as input, plot the line on the same scale as the candlesticks. Both averaging steps use the values available from the first bar. With Period set to 14, the first full window ends on the 14th bar. After a missing input value, the calculation restarts with the next valid value.</value>
+  </data>
+  <data name="WindowTriangularMA.Plot.en" xml:space="preserve">
+    <value>If you use prices as input, plot the line on the same scale as the candlesticks. Both averaging steps use the values available from the first bar. With Period set to 14, the first full window ends on the 14th bar. After a missing input value, the calculation restarts with the next valid value.</value>
+  </data>
+  <data name="WindowTriangularMA.Plot.ru" xml:space="preserve">
+    <value>Если на вход поданы цены, выведите линию на одну шкалу со свечами. С первого бара на обоих этапах усреднения блок использует доступные значения. При периоде 14 окно впервые заполнится на четырнадцатом баре. Если во входном ряду пропущено значение, блок начнёт расчёт заново со следующего корректного значения.</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Description" xml:space="preserve">
+    <value>Total number of bars in the window, including the current bar. Choose a value from 5 to 30. The default is 14.</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Description.en" xml:space="preserve">
+    <value>Total number of bars in the window, including the current bar. Choose a value from 5 to 30. The default is 14.</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Description.ru" xml:space="preserve">
+    <value>Число баров во всём окне, включая текущий бар. Выберите от 5 до 30 баров. По умолчанию 14.</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Effect" xml:space="preserve">
+    <value>A longer window smooths the line and usually delays its response to a change in direction.</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer window smooths the line and usually delays its response to a change in direction.</value>
+  </data>
+  <data name="WindowTriangularMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее окно, тем плавнее линия и тем позже она обычно реагирует на смену направления цены.</value>
+  </data>
 </root>

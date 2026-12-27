@@ -27,23 +27,28 @@ public sealed class TriangularMA : IStreamHandler, IOneSourceHandler, IDoubleRet
     [HandlerParameter(true, "20", Min = "10", Max = "100", Step = "5", EditorMin = "1", Name = "Period", NotOptimized = false)]
     public int Period { get; set; } = 20;
 
-    public IList<double> Execute(IList<double> source)
+    public IList<double> Execute(IList<double> source) => Smooth(source, Period, Period);
+
+    // Two trailing SMAs cover firstPeriod + secondPeriod - 1 input bars.
+    // Equal lengths produce one peak. Adjacent lengths give two equal peaks.
+    internal static double[] Smooth(IList<double> source, int firstPeriod, int secondPeriod)
     {
         ArgumentNullException.ThrowIfNull(source);
-        int n = Math.Clamp(Period, 1, Math.Max(1, source.Count));
+        int limit = Math.Max(1, source.Count);
+        int n = Math.Clamp(firstPeriod, 1, limit);
+        int m = Math.Clamp(secondPeriod, 1, limit);
         var result = new double[source.Count];
-        if (n == 1)
+        if (n == 1 && m == 1)
         {
             for (int i = 0; i < result.Length; i++)
                 result[i] = double.IsFinite(source[i]) ? source[i] : double.NaN;
             return result;
         }
 
-        // Two trailing SMAs of length n give weights 1, 2, ..., n, ..., 2, 1.
         // Store only the first-stage values that can still affect the second.
-        Span<double> means = n <= 256 ? stackalloc double[n] : new double[n];
+        Span<double> means = m <= 256 ? stackalloc double[m] : new double[m];
         Sum prices = default, averages = default;
-        int count = 0, slot = 0;
+        int count = 0, meanCount = 0, slot = 0;
         for (int i = 0; i < result.Length; i++)
         {
             double x = source[i];
@@ -51,7 +56,7 @@ public sealed class TriangularMA : IStreamHandler, IOneSourceHandler, IDoubleRet
             {
                 result[i] = double.NaN;
                 prices = averages = default;
-                count = slot = 0;
+                count = meanCount = slot = 0;
                 continue;
             }
 
@@ -59,15 +64,16 @@ public sealed class TriangularMA : IStreamHandler, IOneSourceHandler, IDoubleRet
             if (count < n)
                 count++;
             else
-            {
                 prices.Add(-source[i - n]);
+            if (meanCount < m)
+                meanCount++;
+            else
                 averages.Add(-means[slot]);
-            }
             prices.Add(x);
             means[slot] = prices.Value / count;
             averages.Add(means[slot]);
-            result[i] = averages.Value / count;
-            if (++slot == n) slot = 0;
+            result[i] = averages.Value / meanCount;
+            if (++slot == m) slot = 0;
         }
         return result;
     }
