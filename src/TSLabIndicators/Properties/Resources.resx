@@ -9348,4 +9348,103 @@
   <data name="UllMA.Type.Effect.ru" xml:space="preserve">
     <value>Чем больше номер типа, тем сильнее на линию влияет последнее значение. При типе 0 его вес около 19 %, при типе 3 — около 67 %. Если 39 свечей подряд закрылись по одной цене, а на следующей свече цена резко изменилась, линия ULLMA на этой свече сдвинется сильнее при типе 3, чем при типе 0.</value>
   </data>
+  <data name="VaMA.Name" xml:space="preserve">
+    <value>Velocity and Acceleration Moving Average (vaMA)</value>
+  </data>
+  <data name="VaMA.Name.en" xml:space="preserve">
+    <value>Velocity and Acceleration Moving Average (vaMA)</value>
+  </data>
+  <data name="VaMA.Name.ru" xml:space="preserve">
+    <value>EMA с поправкой на скорость и ускорение (vaMA)</value>
+  </data>
+  <data name="VaMA.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates an exponential moving average (EMA) and adjusts it based on recent changes in the average.</value>
+  </data>
+  <data name="VaMA.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates an exponential moving average (EMA) and adjusts it based on recent changes in the average.</value>
+  </data>
+  <data name="VaMA.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок вычисляет экспоненциальную скользящую среднюю (EMA) и корректирует её по тому, как она менялась за последние бары.</value>
+  </data>
+  <data name="VaMA.Formula" xml:space="preserve">
+    <value>The EMA starts at the first input value. Let N be the period (use 1 for 0) and E the current EMA value. A, B and C are the EMA values N/4, N/8 and N/12 bars ago. Round each offset down. A zero offset means the current bar. The block uses the input for the first N − 1 bars and (16E − 15A + 6B − C) / 6 from bar N onward. Double smoothing applies a second EMA to this series from the first bar.</value>
+  </data>
+  <data name="VaMA.Formula.en" xml:space="preserve">
+    <value>The EMA starts at the first input value. Let N be the period (use 1 for 0) and E the current EMA value. A, B and C are the EMA values N/4, N/8 and N/12 bars ago. Round each offset down. A zero offset means the current bar. The block uses the input for the first N − 1 bars and (16E − 15A + 6B − C) / 6 from bar N onward. Double smoothing applies a second EMA to this series from the first bar.</value>
+  </data>
+  <data name="VaMA.Formula.ru" xml:space="preserve">
+    <value>Первое значение EMA равно первому значению на входе. N — период (при нуле блок берёт 1), E — текущее значение EMA. A, B и C — значения EMA за N/4, N/8 и N/12 баров до текущего. Блок отбрасывает дробную часть каждого отступа. Нулевой отступ означает текущий бар. На первых N − 1 барах блок берёт входные значения, а с N-го бара вычисляет (16E − 15A + 6B − C) / 6. При двойном сглаживании блок применяет к этому ряду вторую EMA с первого бара.</value>
+  </data>
+  <data name="VaMA.Meaning" xml:space="preserve">
+    <value>After a price spike, the line can turn down even as the price rises again. Double smoothing can filter out brief turns, but the line may keep rising longer when the price drops sharply.</value>
+  </data>
+  <data name="VaMA.Meaning.en" xml:space="preserve">
+    <value>After a price spike, the line can turn down even as the price rises again. Double smoothing can filter out brief turns, but the line may keep rising longer when the price drops sharply.</value>
+  </data>
+  <data name="VaMA.Meaning.ru" xml:space="preserve">
+    <value>После скачка цены линия может повернуть вниз, даже если цена снова растёт. При двойном сглаживании некоторые кратковременные развороты линии исчезают, но даже при резком падении цены линия может ещё некоторое время расти.</value>
+  </data>
+  <data name="VaMA.Plot" xml:space="preserve">
+    <value>For closing prices, plot the line on the same scale as the candles. After a gap, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="VaMA.Plot.en" xml:space="preserve">
+    <value>For closing prices, plot the line on the same scale as the candles. After a gap, the calculation restarts at the next valid value.</value>
+  </data>
+  <data name="VaMA.Plot.ru" xml:space="preserve">
+    <value>Если на вход поданы цены закрытия, выведите линию на одну шкалу со свечами. После пропуска расчёт начинается заново со следующего значения.</value>
+  </data>
+  <data name="VaMA.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="VaMA.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="VaMA.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="VaMA.Length.Description" xml:space="preserve">
+    <value>Enter a whole number from 0 to 30. The default is 14. A setting of 0 uses a period of 1.</value>
+  </data>
+  <data name="VaMA.Length.Description.en" xml:space="preserve">
+    <value>Enter a whole number from 0 to 30. The default is 14. A setting of 0 uses a period of 1.</value>
+  </data>
+  <data name="VaMA.Length.Description.ru" xml:space="preserve">
+    <value>Укажите целое число от 0 до 30. По умолчанию 14. При нуле блок использует период 1.</value>
+  </data>
+  <data name="VaMA.Length.Effect" xml:space="preserve">
+    <value>The period controls how quickly the EMA responds to changes in the input and how far back the block looks to adjust it. At periods 1 and 6, the line matches the input series.</value>
+  </data>
+  <data name="VaMA.Length.Effect.en" xml:space="preserve">
+    <value>The period controls how quickly the EMA responds to changes in the input and how far back the block looks to adjust it. At periods 1 and 6, the line matches the input series.</value>
+  </data>
+  <data name="VaMA.Length.Effect.ru" xml:space="preserve">
+    <value>От периода зависит, как быстро EMA реагирует на изменения входного ряда и за какие бары блок берёт значения EMA для поправки. При периодах 1 и 6 линия совпадает с входным рядом.</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Name" xml:space="preserve">
+    <value>Double smoothing</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Name.en" xml:space="preserve">
+    <value>Double smoothing</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Name.ru" xml:space="preserve">
+    <value>Двойное сглаживание</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Description" xml:space="preserve">
+    <value>Enable this option to smooth the line a second time. It is off by default.</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Description.en" xml:space="preserve">
+    <value>Enable this option to smooth the line a second time. It is off by default.</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Description.ru" xml:space="preserve">
+    <value>Включите, чтобы дополнительно сгладить линию. По умолчанию выключено.</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Effect" xml:space="preserve">
+    <value>The second EMA uses a quarter of the main period, rounded down to a minimum of 1. If the main period is 7 or less, double smoothing has no effect.</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Effect.en" xml:space="preserve">
+    <value>The second EMA uses a quarter of the main period, rounded down to a minimum of 1. If the main period is 7 or less, double smoothing has no effect.</value>
+  </data>
+  <data name="VaMA.DoubleSmooth.Effect.ru" xml:space="preserve">
+    <value>Период второй EMA равен четверти основного периода без дробной части, но не меньше 1. Если основной период не превышает 7, двойное сглаживание не меняет линию.</value>
+  </data>
 </root>
