@@ -16773,4 +16773,76 @@
   <data name="ShaffTrend.STCPeriod.Effect.ru" xml:space="preserve">
     <value>При большем периоде прежние максимумы и минимумы дольше влияют на показания.</value>
   </data>
+  <data name="SSL.Name" xml:space="preserve">
+    <value>Gann HiLo Activator (SSL)</value>
+  </data>
+  <data name="SSL.Name.en" xml:space="preserve">
+    <value>Gann HiLo Activator (SSL)</value>
+  </data>
+  <data name="SSL.Name.ru" xml:space="preserve">
+    <value>Активатор Ганна (SSL)</value>
+  </data>
+  <data name="SSL.Description" xml:space="preserve">
+    <value>Connect an instrument. SSL calculates two levels from the preceding bars. The average high forms the upper boundary and the average low forms the lower boundary. The closing price determines which boundary SSL plots.</value>
+  </data>
+  <data name="SSL.Description.en" xml:space="preserve">
+    <value>Connect an instrument. SSL calculates two levels from the preceding bars. The average high forms the upper boundary and the average low forms the lower boundary. The closing price determines which boundary SSL plots.</value>
+  </data>
+  <data name="SSL.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. SSL рассчитывает две границы по предыдущим свечам. Верхняя граница — среднее значение максимумов, нижняя — среднее значение минимумов. На графике вы видите одну из них. Блок выбирает её по цене закрытия.</value>
+  </data>
+  <data name="SSL.Formula" xml:space="preserve">
+    <value>The period Lb sets how many preceding bars the block uses to calculate both simple moving averages. A close above the upper boundary selects the lower boundary. A close below the lower boundary selects the upper one. If the bar closes between the boundaries or exactly on either one, SSL updates the value of the same line. Until the first close outside the range, SSL plots the lower boundary. The first bar returns NaN because there are no preceding bars. If High, Low, or Close is not a finite number, the block returns NaN and starts over with the next valid bar. That bar also returns NaN. Until Lb prior bars are available, the block uses all preceding bars since the start of the calculation.</value>
+  </data>
+  <data name="SSL.Formula.en" xml:space="preserve">
+    <value>The period Lb sets how many preceding bars the block uses to calculate both simple moving averages. A close above the upper boundary selects the lower boundary. A close below the lower boundary selects the upper one. If the bar closes between the boundaries or exactly on either one, SSL updates the value of the same line. Until the first close outside the range, SSL plots the lower boundary. The first bar returns NaN because there are no preceding bars. If High, Low, or Close is not a finite number, the block returns NaN and starts over with the next valid bar. That bar also returns NaN. Until Lb prior bars are available, the block uses all preceding bars since the start of the calculation.</value>
+  </data>
+  <data name="SSL.Formula.ru" xml:space="preserve">
+    <value>Период Lb задаёт, сколько предыдущих свечей блок берёт для расчёта обеих простых скользящих средних. Если свеча закрывается выше верхней границы, SSL показывает нижнюю границу. Если свеча закрывается ниже нижней границы, SSL показывает верхнюю границу. При закрытии внутри диапазона или точно на границе блок обновляет значение той же линии. До первого закрытия за пределами диапазона SSL показывает нижнюю границу. На первой свече нет предыдущих данных, поэтому блок возвращает NaN. Если хотя бы одно из значений High, Low или Close не является конечным числом, блок возвращает NaN и начинает расчёт заново со следующей корректной свечи. На ней результат тоже равен NaN. Пока предыдущих свечей меньше Lb, блок учитывает все предыдущие свечи с начала расчёта.</value>
+  </data>
+  <data name="SSL.Meaning" xml:space="preserve">
+    <value>Suppose SSL is plotting the lower boundary. If the wick dips below it but the bar closes above it, SSL keeps plotting the lower boundary. The bar must close below that level for SSL to switch. When it does, SSL plots the upper boundary on that same bar.</value>
+  </data>
+  <data name="SSL.Meaning.en" xml:space="preserve">
+    <value>Suppose SSL is plotting the lower boundary. If the wick dips below it but the bar closes above it, SSL keeps plotting the lower boundary. The bar must close below that level for SSL to switch. When it does, SSL plots the upper boundary on that same bar.</value>
+  </data>
+  <data name="SSL.Meaning.ru" xml:space="preserve">
+    <value>Допустим, SSL показывает нижнюю границу. Если тень свечи опустилась ниже неё, но свеча закрылась выше, линия остаётся на нижней границе. Для переключения нужно, чтобы свеча закрылась ниже этой границы. Уже на той же свече вы увидите верхнюю границу.</value>
+  </data>
+  <data name="SSL.Plot" xml:space="preserve">
+    <value>Plot the candles and SSL together on the same price scale. To check why SSL switched to the upper boundary, compare that bar’s close with the average low of the preceding Lb bars. SSL already shows the average high on that bar.</value>
+  </data>
+  <data name="SSL.Plot.en" xml:space="preserve">
+    <value>Plot the candles and SSL together on the same price scale. To check why SSL switched to the upper boundary, compare that bar’s close with the average low of the preceding Lb bars. SSL already shows the average high on that bar.</value>
+  </data>
+  <data name="SSL.Plot.ru" xml:space="preserve">
+    <value>Выведите свечи и линию SSL на один график с общей шкалой цены. Чтобы проверить, почему линия перешла на верхнюю границу, сравните цену закрытия этой свечи со средним значением минимумов предыдущих Lb свечей. Сама линия SSL уже показывает среднее значение максимумов.</value>
+  </data>
+  <data name="SSL.Lb.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SSL.Lb.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SSL.Lb.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="SSL.Lb.Description" xml:space="preserve">
+    <value>Lb sets the number of preceding bars used for both averages. Enter a whole number from 1 to 100. The default is 10.</value>
+  </data>
+  <data name="SSL.Lb.Description.en" xml:space="preserve">
+    <value>Lb sets the number of preceding bars used for both averages. Enter a whole number from 1 to 100. The default is 10.</value>
+  </data>
+  <data name="SSL.Lb.Description.ru" xml:space="preserve">
+    <value>Lb задаёт число предыдущих свечей для расчёта обеих границ. Допустимы целые числа от 1 до 100. По умолчанию 10.</value>
+  </data>
+  <data name="SSL.Lb.Effect" xml:space="preserve">
+    <value>At 1, the levels are the previous bar’s high and low. With a longer period, each bar has less influence on the two levels.</value>
+  </data>
+  <data name="SSL.Lb.Effect.en" xml:space="preserve">
+    <value>At 1, the levels are the previous bar’s high and low. With a longer period, each bar has less influence on the two levels.</value>
+  </data>
+  <data name="SSL.Lb.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 границами служат максимум и минимум предыдущей свечи. С увеличением периода каждая отдельная свеча слабее влияет на уровни.</value>
+  </data>
 </root>
