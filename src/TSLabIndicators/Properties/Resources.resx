@@ -15873,4 +15873,130 @@
   <data name="RMI.RMIperiod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше вес нового изменения. При периоде 1 положительная разность даёт 100, отрицательная даёт 0.</value>
   </data>
+  <data name="ROC.Name" xml:space="preserve">
+    <value>Rate of Change (ROC)</value>
+  </data>
+  <data name="ROC.Name.en" xml:space="preserve">
+    <value>Rate of Change (ROC)</value>
+  </data>
+  <data name="ROC.Name.ru" xml:space="preserve">
+    <value>Темп изменения (ROC)</value>
+  </data>
+  <data name="ROC.Description" xml:space="preserve">
+    <value>ROC measures the percentage change in a value over a selected number of bars. Connect a numeric series such as closing prices. With closing prices as the input, ROC compares the current close with the close 15 bars ago by default.</value>
+  </data>
+  <data name="ROC.Description.en" xml:space="preserve">
+    <value>ROC measures the percentage change in a value over a selected number of bars. Connect a numeric series such as closing prices. With closing prices as the input, ROC compares the current close with the close 15 bars ago by default.</value>
+  </data>
+  <data name="ROC.Description.ru" xml:space="preserve">
+    <value>ROC показывает, на сколько процентов изменилось значение за выбранное число баров. Подключите числовой ряд, например цены закрытия. При настройках по умолчанию индикатор сравнит текущее закрытие с закрытием 15 баров назад.</value>
+  </data>
+  <data name="ROC.Formula" xml:space="preserve">
+    <value>ROC = 100 × (current value − past value) / past value. The period sets the number of bars between the two values. With a period of 15, the first comparison is possible on bar 16. If either value is missing or the past value is zero, the result is undefined (NaN).</value>
+  </data>
+  <data name="ROC.Formula.en" xml:space="preserve">
+    <value>ROC = 100 × (current value − past value) / past value. The period sets the number of bars between the two values. With a period of 15, the first comparison is possible on bar 16. If either value is missing or the past value is zero, the result is undefined (NaN).</value>
+  </data>
+  <data name="ROC.Formula.ru" xml:space="preserve">
+    <value>ROC = 100 × (текущее значение − прошлое значение) / прошлое значение. Период задаёт расстояние между этими значениями в барах. При периоде 15 первое сравнение возможно на 16-м баре. Если хотя бы одного из двух значений нет или прошлое значение равно нулю, результат не определён (NaN).</value>
+  </data>
+  <data name="ROC.Meaning" xml:space="preserve">
+    <value>With the default settings and positive prices, ROC is above zero when the current close exceeds the close 15 bars ago. The comparison shifts forward one bar at a time. If the reference price drops more than the current close, ROC can cross above zero even as the latest close falls.</value>
+  </data>
+  <data name="ROC.Meaning.en" xml:space="preserve">
+    <value>With the default settings and positive prices, ROC is above zero when the current close exceeds the close 15 bars ago. The comparison shifts forward one bar at a time. If the reference price drops more than the current close, ROC can cross above zero even as the latest close falls.</value>
+  </data>
+  <data name="ROC.Meaning.ru" xml:space="preserve">
+    <value>При настройках по умолчанию и положительных ценах ROC выше нуля, когда текущее закрытие выше закрытия 15 баров назад. На следующем баре индикатор сдвигает точку сравнения на один бар вперёд. Если цена сравнения снизилась сильнее текущей, ROC может пересечь ноль вверх, даже когда последняя свеча закрылась ниже предыдущей.</value>
+  </data>
+  <data name="ROC.Plot" xml:space="preserve">
+    <value>Use the default settings and plot ROC below the price chart. When ROC crosses above zero, compare the close on that bar with the previous close. Count back 15 bars from each bar and compare those two closes as well. This shows whether the current price rose, the reference price fell, or both.</value>
+  </data>
+  <data name="ROC.Plot.en" xml:space="preserve">
+    <value>Use the default settings and plot ROC below the price chart. When ROC crosses above zero, compare the close on that bar with the previous close. Count back 15 bars from each bar and compare those two closes as well. This shows whether the current price rose, the reference price fell, or both.</value>
+  </data>
+  <data name="ROC.Plot.ru" xml:space="preserve">
+    <value>Оставьте настройки по умолчанию и постройте ROC под графиком цены. Когда линия пересечёт ноль вверх, сравните закрытие этой свечи с предыдущим закрытием. От каждой из двух свечей отсчитайте назад 15 баров и сравните закрытия той пары. Так вы увидите, выросла ли текущая цена или снизилась цена сравнения. Возможно и то и другое.</value>
+  </data>
+  <data name="ROC.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ROC.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ROC.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="ROC.Period.Description" xml:space="preserve">
+    <value>Choose how many bars to look back for the comparison value. The range is 1 to 100 bars. The default is 15.</value>
+  </data>
+  <data name="ROC.Period.Description.en" xml:space="preserve">
+    <value>Choose how many bars to look back for the comparison value. The range is 1 to 100 bars. The default is 15.</value>
+  </data>
+  <data name="ROC.Period.Description.ru" xml:space="preserve">
+    <value>Период определяет, сколько баров индикатор отсчитает назад от текущего бара, чтобы найти значение для сравнения. Выберите от 1 до 100 баров. По умолчанию период равен 15.</value>
+  </data>
+  <data name="ROC.Period.Effect" xml:space="preserve">
+    <value>A period of 1 compares consecutive values. With a period of 15, the current close becomes the reference price 15 bars later.</value>
+  </data>
+  <data name="ROC.Period.Effect.en" xml:space="preserve">
+    <value>A period of 1 compares consecutive values. With a period of 15, the current close becomes the reference price 15 bars later.</value>
+  </data>
+  <data name="ROC.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 индикатор сравнивает соседние значения. При периоде 15 текущая цена закрытия станет ценой сравнения через 15 баров.</value>
+  </data>
+  <data name="ROC.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="ROC.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="ROC.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="ROC.Smooth.Description" xml:space="preserve">
+    <value>Smoothing is off by default (0). Set a period from 1 to 20 to smooth ROC with the JMA adaptive moving average. The JMA phase is fixed at 0.</value>
+  </data>
+  <data name="ROC.Smooth.Description.en" xml:space="preserve">
+    <value>Smoothing is off by default (0). Set a period from 1 to 20 to smooth ROC with the JMA adaptive moving average. The JMA phase is fixed at 0.</value>
+  </data>
+  <data name="ROC.Smooth.Description.ru" xml:space="preserve">
+    <value>По умолчанию сглаживание выключено (0). Задайте период от 1 до 20, чтобы сгладить ROC с помощью адаптивной скользящей средней JMA. Индикатор использует JMA с фазой 0.</value>
+  </data>
+  <data name="ROC.Smooth.Effect" xml:space="preserve">
+    <value>When smoothing is on, add 60 to the smoothing period to find how many ROC readings remain unsmoothed at the start of the series and after each gap. For example, a setting of 10 leaves the first 70 readings unchanged. The line then tends to be smoother and may cross zero later.</value>
+  </data>
+  <data name="ROC.Smooth.Effect.en" xml:space="preserve">
+    <value>When smoothing is on, add 60 to the smoothing period to find how many ROC readings remain unsmoothed at the start of the series and after each gap. For example, a setting of 10 leaves the first 70 readings unchanged. The line then tends to be smoother and may cross zero later.</value>
+  </data>
+  <data name="ROC.Smooth.Effect.ru" xml:space="preserve">
+    <value>Если сглаживание включено, прибавьте к его периоду 60. Столько первых значений ROC индикатор выдаёт без сглаживания в начале ряда и после каждого пропуска. Например, при периоде сглаживания 10 первые 70 значений остаются без изменений. Затем линия обычно становится плавнее и может позже пересечь ноль.</value>
+  </data>
+  <data name="ROC.Abs.Name" xml:space="preserve">
+    <value>Absolute value</value>
+  </data>
+  <data name="ROC.Abs.Name.en" xml:space="preserve">
+    <value>Absolute value</value>
+  </data>
+  <data name="ROC.Abs.Name.ru" xml:space="preserve">
+    <value>По модулю</value>
+  </data>
+  <data name="ROC.Abs.Description" xml:space="preserve">
+    <value>Enable this option if you only need the size of the change. By default, ROC retains the sign.</value>
+  </data>
+  <data name="ROC.Abs.Description.en" xml:space="preserve">
+    <value>Enable this option if you only need the size of the change. By default, ROC retains the sign.</value>
+  </data>
+  <data name="ROC.Abs.Description.ru" xml:space="preserve">
+    <value>Включите эту настройку, если вам важна только величина изменения. По умолчанию индикатор сохраняет знак.</value>
+  </data>
+  <data name="ROC.Abs.Effect" xml:space="preserve">
+    <value>With this option enabled, ROC takes the absolute value of each change. A 2% gain and a 2% loss both give a reading of 2. If you also enable smoothing, the indicator smooths these absolute values.</value>
+  </data>
+  <data name="ROC.Abs.Effect.en" xml:space="preserve">
+    <value>With this option enabled, ROC takes the absolute value of each change. A 2% gain and a 2% loss both give a reading of 2. If you also enable smoothing, the indicator smooths these absolute values.</value>
+  </data>
+  <data name="ROC.Abs.Effect.ru" xml:space="preserve">
+    <value>При включённой настройке индикатор берёт модуль каждого изменения. Например, и при росте на 2 %, и при снижении на 2 % получится 2. Если вы включите сглаживание, индикатор применит его к этим значениям.</value>
+  </data>
 </root>
