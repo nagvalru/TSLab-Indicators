@@ -14649,4 +14649,103 @@
   <data name="MomentumAnchored.Smooth.Effect.ru" xml:space="preserve">
     <value>При 0 или 1 блок использует входное значение без сглаживания. Чем больше период сглаживания, тем медленнее экспоненциальная скользящая средняя реагирует на изменения цены.</value>
   </data>
+  <data name="MomentumReg.Name" xml:space="preserve">
+    <value>Regularized Momentum</value>
+  </data>
+  <data name="MomentumReg.Name.en" xml:space="preserve">
+    <value>Regularized Momentum</value>
+  </data>
+  <data name="MomentumReg.Name.ru" xml:space="preserve">
+    <value>Регуляризованный моментум</value>
+  </data>
+  <data name="MomentumReg.Description" xml:space="preserve">
+    <value>Shows the one-bar change in the smoothed price as a percentage of its current value. When smoothing the price, the block can factor in both the size and direction of the previous change in the average. You can connect any numeric series to the input.</value>
+  </data>
+  <data name="MomentumReg.Description.en" xml:space="preserve">
+    <value>Shows the one-bar change in the smoothed price as a percentage of its current value. When smoothing the price, the block can factor in both the size and direction of the previous change in the average. You can connect any numeric series to the input.</value>
+  </data>
+  <data name="MomentumReg.Description.ru" xml:space="preserve">
+    <value>Показывает изменение сглаженной цены за один бар в процентах от её текущего значения. При сглаживании блок может учитывать величину и направление предыдущего изменения средней цены. К входу можно подключить любой числовой ряд.</value>
+  </data>
+  <data name="MomentumReg.Formula" xml:space="preserve">
+    <value>On each of the first three bars, the average equals the input value for that bar. On the first bar, momentum is zero if the average is nonzero. From the second bar on, the block subtracts the previous average from the current average, divides the difference by the current average and multiplies by 100. On any bar where the average is zero, the block returns NaN (no value). After a gap, the block starts the three-bar count again.</value>
+  </data>
+  <data name="MomentumReg.Formula.en" xml:space="preserve">
+    <value>On each of the first three bars, the average equals the input value for that bar. On the first bar, momentum is zero if the average is nonzero. From the second bar on, the block subtracts the previous average from the current average, divides the difference by the current average and multiplies by 100. On any bar where the average is zero, the block returns NaN (no value). After a gap, the block starts the three-bar count again.</value>
+  </data>
+  <data name="MomentumReg.Formula.ru" xml:space="preserve">
+    <value>На каждом из первых трёх баров блок принимает входное значение за среднюю цену. Если на первом баре средняя цена отлична от нуля, моментум равен нулю. Со второго бара блок вычитает предыдущую среднюю цену из текущей, делит разность на текущую среднюю цену и умножает на 100. На любом баре с нулевой средней ценой блок возвращает NaN (нет значения). После пропуска отсчёт первых трёх баров начинается заново.</value>
+  </data>
+  <data name="MomentumReg.Meaning" xml:space="preserve">
+    <value>When the average price is positive, momentum above zero means the average is rising, and momentum below zero means it is falling. If momentum falls but stays above zero, the average is still rising by a smaller percentage each bar. The closing price may already be falling.</value>
+  </data>
+  <data name="MomentumReg.Meaning.en" xml:space="preserve">
+    <value>When the average price is positive, momentum above zero means the average is rising, and momentum below zero means it is falling. If momentum falls but stays above zero, the average is still rising by a smaller percentage each bar. The closing price may already be falling.</value>
+  </data>
+  <data name="MomentumReg.Meaning.ru" xml:space="preserve">
+    <value>Если средняя цена положительна, моментум выше нуля указывает на её рост, а ниже нуля — на снижение. Если линия моментума опускается, но остаётся выше нуля, средняя цена по-прежнему растёт, хотя её прирост в процентах уменьшается. Сама цена закрытия при этом уже может снижаться.</value>
+  </data>
+  <data name="MomentumReg.Plot" xml:space="preserve">
+    <value>Connect the closing price and plot momentum in a separate chart pane with a zero line.</value>
+  </data>
+  <data name="MomentumReg.Plot.en" xml:space="preserve">
+    <value>Connect the closing price and plot momentum in a separate chart pane with a zero line.</value>
+  </data>
+  <data name="MomentumReg.Plot.ru" xml:space="preserve">
+    <value>Подключите цену закрытия и выведите моментум на отдельную панель графика с нулевой линией.</value>
+  </data>
+  <data name="MomentumReg.Lambda.Name" xml:space="preserve">
+    <value>Regularization factor</value>
+  </data>
+  <data name="MomentumReg.Lambda.Name.en" xml:space="preserve">
+    <value>Regularization factor</value>
+  </data>
+  <data name="MomentumReg.Lambda.Name.ru" xml:space="preserve">
+    <value>Коэффициент регуляризации</value>
+  </data>
+  <data name="MomentumReg.Lambda.Description" xml:space="preserve">
+    <value>Controls how much the previous change in the average influences the next one. The default is 5.</value>
+  </data>
+  <data name="MomentumReg.Lambda.Description.en" xml:space="preserve">
+    <value>Controls how much the previous change in the average influences the next one. The default is 5.</value>
+  </data>
+  <data name="MomentumReg.Lambda.Description.ru" xml:space="preserve">
+    <value>Определяет, насколько сильно изменение средней цены на предыдущем баре влияет на её изменение на текущем баре. По умолчанию 5.</value>
+  </data>
+  <data name="MomentumReg.Lambda.Effect" xml:space="preserve">
+    <value>With a setting of 0, the block uses the exponential moving average (EMA) formula from the fourth bar on. A higher setting can keep the average moving in its previous direction for longer after the price reverses.</value>
+  </data>
+  <data name="MomentumReg.Lambda.Effect.en" xml:space="preserve">
+    <value>With a setting of 0, the block uses the exponential moving average (EMA) formula from the fourth bar on. A higher setting can keep the average moving in its previous direction for longer after the price reverses.</value>
+  </data>
+  <data name="MomentumReg.Lambda.Effect.ru" xml:space="preserve">
+    <value>При значении 0 с четвёртого бара блок рассчитывает среднюю цену по формуле экспоненциальной скользящей средней (EMA). Чем больше коэффициент, тем дольше средняя цена может двигаться в прежнем направлении после разворота цены.</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Description" xml:space="preserve">
+    <value>The period of the exponential moving average. The default is 10. Momentum always measures the change over one bar.</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Description.en" xml:space="preserve">
+    <value>The period of the exponential moving average. The default is 10. Momentum always measures the change over one bar.</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной скользящей средней. По умолчанию 10. Моментум измеряет изменение за один бар при любом периоде.</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of the latest price on the change in the average.</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of the latest price on the change in the average.</value>
+  </data>
+  <data name="MomentumReg.MomPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее последняя цена влияет на изменение средней цены.</value>
+  </data>
 </root>
