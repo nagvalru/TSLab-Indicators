@@ -16224,4 +16224,103 @@
   <data name="RSRank.postSmooth.Effect.ru" xml:space="preserve">
     <value>Сглаживание ослабляет кратковременные колебания и может сместить момент пересечения нулевой линии. Чтобы узнать, сколько первых показаний останется без изменений, прибавьте к 60 период сглаживания. Например, при периоде 5 сглаживание начнётся с 66-го показания.</value>
   </data>
+  <data name="RVI.Name" xml:space="preserve">
+    <value>Relative Vigor Index (RVI)</value>
+  </data>
+  <data name="RVI.Name.en" xml:space="preserve">
+    <value>Relative Vigor Index (RVI)</value>
+  </data>
+  <data name="RVI.Name.ru" xml:space="preserve">
+    <value>Индекс относительной силы движения (RVI)</value>
+  </data>
+  <data name="RVI.Description" xml:space="preserve">
+    <value>Connect an instrument. The indicator compares the change from open to close with the full high–low range of the candles. The change is positive when a candle closes above its open and negative when it closes below its open.</value>
+  </data>
+  <data name="RVI.Description.en" xml:space="preserve">
+    <value>Connect an instrument. The indicator compares the change from open to close with the full high–low range of the candles. The change is positive when a candle closes above its open and negative when it closes below its open.</value>
+  </data>
+  <data name="RVI.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Индикатор сравнивает изменение цены от открытия до закрытия с полным размахом свечей от минимума до максимума. Если свеча закрылась выше цены открытия, изменение положительное, а если ниже — отрицательное.</value>
+  </data>
+  <data name="RVI.Formula" xml:space="preserve">
+    <value>For each candle, the indicator subtracts the open from the close and the low from the high. It smooths both series over four candles with weights of 1, 2, 2, and 1. It then divides the sum of the smoothed price changes by the sum of the smoothed ranges over the same period. If all ranges are zero, the result is 0. The output is NaN until enough data is available.</value>
+  </data>
+  <data name="RVI.Formula.en" xml:space="preserve">
+    <value>For each candle, the indicator subtracts the open from the close and the low from the high. It smooths both series over four candles with weights of 1, 2, 2, and 1. It then divides the sum of the smoothed price changes by the sum of the smoothed ranges over the same period. If all ranges are zero, the result is 0. The output is NaN until enough data is available.</value>
+  </data>
+  <data name="RVI.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи индикатор берёт разность цен закрытия и открытия, а также разность максимума и минимума. Оба ряда он сглаживает по четырём свечам с весами 1, 2, 2, 1. Затем делит сумму сглаженных изменений за период на сумму сглаженных размахов за тот же период. Если все размахи равны нулю, результат равен 0. Пока данных недостаточно, на выходе NaN.</value>
+  </data>
+  <data name="RVI.Meaning" xml:space="preserve">
+    <value>When RVI rises but stays below zero, declines still outweigh gains in the weighted sum of open-to-close changes. An upturn in RVI alone does not confirm a price reversal.</value>
+  </data>
+  <data name="RVI.Meaning.en" xml:space="preserve">
+    <value>When RVI rises but stays below zero, declines still outweigh gains in the weighted sum of open-to-close changes. An upturn in RVI alone does not confirm a price reversal.</value>
+  </data>
+  <data name="RVI.Meaning.ru" xml:space="preserve">
+    <value>Если RVI растёт, но остаётся ниже нуля, взвешенная сумма изменений цены от открытия до закрытия по-прежнему отрицательна. Это значит, что снижение перевешивает рост. Поворот линии вверх сам по себе не подтверждает разворот цены.</value>
+  </data>
+  <data name="RVI.Plot" xml:space="preserve">
+    <value>Plot RVI in a separate pane. Connect a second block to the same instrument, set the same period, and enable Trigger. Plot its output in the same pane. This second line shows RVI for the previous candle. The main line is above it when RVI is rising and below it when RVI is falling.</value>
+  </data>
+  <data name="RVI.Plot.en" xml:space="preserve">
+    <value>Plot RVI in a separate pane. Connect a second block to the same instrument, set the same period, and enable Trigger. Plot its output in the same pane. This second line shows RVI for the previous candle. The main line is above it when RVI is rising and below it when RVI is falling.</value>
+  </data>
+  <data name="RVI.Plot.ru" xml:space="preserve">
+    <value>Выведите RVI на отдельную панель. Подключите второй блок к тому же инструменту, задайте тот же период и включите Trigger. На той же панели выведите вторую линию. Она показывает RVI предыдущей свечи. Когда RVI растёт, основная линия проходит выше второй, а когда снижается — ниже.</value>
+  </data>
+  <data name="RVI.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RVI.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RVI.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="RVI.Length.Description" xml:space="preserve">
+    <value>Length sets the number of smoothed values in each sum. Choose an integer from 1 to 50. The default is 20.</value>
+  </data>
+  <data name="RVI.Length.Description.en" xml:space="preserve">
+    <value>Length sets the number of smoothed values in each sum. Choose an integer from 1 to 50. The default is 20.</value>
+  </data>
+  <data name="RVI.Length.Description.ru" xml:space="preserve">
+    <value>Параметр Length задаёт число сглаженных значений в каждой сумме. Выберите целое число от 1 до 50. По умолчанию задано 20.</value>
+  </data>
+  <data name="RVI.Length.Effect" xml:space="preserve">
+    <value>With a period of 20, the first RVI reading requires 23 candles. The longer the period, the less influence a single candle usually has.</value>
+  </data>
+  <data name="RVI.Length.Effect.en" xml:space="preserve">
+    <value>With a period of 20, the first RVI reading requires 23 candles. The longer the period, the less influence a single candle usually has.</value>
+  </data>
+  <data name="RVI.Length.Effect.ru" xml:space="preserve">
+    <value>При периоде 20 для первого значения RVI нужны 23 свечи. Чем длиннее период, тем меньше на результат обычно влияет одна свеча.</value>
+  </data>
+  <data name="RVI.Trigger.Name" xml:space="preserve">
+    <value>Previous value</value>
+  </data>
+  <data name="RVI.Trigger.Name.en" xml:space="preserve">
+    <value>Previous value</value>
+  </data>
+  <data name="RVI.Trigger.Name.ru" xml:space="preserve">
+    <value>Предыдущее значение</value>
+  </data>
+  <data name="RVI.Trigger.Description" xml:space="preserve">
+    <value>By default, the block returns RVI for the current candle. Enable Trigger to get RVI for the previous candle.</value>
+  </data>
+  <data name="RVI.Trigger.Description.en" xml:space="preserve">
+    <value>By default, the block returns RVI for the current candle. Enable Trigger to get RVI for the previous candle.</value>
+  </data>
+  <data name="RVI.Trigger.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок показывает RVI текущей свечи. Включите Trigger, чтобы получить RVI предыдущей свечи.</value>
+  </data>
+  <data name="RVI.Trigger.Effect" xml:space="preserve">
+    <value>The line shifts one candle to the right. With a period of 20, the first reading appears on the 24th candle.</value>
+  </data>
+  <data name="RVI.Trigger.Effect.en" xml:space="preserve">
+    <value>The line shifts one candle to the right. With a period of 20, the first reading appears on the 24th candle.</value>
+  </data>
+  <data name="RVI.Trigger.Effect.ru" xml:space="preserve">
+    <value>Линия сдвигается на одну свечу вправо. При периоде 20 первое значение появляется на 24-й свече.</value>
+  </data>
 </root>
