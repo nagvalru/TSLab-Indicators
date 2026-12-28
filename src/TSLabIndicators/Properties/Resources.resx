@@ -15135,4 +15135,103 @@
   <data name="PFE.MaPeriod.Effect.ru" xml:space="preserve">
     <value>Увеличьте период сглаживания, чтобы линия слабее реагировала на короткие откаты. При этом она будет медленнее реагировать и на разворот цены.</value>
   </data>
+  <data name="PFEv2.Name" xml:space="preserve">
+    <value>Fractal Efficiency with JMA</value>
+  </data>
+  <data name="PFEv2.Name.en" xml:space="preserve">
+    <value>Fractal Efficiency with JMA</value>
+  </data>
+  <data name="PFEv2.Name.ru" xml:space="preserve">
+    <value>Фрактальная эффективность с JMA</value>
+  </data>
+  <data name="PFEv2.Description" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The indicator shows the direction of the move and measures how closely the series follows a straight line. It smooths the result with an adaptive moving average (JMA).</value>
+  </data>
+  <data name="PFEv2.Description.en" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The indicator shows the direction of the move and measures how closely the series follows a straight line. It smooths the result with an adaptive moving average (JMA).</value>
+  </data>
+  <data name="PFEv2.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Индикатор показывает направление движения и оценивает, насколько близка траектория к прямой. Для сглаживания он использует адаптивную скользящую среднюю JMA.</value>
+  </data>
+  <data name="PFEv2.Formula" xml:space="preserve">
+    <value>Each bar counts as one horizontal unit. The indicator divides the straight-line distance between the first and last points of the period by the sum of the distances between consecutive points, then multiplies by 100. The result is positive if the series ends higher than it started and negative if it ends lower. If the two values are equal, the result before smoothing is zero. The indicator then applies JMA with the phase set to 0.</value>
+  </data>
+  <data name="PFEv2.Formula.en" xml:space="preserve">
+    <value>Each bar counts as one horizontal unit. The indicator divides the straight-line distance between the first and last points of the period by the sum of the distances between consecutive points, then multiplies by 100. The result is positive if the series ends higher than it started and negative if it ends lower. If the two values are equal, the result before smoothing is zero. The indicator then applies JMA with the phase set to 0.</value>
+  </data>
+  <data name="PFEv2.Formula.ru" xml:space="preserve">
+    <value>По горизонтали один бар соответствует одной единице. Индикатор делит расстояние по прямой между первой и последней точками периода на длину ломаной, соединяющей все точки по порядку, и умножает результат на 100. Если последнее значение выше первого, результат положительный, если ниже — отрицательный. При равных значениях результат до сглаживания равен нулю. Затем индикатор применяет JMA с фазой 0.</value>
+  </data>
+  <data name="PFEv2.Meaning" xml:space="preserve">
+    <value>Before smoothing, even a small rise of the same size on every bar gives +100, and an equally steady decline gives −100. The reading alone cannot tell you how far the price moved. After smoothing, the line can rise above +100 or fall below −100.</value>
+  </data>
+  <data name="PFEv2.Meaning.en" xml:space="preserve">
+    <value>Before smoothing, even a small rise of the same size on every bar gives +100, and an equally steady decline gives −100. The reading alone cannot tell you how far the price moved. After smoothing, the line can rise above +100 or fall below −100.</value>
+  </data>
+  <data name="PFEv2.Meaning.ru" xml:space="preserve">
+    <value>Если на каждом баре цена растёт на одну и ту же величину, до сглаживания индикатор показывает +100. При таком же равномерном снижении он показывает −100. Поэтому по одному показанию нельзя судить о величине изменения цены. После сглаживания линия может подняться выше +100 или опуститься ниже −100.</value>
+  </data>
+  <data name="PFEv2.Plot" xml:space="preserve">
+    <value>Plot the line in a separate pane. Converting prices from dollars to cents, for example, can change the readings because the horizontal step stays at one unit.</value>
+  </data>
+  <data name="PFEv2.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate pane. Converting prices from dollars to cents, for example, can change the readings because the horizontal step stays at one unit.</value>
+  </data>
+  <data name="PFEv2.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель графика. Если вы пересчитаете цены, например из рублей в копейки, показания могут измениться. Шаг по горизонтали при этом останется равным единице.</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Description" xml:space="preserve">
+    <value>Choose how many bars to look back from the current bar (2 to 20, default 9). With a period of 9, the first nine readings are zero. The first full calculation requires ten values.</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Description.en" xml:space="preserve">
+    <value>Choose how many bars to look back from the current bar (2 to 20, default 9). With a period of 9, the first nine readings are zero. The first full calculation requires ten values.</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Description.ru" xml:space="preserve">
+    <value>Укажите, сколько баров отсчитать назад от текущего бара (от 2 до 20, по умолчанию 9). При периоде 9 первые девять показаний равны нулю. Для первого полного расчёта нужны десять значений.</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Effect" xml:space="preserve">
+    <value>Increase the period to measure the path over more bars.</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Effect.en" xml:space="preserve">
+    <value>Increase the period to measure the path over more bars.</value>
+  </data>
+  <data name="PFEv2.PfePeriod.Effect.ru" xml:space="preserve">
+    <value>Увеличьте период, чтобы учесть более длинный участок графика.</value>
+  </data>
+  <data name="PFEv2.smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="PFEv2.smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="PFEv2.smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="PFEv2.smooth.Description" xml:space="preserve">
+    <value>Set the period of the adaptive moving average (JMA) from 2 to 20. The default is 5. Add the smoothing period to 60 to find how many bars at the start of the series show unsmoothed values. With a period of 5, smoothing starts on the 66th bar.</value>
+  </data>
+  <data name="PFEv2.smooth.Description.en" xml:space="preserve">
+    <value>Set the period of the adaptive moving average (JMA) from 2 to 20. The default is 5. Add the smoothing period to 60 to find how many bars at the start of the series show unsmoothed values. With a period of 5, smoothing starts on the 66th bar.</value>
+  </data>
+  <data name="PFEv2.smooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной скользящей средней JMA (от 2 до 20, по умолчанию 5). Число баров без сглаживания в начале истории равно 60 плюс период сглаживания. При периоде 5 сглаживание начинается с 66-го бара.</value>
+  </data>
+  <data name="PFEv2.smooth.Effect" xml:space="preserve">
+    <value>A longer smoothing period usually makes the line less sensitive to brief pullbacks but can delay its response to a reversal.</value>
+  </data>
+  <data name="PFEv2.smooth.Effect.en" xml:space="preserve">
+    <value>A longer smoothing period usually makes the line less sensitive to brief pullbacks but can delay its response to a reversal.</value>
+  </data>
+  <data name="PFEv2.smooth.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода сглаживания линия обычно слабее реагирует на короткие откаты, но может позже показать разворот.</value>
+  </data>
 </root>
