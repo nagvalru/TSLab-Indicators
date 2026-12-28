@@ -16071,4 +16071,157 @@
   <data name="RSquared.RSQPeriod.Effect.ru" xml:space="preserve">
     <value>После разворота цены R² может снова вырасти уже через несколько баров, если период короткий и цена движется почти по прямой. Чем длиннее период, тем дольше индикатор учитывает цены до разворота и тем позже вы можете заметить рост R².</value>
   </data>
+  <data name="RSRank.Name" xml:space="preserve">
+    <value>Momentum in ATR Units</value>
+  </data>
+  <data name="RSRank.Name.en" xml:space="preserve">
+    <value>Momentum in ATR Units</value>
+  </data>
+  <data name="RSRank.Name.ru" xml:space="preserve">
+    <value>Моментум в единицах ATR</value>
+  </data>
+  <data name="RSRank.Description" xml:space="preserve">
+    <value>Connect an instrument. The indicator averages the changes in the closing price over two periods and expresses the result in units of average true range (ATR). ATR measures the typical range of a bar, including gaps from the previous close.</value>
+  </data>
+  <data name="RSRank.Description.en" xml:space="preserve">
+    <value>Connect an instrument. The indicator averages the changes in the closing price over two periods and expresses the result in units of average true range (ATR). ATR measures the typical range of a bar, including gaps from the previous close.</value>
+  </data>
+  <data name="RSRank.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Индикатор усредняет изменения цены закрытия за два периода и выражает результат в единицах среднего истинного диапазона (ATR). ATR показывает обычный размах движения цены за один бар с учётом разрыва с предыдущей ценой закрытия.</value>
+  </data>
+  <data name="RSRank.Formula" xml:space="preserve">
+    <value>Until both past closes are available, the indicator returns NaN. It then subtracts each past close from the current close and divides the average of the two differences by Wilder’s ATR. If ATR is zero, the raw reading is 0. If you enable smoothing, the indicator applies a Jurik moving average (JMA) with phase set to 100 to the raw readings. The calculation restarts after a gap in the input data.</value>
+  </data>
+  <data name="RSRank.Formula.en" xml:space="preserve">
+    <value>Until both past closes are available, the indicator returns NaN. It then subtracts each past close from the current close and divides the average of the two differences by Wilder’s ATR. If ATR is zero, the raw reading is 0. If you enable smoothing, the indicator applies a Jurik moving average (JMA) with phase set to 100 to the raw readings. The calculation restarts after a gap in the input data.</value>
+  </data>
+  <data name="RSRank.Formula.ru" xml:space="preserve">
+    <value>Если хотя бы одной из двух прошлых цен закрытия ещё нет, индикатор возвращает NaN. Когда доступны обе цены, он вычитает каждую из них из текущей цены закрытия и делит среднее двух разностей на ATR со сглаживанием Уайлдера. При нулевом ATR исходное показание равно 0. Если вы включите дополнительное сглаживание, индикатор применит к этим показаниям адаптивную скользящую среднюю JMA с фазой 100. После пропуска в данных расчёт начинается заново.</value>
+  </data>
+  <data name="RSRank.Meaning" xml:space="preserve">
+    <value>Without smoothing, a reading of 2 means the current close is two ATRs above the midpoint of the two past closes. It can still be below one of them.</value>
+  </data>
+  <data name="RSRank.Meaning.en" xml:space="preserve">
+    <value>Without smoothing, a reading of 2 means the current close is two ATRs above the midpoint of the two past closes. It can still be below one of them.</value>
+  </data>
+  <data name="RSRank.Meaning.ru" xml:space="preserve">
+    <value>Без сглаживания показание 2 означает, что текущая цена закрытия на два ATR выше середины между двумя прошлыми ценами закрытия. При этом она может быть ниже одной из них.</value>
+  </data>
+  <data name="RSRank.Plot" xml:space="preserve">
+    <value>Plot the indicator below the price chart and add a zero line. On a rebound after a decline, check whether the indicator is still below zero. With smoothing off, a negative reading means the current close is still below the midpoint of the two past closes.</value>
+  </data>
+  <data name="RSRank.Plot.en" xml:space="preserve">
+    <value>Plot the indicator below the price chart and add a zero line. On a rebound after a decline, check whether the indicator is still below zero. With smoothing off, a negative reading means the current close is still below the midpoint of the two past closes.</value>
+  </data>
+  <data name="RSRank.Plot.ru" xml:space="preserve">
+    <value>Выведите индикатор под графиком цены и добавьте нулевую линию. При отскоке после падения посмотрите, остаётся ли индикатор ниже нуля. Если сглаживание выключено, отрицательное значение означает, что цена закрытия всё ещё ниже середины между двумя прошлыми ценами закрытия.</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate average true range. Choose 1 to 100. The default is 10.</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate average true range. Choose 1 to 100. The default is 10.</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта среднего истинного диапазона. От 1 до 100, по умолчанию 10.</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Effect" xml:space="preserve">
+    <value>A shorter period makes ATR more responsive to changes in bar range. If ATR rises while both price changes stay the same, the reading before smoothing moves closer to zero.</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period makes ATR more responsive to changes in bar range. If ATR rises while both price changes stay the same, the reading before smoothing moves closer to zero.</value>
+  </data>
+  <data name="RSRank.AtrPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем быстрее ATR реагирует на изменение размаха свечей. Если ATR растёт, то при тех же изменениях цены показание до сглаживания становится ближе к нулю.</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Name" xml:space="preserve">
+    <value>Long period</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Name.en" xml:space="preserve">
+    <value>Long period</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Name.ru" xml:space="preserve">
+    <value>Длинный период</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Description" xml:space="preserve">
+    <value>How many bars to look back from the current bar for the first closing price. Choose 1 to 100. The default is 100.</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Description.en" xml:space="preserve">
+    <value>How many bars to look back from the current bar for the first closing price. Choose 1 to 100. The default is 100.</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Description.ru" xml:space="preserve">
+    <value>Укажите, сколько баров отсчитать назад от текущего бара, чтобы выбрать первую цену закрытия для сравнения. От 1 до 100, по умолчанию 100.</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Effect" xml:space="preserve">
+    <value>A longer lookback extends the time the indicator compares the current close with prices from before a reversal. The reading may take longer to change sign.</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Effect.en" xml:space="preserve">
+    <value>A longer lookback extends the time the indicator compares the current close with prices from before a reversal. The reading may take longer to change sign.</value>
+  </data>
+  <data name="RSRank.LongTermPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше индикатор сравнивает текущую цену закрытия с ценами до разворота. Поэтому знак показания может смениться позже.</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Name" xml:space="preserve">
+    <value>Short period</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Name.en" xml:space="preserve">
+    <value>Short period</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Name.ru" xml:space="preserve">
+    <value>Короткий период</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Description" xml:space="preserve">
+    <value>How many bars to look back from the current bar for the second closing price. Choose 1 to 30. The default is 15.</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Description.en" xml:space="preserve">
+    <value>How many bars to look back from the current bar for the second closing price. Choose 1 to 30. The default is 15.</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Description.ru" xml:space="preserve">
+    <value>Укажите, сколько баров отсчитать назад от текущего бара, чтобы выбрать вторую цену закрытия для сравнения. От 1 до 30, по умолчанию 15.</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Effect" xml:space="preserve">
+    <value>When the periods match, both differences are identical. With smoothing off, you see the price change over that one period in ATR units.</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Effect.en" xml:space="preserve">
+    <value>When the periods match, both differences are identical. With smoothing off, you see the price change over that one period in ATR units.</value>
+  </data>
+  <data name="RSRank.ShortTermPeriod.Effect.ru" xml:space="preserve">
+    <value>Если оба периода равны, обе разности совпадают. Без сглаживания вы увидите изменение цены за один выбранный период в единицах ATR.</value>
+  </data>
+  <data name="RSRank.postSmooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="RSRank.postSmooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="RSRank.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="RSRank.postSmooth.Description" xml:space="preserve">
+    <value>Set the Jurik moving average (JMA) period to a value from 1 to 10 to enable smoothing. The default of 0 turns smoothing off.</value>
+  </data>
+  <data name="RSRank.postSmooth.Description.en" xml:space="preserve">
+    <value>Set the Jurik moving average (JMA) period to a value from 1 to 10 to enable smoothing. The default of 0 turns smoothing off.</value>
+  </data>
+  <data name="RSRank.postSmooth.Description.ru" xml:space="preserve">
+    <value>Для сглаживания задайте период адаптивной скользящей средней JMA от 1 до 10. По умолчанию установлено 0, и сглаживание выключено.</value>
+  </data>
+  <data name="RSRank.postSmooth.Effect" xml:space="preserve">
+    <value>Smoothing reduces short-term fluctuations and can shift the timing of a zero crossing. Add the smoothing period to 60 to find how many initial readings remain unchanged. For example, with a period of 5, smoothing starts with the 66th reading.</value>
+  </data>
+  <data name="RSRank.postSmooth.Effect.en" xml:space="preserve">
+    <value>Smoothing reduces short-term fluctuations and can shift the timing of a zero crossing. Add the smoothing period to 60 to find how many initial readings remain unchanged. For example, with a period of 5, smoothing starts with the 66th reading.</value>
+  </data>
+  <data name="RSRank.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Сглаживание ослабляет кратковременные колебания и может сместить момент пересечения нулевой линии. Чтобы узнать, сколько первых показаний останется без изменений, прибавьте к 60 период сглаживания. Например, при периоде 5 сглаживание начнётся с 66-го показания.</value>
+  </data>
 </root>
