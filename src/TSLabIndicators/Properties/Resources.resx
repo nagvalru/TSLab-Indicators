@@ -13083,4 +13083,130 @@
   <data name="FractalDimensionIndex.LinearWeigthed.Effect.ru" xml:space="preserve">
     <value>Если включить линейные веса, каждый следующий отрезок получит больший вес. Для отрезка с номером j вес равен 2j/N. Самый ранний отрезок имеет номер 1, самый новый — N − 1.</value>
   </data>
+  <data name="FisherM11.Name" xml:space="preserve">
+    <value>Fisher Transform m11</value>
+  </data>
+  <data name="FisherM11.Name.en" xml:space="preserve">
+    <value>Fisher Transform m11</value>
+  </data>
+  <data name="FisherM11.Name.ru" xml:space="preserve">
+    <value>Преобразование Фишера m11</value>
+  </data>
+  <data name="FisherM11.Description" xml:space="preserve">
+    <value>The indicator helps you spot when the current bar’s midpoint moves away from either end of its recent range. The highest and lowest bar midpoints over the lookback period define that range.</value>
+  </data>
+  <data name="FisherM11.Description.en" xml:space="preserve">
+    <value>The indicator helps you spot when the current bar’s midpoint moves away from either end of its recent range. The highest and lowest bar midpoints over the lookback period define that range.</value>
+  </data>
+  <data name="FisherM11.Description.ru" xml:space="preserve">
+    <value>Индикатор помогает заметить, когда середина текущей свечи отходит от границы недавнего диапазона. Границы определяют по наибольшему и наименьшему значениям середины свечи за выбранный период.</value>
+  </data>
+  <data name="FisherM11.Formula" xml:space="preserve">
+    <value>The bar midpoint is (High + Low) / 2. Its position ranges from −1 at the bottom of the range to +1 at the top. If all midpoints are equal, the indicator uses 0. It smooths the position and limits the result, x, to the range from −0.999 to +0.999 only when calculating the logarithm. It then smooths ln((1 + x) / (1 − x)). On the bar that completes the first lookback period, both smoothing steps use zero for the previous value. The first reading appears on that same bar.</value>
+  </data>
+  <data name="FisherM11.Formula.en" xml:space="preserve">
+    <value>The bar midpoint is (High + Low) / 2. Its position ranges from −1 at the bottom of the range to +1 at the top. If all midpoints are equal, the indicator uses 0. It smooths the position and limits the result, x, to the range from −0.999 to +0.999 only when calculating the logarithm. It then smooths ln((1 + x) / (1 − x)). On the bar that completes the first lookback period, both smoothing steps use zero for the previous value. The first reading appears on that same bar.</value>
+  </data>
+  <data name="FisherM11.Formula.ru" xml:space="preserve">
+    <value>Середина свечи равна (High + Low) / 2. На нижней границе диапазона её положение равно −1, на верхней +1. Если все середины совпадают, индикатор берёт 0. Он сглаживает положение и только для вычисления логарифма ограничивает результат x пределами от −0,999 до +0,999. Затем он сглаживает ln((1 + x) / (1 − x)). Когда впервые набирается полный период, на обоих этапах сглаживания индикатор подставляет ноль вместо предыдущего значения и выдаёт первый результат на этой же свече.</value>
+  </data>
+  <data name="FisherM11.Meaning" xml:space="preserve">
+    <value>The line can stay high as price makes new highs. A downturn in the line may reflect a brief pause in the rally. Missing data resets both smoothing steps. The indicator starts over once it has a full lookback period of valid bars.</value>
+  </data>
+  <data name="FisherM11.Meaning.en" xml:space="preserve">
+    <value>The line can stay high as price makes new highs. A downturn in the line may reflect a brief pause in the rally. Missing data resets both smoothing steps. The indicator starts over once it has a full lookback period of valid bars.</value>
+  </data>
+  <data name="FisherM11.Meaning.ru" xml:space="preserve">
+    <value>Пока цена обновляет максимумы, линия может долго оставаться высоко. Её поворот вниз может означать лишь паузу в росте. При пропуске в данных индикатор сбрасывает результаты обоих этапов сглаживания и начинает расчёт заново, когда наберётся полный период без пропусков.</value>
+  </data>
+  <data name="FisherM11.Plot" xml:space="preserve">
+    <value>Connect a security and plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="FisherM11.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="FisherM11.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="FisherM11.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherM11.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherM11.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FisherM11.Period.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest and lowest midpoints. The default is 10.</value>
+  </data>
+  <data name="FisherM11.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest and lowest midpoints. The default is 10.</value>
+  </data>
+  <data name="FisherM11.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей, по серединам которых индикатор определяет границы диапазона. По умолчанию 10.</value>
+  </data>
+  <data name="FisherM11.Period.Effect" xml:space="preserve">
+    <value>With a longer period, earlier bars influence the range for longer. With a period of 1, the line stays at zero.</value>
+  </data>
+  <data name="FisherM11.Period.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier bars influence the range for longer. With a period of 1, the line stays at zero.</value>
+  </data>
+  <data name="FisherM11.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние свечи участвуют в расчёте границ диапазона. При периоде 1 линия остаётся на нуле.</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Name" xml:space="preserve">
+    <value>Price smoothing</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Name.en" xml:space="preserve">
+    <value>Price smoothing</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Name.ru" xml:space="preserve">
+    <value>Сглаживание цены</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Description" xml:space="preserve">
+    <value>Weight given to the previous bar’s smoothed midpoint position. The default is 0.3.</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Description.en" xml:space="preserve">
+    <value>Weight given to the previous bar’s smoothed midpoint position. The default is 0.3.</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Description.ru" xml:space="preserve">
+    <value>Вес, который получает сглаженное положение середины свечи на предыдущем баре. По умолчанию 0,3.</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Effect" xml:space="preserve">
+    <value>Larger weights reduce the influence of the latest bar before the logarithm is calculated. Set this to 0 to use the current position directly.</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Effect.en" xml:space="preserve">
+    <value>Larger weights reduce the influence of the latest bar before the logarithm is calculated. Set this to 0 to use the current position directly.</value>
+  </data>
+  <data name="FisherM11.PriceSmoothing.Effect.ru" xml:space="preserve">
+    <value>Чем больше вес, тем слабее влияет последняя свеча на значение перед вычислением логарифма. При 0 блок берёт текущее положение без сглаживания.</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Name" xml:space="preserve">
+    <value>Index smoothing</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Name.en" xml:space="preserve">
+    <value>Index smoothing</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Name.ru" xml:space="preserve">
+    <value>Сглаживание индекса</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Description" xml:space="preserve">
+    <value>Weight given to the previous indicator reading. The default is 0.3.</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Description.en" xml:space="preserve">
+    <value>Weight given to the previous indicator reading. The default is 0.3.</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Description.ru" xml:space="preserve">
+    <value>Вес предыдущего показания индикатора. По умолчанию 0,3.</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Effect" xml:space="preserve">
+    <value>Larger weights smooth the line after the logarithm is calculated. Set this to 0 to turn off the second smoothing step.</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Effect.en" xml:space="preserve">
+    <value>Larger weights smooth the line after the logarithm is calculated. Set this to 0 to turn off the second smoothing step.</value>
+  </data>
+  <data name="FisherM11.IndexSmoothing.Effect.ru" xml:space="preserve">
+    <value>Чем больше вес, тем плавнее меняется линия после вычисления логарифма. При 0 второе сглаживание отключено.</value>
+  </data>
 </root>
