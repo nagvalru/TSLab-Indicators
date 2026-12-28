@@ -13596,4 +13596,76 @@
   <data name="HLVolty.Smooth.Effect.ru" xml:space="preserve">
     <value>При значениях от 1 до 15 JMA сглаживает уже рассчитанные проценты. Чтобы узнать, сколько первых значений JMA оставит без изменений, прибавьте к 60 период сглаживания. Например, при периоде 5 сглаживание начинается с 66-й свечи.</value>
   </data>
+  <data name="IBS.Name" xml:space="preserve">
+    <value>Internal Bar Strength (IBS)</value>
+  </data>
+  <data name="IBS.Name.en" xml:space="preserve">
+    <value>Internal Bar Strength (IBS)</value>
+  </data>
+  <data name="IBS.Name.ru" xml:space="preserve">
+    <value>Положение закрытия в свече (IBS)</value>
+  </data>
+  <data name="IBS.Description" xml:space="preserve">
+    <value>Shows where bars tend to close within their own high-low ranges. Each bar has the same weight regardless of its range.</value>
+  </data>
+  <data name="IBS.Description.en" xml:space="preserve">
+    <value>Shows where bars tend to close within their own high-low ranges. Each bar has the same weight regardless of its range.</value>
+  </data>
+  <data name="IBS.Description.ru" xml:space="preserve">
+    <value>Показывает, где в среднем закрываются свечи относительно своих минимумов и максимумов. Узкая и широкая свечи имеют одинаковый вес.</value>
+  </data>
+  <data name="IBS.Formula" xml:space="preserve">
+    <value>For each bar, the indicator divides the difference between the close and the low by the high-low range. If all three prices are equal, it uses 0.5. It then averages these values over the selected period and multiplies the result by 100.</value>
+  </data>
+  <data name="IBS.Formula.en" xml:space="preserve">
+    <value>For each bar, the indicator divides the difference between the close and the low by the high-low range. If all three prices are equal, it uses 0.5. It then averages these values over the selected period and multiplies the result by 100.</value>
+  </data>
+  <data name="IBS.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи индикатор вычитает из цены закрытия минимум и делит результат на разницу между максимумом и минимумом. Если все три цены совпадают, индикатор берёт 0,5. Затем он вычисляет простое среднее за выбранный период и умножает его на 100.</value>
+  </data>
+  <data name="IBS.Meaning" xml:space="preserve">
+    <value>With a period of 1, a close at the low gives 0 and a close at the high gives 100. If the high, low, and close are the same, the reading is 50. With a period of 5, the line rises when a bar that closed near its low drops out of the average and the new bar closes midway between its high and low.</value>
+  </data>
+  <data name="IBS.Meaning.en" xml:space="preserve">
+    <value>With a period of 1, a close at the low gives 0 and a close at the high gives 100. If the high, low, and close are the same, the reading is 50. With a period of 5, the line rises when a bar that closed near its low drops out of the average and the new bar closes midway between its high and low.</value>
+  </data>
+  <data name="IBS.Meaning.ru" xml:space="preserve">
+    <value>При периоде 1 закрытие на минимуме даёт 0, на максимуме — 100. Если максимум, минимум и цена закрытия совпадают, индикатор показывает 50. При периоде 5 линия вырастет, если из расчёта выйдет свеча с закрытием у минимума, а новая закроется посередине своего диапазона.</value>
+  </data>
+  <data name="IBS.Plot" xml:space="preserve">
+    <value>Connect an instrument. Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="IBS.Plot.en" xml:space="preserve">
+    <value>Connect an instrument. Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="IBS.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. Выведите линию на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="IBS.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="IBS.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="IBS.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="IBS.Length.Description" xml:space="preserve">
+    <value>The number of bars to average. The minimum is 1 and the default is 5. Until a full period is available, the indicator averages all available bars. If a bar’s high, low, or close is missing or invalid, the average starts over with the next valid bar.</value>
+  </data>
+  <data name="IBS.Length.Description.en" xml:space="preserve">
+    <value>The number of bars to average. The minimum is 1 and the default is 5. Until a full period is available, the indicator averages all available bars. If a bar’s high, low, or close is missing or invalid, the average starts over with the next valid bar.</value>
+  </data>
+  <data name="IBS.Length.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта среднего. Минимальный период — 1 свеча, по умолчанию — 5. Пока свечей меньше, чем задано, индикатор учитывает все доступные свечи. Если у свечи отсутствует или неверно указана одна из трёх цен (максимум, минимум или цена закрытия), расчёт среднего начинается заново со следующей корректной свечи.</value>
+  </data>
+  <data name="IBS.Length.Effect" xml:space="preserve">
+    <value>A period of 1 shows where each bar closes within its range. The more bars the average includes, the less each bar affects it.</value>
+  </data>
+  <data name="IBS.Length.Effect.en" xml:space="preserve">
+    <value>A period of 1 shows where each bar closes within its range. The more bars the average includes, the less each bar affects it.</value>
+  </data>
+  <data name="IBS.Length.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 видно, где закрылась каждая свеча относительно своего минимума и максимума. Чем больше свечей участвует в расчёте, тем слабее каждая из них влияет на среднее.</value>
+  </data>
 </root>
