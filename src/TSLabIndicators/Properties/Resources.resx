@@ -13497,4 +13497,103 @@
   <data name="ForceIndex.Period.Effect.ru" xml:space="preserve">
     <value>При большем периоде EMA медленнее реагирует на изменение цены. Влияние объёма текущей свечи сохраняется при любом периоде.</value>
   </data>
+  <data name="HLVolty.Name" xml:space="preserve">
+    <value>High-Low Range (%)</value>
+  </data>
+  <data name="HLVolty.Name.en" xml:space="preserve">
+    <value>High-Low Range (%)</value>
+  </data>
+  <data name="HLVolty.Name.ru" xml:space="preserve">
+    <value>Размах свечей в процентах</value>
+  </data>
+  <data name="HLVolty.Description" xml:space="preserve">
+    <value>Shows the average high-low range as a percentage of the current bar’s midpoint. The range is the bar’s high minus its low.</value>
+  </data>
+  <data name="HLVolty.Description.en" xml:space="preserve">
+    <value>Shows the average high-low range as a percentage of the current bar’s midpoint. The range is the bar’s high minus its low.</value>
+  </data>
+  <data name="HLVolty.Description.ru" xml:space="preserve">
+    <value>Показывает средний размах свечи в процентах от середины диапазона текущей свечи. Размах — это разность между максимумом и минимумом.</value>
+  </data>
+  <data name="HLVolty.Formula" xml:space="preserve">
+    <value>Starting with the first bar, the indicator calculates an exponential moving average (EMA) of the high-low range. It divides the EMA by the average of the current bar’s high and low and multiplies the result by 100. If the midpoint is zero, the indicator returns no value. You can apply an adaptive moving average (JMA) to smooth the resulting percentages.</value>
+  </data>
+  <data name="HLVolty.Formula.en" xml:space="preserve">
+    <value>Starting with the first bar, the indicator calculates an exponential moving average (EMA) of the high-low range. It divides the EMA by the average of the current bar’s high and low and multiplies the result by 100. If the midpoint is zero, the indicator returns no value. You can apply an adaptive moving average (JMA) to smooth the resulting percentages.</value>
+  </data>
+  <data name="HLVolty.Formula.ru" xml:space="preserve">
+    <value>Начиная с первой свечи индикатор рассчитывает экспоненциальную скользящую среднюю (EMA) размаха свечей. Затем он делит значение EMA на полусумму максимума и минимума текущей свечи и умножает результат на 100. Если полусумма равна нулю, показания нет. При желании вы можете дополнительно сгладить полученные проценты с помощью адаптивной скользящей средней (JMA).</value>
+  </data>
+  <data name="HLVolty.Meaning" xml:space="preserve">
+    <value>At similar price levels, a higher reading generally indicates a larger average range when additional smoothing is off. The line can rise even as the price falls. The indicator does not add the gap between the previous close and the current open to the range.</value>
+  </data>
+  <data name="HLVolty.Meaning.en" xml:space="preserve">
+    <value>At similar price levels, a higher reading generally indicates a larger average range when additional smoothing is off. The line can rise even as the price falls. The indicator does not add the gap between the previous close and the current open to the range.</value>
+  </data>
+  <data name="HLVolty.Meaning.ru" xml:space="preserve">
+    <value>Если цены близки и дополнительное сглаживание отключено, более высокое показание обычно означает больший средний размах свечей. Линия может расти и при падении цены. Разрыв между закрытием предыдущей свечи и открытием новой индикатор не прибавляет к размаху.</value>
+  </data>
+  <data name="HLVolty.Plot" xml:space="preserve">
+    <value>Connect an instrument to the block’s input and plot the line in a separate pane below the price chart. Compare readings during stretches of narrow and wide bars.</value>
+  </data>
+  <data name="HLVolty.Plot.en" xml:space="preserve">
+    <value>Connect an instrument to the block’s input and plot the line in a separate pane below the price chart. Compare readings during stretches of narrow and wide bars.</value>
+  </data>
+  <data name="HLVolty.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к входу блока и выведите линию на отдельную панель под графиком цены. Сравните показания на участках с узкими и широкими свечами.</value>
+  </data>
+  <data name="HLVolty.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="HLVolty.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="HLVolty.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="HLVolty.Period.Description" xml:space="preserve">
+    <value>The EMA period for the high-low range, in bars. The default is 14 and the minimum is 1.</value>
+  </data>
+  <data name="HLVolty.Period.Description.en" xml:space="preserve">
+    <value>The EMA period for the high-low range, in bars. The default is 14 and the minimum is 1.</value>
+  </data>
+  <data name="HLVolty.Period.Description.ru" xml:space="preserve">
+    <value>Период EMA размаха в свечах. По умолчанию 14, минимум 1.</value>
+  </data>
+  <data name="HLVolty.Period.Effect" xml:space="preserve">
+    <value>With a period of 1, the EMA equals the current bar’s range. A longer period reduces the effect of a single wide bar on the average range.</value>
+  </data>
+  <data name="HLVolty.Period.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the EMA equals the current bar’s range. A longer period reduces the effect of a single wide bar on the average range.</value>
+  </data>
+  <data name="HLVolty.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 значение EMA равно размаху текущей свечи. Чем больше период, тем слабее одна широкая свеча влияет на средний размах.</value>
+  </data>
+  <data name="HLVolty.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="HLVolty.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="HLVolty.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="HLVolty.Smooth.Description" xml:space="preserve">
+    <value>The period for optional JMA smoothing. The JMA phase is set to 100. The default period is 0, which disables additional smoothing.</value>
+  </data>
+  <data name="HLVolty.Smooth.Description.en" xml:space="preserve">
+    <value>The period for optional JMA smoothing. The JMA phase is set to 100. The default period is 0, which disables additional smoothing.</value>
+  </data>
+  <data name="HLVolty.Smooth.Description.ru" xml:space="preserve">
+    <value>Период дополнительного сглаживания с помощью JMA. Фаза JMA равна 100. По умолчанию период равен 0, и дополнительное сглаживание отключено.</value>
+  </data>
+  <data name="HLVolty.Smooth.Effect" xml:space="preserve">
+    <value>A setting from 1 to 15 applies JMA smoothing to the calculated percentages. To find out how many initial values JMA leaves unchanged, add the smoothing period to 60. For example, with a period of 5, smoothing starts on bar 66.</value>
+  </data>
+  <data name="HLVolty.Smooth.Effect.en" xml:space="preserve">
+    <value>A setting from 1 to 15 applies JMA smoothing to the calculated percentages. To find out how many initial values JMA leaves unchanged, add the smoothing period to 60. For example, with a period of 5, smoothing starts on bar 66.</value>
+  </data>
+  <data name="HLVolty.Smooth.Effect.ru" xml:space="preserve">
+    <value>При значениях от 1 до 15 JMA сглаживает уже рассчитанные проценты. Чтобы узнать, сколько первых значений JMA оставит без изменений, прибавьте к 60 период сглаживания. Например, при периоде 5 сглаживание начинается с 66-й свечи.</value>
+  </data>
 </root>
