@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.135.0.0</FileVersion>
-    <Version>1.135.0</Version>
+    <FileVersion>1.136.0.0</FileVersion>
+    <Version>1.136.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -120,6 +120,7 @@
     <Compile Include="..\..\Indicators\CrsOscillator\CrsOscillator.cs" />
     <Compile Include="..\..\Indicators\DeMarker\DeMarker.cs" />
     <Compile Include="..\..\Indicators\DetrendedPriceOscillator\DetrendedPriceOscillator.cs" />
+    <Compile Include="..\..\Indicators\Ergodic\Ergodic.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

@@ -12678,4 +12678,184 @@
   <data name="DetrendedPriceOscillator.SmoothPhase.Effect.ru" xml:space="preserve">
     <value>При более высокой фазе сглаженная линия обычно меньше запаздывает, но на повороте может подняться выше вершины исходной линии DPO или опуститься ниже её впадины.</value>
   </data>
+  <data name="Ergodic.Name" xml:space="preserve">
+    <value>Ergodic Oscillator (±500 scale)</value>
+  </data>
+  <data name="Ergodic.Name.en" xml:space="preserve">
+    <value>Ergodic Oscillator (±500 scale)</value>
+  </data>
+  <data name="Ergodic.Name.ru" xml:space="preserve">
+    <value>Осциллятор Ergodic (шкала ±500)</value>
+  </data>
+  <data name="Ergodic.Description" xml:space="preserve">
+    <value>Ergodic shows how strongly gains outweigh losses in the input series or vice versa. If the series rises on every bar from the start, the main line reads +500 from the second bar onward. If it falls on every bar, the line reads −500.</value>
+  </data>
+  <data name="Ergodic.Description.en" xml:space="preserve">
+    <value>Ergodic shows how strongly gains outweigh losses in the input series or vice versa. If the series rises on every bar from the start, the main line reads +500 from the second bar onward. If it falls on every bar, the line reads −500.</value>
+  </data>
+  <data name="Ergodic.Description.ru" xml:space="preserve">
+    <value>Ergodic показывает, насколько в исходном ряду рост преобладает над снижением или наоборот. Если с начала ряда каждое значение выше предыдущего, основная линия со второго бара равна +500. Если каждое значение ниже предыдущего, она равна −500.</value>
+  </data>
+  <data name="Ergodic.Formula" xml:space="preserve">
+    <value>The indicator applies three successive exponential moving averages (EMAs) to bar-to-bar changes and separately to their absolute values. It divides the first result by the second and multiplies by 500. The main line reads zero on the first bar and whenever the denominator is zero. The signal line is an EMA of the main line.</value>
+  </data>
+  <data name="Ergodic.Formula.en" xml:space="preserve">
+    <value>The indicator applies three successive exponential moving averages (EMAs) to bar-to-bar changes and separately to their absolute values. It divides the first result by the second and multiplies by 500. The main line reads zero on the first bar and whenever the denominator is zero. The signal line is an EMA of the main line.</value>
+  </data>
+  <data name="Ergodic.Formula.ru" xml:space="preserve">
+    <value>Индикатор трижды сглаживает разности соседних значений и отдельно их модули с помощью экспоненциальных скользящих средних (EMA). Он делит первый результат на второй и умножает на 500. На первом баре и при нулевом знаменателе основная линия равна нулю. Сигнальная линия — это EMA основной линии.</value>
+  </data>
+  <data name="Ergodic.Meaning" xml:space="preserve">
+    <value>If the main line crosses above the signal line but stays below zero, losses still outweigh gains, though by a smaller margin. The crossover alone does not confirm an upward price reversal.</value>
+  </data>
+  <data name="Ergodic.Meaning.en" xml:space="preserve">
+    <value>If the main line crosses above the signal line but stays below zero, losses still outweigh gains, though by a smaller margin. The crossover alone does not confirm an upward price reversal.</value>
+  </data>
+  <data name="Ergodic.Meaning.ru" xml:space="preserve">
+    <value>Если основная линия пересекает сигнальную снизу вверх и остаётся ниже нуля, перевес снижений в расчёте уменьшился. Само пересечение ещё не означает, что цена развернулась вверх.</value>
+  </data>
+  <data name="Ergodic.Plot" xml:space="preserve">
+    <value>Connect the same numeric series, such as closing prices, to two Ergodic blocks. Set Output to 0 on the first block and 1 on the second. Use the same periods for both blocks and plot both lines below the price chart.</value>
+  </data>
+  <data name="Ergodic.Plot.en" xml:space="preserve">
+    <value>Connect the same numeric series, such as closing prices, to two Ergodic blocks. Set Output to 0 on the first block and 1 on the second. Use the same periods for both blocks and plot both lines below the price chart.</value>
+  </data>
+  <data name="Ergodic.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же числовой ряд, например цены закрытия, к двум блокам Ergodic. В поле «Результат» укажите 0 у первого блока и 1 у второго. Оставьте периоды одинаковыми и выведите обе линии под графиком цены.</value>
+  </data>
+  <data name="Ergodic.output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="Ergodic.output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="Ergodic.output.Name.ru" xml:space="preserve">
+    <value>Результат</value>
+  </data>
+  <data name="Ergodic.output.Description" xml:space="preserve">
+    <value>0 selects the main line, 1 the signal line and 2 the crossovers.</value>
+  </data>
+  <data name="Ergodic.output.Description.en" xml:space="preserve">
+    <value>0 selects the main line, 1 the signal line and 2 the crossovers.</value>
+  </data>
+  <data name="Ergodic.output.Description.ru" xml:space="preserve">
+    <value>0 — основная линия, 1 — сигнальная линия, 2 — пересечения.</value>
+  </data>
+  <data name="Ergodic.output.Effect" xml:space="preserve">
+    <value>With Output set to 2, the block returns 1 if the main line was below the signal line on the previous bar and is above it on the current bar. It returns −1 for a move from above to below and 0 otherwise, including when the lines coincide on either bar.</value>
+  </data>
+  <data name="Ergodic.output.Effect.en" xml:space="preserve">
+    <value>With Output set to 2, the block returns 1 if the main line was below the signal line on the previous bar and is above it on the current bar. It returns −1 for a move from above to below and 0 otherwise, including when the lines coincide on either bar.</value>
+  </data>
+  <data name="Ergodic.output.Effect.ru" xml:space="preserve">
+    <value>При значении 2 блок выдаёт 1, если на предыдущем баре основная линия была ниже сигнальной, а на текущем оказалась выше. При переходе сверху вниз блок выдаёт −1. Во всех остальных случаях, включая совпадение линий на любом из двух баров, результат равен 0.</value>
+  </data>
+  <data name="Ergodic.pq.Name" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="Ergodic.pq.Name.en" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="Ergodic.pq.Name.ru" xml:space="preserve">
+    <value>Период первой EMA</value>
+  </data>
+  <data name="Ergodic.pq.Description" xml:space="preserve">
+    <value>Period of the first exponential moving average (1–10). The default is 2.</value>
+  </data>
+  <data name="Ergodic.pq.Description.en" xml:space="preserve">
+    <value>Period of the first exponential moving average (1–10). The default is 2.</value>
+  </data>
+  <data name="Ergodic.pq.Description.ru" xml:space="preserve">
+    <value>Период первой экспоненциальной скользящей средней (EMA). От 1 до 10, по умолчанию 2.</value>
+  </data>
+  <data name="Ergodic.pq.Effect" xml:space="preserve">
+    <value>At 1, changes and their absolute values pass to the second stage unchanged.</value>
+  </data>
+  <data name="Ergodic.pq.Effect.en" xml:space="preserve">
+    <value>At 1, changes and their absolute values pass to the second stage unchanged.</value>
+  </data>
+  <data name="Ergodic.pq.Effect.ru" xml:space="preserve">
+    <value>При значении 1 изменения и их абсолютные величины поступают на вторую ступень без сглаживания.</value>
+  </data>
+  <data name="Ergodic.pr.Name" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="Ergodic.pr.Name.en" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="Ergodic.pr.Name.ru" xml:space="preserve">
+    <value>Период второй EMA</value>
+  </data>
+  <data name="Ergodic.pr.Description" xml:space="preserve">
+    <value>Period of the second exponential moving average (1–10). The default is 10.</value>
+  </data>
+  <data name="Ergodic.pr.Description.en" xml:space="preserve">
+    <value>Period of the second exponential moving average (1–10). The default is 10.</value>
+  </data>
+  <data name="Ergodic.pr.Description.ru" xml:space="preserve">
+    <value>Период второй экспоненциальной скользящей средней. От 1 до 10, по умолчанию 10.</value>
+  </data>
+  <data name="Ergodic.pr.Effect" xml:space="preserve">
+    <value>Shorten the period to make the main line respond faster to recent price changes.</value>
+  </data>
+  <data name="Ergodic.pr.Effect.en" xml:space="preserve">
+    <value>Shorten the period to make the main line respond faster to recent price changes.</value>
+  </data>
+  <data name="Ergodic.pr.Effect.ru" xml:space="preserve">
+    <value>Уменьшите период, чтобы основная линия быстрее реагировала на последние изменения цены.</value>
+  </data>
+  <data name="Ergodic.ps.Name" xml:space="preserve">
+    <value>Third EMA period</value>
+  </data>
+  <data name="Ergodic.ps.Name.en" xml:space="preserve">
+    <value>Third EMA period</value>
+  </data>
+  <data name="Ergodic.ps.Name.ru" xml:space="preserve">
+    <value>Период третьей EMA</value>
+  </data>
+  <data name="Ergodic.ps.Description" xml:space="preserve">
+    <value>Period of the final exponential moving average before division (1–10). The default is 5.</value>
+  </data>
+  <data name="Ergodic.ps.Description.en" xml:space="preserve">
+    <value>Period of the final exponential moving average before division (1–10). The default is 5.</value>
+  </data>
+  <data name="Ergodic.ps.Description.ru" xml:space="preserve">
+    <value>Период последней экспоненциальной скользящей средней перед делением. От 1 до 10, по умолчанию 5.</value>
+  </data>
+  <data name="Ergodic.ps.Effect" xml:space="preserve">
+    <value>A longer period generally reduces small fluctuations in the main line.</value>
+  </data>
+  <data name="Ergodic.ps.Effect.en" xml:space="preserve">
+    <value>A longer period generally reduces small fluctuations in the main line.</value>
+  </data>
+  <data name="Ergodic.ps.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода небольшие колебания основной линии обычно становятся менее заметны.</value>
+  </data>
+  <data name="Ergodic.trigger.Name" xml:space="preserve">
+    <value>Signal EMA period</value>
+  </data>
+  <data name="Ergodic.trigger.Name.en" xml:space="preserve">
+    <value>Signal EMA period</value>
+  </data>
+  <data name="Ergodic.trigger.Name.ru" xml:space="preserve">
+    <value>Период сигнальной EMA</value>
+  </data>
+  <data name="Ergodic.trigger.Description" xml:space="preserve">
+    <value>Period used to smooth the main line to produce the signal line (1–10). The default is 3.</value>
+  </data>
+  <data name="Ergodic.trigger.Description.en" xml:space="preserve">
+    <value>Period used to smooth the main line to produce the signal line (1–10). The default is 3.</value>
+  </data>
+  <data name="Ergodic.trigger.Description.ru" xml:space="preserve">
+    <value>Период сглаживания основной линии для расчёта сигнальной линии. От 1 до 10, по умолчанию 3.</value>
+  </data>
+  <data name="Ergodic.trigger.Effect" xml:space="preserve">
+    <value>At 1, the signal line matches the main line exactly. There are no crossovers.</value>
+  </data>
+  <data name="Ergodic.trigger.Effect.en" xml:space="preserve">
+    <value>At 1, the signal line matches the main line exactly. There are no crossovers.</value>
+  </data>
+  <data name="Ergodic.trigger.Effect.ru" xml:space="preserve">
+    <value>При значении 1 сигнальная линия совпадает с основной. Пересечений нет.</value>
+  </data>
 </root>
