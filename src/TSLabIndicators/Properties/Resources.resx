@@ -12957,4 +12957,130 @@
   <data name="ElliottWaveOscillator.Period2.Effect.ru" xml:space="preserve">
     <value>Чем длиннее второй период, тем медленнее вторая скользящая средняя реагирует на изменение цены. Если поменять периоды местами, положительные значения EWO станут отрицательными и наоборот.</value>
   </data>
+  <data name="FractalDimensionIndex.Name" xml:space="preserve">
+    <value>Fractal Dimension Index (FDI)</value>
+  </data>
+  <data name="FractalDimensionIndex.Name.en" xml:space="preserve">
+    <value>Fractal Dimension Index (FDI)</value>
+  </data>
+  <data name="FractalDimensionIndex.Name.ru" xml:space="preserve">
+    <value>Индекс фрактальной размерности (FDI)</value>
+  </data>
+  <data name="FractalDimensionIndex.Description" xml:space="preserve">
+    <value>FDI measures how jagged the path between successive values is. Repeated swings across the same price range lengthen the path and raise the index.</value>
+  </data>
+  <data name="FractalDimensionIndex.Description.en" xml:space="preserve">
+    <value>FDI measures how jagged the path between successive values is. Repeated swings across the same price range lengthen the path and raise the index.</value>
+  </data>
+  <data name="FractalDimensionIndex.Description.ru" xml:space="preserve">
+    <value>FDI показывает, насколько извилиста линия, соединяющая соседние значения ряда. Если цена несколько раз проходит один и тот же диапазон туда и обратно, линия удлиняется и индекс растёт.</value>
+  </data>
+  <data name="FractalDimensionIndex.Formula" xml:space="preserve">
+    <value>The block finds the difference between the highest and lowest prices over the last N bars. It divides each bar-to-bar price change by this range to get the vertical step. If all prices are equal, the vertical step is zero. The horizontal step is 1/N. The block adds up the weighted segment lengths to get the path length L and calculates 1 + ln(2L)/ln(2N). It smooths the index with an exponential moving average that starts at the first index reading.</value>
+  </data>
+  <data name="FractalDimensionIndex.Formula.en" xml:space="preserve">
+    <value>The block finds the difference between the highest and lowest prices over the last N bars. It divides each bar-to-bar price change by this range to get the vertical step. If all prices are equal, the vertical step is zero. The horizontal step is 1/N. The block adds up the weighted segment lengths to get the path length L and calculates 1 + ln(2L)/ln(2N). It smooths the index with an exponential moving average that starts at the first index reading.</value>
+  </data>
+  <data name="FractalDimensionIndex.Formula.ru" xml:space="preserve">
+    <value>За последние N баров блок находит разность между максимальной и минимальной ценой. Чтобы получить вертикальный шаг, блок делит изменение цены между соседними барами на эту разность. Если все цены одинаковы, вертикальный шаг равен нулю. Горизонтальный шаг равен 1/N. Блок складывает длины отрезков с учётом их весов и по полученной длине L вычисляет 1 + ln(2L)/ln(2N). Блок сглаживает индекс экспоненциальной скользящей средней. Её расчёт начинается с первого значения индекса.</value>
+  </data>
+  <data name="FractalDimensionIndex.Meaning" xml:space="preserve">
+    <value>With smoothing off, a steady rise and a steady fall at the same rate produce the same FDI reading. If the price stays flat throughout the period, the reading is even lower. Check the price chart to see whether the price is moving and in which direction. At the start of the series and after a missing value, the block returns NaN (no point on the chart) until it has N consecutive valid values.</value>
+  </data>
+  <data name="FractalDimensionIndex.Meaning.en" xml:space="preserve">
+    <value>With smoothing off, a steady rise and a steady fall at the same rate produce the same FDI reading. If the price stays flat throughout the period, the reading is even lower. Check the price chart to see whether the price is moving and in which direction. At the start of the series and after a missing value, the block returns NaN (no point on the chart) until it has N consecutive valid values.</value>
+  </data>
+  <data name="FractalDimensionIndex.Meaning.ru" xml:space="preserve">
+    <value>Без сглаживания равномерный рост и такое же снижение дают одинаковое значение FDI. Если цена весь период стоит на месте, индекс ещё ниже. По графику проверьте, движется ли цена и в какую сторону. В начале истории и после пропуска в ряду блок возвращает NaN (на графике нет точки), пока не получит N значений подряд без пропусков.</value>
+  </data>
+  <data name="FractalDimensionIndex.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the index in a separate pane below the price chart.</value>
+  </data>
+  <data name="FractalDimensionIndex.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the index in a separate pane below the price chart.</value>
+  </data>
+  <data name="FractalDimensionIndex.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите индекс на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Name" xml:space="preserve">
+    <value>Lookback period</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Name.en" xml:space="preserve">
+    <value>Lookback period</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Description" xml:space="preserve">
+    <value>Number of bars used to measure the path. The default is 60.</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Description.en" xml:space="preserve">
+    <value>Number of bars used to measure the path. The default is 60.</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта длины линии. По умолчанию 60.</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Effect" xml:space="preserve">
+    <value>Increasing the lookback period extends the influence of earlier price swings.</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Effect.en" xml:space="preserve">
+    <value>Increasing the lookback period extends the influence of earlier price swings.</value>
+  </data>
+  <data name="FractalDimensionIndex.Length.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода прежние колебания дольше влияют на индекс.</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Description" xml:space="preserve">
+    <value>Period of the exponential moving average applied to the index. The default is 5 bars.</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average applied to the index. The default is 5 bars.</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней индекса. По умолчанию 5 баров.</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Effect" xml:space="preserve">
+    <value>Set this to 1 to turn smoothing off. A longer period makes the line respond more slowly to changes in the index.</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Effect.en" xml:space="preserve">
+    <value>Set this to 1 to turn smoothing off. A longer period makes the line respond more slowly to changes in the index.</value>
+  </data>
+  <data name="FractalDimensionIndex.Smooth.Effect.ru" xml:space="preserve">
+    <value>Чтобы отключить сглаживание, укажите 1. Чем больше период сглаживания, тем медленнее линия реагирует на изменение индекса.</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Name" xml:space="preserve">
+    <value>Linear weighting</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Name.en" xml:space="preserve">
+    <value>Linear weighting</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Name.ru" xml:space="preserve">
+    <value>Линейные веса</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Description" xml:space="preserve">
+    <value>All segments have equal weight by default.</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Description.en" xml:space="preserve">
+    <value>All segments have equal weight by default.</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Description.ru" xml:space="preserve">
+    <value>По умолчанию у всех отрезков линии одинаковый вес.</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Effect" xml:space="preserve">
+    <value>With linear weighting on, each successive segment carries more weight. Segment j has a weight of 2j/N, counting from 1 for the oldest segment to N − 1 for the newest.</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Effect.en" xml:space="preserve">
+    <value>With linear weighting on, each successive segment carries more weight. Segment j has a weight of 2j/N, counting from 1 for the oldest segment to N − 1 for the newest.</value>
+  </data>
+  <data name="FractalDimensionIndex.LinearWeigthed.Effect.ru" xml:space="preserve">
+    <value>Если включить линейные веса, каждый следующий отрезок получит больший вес. Для отрезка с номером j вес равен 2j/N. Самый ранний отрезок имеет номер 1, самый новый — N − 1.</value>
+  </data>
 </root>
