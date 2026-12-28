@@ -13281,4 +13281,76 @@
   <data name="FisherYur4ik.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше индикатор учитывает прежние значения середин свечей. При периоде 1 линия остаётся на нуле.</value>
   </data>
+  <data name="FisherCyberCycle.Name" xml:space="preserve">
+    <value>Fisher Cyber Cycle</value>
+  </data>
+  <data name="FisherCyberCycle.Name.en" xml:space="preserve">
+    <value>Fisher Cyber Cycle</value>
+  </data>
+  <data name="FisherCyberCycle.Name.ru" xml:space="preserve">
+    <value>Преобразование Фишера для киберцикла</value>
+  </data>
+  <data name="FisherCyberCycle.Description" xml:space="preserve">
+    <value>The Ehlers Cyber Cycle isolates swings in the input series around its underlying trend. The indicator tracks how the cycle moves between its low and high over the selected period.</value>
+  </data>
+  <data name="FisherCyberCycle.Description.en" xml:space="preserve">
+    <value>The Ehlers Cyber Cycle isolates swings in the input series around its underlying trend. The indicator tracks how the cycle moves between its low and high over the selected period.</value>
+  </data>
+  <data name="FisherCyberCycle.Description.ru" xml:space="preserve">
+    <value>Киберцикл Элерса выделяет колебания входного ряда вокруг общего тренда. Индикатор показывает, как меняется положение киберцикла между его минимумом и максимумом за выбранный период.</value>
+  </data>
+  <data name="FisherCyberCycle.Formula" xml:space="preserve">
+    <value>The block smooths the input using weights of 1, 2, 2, and 1 and calculates the Cyber Cycle with a coefficient of 0.07. It scales the cycle from 0 at its low for the period to 1 at its high. If the high and low are equal, it uses 0.5. The block averages the last four scaled values with weights of 4, 3, 2, and 1 from newest to oldest. It subtracts 0.5 from the average and multiplies the difference by 1.98 to obtain x. The reading is 0.5 × ln((1 + x) / (1 − x)).</value>
+  </data>
+  <data name="FisherCyberCycle.Formula.en" xml:space="preserve">
+    <value>The block smooths the input using weights of 1, 2, 2, and 1 and calculates the Cyber Cycle with a coefficient of 0.07. It scales the cycle from 0 at its low for the period to 1 at its high. If the high and low are equal, it uses 0.5. The block averages the last four scaled values with weights of 4, 3, 2, and 1 from newest to oldest. It subtracts 0.5 from the average and multiplies the difference by 1.98 to obtain x. The reading is 0.5 × ln((1 + x) / (1 − x)).</value>
+  </data>
+  <data name="FisherCyberCycle.Formula.ru" xml:space="preserve">
+    <value>Блок сглаживает входной ряд с весами 1, 2, 2, 1 и вычисляет киберцикл с коэффициентом 0,07. За выбранный период он находит минимум и максимум киберцикла. На новой шкале минимуму соответствует 0, а максимуму — 1. Если они равны, блок берёт 0,5. Затем он усредняет четыре последних значения на этой шкале с весами 4, 3, 2, 1 от текущего к самому старому. Чтобы получить x, блок вычитает из среднего 0,5 и умножает разность на 1,98. Показание индикатора равно 0,5 × ln((1 + x) / (1 − x)).</value>
+  </data>
+  <data name="FisherCyberCycle.Meaning" xml:space="preserve">
+    <value>The Fisher transform amplifies changes in the weighted average near the ends of the scale. An upturn in the line means the weighted average has started to rise. Price may still be falling. The first reading requires five more bars than the Period setting. A missing input resets the calculation.</value>
+  </data>
+  <data name="FisherCyberCycle.Meaning.en" xml:space="preserve">
+    <value>The Fisher transform amplifies changes in the weighted average near the ends of the scale. An upturn in the line means the weighted average has started to rise. Price may still be falling. The first reading requires five more bars than the Period setting. A missing input resets the calculation.</value>
+  </data>
+  <data name="FisherCyberCycle.Meaning.ru" xml:space="preserve">
+    <value>Преобразование Фишера усиливает изменения взвешенного среднего у границ шкалы. Когда линия поворачивает вверх, взвешенное среднее начинает расти. При этом цена может продолжать снижаться. Для первого показания нужно на пять свечей больше, чем указано в поле «Период». После пропуска в ряду расчёт начинается заново.</value>
+  </data>
+  <data name="FisherCyberCycle.Plot" xml:space="preserve">
+    <value>Connect a numeric series and plot the result in a separate pane. To compare the current reading with the previous one, connect the output to Shift, set its period to 1, and plot both lines in the same pane.</value>
+  </data>
+  <data name="FisherCyberCycle.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series and plot the result in a separate pane. To compare the current reading with the previous one, connect the output to Shift, set its period to 1, and plot both lines in the same pane.</value>
+  </data>
+  <data name="FisherCyberCycle.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд и выведите результат на отдельную панель. Чтобы сравнить текущее показание с предыдущим, подключите к выходу блок «Сдвиг» с периодом 1 и выведите обе линии на одну панель.</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Description" xml:space="preserve">
+    <value>The number of bars used to find the high and low of the Cyber Cycle. The default is 8 and the minimum is 4.</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the high and low of the Cyber Cycle. The default is 8 and the minimum is 4.</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей для поиска минимума и максимума киберцикла. По умолчанию 8, минимум 4.</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Effect" xml:space="preserve">
+    <value>Increasing the period keeps earlier highs and lows in the calculation longer. The Cyber Cycle coefficient stays at 0.07.</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps earlier highs and lows in the calculation longer. The Cyber Cycle coefficient stays at 0.07.</value>
+  </data>
+  <data name="FisherCyberCycle.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше блок учитывает прежние минимумы и максимумы. Коэффициент киберцикла остаётся равным 0,07.</value>
+  </data>
 </root>
