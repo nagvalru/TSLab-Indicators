@@ -15234,4 +15234,103 @@
   <data name="PFEv2.smooth.Effect.ru" xml:space="preserve">
     <value>При увеличении периода сглаживания линия обычно слабее реагирует на короткие откаты, но может позже показать разворот.</value>
   </data>
+  <data name="PFEv3.Name" xml:space="preserve">
+    <value>Fractal Efficiency with EMA</value>
+  </data>
+  <data name="PFEv3.Name.en" xml:space="preserve">
+    <value>Fractal Efficiency with EMA</value>
+  </data>
+  <data name="PFEv3.Name.ru" xml:space="preserve">
+    <value>Фрактальная эффективность с EMA</value>
+  </data>
+  <data name="PFEv3.Description" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The indicator measures how closely the price follows a straight line and smooths the readings with an exponential moving average (EMA).</value>
+  </data>
+  <data name="PFEv3.Description.en" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The indicator measures how closely the price follows a straight line and smooths the readings with an exponential moving average (EMA).</value>
+  </data>
+  <data name="PFEv3.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Индикатор оценивает, насколько близок путь цены к прямой, и сглаживает оценки с помощью экспоненциальной скользящей средней (EMA).</value>
+  </data>
+  <data name="PFEv3.Formula" xml:space="preserve">
+    <value>The horizontal distance between consecutive bars is one unit. The indicator divides the straight-line distance from the first point in the period to the last by the sum of the distances between consecutive points. It multiplies the ratio by 100. The result is positive if the price ends the period higher than it began, negative if it ends lower, and zero if the two prices are equal. The indicator rounds each result to the nearest integer before applying the EMA.</value>
+  </data>
+  <data name="PFEv3.Formula.en" xml:space="preserve">
+    <value>The horizontal distance between consecutive bars is one unit. The indicator divides the straight-line distance from the first point in the period to the last by the sum of the distances between consecutive points. It multiplies the ratio by 100. The result is positive if the price ends the period higher than it began, negative if it ends lower, and zero if the two prices are equal. The indicator rounds each result to the nearest integer before applying the EMA.</value>
+  </data>
+  <data name="PFEv3.Formula.ru" xml:space="preserve">
+    <value>По горизонтали расстояние между соседними барами равно единице. Индикатор делит расстояние по прямой от первой точки периода до последней на сумму длин отрезков между соседними точками и умножает результат на 100. Если цена в конце периода выше, чем в начале, оценка положительная, если ниже — отрицательная. При равных ценах в начале и конце периода оценка равна нулю. Индикатор округляет каждую оценку до ближайшего целого и передаёт её в EMA.</value>
+  </data>
+  <data name="PFEv3.Meaning" xml:space="preserve">
+    <value>If the price falls by the same amount on every bar, all the points lie on a straight line. The indicator approaches −100 even if each decline is small. Once the price has held steady for a full period, the EMA receives a zero. The line returns to zero gradually because the EMA still reflects earlier readings.</value>
+  </data>
+  <data name="PFEv3.Meaning.en" xml:space="preserve">
+    <value>If the price falls by the same amount on every bar, all the points lie on a straight line. The indicator approaches −100 even if each decline is small. Once the price has held steady for a full period, the EMA receives a zero. The line returns to zero gradually because the EMA still reflects earlier readings.</value>
+  </data>
+  <data name="PFEv3.Meaning.ru" xml:space="preserve">
+    <value>Если на каждом баре цена снижается на одну и ту же величину, все точки лежат на прямой. Линия индикатора приближается к −100, даже если шаги вниз невелики. Когда цена остаётся неизменной весь период, в EMA поступает ноль. Сама линия возвращается к нулю постепенно, поскольку EMA учитывает и предыдущие оценки.</value>
+  </data>
+  <data name="PFEv3.Plot" xml:space="preserve">
+    <value>Plot the line in a separate pane. Converting prices from dollars to cents, for example, can change the readings because the horizontal step stays at one unit.</value>
+  </data>
+  <data name="PFEv3.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate pane. Converting prices from dollars to cents, for example, can change the readings because the horizontal step stays at one unit.</value>
+  </data>
+  <data name="PFEv3.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель графика. Если вы пересчитаете цены, например из рублей в копейки, показания могут измениться. Шаг по горизонтали при этом останется равным единице.</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Description" xml:space="preserve">
+    <value>Choose how many bars to look back from the current bar (2 to 20, default 9). With a period of 9, the first nine readings are zero. The first full calculation requires ten values.</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Description.en" xml:space="preserve">
+    <value>Choose how many bars to look back from the current bar (2 to 20, default 9). With a period of 9, the first nine readings are zero. The first full calculation requires ten values.</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Description.ru" xml:space="preserve">
+    <value>Укажите, сколько баров отсчитать назад от текущего бара (от 2 до 20, по умолчанию 9). При периоде 9 первые девять показаний равны нулю. Для первого полного расчёта нужны десять значений.</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Effect" xml:space="preserve">
+    <value>Increase the period to measure the path over more bars.</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Effect.en" xml:space="preserve">
+    <value>Increase the period to measure the path over more bars.</value>
+  </data>
+  <data name="PFEv3.PfePeriod.Effect.ru" xml:space="preserve">
+    <value>Увеличьте период, чтобы учесть более длинный участок графика.</value>
+  </data>
+  <data name="PFEv3.smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="PFEv3.smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="PFEv3.smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="PFEv3.smooth.Description" xml:space="preserve">
+    <value>Set the exponential moving average (EMA) period to a value from 2 to 20. The default is 5. The EMA starts at zero and updates as soon as the first full period is available. With a smoothing period of 5, each new EMA value is one third of the latest reading plus two thirds of the previous EMA value.</value>
+  </data>
+  <data name="PFEv3.smooth.Description.en" xml:space="preserve">
+    <value>Set the exponential moving average (EMA) period to a value from 2 to 20. The default is 5. The EMA starts at zero and updates as soon as the first full period is available. With a smoothing period of 5, each new EMA value is one third of the latest reading plus two thirds of the previous EMA value.</value>
+  </data>
+  <data name="PFEv3.smooth.Description.ru" xml:space="preserve">
+    <value>Задайте период экспоненциальной скользящей средней (EMA) от 2 до 20. По умолчанию он равен 5. Индикатор начинает сглаживание с нуля, как только получает первую оценку за полный период. При периоде сглаживания 5 индикатор складывает треть новой оценки и две трети предыдущего значения EMA.</value>
+  </data>
+  <data name="PFEv3.smooth.Effect" xml:space="preserve">
+    <value>A longer smoothing period usually makes the line less sensitive to brief pullbacks but can delay its response to a reversal.</value>
+  </data>
+  <data name="PFEv3.smooth.Effect.en" xml:space="preserve">
+    <value>A longer smoothing period usually makes the line less sensitive to brief pullbacks but can delay its response to a reversal.</value>
+  </data>
+  <data name="PFEv3.smooth.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода сглаживания линия обычно слабее реагирует на короткие откаты, но может позже показать разворот.</value>
+  </data>
 </root>

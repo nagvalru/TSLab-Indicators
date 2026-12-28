@@ -152,6 +152,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Bar Midpoint PCCI](Indicators/PCCI/PCCI.cs) subtracts the smoothed closing price over 40 bars from the midpoint of the current bar’s range. The result is in price units.
 - [Directional Efficiency](Indicators/PFE/PFE.cs) helps you distinguish a steady rise or decline from a move with deep pullbacks.
 - [Fractal Efficiency with JMA](Indicators/PFEv2/PFEv2.cs) shows the direction of a price move and helps you distinguish a steady rise or fall from a move with deep pullbacks.
+- [Fractal Efficiency with EMA](Indicators/PFEv3/PFEv3.cs) measures how closely the price follows a straight line and accounts for the direction of the move over the full period. The indicator rounds each reading to the nearest integer and smooths the series with an exponential moving average.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
