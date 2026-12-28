@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.166.0.0</FileVersion>
-    <Version>1.166.0</Version>
+    <FileVersion>1.167.0.0</FileVersion>
+    <Version>1.167.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -152,6 +152,7 @@
     <Compile Include="..\..\Indicators\QQE\QQE.cs" />
     <Compile Include="..\..\Indicators\RAVI\RAVI.cs" />
     <Compile Include="..\..\Indicators\RBCI\RBCI.cs" />
+    <Compile Include="..\..\Indicators\RMI\RMI.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

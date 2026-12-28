@@ -15774,4 +15774,103 @@
   <data name="RBCI.Plot.ru" xml:space="preserve">
     <value>Выведите RBCI под графиком цены. Когда линия впервые поднимется после снижения, проверьте, закрылась ли свеча выше максимума предыдущей свечи. Даже если свеча закрылась выше этого уровня, рост может не продолжиться.</value>
   </data>
+  <data name="RMI.Name" xml:space="preserve">
+    <value>Relative Momentum Index (RMI)</value>
+  </data>
+  <data name="RMI.Name.en" xml:space="preserve">
+    <value>Relative Momentum Index (RMI)</value>
+  </data>
+  <data name="RMI.Name.ru" xml:space="preserve">
+    <value>Индекс относительного импульса (RMI)</value>
+  </data>
+  <data name="RMI.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. RMI compares the average gain with the average loss. Above 50, gains outweigh losses. Below 50, losses outweigh gains.</value>
+  </data>
+  <data name="RMI.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. RMI compares the average gain with the average loss. Above 50, gains outweigh losses. Below 50, losses outweigh gains.</value>
+  </data>
+  <data name="RMI.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. RMI сравнивает средний рост со средним снижением. При значениях выше 50 преобладает рост, ниже 50 — снижение.</value>
+  </data>
+  <data name="RMI.Formula" xml:space="preserve">
+    <value>The block looks back the specified number of bars and subtracts that earlier value from the current value. It applies Wilder’s smoothing separately to gains and to losses expressed as positive amounts. RMI = 100 × average gain / (average gain + average loss). By default, the block compares values five bars apart, so it needs 19 consecutive valid bars to calculate the first 14 differences.</value>
+  </data>
+  <data name="RMI.Formula.en" xml:space="preserve">
+    <value>The block looks back the specified number of bars and subtracts that earlier value from the current value. It applies Wilder’s smoothing separately to gains and to losses expressed as positive amounts. RMI = 100 × average gain / (average gain + average loss). By default, the block compares values five bars apart, so it needs 19 consecutive valid bars to calculate the first 14 differences.</value>
+  </data>
+  <data name="RMI.Formula.ru" xml:space="preserve">
+    <value>Блок отсчитывает от текущего бара заданное число баров назад и вычитает найденное значение из текущего. Рост и величину снижения он сглаживает отдельно по методу Уайлдера. RMI = 100 × средний рост / (средний рост + среднее снижение). По умолчанию блок сравнивает значения с интервалом в 5 баров. Чтобы получить первые 14 разностей, ему нужны 19 баров без пропусков.</value>
+  </data>
+  <data name="RMI.Meaning" xml:space="preserve">
+    <value>RMI is 100 when the average gain is positive and the average loss is zero. It is 0 when the average loss is positive and the average gain is zero. If both averages are zero, the block keeps the last reading. It returns NaN until the first reading is available. The calculation restarts after a missing value.</value>
+  </data>
+  <data name="RMI.Meaning.en" xml:space="preserve">
+    <value>RMI is 100 when the average gain is positive and the average loss is zero. It is 0 when the average loss is positive and the average gain is zero. If both averages are zero, the block keeps the last reading. It returns NaN until the first reading is available. The calculation restarts after a missing value.</value>
+  </data>
+  <data name="RMI.Meaning.ru" xml:space="preserve">
+    <value>Если средний рост положителен, а среднее снижение равно нулю, RMI равен 100. Если среднее снижение положительно, а средний рост равен нулю, RMI равен 0. Если обе величины равны нулю, блок сохраняет последнее показание. Пока первого показания нет, блок возвращает NaN. После пропуска в ряду расчёт начинается заново.</value>
+  </data>
+  <data name="RMI.Plot" xml:space="preserve">
+    <value>Connect closing prices and plot RMI below the price chart. After a drop, find a candle that closed above its open but below the close five bars ago. With the default settings, RMI counts this five-bar change as a loss, so the line can keep falling.</value>
+  </data>
+  <data name="RMI.Plot.en" xml:space="preserve">
+    <value>Connect closing prices and plot RMI below the price chart. After a drop, find a candle that closed above its open but below the close five bars ago. With the default settings, RMI counts this five-bar change as a loss, so the line can keep falling.</value>
+  </data>
+  <data name="RMI.Plot.ru" xml:space="preserve">
+    <value>Подключите цены закрытия и выведите линию RMI под графиком цены. После падения найдите свечу, которая закрылась выше цены открытия, но ниже цены закрытия пять баров назад. При стандартных настройках RMI учитывает эту разность как снижение, поэтому линия может продолжить движение вниз.</value>
+  </data>
+  <data name="RMI.MOMperiod.Name" xml:space="preserve">
+    <value>Comparison interval</value>
+  </data>
+  <data name="RMI.MOMperiod.Name.en" xml:space="preserve">
+    <value>Comparison interval</value>
+  </data>
+  <data name="RMI.MOMperiod.Name.ru" xml:space="preserve">
+    <value>Интервал сравнения</value>
+  </data>
+  <data name="RMI.MOMperiod.Description" xml:space="preserve">
+    <value>The number of bars to look back from the current bar for the comparison. Choose a whole number from 1 to 20. The default is 5.</value>
+  </data>
+  <data name="RMI.MOMperiod.Description.en" xml:space="preserve">
+    <value>The number of bars to look back from the current bar for the comparison. Choose a whole number from 1 to 20. The default is 5.</value>
+  </data>
+  <data name="RMI.MOMperiod.Description.ru" xml:space="preserve">
+    <value>Интервал в барах между текущим значением и тем, с которым его сравнивает блок. Укажите целое число от 1 до 20. По умолчанию 5.</value>
+  </data>
+  <data name="RMI.MOMperiod.Effect" xml:space="preserve">
+    <value>At 1, RMI compares consecutive values. At 5, it measures the change over five bars. A single sharp move can affect several consecutive comparisons.</value>
+  </data>
+  <data name="RMI.MOMperiod.Effect.en" xml:space="preserve">
+    <value>At 1, RMI compares consecutive values. At 5, it measures the change over five bars. A single sharp move can affect several consecutive comparisons.</value>
+  </data>
+  <data name="RMI.MOMperiod.Effect.ru" xml:space="preserve">
+    <value>При 1 индикатор сравнивает соседние значения. При 5 он учитывает изменение за пять баров. Одно резкое движение может повлиять на несколько разностей подряд.</value>
+  </data>
+  <data name="RMI.RMIperiod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="RMI.RMIperiod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="RMI.RMIperiod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="RMI.RMIperiod.Description" xml:space="preserve">
+    <value>The number of differences used to calculate the initial average gain and average loss. Choose a whole number from 1 to 20. The default is 14.</value>
+  </data>
+  <data name="RMI.RMIperiod.Description.en" xml:space="preserve">
+    <value>The number of differences used to calculate the initial average gain and average loss. Choose a whole number from 1 to 20. The default is 14.</value>
+  </data>
+  <data name="RMI.RMIperiod.Description.ru" xml:space="preserve">
+    <value>Число разностей, по которым блок рассчитывает начальные средние значения роста и снижения. Укажите целое число от 1 до 20. По умолчанию 14.</value>
+  </data>
+  <data name="RMI.RMIperiod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest change less weight. With a period of 1, a positive change gives 100 and a negative change gives 0.</value>
+  </data>
+  <data name="RMI.RMIperiod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest change less weight. With a period of 1, a positive change gives 100 and a negative change gives 0.</value>
+  </data>
+  <data name="RMI.RMIperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес нового изменения. При периоде 1 положительная разность даёт 100, отрицательная даёт 0.</value>
+  </data>
 </root>
