@@ -13425,4 +13425,76 @@
   <data name="FisherRVI.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше прежние максимумы и минимумы RVI остаются в расчёте. При этом каждая новая свеча обычно слабее влияет на RVI.</value>
   </data>
+  <data name="ForceIndex.Name" xml:space="preserve">
+    <value>Force Index</value>
+  </data>
+  <data name="ForceIndex.Name.en" xml:space="preserve">
+    <value>Force Index</value>
+  </data>
+  <data name="ForceIndex.Name.ru" xml:space="preserve">
+    <value>Индекс силы</value>
+  </data>
+  <data name="ForceIndex.Description" xml:space="preserve">
+    <value>Force Index measures the one-bar change in the exponential moving average (EMA) of price, weighted by that bar’s volume.</value>
+  </data>
+  <data name="ForceIndex.Description.en" xml:space="preserve">
+    <value>Force Index measures the one-bar change in the exponential moving average (EMA) of price, weighted by that bar’s volume.</value>
+  </data>
+  <data name="ForceIndex.Description.ru" xml:space="preserve">
+    <value>Индекс силы показывает, как изменилась экспоненциальная скользящая средняя цены (EMA) за одну свечу с учётом объёма этой свечи.</value>
+  </data>
+  <data name="ForceIndex.Formula" xml:space="preserve">
+    <value>The indicator subtracts the previous EMA value from the current one and multiplies the difference by the current bar’s volume. The EMA starts at the first price and the index starts at zero. With a period of 1, the EMA equals the price on each bar.</value>
+  </data>
+  <data name="ForceIndex.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the previous EMA value from the current one and multiplies the difference by the current bar’s volume. The EMA starts at the first price and the index starts at zero. With a period of 1, the EMA equals the price on each bar.</value>
+  </data>
+  <data name="ForceIndex.Formula.ru" xml:space="preserve">
+    <value>Индикатор вычитает предыдущее значение EMA из текущего и умножает разность на объём текущей свечи. На первой свече EMA равна первой цене, а индекс — нулю. При периоде 1 EMA равна цене на каждой свече.</value>
+  </data>
+  <data name="ForceIndex.Meaning" xml:space="preserve">
+    <value>When volume is positive, the index is above zero if the EMA rises and below zero if it falls. For the same change in the EMA, doubling volume doubles the index value. With zero volume, the index is zero. A missing price resets the calculation. Missing or negative volume affects only the current bar.</value>
+  </data>
+  <data name="ForceIndex.Meaning.en" xml:space="preserve">
+    <value>When volume is positive, the index is above zero if the EMA rises and below zero if it falls. For the same change in the EMA, doubling volume doubles the index value. With zero volume, the index is zero. A missing price resets the calculation. Missing or negative volume affects only the current bar.</value>
+  </data>
+  <data name="ForceIndex.Meaning.ru" xml:space="preserve">
+    <value>При положительном объёме индекс выше нуля, если EMA растёт, и ниже нуля, если она снижается. При одном и том же изменении EMA удвоение объёма удваивает значение индекса. При нулевом объёме индекс равен нулю. После пропуска цены расчёт начинается заново. Если объём отсутствует или отрицателен, это влияет только на текущую свечу.</value>
+  </data>
+  <data name="ForceIndex.Plot" xml:space="preserve">
+    <value>Connect price to the first input and volume for the same bars to the second. Plot the index in a separate pane. For comparison, plot an EMA with the same period on the price chart.</value>
+  </data>
+  <data name="ForceIndex.Plot.en" xml:space="preserve">
+    <value>Connect price to the first input and volume for the same bars to the second. Plot the index in a separate pane. For comparison, plot an EMA with the same period on the price chart.</value>
+  </data>
+  <data name="ForceIndex.Plot.ru" xml:space="preserve">
+    <value>Подключите ряд цен к первому входу блока, а объём тех же свечей — ко второму. Выведите индекс на отдельную панель графика. Для сравнения добавьте на график цены линию EMA с тем же периодом.</value>
+  </data>
+  <data name="ForceIndex.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ForceIndex.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="ForceIndex.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="ForceIndex.Period.Description" xml:space="preserve">
+    <value>The period of the price EMA in bars. The default is 20 and the minimum is 1.</value>
+  </data>
+  <data name="ForceIndex.Period.Description.en" xml:space="preserve">
+    <value>The period of the price EMA in bars. The default is 20 and the minimum is 1.</value>
+  </data>
+  <data name="ForceIndex.Period.Description.ru" xml:space="preserve">
+    <value>Период EMA цены в свечах. По умолчанию — 20, минимум — 1.</value>
+  </data>
+  <data name="ForceIndex.Period.Effect" xml:space="preserve">
+    <value>A longer period makes the EMA respond more slowly to price changes. The index uses the current bar’s volume at every setting.</value>
+  </data>
+  <data name="ForceIndex.Period.Effect.en" xml:space="preserve">
+    <value>A longer period makes the EMA respond more slowly to price changes. The index uses the current bar’s volume at every setting.</value>
+  </data>
+  <data name="ForceIndex.Period.Effect.ru" xml:space="preserve">
+    <value>При большем периоде EMA медленнее реагирует на изменение цены. Влияние объёма текущей свечи сохраняется при любом периоде.</value>
+  </data>
 </root>
