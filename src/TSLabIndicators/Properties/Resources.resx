@@ -13353,4 +13353,76 @@
   <data name="FisherCyberCycle.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем дольше блок учитывает прежние минимумы и максимумы. Коэффициент киберцикла остаётся равным 0,07.</value>
   </data>
+  <data name="FisherRVI.Name" xml:space="preserve">
+    <value>Fisher RVI</value>
+  </data>
+  <data name="FisherRVI.Name.en" xml:space="preserve">
+    <value>Fisher RVI</value>
+  </data>
+  <data name="FisherRVI.Name.ru" xml:space="preserve">
+    <value>Преобразование Фишера для RVI</value>
+  </data>
+  <data name="FisherRVI.Description" xml:space="preserve">
+    <value>The Relative Vigor Index (RVI) compares the move from open to close with the full high-low range of the bars. The Fisher transform highlights changes in RVI near the ends of its recent range.</value>
+  </data>
+  <data name="FisherRVI.Description.en" xml:space="preserve">
+    <value>The Relative Vigor Index (RVI) compares the move from open to close with the full high-low range of the bars. The Fisher transform highlights changes in RVI near the ends of its recent range.</value>
+  </data>
+  <data name="FisherRVI.Description.ru" xml:space="preserve">
+    <value>Индекс RVI (Relative Vigor Index) сопоставляет изменение цены от открытия до закрытия с полным размахом свечей. Преобразование Фишера делает заметнее изменения RVI вблизи границ его недавнего диапазона.</value>
+  </data>
+  <data name="FisherRVI.Formula" xml:space="preserve">
+    <value>For each bar, the block calculates close minus open and high minus low. It smooths each series over four bars with weights of 1, 2, 2, and 1. To get RVI, the block divides the sum of the smoothed price changes by the sum of the smoothed ranges over the same period. If the denominator is zero, RVI is zero. The block scales RVI from 0 at its low to 1 at its high over the selected period. If the high and low are equal, it uses 0.5. It averages the last four scaled values with weights of 4, 3, 2, and 1 from newest to oldest. It then calculates x = 1.98 × (average − 0.5). The indicator reading is 0.5 × ln((1 + x) / (1 − x)).</value>
+  </data>
+  <data name="FisherRVI.Formula.en" xml:space="preserve">
+    <value>For each bar, the block calculates close minus open and high minus low. It smooths each series over four bars with weights of 1, 2, 2, and 1. To get RVI, the block divides the sum of the smoothed price changes by the sum of the smoothed ranges over the same period. If the denominator is zero, RVI is zero. The block scales RVI from 0 at its low to 1 at its high over the selected period. If the high and low are equal, it uses 0.5. It averages the last four scaled values with weights of 4, 3, 2, and 1 from newest to oldest. It then calculates x = 1.98 × (average − 0.5). The indicator reading is 0.5 × ln((1 + x) / (1 − x)).</value>
+  </data>
+  <data name="FisherRVI.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи блок вычитает цену открытия из цены закрытия, а из максимума — минимум. Он сглаживает каждый ряд по четырём свечам с весами 1, 2, 2, 1. Чтобы получить RVI, блок делит сумму сглаженных изменений цены за период на сумму сглаженных размахов за тот же период. При нулевом делителе блок принимает RVI равным нулю. На шкале от 0 до 1 минимуму RVI за период соответствует 0, максимуму — 1. Если они совпадают, блок берёт 0,5. Он усредняет четыре последних значения на этой шкале с весами 4, 3, 2, 1 от текущего к самому старому. Затем блок вычисляет x = 1,98 × (среднее − 0,5). Показание индикатора равно 0,5 × ln((1 + x) / (1 − x)).</value>
+  </data>
+  <data name="FisherRVI.Meaning" xml:space="preserve">
+    <value>When price makes new highs but the gap between each bar’s open and close narrows, the line can turn down before price falls. Even a positive RVI can be near the bottom of its range, so Fisher RVI can be negative. The first reading requires 2 × period + 5 bars, or 21 bars for a period of 8. If any of a bar’s four prices is missing, the calculation restarts with the next bar that has all four prices.</value>
+  </data>
+  <data name="FisherRVI.Meaning.en" xml:space="preserve">
+    <value>When price makes new highs but the gap between each bar’s open and close narrows, the line can turn down before price falls. Even a positive RVI can be near the bottom of its range, so Fisher RVI can be negative. The first reading requires 2 × period + 5 bars, or 21 bars for a period of 8. If any of a bar’s four prices is missing, the calculation restarts with the next bar that has all four prices.</value>
+  </data>
+  <data name="FisherRVI.Meaning.ru" xml:space="preserve">
+    <value>Если цена обновляет максимумы, а свечи закрываются всё ближе к цене открытия, линия может повернуть вниз ещё до снижения цены. Даже положительный RVI может оказаться у нижней границы своего диапазона и дать отрицательное показание после преобразования Фишера. Для первого показания нужно 2 × период + 5 свечей. При периоде 8 это 21 свеча. Если у свечи нет одной из четырёх цен, расчёт начинается заново со следующей свечи, у которой есть все четыре цены.</value>
+  </data>
+  <data name="FisherRVI.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the result in a separate pane. To compare the current reading with the previous one, connect the output to Shift and set its period to 1.</value>
+  </data>
+  <data name="FisherRVI.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the result in a separate pane. To compare the current reading with the previous one, connect the output to Shift and set its period to 1.</value>
+  </data>
+  <data name="FisherRVI.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат на отдельную панель графика. Чтобы сравнить текущее показание с предыдущим, подключите к выходу блок «Сдвиг» с периодом 1.</value>
+  </data>
+  <data name="FisherRVI.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherRVI.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherRVI.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FisherRVI.Period.Description" xml:space="preserve">
+    <value>The number of bars used to calculate RVI and find its high and low. The default is 8 and the minimum is 4.</value>
+  </data>
+  <data name="FisherRVI.Period.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate RVI and find its high and low. The default is 8 and the minimum is 4.</value>
+  </data>
+  <data name="FisherRVI.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта RVI и поиска его минимума и максимума. По умолчанию 8, минимум 4.</value>
+  </data>
+  <data name="FisherRVI.Period.Effect" xml:space="preserve">
+    <value>Increasing the period keeps earlier RVI highs and lows in the calculation longer. Each new bar usually has less influence on RVI.</value>
+  </data>
+  <data name="FisherRVI.Period.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps earlier RVI highs and lows in the calculation longer. Each new bar usually has less influence on RVI.</value>
+  </data>
+  <data name="FisherRVI.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние максимумы и минимумы RVI остаются в расчёте. При этом каждая новая свеча обычно слабее влияет на RVI.</value>
+  </data>
 </root>

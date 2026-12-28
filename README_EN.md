@@ -133,6 +133,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - The [Fisher Transform m11](Indicators/FisherM11/FisherM11.cs) helps you spot when the bar midpoint moves away from either end of its recent range.
 - [Fisher Transform Yur4ik](Indicators/FisherYur4ik/FisherYur4ik.cs) tracks the position of each bar’s midpoint in its recent range using two fixed smoothing weights.
 - [Fisher Cyber Cycle](Indicators/FisherCyberCycle/FisherCyberCycle.cs) tracks the position of the Ehlers Cyber Cycle within its recent range.
+- [Fisher RVI](Indicators/FisherRVI/FisherRVI.cs) tracks where the Relative Vigor Index stands within its recent range.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
