@@ -14271,4 +14271,211 @@
   <data name="LeManTrend.Down.Effect.ru" xml:space="preserve">
     <value>Включите, чтобы сравнить минимум свечи с нижними границами трёх диапазонов. Оставьте выключенным для сравнения максимума с верхними границами.</value>
   </data>
+  <data name="MARSICD.Name" xml:space="preserve">
+    <value>Direct and Inverse RSI (MARSICD)</value>
+  </data>
+  <data name="MARSICD.Name.en" xml:space="preserve">
+    <value>Direct and Inverse RSI (MARSICD)</value>
+  </data>
+  <data name="MARSICD.Name.ru" xml:space="preserve">
+    <value>Прямой и обратный RSI (MARSICD)</value>
+  </data>
+  <data name="MARSICD.Description" xml:space="preserve">
+    <value>Compares weighted averages of two series, the relative strength index (RSI) and its inverse, 100 minus RSI. You can set a separate RSI period for each series.</value>
+  </data>
+  <data name="MARSICD.Description.en" xml:space="preserve">
+    <value>Compares weighted averages of two series, the relative strength index (RSI) and its inverse, 100 minus RSI. You can set a separate RSI period for each series.</value>
+  </data>
+  <data name="MARSICD.Description.ru" xml:space="preserve">
+    <value>Сравнивает взвешенные средние двух рядов. Первый ряд — индекс относительной силы (RSI), второй — 100 минус RSI. Периоды обоих индексов можно задавать отдельно.</value>
+  </data>
+  <data name="MARSICD.Formula" xml:space="preserve">
+    <value>The price for each bar is (high + low + 2 × close) / 4. For each RSI, the indicator smooths gains and losses separately using an exponential moving average with a factor of 2 / (n + 1), where n is the RSI period. It subtracts the weighted average of the inverse RSI from the weighted average of the direct RSI, then computes a weighted average of the difference. All three weighted averages give the oldest bar a weight of 1 and each newer bar one more than the last.</value>
+  </data>
+  <data name="MARSICD.Formula.en" xml:space="preserve">
+    <value>The price for each bar is (high + low + 2 × close) / 4. For each RSI, the indicator smooths gains and losses separately using an exponential moving average with a factor of 2 / (n + 1), where n is the RSI period. It subtracts the weighted average of the inverse RSI from the weighted average of the direct RSI, then computes a weighted average of the difference. All three weighted averages give the oldest bar a weight of 1 and each newer bar one more than the last.</value>
+  </data>
+  <data name="MARSICD.Formula.ru" xml:space="preserve">
+    <value>Цена свечи равна (максимум + минимум + 2 × цена закрытия) / 4. Для каждого RSI индикатор отдельно сглаживает рост и снижение этой цены по экспоненциальной формуле с коэффициентом 2 / (n + 1), где n — период RSI. Из взвешенной средней прямого RSI индикатор вычитает взвешенную среднюю обратного RSI. Для разности он тоже вычисляет взвешенную среднюю. Во всех трёх расчётах вес самой ранней свечи равен 1, а каждой следующей — на единицу больше.</value>
+  </data>
+  <data name="MARSICD.Meaning" xml:space="preserve">
+    <value>When the two RSI periods match and the two smoothing periods match, the lines mirror each other around 50 once both averages are available. Shortening the inverse RSI period can make the smoothed inverse RSI respond sooner to a pullback. The lines may cross even if the previous price trend soon resumes.</value>
+  </data>
+  <data name="MARSICD.Meaning.en" xml:space="preserve">
+    <value>When the two RSI periods match and the two smoothing periods match, the lines mirror each other around 50 once both averages are available. Shortening the inverse RSI period can make the smoothed inverse RSI respond sooner to a pullback. The lines may cross even if the previous price trend soon resumes.</value>
+  </data>
+  <data name="MARSICD.Meaning.ru" xml:space="preserve">
+    <value>Если периоды обоих RSI совпадают и вы задали одинаковые периоды сглаживания, то после расчёта обеих средних их линии симметричны относительно уровня 50. Если сократить период обратного RSI, его линия после сглаживания может раньше отреагировать на откат. Линии могут пересечься, даже если цена вскоре возобновит прежнее движение.</value>
+  </data>
+  <data name="MARSICD.Plot" xml:space="preserve">
+    <value>Connect the instrument to two blocks. Set Output to 1 in the first block and 3 in the second. Plot both averages on a separate pane with a shared scale.</value>
+  </data>
+  <data name="MARSICD.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to two blocks. Set Output to 1 in the first block and 3 in the second. Plot both averages on a separate pane with a shared scale.</value>
+  </data>
+  <data name="MARSICD.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к двум блокам. В поле «Выход» укажите 1 в первом блоке и 3 во втором. Выведите обе средние на отдельную панель с общей шкалой.</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Name" xml:space="preserve">
+    <value>Direct RSI period</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Name.en" xml:space="preserve">
+    <value>Direct RSI period</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Name.ru" xml:space="preserve">
+    <value>Период прямого RSI</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Description" xml:space="preserve">
+    <value>RSI period for the first series. The default is 14 bars.</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Description.en" xml:space="preserve">
+    <value>RSI period for the first series. The default is 14 bars.</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Description.ru" xml:space="preserve">
+    <value>Период RSI для первого ряда. По умолчанию 14 свечей.</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Effect" xml:space="preserve">
+    <value>A shorter period gives recent price changes more influence on the direct RSI.</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period gives recent price changes more influence on the direct RSI.</value>
+  </data>
+  <data name="MARSICD.DirectPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее на прямой RSI влияют последние изменения цены.</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Name" xml:space="preserve">
+    <value>Inverse RSI period</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Name.en" xml:space="preserve">
+    <value>Inverse RSI period</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Name.ru" xml:space="preserve">
+    <value>Период обратного RSI</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Description" xml:space="preserve">
+    <value>The indicator calculates the second RSI over this period and subtracts its value from 100. The default is 14 bars.</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Description.en" xml:space="preserve">
+    <value>The indicator calculates the second RSI over this period and subtracts its value from 100. The default is 14 bars.</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает второй RSI за этот период и вычитает его значение из 100. По умолчанию период равен 14 свечам.</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Effect" xml:space="preserve">
+    <value>A shorter period gives recent price changes more influence on the inverse RSI. It can rise as the price falls and fall as the price rises.</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period gives recent price changes more influence on the inverse RSI. It can rise as the price falls and fall as the price rises.</value>
+  </data>
+  <data name="MARSICD.InversePeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее на обратный RSI влияют последние изменения цены. При снижении цены обратный RSI может вырасти, а при росте — снизиться.</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Name" xml:space="preserve">
+    <value>Direct RSI smoothing</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Name.en" xml:space="preserve">
+    <value>Direct RSI smoothing</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Name.ru" xml:space="preserve">
+    <value>Сглаживание прямого RSI</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Description" xml:space="preserve">
+    <value>Period of the weighted average of the direct RSI. The default is 5 bars.</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Description.en" xml:space="preserve">
+    <value>Period of the weighted average of the direct RSI. The default is 5 bars.</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Description.ru" xml:space="preserve">
+    <value>Период взвешенной средней прямого RSI. По умолчанию 5 свечей.</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Effect" xml:space="preserve">
+    <value>A longer period makes the first line less sensitive to brief swings in RSI.</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Effect.en" xml:space="preserve">
+    <value>A longer period makes the first line less sensitive to brief swings in RSI.</value>
+  </data>
+  <data name="MARSICD.DirectAverage.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее первая линия реагирует на краткие колебания RSI.</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Name" xml:space="preserve">
+    <value>Inverse RSI smoothing</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Name.en" xml:space="preserve">
+    <value>Inverse RSI smoothing</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Name.ru" xml:space="preserve">
+    <value>Сглаживание обратного RSI</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Description" xml:space="preserve">
+    <value>Period of the weighted average of the inverse RSI. The default is 5 bars.</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Description.en" xml:space="preserve">
+    <value>Period of the weighted average of the inverse RSI. The default is 5 bars.</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Description.ru" xml:space="preserve">
+    <value>Период взвешенной средней обратного RSI. По умолчанию 5 свечей.</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Effect" xml:space="preserve">
+    <value>A longer period makes the second line slower to change direction.</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Effect.en" xml:space="preserve">
+    <value>A longer period makes the second line slower to change direction.</value>
+  </data>
+  <data name="MARSICD.InverseAverage.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода вторая линия медленнее меняет направление.</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Name" xml:space="preserve">
+    <value>Difference smoothing</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Name.en" xml:space="preserve">
+    <value>Difference smoothing</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Name.ru" xml:space="preserve">
+    <value>Сглаживание разности</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Description" xml:space="preserve">
+    <value>The period used to smooth the difference between the weighted averages of the direct and inverse RSI. The default is 5 bars.</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Description.en" xml:space="preserve">
+    <value>The period used to smooth the difference between the weighted averages of the direct and inverse RSI. The default is 5 bars.</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Description.ru" xml:space="preserve">
+    <value>Период сглаживания разности между взвешенными средними прямого и обратного RSI. По умолчанию 5 свечей.</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Effect" xml:space="preserve">
+    <value>Affects only output 5. A longer period smooths out more of the variation in the difference.</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Effect.en" xml:space="preserve">
+    <value>Affects only output 5. A longer period smooths out more of the variation in the difference.</value>
+  </data>
+  <data name="MARSICD.DeltaAverage.Effect.ru" xml:space="preserve">
+    <value>Влияет только на выход 5. Чем длиннее период, тем плавнее меняется сглаженная разность.</value>
+  </data>
+  <data name="MARSICD.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="MARSICD.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="MARSICD.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="MARSICD.Output.Description" xml:space="preserve">
+    <value>Select 0 for the direct RSI (default), 1 for its weighted average, 2 for the inverse RSI, 3 for its weighted average, 4 for the difference between the averages, 5 for the smoothed difference, or 6 for a crossover signal.</value>
+  </data>
+  <data name="MARSICD.Output.Description.en" xml:space="preserve">
+    <value>Select 0 for the direct RSI (default), 1 for its weighted average, 2 for the inverse RSI, 3 for its weighted average, 4 for the difference between the averages, 5 for the smoothed difference, or 6 for a crossover signal.</value>
+  </data>
+  <data name="MARSICD.Output.Description.ru" xml:space="preserve">
+    <value>0 — прямой RSI (по умолчанию), 1 — его взвешенная средняя, 2 — обратный RSI, 3 — его взвешенная средняя, 4 — разность средних, 5 — сглаженная разность, 6 — сигнал о пересечении линий средних.</value>
+  </data>
+  <data name="MARSICD.Output.Effect" xml:space="preserve">
+    <value>Output 6 returns +1 if the smoothed direct RSI was below the smoothed inverse RSI on the previous bar and is above it on the current bar. A move from above to below gives −1. The output is 0 in all other cases, including when the lines are equal on either bar or there is not enough data to calculate both averages on both bars.</value>
+  </data>
+  <data name="MARSICD.Output.Effect.en" xml:space="preserve">
+    <value>Output 6 returns +1 if the smoothed direct RSI was below the smoothed inverse RSI on the previous bar and is above it on the current bar. A move from above to below gives −1. The output is 0 in all other cases, including when the lines are equal on either bar or there is not enough data to calculate both averages on both bars.</value>
+  </data>
+  <data name="MARSICD.Output.Effect.ru" xml:space="preserve">
+    <value>Выход 6 даёт +1, если на предыдущей свече линия сглаженного прямого RSI была ниже линии сглаженного обратного RSI, а на текущей оказалась выше. При переходе сверху вниз вы получите −1. В остальных случаях результат равен 0, в том числе если хотя бы на одной из двух свечей значения совпадают или данных для расчёта обеих средних ещё недостаточно.</value>
+  </data>
 </root>
