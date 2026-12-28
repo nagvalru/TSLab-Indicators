@@ -15036,4 +15036,103 @@
   <data name="PCCI.Plot.ru" xml:space="preserve">
     <value>Выведите PCCI под графиком цены. Чтобы построить линию сглаженной цены на графике со свечами, вычтите PCCI из середины диапазона каждой свечи начиная с 40-й. Когда PCCI пересечёт ноль снизу вверх, проверьте, закрылась ли та же свеча выше сглаженной цены.</value>
   </data>
+  <data name="PFE.Name" xml:space="preserve">
+    <value>Directional Efficiency</value>
+  </data>
+  <data name="PFE.Name.en" xml:space="preserve">
+    <value>Directional Efficiency</value>
+  </data>
+  <data name="PFE.Name.ru" xml:space="preserve">
+    <value>Направленность движения</value>
+  </data>
+  <data name="PFE.Description" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The block shows how consistently the values rise or fall. The output ranges from −1 to +1.</value>
+  </data>
+  <data name="PFE.Description.en" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The block shows how consistently the values rise or fall. The output ranges from −1 to +1.</value>
+  </data>
+  <data name="PFE.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок показывает, насколько последовательно значения растут или снижаются. Результат лежит в пределах от −1 до +1.</value>
+  </data>
+  <data name="PFE.Formula" xml:space="preserve">
+    <value>The block divides the net change over the period by the sum of the absolute changes from bar to bar. If the series stays flat throughout the period, the ratio is zero. The block then applies an exponential moving average to the ratio. With a period of 9, the first nine outputs are zero. On the tenth bar, the block updates the average for the first time, starting from zero.</value>
+  </data>
+  <data name="PFE.Formula.en" xml:space="preserve">
+    <value>The block divides the net change over the period by the sum of the absolute changes from bar to bar. If the series stays flat throughout the period, the ratio is zero. The block then applies an exponential moving average to the ratio. With a period of 9, the first nine outputs are zero. On the tenth bar, the block updates the average for the first time, starting from zero.</value>
+  </data>
+  <data name="PFE.Formula.ru" xml:space="preserve">
+    <value>Блок делит итоговое изменение за период на сумму модулей изменений между соседними барами. Если за весь период значение ни разу не изменилось, блок принимает отношение за ноль. Затем блок сглаживает это отношение с помощью экспоненциальной скользящей средней. При периоде 9 первые девять показаний равны нулю. На десятом баре блок впервые обновляет среднюю, начиная с нуля.</value>
+  </data>
+  <data name="PFE.Meaning" xml:space="preserve">
+    <value>The line approaches +1 as prices rise without pullbacks and −1 as they fall without rebounds. When gains and losses offset each other, the line tends toward zero. Even small moves in the same direction can bring the line close to either extreme, so check the price chart to see how far the price moved.</value>
+  </data>
+  <data name="PFE.Meaning.en" xml:space="preserve">
+    <value>The line approaches +1 as prices rise without pullbacks and −1 as they fall without rebounds. When gains and losses offset each other, the line tends toward zero. Even small moves in the same direction can bring the line close to either extreme, so check the price chart to see how far the price moved.</value>
+  </data>
+  <data name="PFE.Meaning.ru" xml:space="preserve">
+    <value>При росте без откатов линия приближается к +1, при снижении без отскоков — к −1. Когда подъёмы и снижения уравновешивают друг друга, линия стремится к нулю. Даже небольшие шаги в одну сторону могут приблизить линию к краю шкалы, поэтому размер движения оценивайте по графику цены.</value>
+  </data>
+  <data name="PFE.Plot" xml:space="preserve">
+    <value>Plot the indicator in a separate pane and add a zero line. After a price reversal, the indicator may stay on the same side of zero because earlier price moves still affect the reading.</value>
+  </data>
+  <data name="PFE.Plot.en" xml:space="preserve">
+    <value>Plot the indicator in a separate pane and add a zero line. After a price reversal, the indicator may stay on the same side of zero because earlier price moves still affect the reading.</value>
+  </data>
+  <data name="PFE.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель графика и добавьте уровень нуля. После разворота цены линия может остаться по прежнюю сторону от нуля, поскольку на результат ещё влияют предыдущие изменения цены.</value>
+  </data>
+  <data name="PFE.PfePeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PFE.PfePeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PFE.PfePeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="PFE.PfePeriod.Description" xml:space="preserve">
+    <value>The number of changes between consecutive bars. Nine changes require ten values.</value>
+  </data>
+  <data name="PFE.PfePeriod.Description.en" xml:space="preserve">
+    <value>The number of changes between consecutive bars. Nine changes require ten values.</value>
+  </data>
+  <data name="PFE.PfePeriod.Description.ru" xml:space="preserve">
+    <value>Число изменений между соседними барами. Для девяти изменений нужны десять значений ряда.</value>
+  </data>
+  <data name="PFE.PfePeriod.Effect" xml:space="preserve">
+    <value>A longer period includes more past changes in each calculation.</value>
+  </data>
+  <data name="PFE.PfePeriod.Effect.en" xml:space="preserve">
+    <value>A longer period includes more past changes in each calculation.</value>
+  </data>
+  <data name="PFE.PfePeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше прошлых изменений блок учитывает на каждом баре.</value>
+  </data>
+  <data name="PFE.MaPeriod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="PFE.MaPeriod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="PFE.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="PFE.MaPeriod.Description" xml:space="preserve">
+    <value>The period of the exponential moving average applied to the ratio.</value>
+  </data>
+  <data name="PFE.MaPeriod.Description.en" xml:space="preserve">
+    <value>The period of the exponential moving average applied to the ratio.</value>
+  </data>
+  <data name="PFE.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной скользящей средней, которая сглаживает отношение.</value>
+  </data>
+  <data name="PFE.MaPeriod.Effect" xml:space="preserve">
+    <value>Increase the smoothing period to reduce the effect of brief pullbacks. The line will also respond more slowly to a price reversal.</value>
+  </data>
+  <data name="PFE.MaPeriod.Effect.en" xml:space="preserve">
+    <value>Increase the smoothing period to reduce the effect of brief pullbacks. The line will also respond more slowly to a price reversal.</value>
+  </data>
+  <data name="PFE.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>Увеличьте период сглаживания, чтобы линия слабее реагировала на короткие откаты. При этом она будет медленнее реагировать и на разворот цены.</value>
+  </data>
 </root>
