@@ -13767,4 +13767,130 @@
   <data name="iVAR.Smooth.Effect.ru" xml:space="preserve">
     <value>При периоде 3 JMA оставляет первые 63 значения индекса без изменений. Для любого периода от 1 до 15 число таких значений равно 60 плюс выбранный период. После пропуска отсчёт начинается заново. Сглаженная линия может пересечь уровень 0,5 позже.</value>
   </data>
+  <data name="JFatlSpeed.Name" xml:space="preserve">
+    <value>Change in JFatl (JFatlSpeed)</value>
+  </data>
+  <data name="JFatlSpeed.Name.en" xml:space="preserve">
+    <value>Change in JFatl (JFatlSpeed)</value>
+  </data>
+  <data name="JFatlSpeed.Name.ru" xml:space="preserve">
+    <value>Изменение линии JFatl (JFatlSpeed)</value>
+  </data>
+  <data name="JFatlSpeed.Description" xml:space="preserve">
+    <value>Shows the smoothed change in JFatl, the fast trend line, over the selected number of bars. The result has the same units as the input series.</value>
+  </data>
+  <data name="JFatlSpeed.Description.en" xml:space="preserve">
+    <value>Shows the smoothed change in JFatl, the fast trend line, over the selected number of bars. The result has the same units as the input series.</value>
+  </data>
+  <data name="JFatlSpeed.Description.ru" xml:space="preserve">
+    <value>Показывает сглаженное изменение быстрой линии тренда JFatl за выбранное число баров. Результат выражен в единицах входного ряда.</value>
+  </data>
+  <data name="JFatlSpeed.Formula" xml:space="preserve">
+    <value>The indicator uses an adaptive moving average (JMA) to smooth the fast trend line (FATL). This gives you JFatl. The indicator subtracts the JFatl value at the start of the selected interval from the current value, then uses JMA to smooth the difference. Both JMA calculations use a phase of 100. The first reading is zero. Until enough bars are available, the indicator subtracts the first JFatl value. The calculation restarts after a gap in the data.</value>
+  </data>
+  <data name="JFatlSpeed.Formula.en" xml:space="preserve">
+    <value>The indicator uses an adaptive moving average (JMA) to smooth the fast trend line (FATL). This gives you JFatl. The indicator subtracts the JFatl value at the start of the selected interval from the current value, then uses JMA to smooth the difference. Both JMA calculations use a phase of 100. The first reading is zero. Until enough bars are available, the indicator subtracts the first JFatl value. The calculation restarts after a gap in the data.</value>
+  </data>
+  <data name="JFatlSpeed.Formula.ru" xml:space="preserve">
+    <value>Индикатор сглаживает быструю линию тренда FATL с помощью адаптивной скользящей средней JMA. Так получается линия JFatl. Из её текущего значения индикатор вычитает значение в начале выбранного интервала и сглаживает разность с помощью JMA. В обоих случаях фаза JMA равна 100. На первом баре результат равен нулю. Пока для сравнения не хватает баров, индикатор вычитает первое значение JFatl. После пропуска в данных расчёт начинается заново.</value>
+  </data>
+  <data name="JFatlSpeed.Meaning" xml:space="preserve">
+    <value>If readings fall but stay above zero, JFatl may be rising more slowly. That alone doesn’t tell you whether the price has reversed. Check the price chart.</value>
+  </data>
+  <data name="JFatlSpeed.Meaning.en" xml:space="preserve">
+    <value>If readings fall but stay above zero, JFatl may be rising more slowly. That alone doesn’t tell you whether the price has reversed. Check the price chart.</value>
+  </data>
+  <data name="JFatlSpeed.Meaning.ru" xml:space="preserve">
+    <value>Если показания снижаются, но остаются выше нуля, возможно, линия JFatl растёт медленнее. По одному этому признаку нельзя судить о развороте цены. Сверьте показания с графиком цены.</value>
+  </data>
+  <data name="JFatlSpeed.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the result in a separate pane below the price chart and add a reference line at zero.</value>
+  </data>
+  <data name="JFatlSpeed.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the result in a separate pane below the price chart and add a reference line at zero.</value>
+  </data>
+  <data name="JFatlSpeed.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите результат на отдельную панель под графиком цены и добавьте уровень 0.</value>
+  </data>
+  <data name="JFatlSpeed.Length.Name" xml:space="preserve">
+    <value>JFatl period</value>
+  </data>
+  <data name="JFatlSpeed.Length.Name.en" xml:space="preserve">
+    <value>JFatl period</value>
+  </data>
+  <data name="JFatlSpeed.Length.Name.ru" xml:space="preserve">
+    <value>Период JFatl</value>
+  </data>
+  <data name="JFatlSpeed.Length.Description" xml:space="preserve">
+    <value>Smoothing period applied to the fast trend line FATL before the block calculates the change. The range is 1 to 20 and the default is 8.</value>
+  </data>
+  <data name="JFatlSpeed.Length.Description.en" xml:space="preserve">
+    <value>Smoothing period applied to the fast trend line FATL before the block calculates the change. The range is 1 to 20 and the default is 8.</value>
+  </data>
+  <data name="JFatlSpeed.Length.Description.ru" xml:space="preserve">
+    <value>Период сглаживания быстрой линии тренда FATL до расчёта разности. От 1 до 20, по умолчанию 8.</value>
+  </data>
+  <data name="JFatlSpeed.Length.Effect" xml:space="preserve">
+    <value>With a longer period, individual price swings usually have less effect on JFatl.</value>
+  </data>
+  <data name="JFatlSpeed.Length.Effect.en" xml:space="preserve">
+    <value>With a longer period, individual price swings usually have less effect on JFatl.</value>
+  </data>
+  <data name="JFatlSpeed.Length.Effect.ru" xml:space="preserve">
+    <value>При большем периоде отдельные колебания цены обычно слабее влияют на линию JFatl.</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Name" xml:space="preserve">
+    <value>Lookback</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Name.en" xml:space="preserve">
+    <value>Lookback</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Name.ru" xml:space="preserve">
+    <value>Интервал сравнения</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Description" xml:space="preserve">
+    <value>The number of bars to look back for the earlier JFatl reading. The range is 1 to 50 and the default is 1.</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars to look back for the earlier JFatl reading. The range is 1 to 50 and the default is 1.</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Description.ru" xml:space="preserve">
+    <value>Сколько баров отсчитать назад от текущего, чтобы выбрать значение JFatl для сравнения. От 1 до 50, по умолчанию 1.</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Effect" xml:space="preserve">
+    <value>At 1, the indicator compares consecutive JFatl values. At 5, it calculates the total change over five bars without dividing by five.</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Effect.en" xml:space="preserve">
+    <value>At 1, the indicator compares consecutive JFatl values. At 5, it calculates the total change over five bars without dividing by five.</value>
+  </data>
+  <data name="JFatlSpeed.MOMPeriod.Effect.ru" xml:space="preserve">
+    <value>Если выбрать 1, индикатор сравнит соседние значения JFatl. Если выбрать 5, он вычислит изменение за пять баров без деления на пять.</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Name" xml:space="preserve">
+    <value>Change smoothing</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Name.en" xml:space="preserve">
+    <value>Change smoothing</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание разности</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Description" xml:space="preserve">
+    <value>Period of the JMA used to smooth the difference between JFatl readings. The range is 1 to 20 and the default is 2.</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Description.en" xml:space="preserve">
+    <value>Period of the JMA used to smooth the difference between JFatl readings. The range is 1 to 20 and the default is 2.</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Description.ru" xml:space="preserve">
+    <value>Период JMA, которая сглаживает разность значений JFatl. От 1 до 20, по умолчанию 2.</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Effect" xml:space="preserve">
+    <value>A longer period can delay a zero crossing. The indicator shows the unsmoothed difference for the first 60 bars plus the number of bars in the selected JMA period.</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Effect.en" xml:space="preserve">
+    <value>A longer period can delay a zero crossing. The indicator shows the unsmoothed difference for the first 60 bars plus the number of bars in the selected JMA period.</value>
+  </data>
+  <data name="JFatlSpeed.Smooth.Effect.ru" xml:space="preserve">
+    <value>При большем периоде сглаженная разность может пересечь ноль позже. Чтобы узнать, сколько баров в начале расчёта индикатор показывает разность без сглаживания, прибавьте период JMA к 60.</value>
+  </data>
 </root>
