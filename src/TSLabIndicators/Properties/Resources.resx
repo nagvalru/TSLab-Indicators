@@ -15333,4 +15333,103 @@
   <data name="PFEv3.smooth.Effect.ru" xml:space="preserve">
     <value>При увеличении периода сглаживания линия обычно слабее реагирует на короткие откаты, но может позже показать разворот.</value>
   </data>
+  <data name="PPO.Name" xml:space="preserve">
+    <value>Percentage Price Oscillator (PPO)</value>
+  </data>
+  <data name="PPO.Name.en" xml:space="preserve">
+    <value>Percentage Price Oscillator (PPO)</value>
+  </data>
+  <data name="PPO.Name.ru" xml:space="preserve">
+    <value>Процентный ценовой осциллятор (PPO)</value>
+  </data>
+  <data name="PPO.Description" xml:space="preserve">
+    <value>Connect a price series, such as closing prices. The block calculates two exponential moving averages (EMAs) and expresses their difference as a percentage of the second EMA.</value>
+  </data>
+  <data name="PPO.Description.en" xml:space="preserve">
+    <value>Connect a price series, such as closing prices. The block calculates two exponential moving averages (EMAs) and expresses their difference as a percentage of the second EMA.</value>
+  </data>
+  <data name="PPO.Description.ru" xml:space="preserve">
+    <value>Подключите ряд цен, например цены закрытия. Блок рассчитывает две экспоненциальные скользящие средние (EMA) и показывает, на сколько процентов первая EMA отличается от второй.</value>
+  </data>
+  <data name="PPO.Formula" xml:space="preserve">
+    <value>PPO = 100 × (EMA₁ − EMA₂) / EMA₂. Both averages start at the first price. If the second EMA is zero, the percentage is undefined. The block returns NaN and continues updating both EMAs. After a missing price, the block restarts both EMAs at the next available price.</value>
+  </data>
+  <data name="PPO.Formula.en" xml:space="preserve">
+    <value>PPO = 100 × (EMA₁ − EMA₂) / EMA₂. Both averages start at the first price. If the second EMA is zero, the percentage is undefined. The block returns NaN and continues updating both EMAs. After a missing price, the block restarts both EMAs at the next available price.</value>
+  </data>
+  <data name="PPO.Formula.ru" xml:space="preserve">
+    <value>PPO = 100 × (EMA₁ − EMA₂) / EMA₂. Начальное значение обеих EMA равно первой цене. При нулевой второй EMA процент не определён. Блок возвращает NaN и продолжает рассчитывать обе EMA. Если в ряду пропущена цена, расчёт обеих EMA начинается заново со следующей доступной цены.</value>
+  </data>
+  <data name="PPO.Meaning" xml:space="preserve">
+    <value>With positive prices, PPO crosses above zero when the first EMA rises above the second. If you wait for PPO to reach 0.1, the first EMA will be at least 0.1% above the second. The price may already be falling by then.</value>
+  </data>
+  <data name="PPO.Meaning.en" xml:space="preserve">
+    <value>With positive prices, PPO crosses above zero when the first EMA rises above the second. If you wait for PPO to reach 0.1, the first EMA will be at least 0.1% above the second. The price may already be falling by then.</value>
+  </data>
+  <data name="PPO.Meaning.ru" xml:space="preserve">
+    <value>При положительных ценах PPO пересекает ноль снизу вверх, когда первая EMA поднимается выше второй. Если дождаться, пока PPO достигнет 0,1, первая EMA будет выше второй как минимум на 0,1 %. К этому моменту цена уже может снижаться.</value>
+  </data>
+  <data name="PPO.Plot" xml:space="preserve">
+    <value>Plot PPO in a separate pane below the price chart. Add a horizontal line at zero to see when the averages cross.</value>
+  </data>
+  <data name="PPO.Plot.en" xml:space="preserve">
+    <value>Plot PPO in a separate pane below the price chart. Add a horizontal line at zero to see when the averages cross.</value>
+  </data>
+  <data name="PPO.Plot.ru" xml:space="preserve">
+    <value>Выведите PPO на отдельную панель под графиком цены. Добавьте горизонтальную линию на уровне нуля, чтобы видеть, когда пересекаются линии EMA.</value>
+  </data>
+  <data name="PPO.Period1.Name" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="PPO.Period1.Name.en" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="PPO.Period1.Name.ru" xml:space="preserve">
+    <value>Период первой EMA</value>
+  </data>
+  <data name="PPO.Period1.Description" xml:space="preserve">
+    <value>The period of the first exponential moving average in bars. The range is 5 to 100 and the default is 12.</value>
+  </data>
+  <data name="PPO.Period1.Description.en" xml:space="preserve">
+    <value>The period of the first exponential moving average in bars. The range is 5 to 100 and the default is 12.</value>
+  </data>
+  <data name="PPO.Period1.Description.ru" xml:space="preserve">
+    <value>Период первой экспоненциальной скользящей средней в барах. От 5 до 100, по умолчанию 12.</value>
+  </data>
+  <data name="PPO.Period1.Effect" xml:space="preserve">
+    <value>Shorten the period to make the first EMA respond faster to price changes. Even a brief price spike can then move PPO sharply.</value>
+  </data>
+  <data name="PPO.Period1.Effect.en" xml:space="preserve">
+    <value>Shorten the period to make the first EMA respond faster to price changes. Even a brief price spike can then move PPO sharply.</value>
+  </data>
+  <data name="PPO.Period1.Effect.ru" xml:space="preserve">
+    <value>Уменьшите период, чтобы первая EMA быстрее реагировала на цену. Тогда даже короткий скачок цены может заметно изменить PPO.</value>
+  </data>
+  <data name="PPO.Period2.Name" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="PPO.Period2.Name.en" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="PPO.Period2.Name.ru" xml:space="preserve">
+    <value>Период второй EMA</value>
+  </data>
+  <data name="PPO.Period2.Description" xml:space="preserve">
+    <value>The period of the second exponential moving average in bars. The range is 5 to 100 and the default is 26. The second EMA is the base for the percentage calculation.</value>
+  </data>
+  <data name="PPO.Period2.Description.en" xml:space="preserve">
+    <value>The period of the second exponential moving average in bars. The range is 5 to 100 and the default is 26. The second EMA is the base for the percentage calculation.</value>
+  </data>
+  <data name="PPO.Period2.Description.ru" xml:space="preserve">
+    <value>Период второй экспоненциальной скользящей средней в барах. От 5 до 100, по умолчанию 26. Процент рассчитывается относительно второй EMA.</value>
+  </data>
+  <data name="PPO.Period2.Effect" xml:space="preserve">
+    <value>A longer period makes the second EMA respond more slowly. If both periods are equal, PPO is zero wherever the second EMA is nonzero.</value>
+  </data>
+  <data name="PPO.Period2.Effect.en" xml:space="preserve">
+    <value>A longer period makes the second EMA respond more slowly. If both periods are equal, PPO is zero wherever the second EMA is nonzero.</value>
+  </data>
+  <data name="PPO.Period2.Effect.ru" xml:space="preserve">
+    <value>Чем больше этот период, тем медленнее вторая EMA реагирует на изменение цены. Если периоды совпадают, PPO равен нулю на всех барах, где вторая EMA отлична от нуля.</value>
+  </data>
 </root>
