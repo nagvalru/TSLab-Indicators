@@ -13668,4 +13668,103 @@
   <data name="IBS.Length.Effect.ru" xml:space="preserve">
     <value>При периоде 1 видно, где закрылась каждая свеча относительно своего минимума и максимума. Чем больше свечей участвует в расчёте, тем слабее каждая из них влияет на среднее.</value>
   </data>
+  <data name="iVAR.Name" xml:space="preserve">
+    <value>Variation Index (iVAR)</value>
+  </data>
+  <data name="iVAR.Name.en" xml:space="preserve">
+    <value>Variation Index (iVAR)</value>
+  </data>
+  <data name="iVAR.Name.ru" xml:space="preserve">
+    <value>Индекс вариации (iVAR)</value>
+  </data>
+  <data name="iVAR.Description" xml:space="preserve">
+    <value>Helps distinguish a sustained move in one direction from repeated moves through the same price range.</value>
+  </data>
+  <data name="iVAR.Description.en" xml:space="preserve">
+    <value>Helps distinguish a sustained move in one direction from repeated moves through the same price range.</value>
+  </data>
+  <data name="iVAR.Description.ru" xml:space="preserve">
+    <value>Помогает отличить движение цены в одну сторону от многократных возвратов в один и тот же диапазон.</value>
+  </data>
+  <data name="iVAR.Formula" xml:space="preserve">
+    <value>The Exponent setting n gives a window of 2ⁿ bars. The indicator divides the window into nonoverlapping segments of 1 bar, then 2, then 4, doubling the length up to the full window. For each length, it adds up the ranges of all segments. Each range is the highest high minus the lowest low in that segment. The index is the negative slope of the regression line fitted to the log of the sum against the log of segment length. An incomplete window, invalid data, or any zero sum leaves a gap in the index.</value>
+  </data>
+  <data name="iVAR.Formula.en" xml:space="preserve">
+    <value>The Exponent setting n gives a window of 2ⁿ bars. The indicator divides the window into nonoverlapping segments of 1 bar, then 2, then 4, doubling the length up to the full window. For each length, it adds up the ranges of all segments. Each range is the highest high minus the lowest low in that segment. The index is the negative slope of the regression line fitted to the log of the sum against the log of segment length. An incomplete window, invalid data, or any zero sum leaves a gap in the index.</value>
+  </data>
+  <data name="iVAR.Formula.ru" xml:space="preserve">
+    <value>Параметр «Степень двойки» задаёт показатель n. В окне 2ⁿ свечей. Индикатор делит окно на неперекрывающиеся отрезки по одной свече, затем по две, по четыре и так далее до длины окна. Для каждой длины он суммирует размахи отрезков. Размах равен разности между самой высокой и самой низкой ценой на отрезке. Индикатор строит прямую регрессии логарифма суммы размахов по логарифму длины отрезка и меняет знак её наклона. Если окно неполное, данные в нём некорректны или хотя бы одна сумма равна нулю, показания нет.</value>
+  </data>
+  <data name="iVAR.Meaning" xml:space="preserve">
+    <value>Values below 0.5 suggest a directional move. Values above 0.5 suggest repeated swings through the same range. Use the price chart to determine direction.</value>
+  </data>
+  <data name="iVAR.Meaning.en" xml:space="preserve">
+    <value>Values below 0.5 suggest a directional move. Values above 0.5 suggest repeated swings through the same range. Use the price chart to determine direction.</value>
+  </data>
+  <data name="iVAR.Meaning.ru" xml:space="preserve">
+    <value>Значения ниже 0,5 характерны для направленного движения, выше 0,5 — для колебаний в одном и том же диапазоне. Направление движения определяйте по графику цены.</value>
+  </data>
+  <data name="iVAR.Plot" xml:space="preserve">
+    <value>Connect an instrument. Plot the index in a separate pane below the price chart.</value>
+  </data>
+  <data name="iVAR.Plot.en" xml:space="preserve">
+    <value>Connect an instrument. Plot the index in a separate pane below the price chart.</value>
+  </data>
+  <data name="iVAR.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. Выведите индекс на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="iVAR.Length.Name" xml:space="preserve">
+    <value>Exponent</value>
+  </data>
+  <data name="iVAR.Length.Name.en" xml:space="preserve">
+    <value>Exponent</value>
+  </data>
+  <data name="iVAR.Length.Name.ru" xml:space="preserve">
+    <value>Степень двойки</value>
+  </data>
+  <data name="iVAR.Length.Description" xml:space="preserve">
+    <value>Choose an exponent n from 1 to 20. The default of 5 gives a 32-bar window.</value>
+  </data>
+  <data name="iVAR.Length.Description.en" xml:space="preserve">
+    <value>Choose an exponent n from 1 to 20. The default of 5 gives a 32-bar window.</value>
+  </data>
+  <data name="iVAR.Length.Description.ru" xml:space="preserve">
+    <value>Выберите показатель степени n от 1 до 20. По умолчанию n = 5, поэтому в расчёте участвуют 32 свечи.</value>
+  </data>
+  <data name="iVAR.Length.Effect" xml:space="preserve">
+    <value>Each step up doubles the window. A setting of 6 uses 64 bars and 7 uses 128.</value>
+  </data>
+  <data name="iVAR.Length.Effect.en" xml:space="preserve">
+    <value>Each step up doubles the window. A setting of 6 uses 64 bars and 7 uses 128.</value>
+  </data>
+  <data name="iVAR.Length.Effect.ru" xml:space="preserve">
+    <value>Каждый шаг вверх удваивает число свечей. При 6 в расчёте участвуют 64 свечи, при 7 — 128.</value>
+  </data>
+  <data name="iVAR.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="iVAR.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="iVAR.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="iVAR.Smooth.Description" xml:space="preserve">
+    <value>Set a period from 1 to 15 to smooth the index with the JMA adaptive moving average. The phase is fixed at 0. The default period is 3. Set the period to 0 to turn smoothing off.</value>
+  </data>
+  <data name="iVAR.Smooth.Description.en" xml:space="preserve">
+    <value>Set a period from 1 to 15 to smooth the index with the JMA adaptive moving average. The phase is fixed at 0. The default period is 3. Set the period to 0 to turn smoothing off.</value>
+  </data>
+  <data name="iVAR.Smooth.Description.ru" xml:space="preserve">
+    <value>При значении от 1 до 15 адаптивная скользящая средняя JMA сглаживает индекс с выбранным периодом и фазой 0. По умолчанию период равен 3. Чтобы отключить сглаживание, задайте 0.</value>
+  </data>
+  <data name="iVAR.Smooth.Effect" xml:space="preserve">
+    <value>With a period of 3, JMA leaves the first 63 readings unchanged. For any period from 1 to 15, the number of unchanged readings is 60 plus the selected period. The count restarts after a gap. The smoothed line may cross 0.5 later.</value>
+  </data>
+  <data name="iVAR.Smooth.Effect.en" xml:space="preserve">
+    <value>With a period of 3, JMA leaves the first 63 readings unchanged. For any period from 1 to 15, the number of unchanged readings is 60 plus the selected period. The count restarts after a gap. The smoothed line may cross 0.5 later.</value>
+  </data>
+  <data name="iVAR.Smooth.Effect.ru" xml:space="preserve">
+    <value>При периоде 3 JMA оставляет первые 63 значения индекса без изменений. Для любого периода от 1 до 15 число таких значений равно 60 плюс выбранный период. После пропуска отсчёт начинается заново. Сглаженная линия может пересечь уровень 0,5 позже.</value>
+  </data>
 </root>
