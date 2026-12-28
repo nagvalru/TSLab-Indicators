@@ -17241,4 +17241,103 @@
   <data name="AbsoluteChangeEMA.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше вес последнего изменения. Если цена изменится только один раз за всю историю, линия поднимется слабее и будет медленнее снижаться к нулю.</value>
   </data>
+  <data name="TrendMagic.Name" xml:space="preserve">
+    <value>TrendMagic Line</value>
+  </data>
+  <data name="TrendMagic.Name.en" xml:space="preserve">
+    <value>TrendMagic Line</value>
+  </data>
+  <data name="TrendMagic.Name.ru" xml:space="preserve">
+    <value>Линия TrendMagic</value>
+  </data>
+  <data name="TrendMagic.Description" xml:space="preserve">
+    <value>The block returns a price level for each bar, starting with the first. During a rally, the TrendMagic line can rise in steps. On a pullback, a bar can close below the last step while the line stays flat.</value>
+  </data>
+  <data name="TrendMagic.Description.en" xml:space="preserve">
+    <value>The block returns a price level for each bar, starting with the first. During a rally, the TrendMagic line can rise in steps. On a pullback, a bar can close below the last step while the line stays flat.</value>
+  </data>
+  <data name="TrendMagic.Description.ru" xml:space="preserve">
+    <value>Блок выдаёт ценовой уровень на каждом баре, начиная с первого. Во время роста линия TrendMagic может подниматься ступенями. На откате свеча иногда закрывается ниже последней ступени, а сама линия остаётся на месте.</value>
+  </data>
+  <data name="TrendMagic.Formula" xml:space="preserve">
+    <value>The line starts halfway between the first bar’s high and low. A bar’s typical price is the average of its high, low, and close. When the typical price equals or exceeds its simple moving average, the Commodity Channel Index (CCI) is zero or positive. In that case, the indicator subtracts the average true range (ATR) from the low and moves the line up to that level only if it exceeds the previous level. When CCI is negative, the indicator adds ATR to the high and moves the line down to that level only if it falls below the previous level. ATR uses Wilder’s smoothing. Until each period is complete, the indicator uses the available bars.</value>
+  </data>
+  <data name="TrendMagic.Formula.en" xml:space="preserve">
+    <value>The line starts halfway between the first bar’s high and low. A bar’s typical price is the average of its high, low, and close. When the typical price equals or exceeds its simple moving average, the Commodity Channel Index (CCI) is zero or positive. In that case, the indicator subtracts the average true range (ATR) from the low and moves the line up to that level only if it exceeds the previous level. When CCI is negative, the indicator adds ATR to the high and moves the line down to that level only if it falls below the previous level. ATR uses Wilder’s smoothing. Until each period is complete, the indicator uses the available bars.</value>
+  </data>
+  <data name="TrendMagic.Formula.ru" xml:space="preserve">
+    <value>На первой свече линия проходит посередине между максимумом и минимумом. Типичная цена — среднее арифметическое максимума, минимума и цены закрытия свечи. Если типичная цена равна своей простой скользящей средней или выше неё, индекс товарного канала (CCI) равен нулю или положителен. В этом случае индикатор вычитает средний истинный диапазон (ATR) из минимума свечи и поднимает линию до этого уровня, только если он выше предыдущего. При отрицательном CCI индикатор прибавляет ATR к максимуму и опускает линию до этого уровня, только если он ниже предыдущего. Для ATR индикатор применяет сглаживание Уайлдера. В начале расчёта индикатор использует доступные свечи.</value>
+  </data>
+  <data name="TrendMagic.Meaning" xml:space="preserve">
+    <value>You can exit a long position on the first close below the line’s previous level or wait for the line to take its first step down. Waiting can help you ride out a brief pullback, but you risk getting a worse exit price if the decline continues.</value>
+  </data>
+  <data name="TrendMagic.Meaning.en" xml:space="preserve">
+    <value>You can exit a long position on the first close below the line’s previous level or wait for the line to take its first step down. Waiting can help you ride out a brief pullback, but you risk getting a worse exit price if the decline continues.</value>
+  </data>
+  <data name="TrendMagic.Meaning.ru" xml:space="preserve">
+    <value>Можно выйти из длинной позиции, когда свеча впервые закроется ниже предыдущего уровня линии, или дождаться первого шага линии вниз. Во втором случае вы можете переждать короткий откат, но при затяжном снижении рискуете выйти по менее выгодной цене.</value>
+  </data>
+  <data name="TrendMagic.Plot" xml:space="preserve">
+    <value>Connect a security to the block and plot the line on the price chart. The line can stay flat even after CCI turns negative. For the line to drop, the bar’s high plus ATR must be below the previous step.</value>
+  </data>
+  <data name="TrendMagic.Plot.en" xml:space="preserve">
+    <value>Connect a security to the block and plot the line on the price chart. The line can stay flat even after CCI turns negative. For the line to drop, the bar’s high plus ATR must be below the previous step.</value>
+  </data>
+  <data name="TrendMagic.Plot.ru" xml:space="preserve">
+    <value>Подключите к блоку источник и выведите линию на график цены. Если CCI стал отрицательным, линия всё ещё может идти горизонтально. Чтобы она опустилась, сумма максимума свечи и ATR должна оказаться ниже предыдущей ступени.</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Description" xml:space="preserve">
+    <value>Set the average true range period from 1 to 30 bars in one-bar increments. The default is 5 bars.</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Description.en" xml:space="preserve">
+    <value>Set the average true range period from 1 to 30 bars in one-bar increments. The default is 5 bars.</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Description.ru" xml:space="preserve">
+    <value>Задайте период среднего истинного диапазона от 1 до 30 баров. По умолчанию — 5 баров, шаг — 1 бар.</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Effect" xml:space="preserve">
+    <value>With a period of 1, the indicator uses the current bar’s true range. A longer period reduces the effect of a single wide bar on the offset from the high or low.</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the indicator uses the current bar’s true range. A longer period reduces the effect of a single wide bar on the offset from the high or low.</value>
+  </data>
+  <data name="TrendMagic.PeriodATR.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 индикатор использует истинный диапазон текущей свечи. Чем больше период, тем слабее отдельная широкая свеча влияет на отступ от минимума или максимума.</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Name" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Name.en" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Name.ru" xml:space="preserve">
+    <value>Период CCI</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Description" xml:space="preserve">
+    <value>Set the Commodity Channel Index period from 5 to 100 bars in one-bar increments. The default is 50 bars.</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Description.en" xml:space="preserve">
+    <value>Set the Commodity Channel Index period from 5 to 100 bars in one-bar increments. The default is 50 bars.</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Description.ru" xml:space="preserve">
+    <value>Задайте период индекса товарного канала от 5 до 100 баров. По умолчанию — 50 баров, шаг — 1 бар.</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Effect" xml:space="preserve">
+    <value>A shorter period gives recent bars more weight in the average typical price. During a pullback, CCI can turn negative with a short period while it’s still positive with a longer one.</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Effect.en" xml:space="preserve">
+    <value>A shorter period gives recent bars more weight in the average typical price. During a pullback, CCI can turn negative with a short period while it’s still positive with a longer one.</value>
+  </data>
+  <data name="TrendMagic.PeriodCCI.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее недавние свечи влияют на среднюю типичную цену. Во время отката CCI с коротким периодом может стать отрицательным, пока CCI с длинным периодом ещё положителен.</value>
+  </data>
 </root>
