@@ -14919,4 +14919,76 @@
   <data name="OBV.Plot.ru" xml:space="preserve">
     <value>Выведите OBV на отдельную панель под ценой. У линии своя шкала. Начальный уровень зависит от того, с какой свечи вы загрузили историю.</value>
   </data>
+  <data name="PatternFinder.Name" xml:space="preserve">
+    <value>Candlestick Patterns</value>
+  </data>
+  <data name="PatternFinder.Name.en" xml:space="preserve">
+    <value>Candlestick Patterns</value>
+  </data>
+  <data name="PatternFinder.Name.ru" xml:space="preserve">
+    <value>Свечные модели</value>
+  </data>
+  <data name="PatternFinder.Description" xml:space="preserve">
+    <value>Connect a security and select a pattern number. The block returns 1 on the last bar of the pattern and 0 on all other bars. It also returns 0 if there are too few bars or the required prices are invalid.</value>
+  </data>
+  <data name="PatternFinder.Description.en" xml:space="preserve">
+    <value>Connect a security and select a pattern number. The block returns 1 on the last bar of the pattern and 0 on all other bars. It also returns 0 if there are too few bars or the required prices are invalid.</value>
+  </data>
+  <data name="PatternFinder.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент и выберите номер модели. Блок выдаёт 1 на последней свече модели и 0 на остальных свечах. Если свечей ещё недостаточно или хотя бы одна из нужных цен некорректна, результат равен 0.</value>
+  </data>
+  <data name="PatternFinder.Formula" xml:space="preserve">
+    <value>The body of a candle spans the distance between its open and close. In a bullish engulfing pattern, an up candle’s body covers the entire body of the previous down candle and extends beyond it on at least one side. In a bearish engulfing pattern, the down candle’s body engulfs the previous up candle’s body. Neither pattern takes the wicks into account.</value>
+  </data>
+  <data name="PatternFinder.Formula.en" xml:space="preserve">
+    <value>The body of a candle spans the distance between its open and close. In a bullish engulfing pattern, an up candle’s body covers the entire body of the previous down candle and extends beyond it on at least one side. In a bearish engulfing pattern, the down candle’s body engulfs the previous up candle’s body. Neither pattern takes the wicks into account.</value>
+  </data>
+  <data name="PatternFinder.Formula.ru" xml:space="preserve">
+    <value>Тело свечи ограничено ценами открытия и закрытия. При бычьем поглощении тело свечи роста полностью перекрывает тело предыдущей свечи снижения и выходит за его границы хотя бы с одной стороны. При медвежьем поглощении действует то же правило, но за свечой роста следует свеча снижения. В обоих случаях индикатор не учитывает тени свечей.</value>
+  </data>
+  <data name="PatternFinder.Meaning" xml:space="preserve">
+    <value>The block checks the shape and relative positions of the candles. It does not check whether price was rising or falling before the pattern formed.</value>
+  </data>
+  <data name="PatternFinder.Meaning.en" xml:space="preserve">
+    <value>The block checks the shape and relative positions of the candles. It does not check whether price was rising or falling before the pattern formed.</value>
+  </data>
+  <data name="PatternFinder.Meaning.ru" xml:space="preserve">
+    <value>Блок проверяет форму и расположение свечей. Он не проверяет, росла или падала цена до появления модели.</value>
+  </data>
+  <data name="PatternFinder.Plot" xml:space="preserve">
+    <value>Plot the result as a histogram below the price chart. For bullish engulfing, the histogram shows a bar under the second candle. If you require confirmation, the bar appears under the third candle only if it confirms the pattern.</value>
+  </data>
+  <data name="PatternFinder.Plot.en" xml:space="preserve">
+    <value>Plot the result as a histogram below the price chart. For bullish engulfing, the histogram shows a bar under the second candle. If you require confirmation, the bar appears under the third candle only if it confirms the pattern.</value>
+  </data>
+  <data name="PatternFinder.Plot.ru" xml:space="preserve">
+    <value>Выведите результат под графиком цены в виде столбцов. При бычьем поглощении столбец появится под второй свечой. В модели с подтверждением столбец появится под третьей свечой, если она подтвердит поглощение.</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Name" xml:space="preserve">
+    <value>Pattern number</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Name.en" xml:space="preserve">
+    <value>Pattern number</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Name.ru" xml:space="preserve">
+    <value>Номер модели</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Description" xml:space="preserve">
+    <value>0 and 1 select bearish and bullish engulfing. 2 and 3 require confirmation of the same patterns. 4 selects dark cloud cover and 5 selects the piercing line. 6 and 7 select the evening and morning doji stars. The middle candle opens and closes at the same price. 8 and 9 select the evening and morning stars with a small body on the middle candle. Its open and close must differ. 10 and 11 select bullish and bearish harami. 12 selects three black crows and 13 selects three white soldiers. 14 and 15 select three inside down and three inside up, the confirmed bearish and bullish harami patterns.</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Description.en" xml:space="preserve">
+    <value>0 and 1 select bearish and bullish engulfing. 2 and 3 require confirmation of the same patterns. 4 selects dark cloud cover and 5 selects the piercing line. 6 and 7 select the evening and morning doji stars. The middle candle opens and closes at the same price. 8 and 9 select the evening and morning stars with a small body on the middle candle. Its open and close must differ. 10 and 11 select bullish and bearish harami. 12 selects three black crows and 13 selects three white soldiers. 14 and 15 select three inside down and three inside up, the confirmed bearish and bullish harami patterns.</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Description.ru" xml:space="preserve">
+    <value>0 и 1 — медвежье и бычье поглощение. 2 и 3 — те же модели с подтверждением. 4 — завеса из тёмных облаков. 5 — просвет в облаках. 6 и 7 — вечерняя и утренняя звезда с доджи. У средней свечи цены открытия и закрытия совпадают. 8 и 9 — вечерняя и утренняя звезда с небольшим телом у средней свечи. В этом случае цены её открытия и закрытия различаются. 10 и 11 — бычья и медвежья харами. 12 — три чёрные вороны. 13 — три белых солдата. 14 и 15 — медвежья и бычья харами с подтверждением.</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Effect" xml:space="preserve">
+    <value>Bullish engulfing (1) requires only two candles. For bullish engulfing with confirmation (3), the third candle must close above both its own open and the second candle’s close.</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Effect.en" xml:space="preserve">
+    <value>Bullish engulfing (1) requires only two candles. For bullish engulfing with confirmation (3), the third candle must close above both its own open and the second candle’s close.</value>
+  </data>
+  <data name="PatternFinder.PatternNo.Effect.ru" xml:space="preserve">
+    <value>Для бычьего поглощения (1) достаточно двух свечей. Если вы выбрали бычье поглощение с подтверждением (3), третья свеча должна закрыться выше своей цены открытия и выше цены закрытия второй свечи.</value>
+  </data>
 </root>
