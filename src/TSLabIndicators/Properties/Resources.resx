@@ -14478,4 +14478,76 @@
   <data name="MARSICD.Output.Effect.ru" xml:space="preserve">
     <value>Выход 6 даёт +1, если на предыдущей свече линия сглаженного прямого RSI была ниже линии сглаженного обратного RSI, а на текущей оказалась выше. При переходе сверху вниз вы получите −1. В остальных случаях результат равен 0, в том числе если хотя бы на одной из двух свечей значения совпадают или данных для расчёта обеих средних ещё недостаточно.</value>
   </data>
+  <data name="MFI_Williams_max.Name" xml:space="preserve">
+    <value>Williams Market Facilitation Index</value>
+  </data>
+  <data name="MFI_Williams_max.Name.en" xml:space="preserve">
+    <value>Williams Market Facilitation Index</value>
+  </data>
+  <data name="MFI_Williams_max.Name.ru" xml:space="preserve">
+    <value>Индекс облегчения рынка Вильямса</value>
+  </data>
+  <data name="MFI_Williams_max.Description" xml:space="preserve">
+    <value>Compares the price range over the selected period with the largest volume on any one bar in that period. A period of 1 gives Bill Williams’ original Market Facilitation Index.</value>
+  </data>
+  <data name="MFI_Williams_max.Description.en" xml:space="preserve">
+    <value>Compares the price range over the selected period with the largest volume on any one bar in that period. A period of 1 gives Bill Williams’ original Market Facilitation Index.</value>
+  </data>
+  <data name="MFI_Williams_max.Description.ru" xml:space="preserve">
+    <value>Сопоставляет размах цены за выбранный период с наибольшим объёмом на одной свече за тот же период. При периоде 1 блок рассчитывает классический индекс Билла Вильямса.</value>
+  </data>
+  <data name="MFI_Williams_max.Formula" xml:space="preserve">
+    <value>On each bar, the block subtracts the lowest low from the highest high over the period and divides the range by the highest single-bar volume over that period. It uses all available bars at the start of the series. If the highest volume is positive and the range is zero, the index is zero. If all bars in the period have zero volume or any required data is missing, the block returns NaN (no value).</value>
+  </data>
+  <data name="MFI_Williams_max.Formula.en" xml:space="preserve">
+    <value>On each bar, the block subtracts the lowest low from the highest high over the period and divides the range by the highest single-bar volume over that period. It uses all available bars at the start of the series. If the highest volume is positive and the range is zero, the index is zero. If all bars in the period have zero volume or any required data is missing, the block returns NaN (no value).</value>
+  </data>
+  <data name="MFI_Williams_max.Formula.ru" xml:space="preserve">
+    <value>На каждой свече блок находит самую высокую и самую низкую цены за период. Разность этих цен он делит на максимальный объём одной свечи за тот же период. В начале ряда блок берёт все доступные свечи. Если максимальный объём положительный, а размах цены равен нулю, индекс равен нулю. Если объём на всех свечах периода равен нулю или в данных за период есть пропуски, блок возвращает NaN (нет значения).</value>
+  </data>
+  <data name="MFI_Williams_max.Meaning" xml:space="preserve">
+    <value>The index does not show which way the price is moving. If the index rises, check whether the price range has widened. Even if the range stays the same, the index can rise when the highest-volume bar drops out of the calculation and the new maximum volume is lower.</value>
+  </data>
+  <data name="MFI_Williams_max.Meaning.en" xml:space="preserve">
+    <value>The index does not show which way the price is moving. If the index rises, check whether the price range has widened. Even if the range stays the same, the index can rise when the highest-volume bar drops out of the calculation and the new maximum volume is lower.</value>
+  </data>
+  <data name="MFI_Williams_max.Meaning.ru" xml:space="preserve">
+    <value>Индекс не показывает направление движения цены. Если он вырос, проверьте, расширился ли диапазон цен. Даже при прежнем диапазоне индекс может вырасти, когда свеча с самым большим объёмом выходит из расчёта и максимальный объём снижается.</value>
+  </data>
+  <data name="MFI_Williams_max.Plot" xml:space="preserve">
+    <value>Connect an instrument. Plot the index and volume in separate panes below the price chart.</value>
+  </data>
+  <data name="MFI_Williams_max.Plot.en" xml:space="preserve">
+    <value>Connect an instrument. Plot the index and volume in separate panes below the price chart.</value>
+  </data>
+  <data name="MFI_Williams_max.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. Выведите индекс и объём на отдельные панели под графиком цены.</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Description" xml:space="preserve">
+    <value>Number of bars in the calculation, including the current bar. The default is 1.</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Description.en" xml:space="preserve">
+    <value>Number of bars in the calculation, including the current bar. The default is 1.</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей в расчёте, включая текущую. По умолчанию 1.</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Effect" xml:space="preserve">
+    <value>With a period of 1, the block divides each bar’s range by its volume. The longer the period, the longer a high-volume bar can affect the index.</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the block divides each bar’s range by its volume. The longer the period, the longer a high-volume bar can affect the index.</value>
+  </data>
+  <data name="MFI_Williams_max.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок делит размах каждой свечи на её объём. Чем больше период, тем дольше свеча с большим объёмом может влиять на индекс.</value>
+  </data>
 </root>
