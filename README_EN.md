@@ -160,6 +160,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Range Bound Channel Index (RBCI)](Indicators/RBCI/RBCI.cs) calculates a weighted sum of the last 56 closing prices. The line can turn up while the price is still falling.
 - [Relative Momentum Index (RMI)](Indicators/RMI/RMI.cs) shows whether gains or losses dominate. By default, it compares values five bars apart and applies Wilder’s smoothing with a period of 14.
 - [Rate of Change (ROC)](Indicators/ROC/ROC.cs) measures the percentage change over a selected number of bars (15 by default). Use the absolute value if you only need the size of the move. You can also smooth the result with the JMA adaptive moving average.
+- [Coefficient of Determination (R²)](Indicators/RSquared/RSquared.cs) measures how closely prices follow a straight line over the selected period. R² can be close to 1 for both rising and falling prices. Check the slope of the fitted line to determine direction. The default period is 10 bars.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 

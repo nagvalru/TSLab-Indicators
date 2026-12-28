@@ -15999,4 +15999,76 @@
   <data name="ROC.Abs.Effect.ru" xml:space="preserve">
     <value>При включённой настройке индикатор берёт модуль каждого изменения. Например, и при росте на 2 %, и при снижении на 2 % получится 2. Если вы включите сглаживание, индикатор применит его к этим значениям.</value>
   </data>
+  <data name="RSquared.Name" xml:space="preserve">
+    <value>Coefficient of Determination (R²)</value>
+  </data>
+  <data name="RSquared.Name.en" xml:space="preserve">
+    <value>Coefficient of Determination (R²)</value>
+  </data>
+  <data name="RSquared.Name.ru" xml:space="preserve">
+    <value>Коэффициент детерминации (R²)</value>
+  </data>
+  <data name="RSquared.Description" xml:space="preserve">
+    <value>R² measures how closely prices follow a straight line over the selected period. Connect a numeric series such as closing prices to the block. Both a steady rise and a steady decline can produce readings close to 1.</value>
+  </data>
+  <data name="RSquared.Description.en" xml:space="preserve">
+    <value>R² measures how closely prices follow a straight line over the selected period. Connect a numeric series such as closing prices to the block. Both a steady rise and a steady decline can produce readings close to 1.</value>
+  </data>
+  <data name="RSquared.Description.ru" xml:space="preserve">
+    <value>R² показывает, насколько хорошо прямая описывает движение цены за выбранный период. Подключите к блоку числовой ряд, например цены закрытия. И при плавном росте, и при плавном снижении R² может быть близок к 1.</value>
+  </data>
+  <data name="RSquared.Formula" xml:space="preserve">
+    <value>With a period of 10, the indicator uses the values for the current bar and the previous nine bars. It calculates the Pearson correlation coefficient between bar numbers and input values, then squares it, dropping the sign. If there are too few bars or any value in the period is missing, the indicator returns NaN (no reading). If all values over the full period are equal, it returns 0 by convention.</value>
+  </data>
+  <data name="RSquared.Formula.en" xml:space="preserve">
+    <value>With a period of 10, the indicator uses the values for the current bar and the previous nine bars. It calculates the Pearson correlation coefficient between bar numbers and input values, then squares it, dropping the sign. If there are too few bars or any value in the period is missing, the indicator returns NaN (no reading). If all values over the full period are equal, it returns 0 by convention.</value>
+  </data>
+  <data name="RSquared.Formula.ru" xml:space="preserve">
+    <value>При периоде 10 индикатор учитывает значения на текущем баре и девяти предыдущих барах. Он вычисляет коэффициент корреляции Пирсона между номерами баров и значениями ряда и возводит его в квадрат. При этом знак теряется. Если баров пока недостаточно или в выбранном периоде есть пропуск, результат отсутствует (NaN). Если все значения за полный период одинаковы, индикатор по соглашению возвращает 0.</value>
+  </data>
+  <data name="RSquared.Meaning" xml:space="preserve">
+    <value>R² ranges from 0 to 1. A reading of 0.8 means the fitted line accounts for 80% of the variation in prices around their average over the period. To determine direction, check the slope of that line. A positive slope indicates an uptrend and a negative slope indicates a downtrend.</value>
+  </data>
+  <data name="RSquared.Meaning.en" xml:space="preserve">
+    <value>R² ranges from 0 to 1. A reading of 0.8 means the fitted line accounts for 80% of the variation in prices around their average over the period. To determine direction, check the slope of that line. A positive slope indicates an uptrend and a negative slope indicates a downtrend.</value>
+  </data>
+  <data name="RSquared.Meaning.ru" xml:space="preserve">
+    <value>R² меняется от 0 до 1. Значение 0,8 означает, что прямая объясняет 80 % разброса цен относительно средней цены за период. Чтобы определить направление движения, проверьте наклон этой прямой. Положительный наклон указывает на рост, отрицательный — на снижение.</value>
+  </data>
+  <data name="RSquared.Plot" xml:space="preserve">
+    <value>Plot R² below the price chart. Compare a steady decline with a reversal. When the same period includes both the decline and the rebound, a single line usually fits the prices less closely and R² falls.</value>
+  </data>
+  <data name="RSquared.Plot.en" xml:space="preserve">
+    <value>Plot R² below the price chart. Compare a steady decline with a reversal. When the same period includes both the decline and the rebound, a single line usually fits the prices less closely and R² falls.</value>
+  </data>
+  <data name="RSquared.Plot.ru" xml:space="preserve">
+    <value>Выведите R² под графиком цены. Сравните плавное снижение с участком разворота. Когда в расчёт попадают и падение, и последующий рост, одна прямая обычно хуже описывает движение цены, поэтому R² снижается.</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to calculate each R² reading. Choose a whole number from 5 to 100. The default is 10.</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate each R² reading. Choose a whole number from 5 to 100. The default is 10.</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта одной точки R². Выберите целое число от 5 до 100. По умолчанию 10.</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Effect" xml:space="preserve">
+    <value>With a short period, R² can rise again within a few bars of a reversal if prices follow a nearly straight line. With a longer period, prices from before the reversal remain in the calculation longer, which can delay the recovery in R².</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Effect.en" xml:space="preserve">
+    <value>With a short period, R² can rise again within a few bars of a reversal if prices follow a nearly straight line. With a longer period, prices from before the reversal remain in the calculation longer, which can delay the recovery in R².</value>
+  </data>
+  <data name="RSquared.RSQPeriod.Effect.ru" xml:space="preserve">
+    <value>После разворота цены R² может снова вырасти уже через несколько баров, если период короткий и цена движется почти по прямой. Чем длиннее период, тем дольше индикатор учитывает цены до разворота и тем позже вы можете заметить рост R².</value>
+  </data>
 </root>
