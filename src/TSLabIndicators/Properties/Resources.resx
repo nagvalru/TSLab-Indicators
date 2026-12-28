@@ -15630,4 +15630,103 @@
   <data name="QQE.DrawSignalLine.Effect.ru" xml:space="preserve">
     <value>Блок возвращает один ряд. Чтобы сравнить обе линии, оставьте настройку выключенной в одном блоке и включите её в другом.</value>
   </data>
+  <data name="RAVI.Name" xml:space="preserve">
+    <value>Simple Moving Average Spread (RAVI)</value>
+  </data>
+  <data name="RAVI.Name.en" xml:space="preserve">
+    <value>Simple Moving Average Spread (RAVI)</value>
+  </data>
+  <data name="RAVI.Name.ru" xml:space="preserve">
+    <value>Расхождение простых средних (RAVI)</value>
+  </data>
+  <data name="RAVI.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. RAVI shows the difference between two simple moving averages (SMAs) as a percentage of the second SMA. For positive prices, a negative reading means the first SMA is below the second.</value>
+  </data>
+  <data name="RAVI.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. RAVI shows the difference between two simple moving averages (SMAs) as a percentage of the second SMA. For positive prices, a negative reading means the first SMA is below the second.</value>
+  </data>
+  <data name="RAVI.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. RAVI показывает, на сколько процентов первая простая скользящая средняя (SMA) отличается от второй. При положительных ценах отрицательное значение RAVI означает, что первая SMA ниже второй.</value>
+  </data>
+  <data name="RAVI.Formula" xml:space="preserve">
+    <value>RAVI = 100 × (SMA₁ − SMA₂) / SMA₂. This version keeps the sign of the result. Tushar Chande’s original formula takes its absolute value. Each SMA uses all available bars until it has enough for its full period. Both SMAs restart after a missing input value. If the second SMA is zero, the percentage is undefined and the block returns NaN.</value>
+  </data>
+  <data name="RAVI.Formula.en" xml:space="preserve">
+    <value>RAVI = 100 × (SMA₁ − SMA₂) / SMA₂. This version keeps the sign of the result. Tushar Chande’s original formula takes its absolute value. Each SMA uses all available bars until it has enough for its full period. Both SMAs restart after a missing input value. If the second SMA is zero, the percentage is undefined and the block returns NaN.</value>
+  </data>
+  <data name="RAVI.Formula.ru" xml:space="preserve">
+    <value>RAVI = 100 × (SMA₁ − SMA₂) / SMA₂. Блок сохраняет знак результата. В исходной формуле Тушара Чанде берут модуль этого значения. Для каждой SMA блок берёт последние бары за её период. Если баров пока меньше, он использует все доступные. После пропуска во входном ряду расчёт обеих SMA начинается заново. Если вторая SMA равна нулю, процент не определён и блок возвращает NaN.</value>
+  </data>
+  <data name="RAVI.Meaning" xml:space="preserve">
+    <value>When RAVI rises toward zero from below, the percentage gap narrows. Both SMAs can still be falling if the second drops by a larger percentage than the first.</value>
+  </data>
+  <data name="RAVI.Meaning.en" xml:space="preserve">
+    <value>When RAVI rises toward zero from below, the percentage gap narrows. Both SMAs can still be falling if the second drops by a larger percentage than the first.</value>
+  </data>
+  <data name="RAVI.Meaning.ru" xml:space="preserve">
+    <value>Когда RAVI поднимается к нулю снизу, процентная разница между двумя SMA уменьшается. Так бывает и при снижении обеих линий, если вторая SMA за тот же бар теряет больше процентов, чем первая.</value>
+  </data>
+  <data name="RAVI.Plot" xml:space="preserve">
+    <value>Plot RAVI in a separate pane below the price chart. Add two SMAs to the price chart using the same periods as RAVI. When the gap narrows, check whether either average has turned.</value>
+  </data>
+  <data name="RAVI.Plot.en" xml:space="preserve">
+    <value>Plot RAVI in a separate pane below the price chart. Add two SMAs to the price chart using the same periods as RAVI. When the gap narrows, check whether either average has turned.</value>
+  </data>
+  <data name="RAVI.Plot.ru" xml:space="preserve">
+    <value>Выведите RAVI на отдельную панель под графиком цены. На график цены добавьте две SMA с теми же периодами, что и у RAVI. Когда линии начнут сближаться, проверьте, изменила ли хотя бы одна из них направление.</value>
+  </data>
+  <data name="RAVI.Period1.Name" xml:space="preserve">
+    <value>First SMA period</value>
+  </data>
+  <data name="RAVI.Period1.Name.en" xml:space="preserve">
+    <value>First SMA period</value>
+  </data>
+  <data name="RAVI.Period1.Name.ru" xml:space="preserve">
+    <value>Период первой SMA</value>
+  </data>
+  <data name="RAVI.Period1.Description" xml:space="preserve">
+    <value>The number of bars in the first simple moving average. Choose a value from 3 to 60. The default is 7.</value>
+  </data>
+  <data name="RAVI.Period1.Description.en" xml:space="preserve">
+    <value>The number of bars in the first simple moving average. Choose a value from 3 to 60. The default is 7.</value>
+  </data>
+  <data name="RAVI.Period1.Description.ru" xml:space="preserve">
+    <value>Число баров для первой простой скользящей средней. От 3 до 60, по умолчанию 7.</value>
+  </data>
+  <data name="RAVI.Period1.Effect" xml:space="preserve">
+    <value>With a shorter period, each price carries more weight. The average can move sharply when an unusually high or low close drops out of the window.</value>
+  </data>
+  <data name="RAVI.Period1.Effect.en" xml:space="preserve">
+    <value>With a shorter period, each price carries more weight. The average can move sharply when an unusually high or low close drops out of the window.</value>
+  </data>
+  <data name="RAVI.Period1.Effect.ru" xml:space="preserve">
+    <value>При коротком периоде каждая цена сильнее влияет на значение SMA. Линия может резко сдвинуться, когда из расчёта выходит свеча с необычно высокой или низкой ценой закрытия.</value>
+  </data>
+  <data name="RAVI.Period2.Name" xml:space="preserve">
+    <value>Second SMA period</value>
+  </data>
+  <data name="RAVI.Period2.Name.en" xml:space="preserve">
+    <value>Second SMA period</value>
+  </data>
+  <data name="RAVI.Period2.Name.ru" xml:space="preserve">
+    <value>Период второй SMA</value>
+  </data>
+  <data name="RAVI.Period2.Description" xml:space="preserve">
+    <value>The number of bars in the second simple moving average. Choose a value from 20 to 120. The default is 65. The second SMA is the base for the percentage even if its period is shorter than the first.</value>
+  </data>
+  <data name="RAVI.Period2.Description.en" xml:space="preserve">
+    <value>The number of bars in the second simple moving average. Choose a value from 20 to 120. The default is 65. The second SMA is the base for the percentage even if its period is shorter than the first.</value>
+  </data>
+  <data name="RAVI.Period2.Description.ru" xml:space="preserve">
+    <value>Число баров для второй простой скользящей средней. От 20 до 120, по умолчанию 65. Блок рассчитывает процент относительно второй SMA, даже если её период короче первого.</value>
+  </data>
+  <data name="RAVI.Period2.Effect" xml:space="preserve">
+    <value>A longer period gives each price less weight. If the periods match, RAVI is zero wherever the second average is nonzero.</value>
+  </data>
+  <data name="RAVI.Period2.Effect.en" xml:space="preserve">
+    <value>A longer period gives each price less weight. If the periods match, RAVI is zero wherever the second average is nonzero.</value>
+  </data>
+  <data name="RAVI.Period2.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес каждой цены. При одинаковых периодах RAVI равен нулю везде, где вторая средняя отлична от нуля.</value>
+  </data>
 </root>
