@@ -13893,4 +13893,130 @@
   <data name="JFatlSpeed.Smooth.Effect.ru" xml:space="preserve">
     <value>При большем периоде сглаженная разность может пересечь ноль позже. Чтобы узнать, сколько баров в начале расчёта индикатор показывает разность без сглаживания, прибавьте период JMA к 60.</value>
   </data>
+  <data name="LaguerreCCI.Name" xml:space="preserve">
+    <value>Laguerre CCI (LaguerreCCI)</value>
+  </data>
+  <data name="LaguerreCCI.Name.en" xml:space="preserve">
+    <value>Laguerre CCI (LaguerreCCI)</value>
+  </data>
+  <data name="LaguerreCCI.Name.ru" xml:space="preserve">
+    <value>CCI с фильтром Лагерра (LaguerreCCI)</value>
+  </data>
+  <data name="LaguerreCCI.Description" xml:space="preserve">
+    <value>Shows how far the current value is from the Laguerre filter line relative to the average distance over the selected period.</value>
+  </data>
+  <data name="LaguerreCCI.Description.en" xml:space="preserve">
+    <value>Shows how far the current value is from the Laguerre filter line relative to the average distance over the selected period.</value>
+  </data>
+  <data name="LaguerreCCI.Description.ru" xml:space="preserve">
+    <value>Показывает, насколько текущее значение отклонилось от линии фильтра Лагерра по сравнению со средним отклонением за выбранный период.</value>
+  </data>
+  <data name="LaguerreCCI.Formula" xml:space="preserve">
+    <value>The indicator sets all four filter stages to the first input value. On each bar, it subtracts the current filter value from each input value in the CCI period. It then divides the current difference by 0.015 times the mean of the absolute differences. Until a full period is available, the indicator uses all available bars. CCI is zero on the first bar and whenever the mean absolute difference is zero. The calculation restarts after a missing input value.</value>
+  </data>
+  <data name="LaguerreCCI.Formula.en" xml:space="preserve">
+    <value>The indicator sets all four filter stages to the first input value. On each bar, it subtracts the current filter value from each input value in the CCI period. It then divides the current difference by 0.015 times the mean of the absolute differences. Until a full period is available, the indicator uses all available bars. CCI is zero on the first bar and whenever the mean absolute difference is zero. The calculation restarts after a missing input value.</value>
+  </data>
+  <data name="LaguerreCCI.Formula.ru" xml:space="preserve">
+    <value>На первом баре индикатор задаёт всем четырём ступеням фильтра первое значение входного ряда. На каждом баре он вычитает текущее значение фильтра из каждого значения ряда за период CCI. Затем индикатор усредняет модули этих разностей и умножает среднее отклонение на 0,015. Чтобы получить CCI, он делит разность на текущем баре на полученное число. В начале ряда индикатор учитывает только доступные бары. На первом баре и при нулевом среднем отклонении CCI равен нулю. После пропуска в данных расчёт начинается заново.</value>
+  </data>
+  <data name="LaguerreCCI.Meaning" xml:space="preserve">
+    <value>With a price input, a positive CCI means the price is above the filter line. A negative CCI means it is below the line. If you enable normalization, the indicator reads +100 whenever a positive CCI matches the highest CCI in the normalization period. This can happen on several consecutive bars during a rally.</value>
+  </data>
+  <data name="LaguerreCCI.Meaning.en" xml:space="preserve">
+    <value>With a price input, a positive CCI means the price is above the filter line. A negative CCI means it is below the line. If you enable normalization, the indicator reads +100 whenever a positive CCI matches the highest CCI in the normalization period. This can happen on several consecutive bars during a rally.</value>
+  </data>
+  <data name="LaguerreCCI.Meaning.ru" xml:space="preserve">
+    <value>Если вы подключили ряд цен, положительный CCI означает, что цена выше линии фильтра, а отрицательный — ниже. Если включить нормировку, индикатор покажет +100 каждый раз, когда положительный CCI достигнет максимума за период нормировки. При росте цены это может происходить несколько баров подряд.</value>
+  </data>
+  <data name="LaguerreCCI.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the result in a separate pane below the price chart and add a reference line at zero.</value>
+  </data>
+  <data name="LaguerreCCI.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the result in a separate pane below the price chart and add a reference line at zero.</value>
+  </data>
+  <data name="LaguerreCCI.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите результат на отдельную панель под графиком цены и добавьте уровень 0.</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Name" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Name.en" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Name.ru" xml:space="preserve">
+    <value>Период CCI</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the average distance of the input values from the current filter value. The range is 4 to 50. The default is 14.</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the average distance of the input values from the current filter value. The range is 4 to 50. The default is 14.</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Description.ru" xml:space="preserve">
+    <value>Число баров, по которым индикатор вычисляет среднее расстояние от значений входного ряда до текущего значения фильтра. От 4 до 50, по умолчанию 14.</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Effect" xml:space="preserve">
+    <value>With a longer period, earlier price swings affect the CCI reading for more bars. The CCI period has no effect on the filter line.</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier price swings affect the CCI reading for more bars. The CCI period has no effect on the filter line.</value>
+  </data>
+  <data name="LaguerreCCI.CCIperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прошлые колебания влияют на величину показания. Положение линии фильтра от периода CCI не зависит.</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Name" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Name.en" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Name.ru" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Description" xml:space="preserve">
+    <value>Smoothing factor for the Laguerre filter. The range is 0 to 1. The default is 0.5.</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Description.en" xml:space="preserve">
+    <value>Smoothing factor for the Laguerre filter. The range is 0 to 1. The default is 0.5.</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Description.ru" xml:space="preserve">
+    <value>Коэффициент сглаживания фильтра Лагерра. От 0 до 1, по умолчанию 0,5.</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Effect" xml:space="preserve">
+    <value>The higher the factor, the more slowly the line responds to price. At 0, the filter multiplies the last four values by 1, 2, 2, and 1, respectively, and divides the sum by 6. If fewer than four bars are available, the filter repeats the first value to fill in the missing bars. At 1, the line stays at the first value in the series.</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Effect.en" xml:space="preserve">
+    <value>The higher the factor, the more slowly the line responds to price. At 0, the filter multiplies the last four values by 1, 2, 2, and 1, respectively, and divides the sum by 6. If fewer than four bars are available, the filter repeats the first value to fill in the missing bars. At 1, the line stays at the first value in the series.</value>
+  </data>
+  <data name="LaguerreCCI.Gamma.Effect.ru" xml:space="preserve">
+    <value>Чем больше коэффициент, тем медленнее линия реагирует на цену. При 0 фильтр умножает четыре последних значения на 1, 2, 2 и 1 соответственно и делит сумму на 6. Если баров меньше четырёх, вместо недостающих значений фильтр подставляет первое значение ряда. При 1 линия остаётся на уровне первого значения ряда.</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Name" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Name.en" xml:space="preserve">
+    <value>Normalization period</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Name.ru" xml:space="preserve">
+    <value>Период нормировки</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest and lowest CCI values, including the current bar. You can set the period from 0 to 60. The default is 0, which disables normalization. The optimization range is 4 to 60.</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest and lowest CCI values, including the current bar. You can set the period from 0 to 60. The default is 0, which disables normalization. The optimization range is 4 to 60.</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров, за которые индикатор находит максимум и минимум CCI с учётом текущего бара. Вы можете задать период от 0 до 60 баров. Значение по умолчанию (0) отключает нормировку. Диапазон оптимизации — от 4 до 60.</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Effect" xml:space="preserve">
+    <value>When normalization is on, the indicator divides a positive CCI by the highest CCI in the period and a negative CCI by the absolute value of the lowest CCI in the same period. It then multiplies the result by 100. A reading of +100 marks a positive high and −100 marks a negative low.</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Effect.en" xml:space="preserve">
+    <value>When normalization is on, the indicator divides a positive CCI by the highest CCI in the period and a negative CCI by the absolute value of the lowest CCI in the same period. It then multiplies the result by 100. A reading of +100 marks a positive high and −100 marks a negative low.</value>
+  </data>
+  <data name="LaguerreCCI.NormaPeriod.Effect.ru" xml:space="preserve">
+    <value>При включённой нормировке индикатор делит положительный CCI на максимум CCI за период, а отрицательный — на модуль минимума CCI за тот же период. Затем индикатор умножает результат на 100. Значение +100 соответствует положительному максимуму, а −100 — отрицательному минимуму.</value>
+  </data>
 </root>

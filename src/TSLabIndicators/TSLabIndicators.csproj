@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.147.0.0</FileVersion>
-    <Version>1.147.0</Version>
+    <FileVersion>1.148.0.0</FileVersion>
+    <Version>1.148.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -133,6 +133,7 @@
     <Compile Include="..\..\Indicators\IBS\IBS.cs" />
     <Compile Include="..\..\Indicators\iVAR\iVAR.cs" />
     <Compile Include="..\..\Indicators\JFatlSpeed\JFatlSpeed.cs" />
+    <Compile Include="..\..\Indicators\LaguerreCCI\LaguerreCCI.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
