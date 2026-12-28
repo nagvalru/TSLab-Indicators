@@ -14991,4 +14991,49 @@
   <data name="PatternFinder.PatternNo.Effect.ru" xml:space="preserve">
     <value>Для бычьего поглощения (1) достаточно двух свечей. Если вы выбрали бычье поглощение с подтверждением (3), третья свеча должна закрыться выше своей цены открытия и выше цены закрытия второй свечи.</value>
   </data>
+  <data name="PCCI.Name" xml:space="preserve">
+    <value>Bar Midpoint PCCI</value>
+  </data>
+  <data name="PCCI.Name.en" xml:space="preserve">
+    <value>Bar Midpoint PCCI</value>
+  </data>
+  <data name="PCCI.Name.ru" xml:space="preserve">
+    <value>PCCI по середине свечи</value>
+  </data>
+  <data name="PCCI.Description" xml:space="preserve">
+    <value>Connect a security. PCCI shows how far the midpoint of the bar’s range lies above or below the smoothed closing price, in price units. The block returns zero for the first 39 bars and starts calculating PCCI on the 40th bar.</value>
+  </data>
+  <data name="PCCI.Description.en" xml:space="preserve">
+    <value>Connect a security. PCCI shows how far the midpoint of the bar’s range lies above or below the smoothed closing price, in price units. The block returns zero for the first 39 bars and starts calculating PCCI on the 40th bar.</value>
+  </data>
+  <data name="PCCI.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. PCCI показывает, на сколько единиц цены середина диапазона свечи выше или ниже сглаженной цены закрытия. На первых 39 барах блок выдаёт нули. Расчёт начинается с 40-го бара.</value>
+  </data>
+  <data name="PCCI.Formula" xml:space="preserve">
+    <value>Add the bar’s high and low and divide by two to find the midpoint. From the midpoint, subtract the smoothed price, a weighted sum of the last 40 closing prices including the current close. The weights are fixed and sum to one. Some are negative.</value>
+  </data>
+  <data name="PCCI.Formula.en" xml:space="preserve">
+    <value>Add the bar’s high and low and divide by two to find the midpoint. From the midpoint, subtract the smoothed price, a weighted sum of the last 40 closing prices including the current close. The weights are fixed and sum to one. Some are negative.</value>
+  </data>
+  <data name="PCCI.Formula.ru" xml:space="preserve">
+    <value>Сложите максимум и минимум свечи и разделите сумму на два. Из полученной середины диапазона вычтите сглаженную цену. Это взвешенная сумма последних 40 цен закрытия, включая текущую. Веса фиксированы, некоторые из них отрицательны. В сумме они дают единицу.</value>
+  </data>
+  <data name="PCCI.Meaning" xml:space="preserve">
+    <value>A positive reading means the midpoint of the bar’s range is above the smoothed price. The bar can still close below it.</value>
+  </data>
+  <data name="PCCI.Meaning.en" xml:space="preserve">
+    <value>A positive reading means the midpoint of the bar’s range is above the smoothed price. The bar can still close below it.</value>
+  </data>
+  <data name="PCCI.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает, что середина диапазона свечи выше сглаженной цены. Сама свеча при этом может закрыться ниже неё.</value>
+  </data>
+  <data name="PCCI.Plot" xml:space="preserve">
+    <value>Plot PCCI below the price chart. To plot the smoothed price alongside the bars, subtract PCCI from the midpoint of each bar’s range starting with the 40th bar. When PCCI crosses above zero, check whether the same bar closed above the smoothed price.</value>
+  </data>
+  <data name="PCCI.Plot.en" xml:space="preserve">
+    <value>Plot PCCI below the price chart. To plot the smoothed price alongside the bars, subtract PCCI from the midpoint of each bar’s range starting with the 40th bar. When PCCI crosses above zero, check whether the same bar closed above the smoothed price.</value>
+  </data>
+  <data name="PCCI.Plot.ru" xml:space="preserve">
+    <value>Выведите PCCI под графиком цены. Чтобы построить линию сглаженной цены на графике со свечами, вычтите PCCI из середины диапазона каждой свечи начиная с 40-й. Когда PCCI пересечёт ноль снизу вверх, проверьте, закрылась ли та же свеча выше сглаженной цены.</value>
+  </data>
 </root>
