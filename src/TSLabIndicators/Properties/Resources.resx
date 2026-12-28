@@ -14874,4 +14874,49 @@
   <data name="NRTRWATR.WATR.Effect.ru" xml:space="preserve">
     <value>При включённом флажке наибольший вес получает последняя свеча. Линия начинается, как только наберётся указанное число свечей.</value>
   </data>
+  <data name="OBV.Name" xml:space="preserve">
+    <value>On-Balance Volume (OBV)</value>
+  </data>
+  <data name="OBV.Name.en" xml:space="preserve">
+    <value>On-Balance Volume (OBV)</value>
+  </data>
+  <data name="OBV.Name.ru" xml:space="preserve">
+    <value>Балансовый объём (OBV)</value>
+  </data>
+  <data name="OBV.Description" xml:space="preserve">
+    <value>Connect a security to the block’s input. If the current bar closes above the previous close, the block adds the current bar’s entire volume to a running total. If it closes lower, the block subtracts that volume. If the two closes are equal, the total stays the same.</value>
+  </data>
+  <data name="OBV.Description.en" xml:space="preserve">
+    <value>Connect a security to the block’s input. If the current bar closes above the previous close, the block adds the current bar’s entire volume to a running total. If it closes lower, the block subtracts that volume. If the two closes are equal, the total stays the same.</value>
+  </data>
+  <data name="OBV.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент к входу блока. Если цена закрытия выше, чем у предыдущей свечи, блок прибавляет весь объём текущей свечи к накопленной сумме. Если цена закрытия ниже, блок вычитает этот объём. При одинаковых ценах закрытия сумма не меняется.</value>
+  </data>
+  <data name="OBV.Formula" xml:space="preserve">
+    <value>OBV starts at the first bar’s volume. Neither the bar’s color nor the size of the price change affects the calculation. If the close or volume is missing or infinite, the block returns NaN. On the next bar with valid data, OBV starts over at that bar’s volume.</value>
+  </data>
+  <data name="OBV.Formula.en" xml:space="preserve">
+    <value>OBV starts at the first bar’s volume. Neither the bar’s color nor the size of the price change affects the calculation. If the close or volume is missing or infinite, the block returns NaN. On the next bar with valid data, OBV starts over at that bar’s volume.</value>
+  </data>
+  <data name="OBV.Formula.ru" xml:space="preserve">
+    <value>Первое значение OBV равно объёму первой свечи. Цвет свечи и величина изменения цены на расчёт не влияют. Если цена закрытия или объём отсутствуют либо принимают бесконечное значение, блок выдаёт NaN. На следующей свече с корректными данными расчёт начинается заново с объёма этой свечи.</value>
+  </data>
+  <data name="OBV.Meaning" xml:space="preserve">
+    <value>OBV uses the security’s volume units. Look for a bar that closes above the previous closing high with no gaps in the data between the two bars. Compare OBV on the breakout bar with its value on the bar that set the previous high. If OBV is lower, the indicator has subtracted more volume than it has added since that high.</value>
+  </data>
+  <data name="OBV.Meaning.en" xml:space="preserve">
+    <value>OBV uses the security’s volume units. Look for a bar that closes above the previous closing high with no gaps in the data between the two bars. Compare OBV on the breakout bar with its value on the bar that set the previous high. If OBV is lower, the indicator has subtracted more volume than it has added since that high.</value>
+  </data>
+  <data name="OBV.Meaning.ru" xml:space="preserve">
+    <value>OBV измеряется в тех же единицах, что и объём инструмента. На участке без пропусков в данных найдите свечу, которая закрылась выше предыдущего максимума цены закрытия. Сравните OBV на этой свече и на свече прежнего максимума. Если OBV стал ниже, то после прежнего максимума индикатор вычел больше объёма, чем прибавил.</value>
+  </data>
+  <data name="OBV.Plot" xml:space="preserve">
+    <value>Plot OBV on its own scale in a separate pane below price. The starting level depends on the first bar you load.</value>
+  </data>
+  <data name="OBV.Plot.en" xml:space="preserve">
+    <value>Plot OBV on its own scale in a separate pane below price. The starting level depends on the first bar you load.</value>
+  </data>
+  <data name="OBV.Plot.ru" xml:space="preserve">
+    <value>Выведите OBV на отдельную панель под ценой. У линии своя шкала. Начальный уровень зависит от того, с какой свечи вы загрузили историю.</value>
+  </data>
 </root>

@@ -147,6 +147,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Anchored Momentum](Indicators/MomentumAnchored/MomentumAnchored.cs) measures the percentage deviation of price from a simple moving average. You can smooth the price before comparing it with the average.
 - [Regularized Momentum](Indicators/MomentumReg/MomentumReg.cs) measures the one-bar change in smoothed price as a percentage of its current value.
 - [ATR Reversal Level (NRTR)](Indicators/NRTRWATR/NRTRWATR.cs) plots a trailing level that never falls while below price or rises while above price. The line switches sides when a bar closes beyond the previous level.
+- [On-Balance Volume (OBV)](Indicators/OBV/OBV.cs) adds volume when the close rises and subtracts it when the close falls. An unchanged close leaves the line flat.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
