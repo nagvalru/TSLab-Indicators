@@ -13209,4 +13209,76 @@
   <data name="FisherM11.IndexSmoothing.Effect.ru" xml:space="preserve">
     <value>Чем больше вес, тем плавнее меняется линия после вычисления логарифма. При 0 второе сглаживание отключено.</value>
   </data>
+  <data name="FisherYur4ik.Name" xml:space="preserve">
+    <value>Fisher Transform Yur4ik</value>
+  </data>
+  <data name="FisherYur4ik.Name.en" xml:space="preserve">
+    <value>Fisher Transform Yur4ik</value>
+  </data>
+  <data name="FisherYur4ik.Name.ru" xml:space="preserve">
+    <value>Преобразование Фишера Yur4ik</value>
+  </data>
+  <data name="FisherYur4ik.Description" xml:space="preserve">
+    <value>The indicator shows whether bar midpoints stay near the top or bottom of their range over the selected period. A bar’s midpoint is the average of its high and low.</value>
+  </data>
+  <data name="FisherYur4ik.Description.en" xml:space="preserve">
+    <value>The indicator shows whether bar midpoints stay near the top or bottom of their range over the selected period. A bar’s midpoint is the average of its high and low.</value>
+  </data>
+  <data name="FisherYur4ik.Description.ru" xml:space="preserve">
+    <value>Индикатор помогает увидеть, удерживаются ли середины свечей у верхней или нижней границы своего диапазона за выбранный период. Середина свечи — это среднее арифметическое её максимума и минимума.</value>
+  </data>
+  <data name="FisherYur4ik.Formula" xml:space="preserve">
+    <value>The indicator maps bar midpoints to a linear scale from −1 for the lowest midpoint over the period to +1 for the highest. If all midpoints are equal, it uses 0. It adds 33% of the current position on the scale to 67% of the previous smoothed value. It limits the result x to the range from −0.999 to +0.999 and saves this limited value for the next bar. The new reading is the average of ln((1 + x) / (1 − x)) and the previous reading.</value>
+  </data>
+  <data name="FisherYur4ik.Formula.en" xml:space="preserve">
+    <value>The indicator maps bar midpoints to a linear scale from −1 for the lowest midpoint over the period to +1 for the highest. If all midpoints are equal, it uses 0. It adds 33% of the current position on the scale to 67% of the previous smoothed value. It limits the result x to the range from −0.999 to +0.999 and saves this limited value for the next bar. The new reading is the average of ln((1 + x) / (1 − x)) and the previous reading.</value>
+  </data>
+  <data name="FisherYur4ik.Formula.ru" xml:space="preserve">
+    <value>Индикатор определяет положение середины текущей свечи на линейной шкале. Отметка −1 соответствует наименьшему значению середины свечи за период, а +1 — наибольшему. Если все середины равны, индикатор берёт 0. Затем он складывает 33 % текущего положения на шкале и 67 % предыдущего сглаженного значения. Он ограничивает результат x диапазоном от −0,999 до +0,999 и сохраняет именно это значение для следующей свечи. Показание индикатора равно среднему арифметическому двух величин — ln((1 + x) / (1 − x)) и предыдущего показания.</value>
+  </data>
+  <data name="FisherYur4ik.Meaning" xml:space="preserve">
+    <value>When each new bar midpoint sets a new high for the period, its position on the scale stays at +1. The line can then level off even as price keeps rising. The first reading appears on the bar that completes the first full period. For this calculation, the indicator uses zero for both the previous smoothed value and the previous reading. If either the high or the low of a bar is missing or nonnumeric, the indicator resets. The next reading appears after a full period of consecutive bars with valid highs and lows.</value>
+  </data>
+  <data name="FisherYur4ik.Meaning.en" xml:space="preserve">
+    <value>When each new bar midpoint sets a new high for the period, its position on the scale stays at +1. The line can then level off even as price keeps rising. The first reading appears on the bar that completes the first full period. For this calculation, the indicator uses zero for both the previous smoothed value and the previous reading. If either the high or the low of a bar is missing or nonnumeric, the indicator resets. The next reading appears after a full period of consecutive bars with valid highs and lows.</value>
+  </data>
+  <data name="FisherYur4ik.Meaning.ru" xml:space="preserve">
+    <value>Если с каждой новой свечой верхняя граница диапазона середин поднимается, положение середины текущей свечи на шкале остаётся равным +1. Поэтому линия может почти перестать расти, хотя цена продолжает подниматься. Первое показание появляется, когда набирается полный период. Для этого расчёта индикатор принимает за ноль и предыдущее сглаженное значение, и предыдущее показание. Если максимум или минимум свечи не задан числом, расчёт начинается заново. Следующее показание появится, когда снова наберётся полный период свечей с корректными ценами.</value>
+  </data>
+  <data name="FisherYur4ik.Plot" xml:space="preserve">
+    <value>Connect a security and plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="FisherYur4ik.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="FisherYur4ik.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="FisherYur4ik.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherYur4ik.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FisherYur4ik.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FisherYur4ik.Period.Description" xml:space="preserve">
+    <value>The number of bars whose midpoints define the range. The default is 20.</value>
+  </data>
+  <data name="FisherYur4ik.Period.Description.en" xml:space="preserve">
+    <value>The number of bars whose midpoints define the range. The default is 20.</value>
+  </data>
+  <data name="FisherYur4ik.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей, по серединам которых индикатор определяет границы диапазона. По умолчанию 20.</value>
+  </data>
+  <data name="FisherYur4ik.Period.Effect" xml:space="preserve">
+    <value>Increasing the period lets older bar midpoints influence the range for more bars. With a period of 1, the line stays at zero.</value>
+  </data>
+  <data name="FisherYur4ik.Period.Effect.en" xml:space="preserve">
+    <value>Increasing the period lets older bar midpoints influence the range for more bars. With a period of 1, the line stays at zero.</value>
+  </data>
+  <data name="FisherYur4ik.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше индикатор учитывает прежние значения середин свечей. При периоде 1 линия остаётся на нуле.</value>
+  </data>
 </root>
