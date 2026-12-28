@@ -12858,4 +12858,103 @@
   <data name="Ergodic.trigger.Effect.ru" xml:space="preserve">
     <value>При значении 1 сигнальная линия совпадает с основной. Пересечений нет.</value>
   </data>
+  <data name="ElliottWaveOscillator.Name" xml:space="preserve">
+    <value>Elliott Wave Oscillator (EWO)</value>
+  </data>
+  <data name="ElliottWaveOscillator.Name.en" xml:space="preserve">
+    <value>Elliott Wave Oscillator (EWO)</value>
+  </data>
+  <data name="ElliottWaveOscillator.Name.ru" xml:space="preserve">
+    <value>Волновой осциллятор Эллиотта (EWO)</value>
+  </data>
+  <data name="ElliottWaveOscillator.Description" xml:space="preserve">
+    <value>EWO shows how far the average price over the first period is above or below the average over the second. The difference is in price units.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Description.en" xml:space="preserve">
+    <value>EWO shows how far the average price over the first period is above or below the average over the second. The difference is in price units.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Description.ru" xml:space="preserve">
+    <value>EWO показывает, насколько средняя цена за первый период выше или ниже средней цены за второй. Разность выражена в единицах цены.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Formula" xml:space="preserve">
+    <value>For each bar, the indicator takes the midpoint between its high and low. It calculates two simple moving averages of these midpoints and subtracts the second from the first. The default periods are 5 and 35 bars. Until enough bars are available for a given period, the indicator uses all the bars so far for that average.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Formula.en" xml:space="preserve">
+    <value>For each bar, the indicator takes the midpoint between its high and low. It calculates two simple moving averages of these midpoints and subtracts the second from the first. The default periods are 5 and 35 bars. Until enough bars are available for a given period, the indicator uses all the bars so far for that average.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи индикатор находит середину между её максимумом и минимумом. По этим значениям он рассчитывает две простые скользящие средние и вычитает вторую из первой. По умолчанию первая средняя учитывает 5 свечей, вторая — 35. Пока для выбранного периода не хватает свечей, в расчёт входят все доступные свечи.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Meaning" xml:space="preserve">
+    <value>With the default settings, EWO is positive when the 5-bar average is above the 35-bar average. If price makes a higher high but EWO makes a lower peak above zero, the gap between the averages has narrowed. This alone does not confirm a reversal.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Meaning.en" xml:space="preserve">
+    <value>With the default settings, EWO is positive when the 5-bar average is above the 35-bar average. If price makes a higher high but EWO makes a lower peak above zero, the gap between the averages has narrowed. This alone does not confirm a reversal.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Meaning.ru" xml:space="preserve">
+    <value>При настройках по умолчанию EWO выше нуля, когда средняя цена за 5 свечей выше средней цены за 35 свечей. Если цена обновила максимум, а вторая вершина EWO над нулём ниже первой, разрыв между средними сократился. Само по себе это ещё не подтверждает разворот цены.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Plot" xml:space="preserve">
+    <value>Connect a security and plot EWO as a histogram with a zero line below the price chart.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot EWO as a histogram with a zero line below the price chart.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите EWO под графиком цены в виде гистограммы с нулевым уровнем.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Name" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Name.en" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Name.ru" xml:space="preserve">
+    <value>Первый период</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Description" xml:space="preserve">
+    <value>Number of bars in the first simple moving average. The default is 5.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Description.en" xml:space="preserve">
+    <value>Number of bars in the first simple moving average. The default is 5.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Description.ru" xml:space="preserve">
+    <value>Число свечей для первой простой скользящей средней. По умолчанию 5.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Effect" xml:space="preserve">
+    <value>A shorter first period makes the first moving average respond faster to price changes. If the periods are equal, EWO is zero.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Effect.en" xml:space="preserve">
+    <value>A shorter first period makes the first moving average respond faster to price changes. If the periods are equal, EWO is zero.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period1.Effect.ru" xml:space="preserve">
+    <value>Чем короче первый период, тем быстрее первая скользящая средняя реагирует на изменение цены. При одинаковых периодах EWO равен нулю.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Name" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Name.en" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Name.ru" xml:space="preserve">
+    <value>Второй период</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Description" xml:space="preserve">
+    <value>Number of bars in the second simple moving average. The default is 35.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Description.en" xml:space="preserve">
+    <value>Number of bars in the second simple moving average. The default is 35.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Description.ru" xml:space="preserve">
+    <value>Число свечей для второй простой скользящей средней. По умолчанию 35.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Effect" xml:space="preserve">
+    <value>A longer second period makes the second moving average respond more slowly to price changes. Swapping the periods reverses the sign of EWO.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Effect.en" xml:space="preserve">
+    <value>A longer second period makes the second moving average respond more slowly to price changes. Swapping the periods reverses the sign of EWO.</value>
+  </data>
+  <data name="ElliottWaveOscillator.Period2.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее второй период, тем медленнее вторая скользящая средняя реагирует на изменение цены. Если поменять периоды местами, положительные значения EWO станут отрицательными и наоборот.</value>
+  </data>
 </root>
