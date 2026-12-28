@@ -17043,4 +17043,130 @@
   <data name="StDevRatio.LongStDevPeriod.Effect.ru" xml:space="preserve">
     <value>Чем длиннее период, тем дольше индикатор учитывает цены, которые были на рынке до резкого движения. Даже если вы зададите здесь меньше баров, чем для числителя, блок сохранит порядок деления.</value>
   </data>
+  <data name="T3CCI.Name" xml:space="preserve">
+    <value>T3 Smoothed CCI</value>
+  </data>
+  <data name="T3CCI.Name.en" xml:space="preserve">
+    <value>T3 Smoothed CCI</value>
+  </data>
+  <data name="T3CCI.Name.ru" xml:space="preserve">
+    <value>CCI со сглаживанием T3</value>
+  </data>
+  <data name="T3CCI.Description" xml:space="preserve">
+    <value>Connect a security. The block applies Tim Tillson’s T3 smoothing to the Commodity Channel Index (CCI). CCI measures how far a candle’s typical price is from its average over the selected period, relative to the variability of typical prices. After a decline, CCI may rise above zero for one bar. The smoothed line still reflects earlier negative CCI values and may stay below zero.</value>
+  </data>
+  <data name="T3CCI.Description.en" xml:space="preserve">
+    <value>Connect a security. The block applies Tim Tillson’s T3 smoothing to the Commodity Channel Index (CCI). CCI measures how far a candle’s typical price is from its average over the selected period, relative to the variability of typical prices. After a decline, CCI may rise above zero for one bar. The smoothed line still reflects earlier negative CCI values and may stay below zero.</value>
+  </data>
+  <data name="T3CCI.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Блок сглаживает индекс товарного канала (CCI) методом Тиллсона (T3). CCI показывает, насколько типичная цена свечи отклоняется от среднего значения за выбранный период с учётом разброса цен. После падения обычный CCI может на одну свечу подняться выше нуля. Сглаженная линия ещё учитывает прежние отрицательные значения CCI и может остаться ниже нуля.</value>
+  </data>
+  <data name="T3CCI.Formula" xml:space="preserve">
+    <value>The typical price is the average of the high, low and close. Subtract the mean typical price over CCI_Period bars from the current typical price. Divide the difference by 0.015 times the mean absolute deviation from that mean. CCI is zero when the deviation is zero. The block returns zero for the first CCI_Period bars. Starting on the next bar, the block smooths CCI in three stages. The first stage takes CCI as its input. Each subsequent stage uses the output of the previous stage. At each stage, E is the exponential moving average of the input and F is the exponential moving average of E. The stage returns E + T3_Hot × (E − F). Each average starts at zero and gives each new value a weight of 4 / (T3_Period + 3).</value>
+  </data>
+  <data name="T3CCI.Formula.en" xml:space="preserve">
+    <value>The typical price is the average of the high, low and close. Subtract the mean typical price over CCI_Period bars from the current typical price. Divide the difference by 0.015 times the mean absolute deviation from that mean. CCI is zero when the deviation is zero. The block returns zero for the first CCI_Period bars. Starting on the next bar, the block smooths CCI in three stages. The first stage takes CCI as its input. Each subsequent stage uses the output of the previous stage. At each stage, E is the exponential moving average of the input and F is the exponential moving average of E. The stage returns E + T3_Hot × (E − F). Each average starts at zero and gives each new value a weight of 4 / (T3_Period + 3).</value>
+  </data>
+  <data name="T3CCI.Formula.ru" xml:space="preserve">
+    <value>Типичная цена — среднее арифметическое максимума, минимума и цены закрытия свечи. Из типичной цены вычитают её среднее за CCI_Period баров. Результат делят на среднее абсолютное отклонение от этого среднего, умноженное на 0,015. При нулевом отклонении CCI равен 0. На первых CCI_Period барах блок выдаёт 0. Со следующего бара блок сглаживает CCI в три этапа. На первом этапе он берёт значения CCI, на втором и третьем — результат предыдущего этапа. На каждом этапе E — экспоненциальная средняя входного ряда, F — такая же средняя от E. Результат этапа равен E + T3_Hot × (E − F). В каждой экспоненциальной средней вес нового значения равен 4 / (T3_Period + 3). Начальные значения всех средних равны нулю.</value>
+  </data>
+  <data name="T3CCI.Meaning" xml:space="preserve">
+    <value>Waiting for the smoothed line to cross above zero before considering a purchase can keep you out of a brief bounce. If the rally continues, the price may be higher by then than it was when the standard CCI crossed above zero.</value>
+  </data>
+  <data name="T3CCI.Meaning.en" xml:space="preserve">
+    <value>Waiting for the smoothed line to cross above zero before considering a purchase can keep you out of a brief bounce. If the rally continues, the price may be higher by then than it was when the standard CCI crossed above zero.</value>
+  </data>
+  <data name="T3CCI.Meaning.ru" xml:space="preserve">
+    <value>Если вы рассматриваете покупку только после того, как сглаженная линия поднимется выше нуля, вы можете пропустить короткий отскок. Если рост продолжится, к моменту пересечения цена может оказаться выше, чем в тот момент, когда обычный CCI поднялся выше нуля.</value>
+  </data>
+  <data name="T3CCI.Plot" xml:space="preserve">
+    <value>Plot the smoothed line and the standard CCI below the candles. Use the same CCI period for both lines. After a price decline, find a bar where the standard CCI crossed above zero. Check whether the smoothed line also crossed above zero and, if so, on which bar.</value>
+  </data>
+  <data name="T3CCI.Plot.en" xml:space="preserve">
+    <value>Plot the smoothed line and the standard CCI below the candles. Use the same CCI period for both lines. After a price decline, find a bar where the standard CCI crossed above zero. Check whether the smoothed line also crossed above zero and, if so, on which bar.</value>
+  </data>
+  <data name="T3CCI.Plot.ru" xml:space="preserve">
+    <value>Выведите сглаженную линию и обычный CCI под свечами. Задайте одинаковый период CCI для обеих линий. После снижения цены найдите бар, на котором обычный CCI пересёк ноль снизу вверх. Посмотрите, поднялась ли сглаженная линия выше нуля и на каком баре.</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Name" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Name.en" xml:space="preserve">
+    <value>CCI period</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Name.ru" xml:space="preserve">
+    <value>Период CCI</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Description" xml:space="preserve">
+    <value>Number of bars used to calculate CCI. Range 3 to 20. Default 14.</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate CCI. Range 3 to 20. Default 14.</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта CCI. От 3 до 20, по умолчанию 14.</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Effect" xml:space="preserve">
+    <value>A longer period includes more bars in the calculation of the average typical price and the mean absolute deviation.</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Effect.en" xml:space="preserve">
+    <value>A longer period includes more bars in the calculation of the average typical price and the mean absolute deviation.</value>
+  </data>
+  <data name="T3CCI.CCI_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше свечей индикатор учитывает при расчёте среднего значения типичной цены и среднего абсолютного отклонения.</value>
+  </data>
+  <data name="T3CCI.T3_Period.Name" xml:space="preserve">
+    <value>T3 period</value>
+  </data>
+  <data name="T3CCI.T3_Period.Name.en" xml:space="preserve">
+    <value>T3 period</value>
+  </data>
+  <data name="T3CCI.T3_Period.Name.ru" xml:space="preserve">
+    <value>Период T3</value>
+  </data>
+  <data name="T3CCI.T3_Period.Description" xml:space="preserve">
+    <value>Smoothing period. Range 3 to 20. Default 3.</value>
+  </data>
+  <data name="T3CCI.T3_Period.Description.en" xml:space="preserve">
+    <value>Smoothing period. Range 3 to 20. Default 3.</value>
+  </data>
+  <data name="T3CCI.T3_Period.Description.ru" xml:space="preserve">
+    <value>Период сглаживания. От 3 до 20, по умолчанию 3.</value>
+  </data>
+  <data name="T3CCI.T3_Period.Effect" xml:space="preserve">
+    <value>A longer period gives each new value less weight at every stage. The line may cross zero later after a price reversal.</value>
+  </data>
+  <data name="T3CCI.T3_Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives each new value less weight at every stage. The line may cross zero later after a price reversal.</value>
+  </data>
+  <data name="T3CCI.T3_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес нового значения на каждом этапе. После разворота цены линия может пересечь ноль позже.</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Name" xml:space="preserve">
+    <value>T3 factor</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Name.en" xml:space="preserve">
+    <value>T3 factor</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Name.ru" xml:space="preserve">
+    <value>Коэффициент T3</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Description" xml:space="preserve">
+    <value>Factor from 0 to 1. Default 0.618.</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Description.en" xml:space="preserve">
+    <value>Factor from 0 to 1. Default 0.618.</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Description.ru" xml:space="preserve">
+    <value>Коэффициент от 0 до 1. По умолчанию 0,618.</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Effect" xml:space="preserve">
+    <value>When the factor is zero, the block applies an exponential moving average to CCI three times in succession. A higher factor compensates more for lag. After a sharp move the smoothed line can overshoot recent CCI values.</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Effect.en" xml:space="preserve">
+    <value>When the factor is zero, the block applies an exponential moving average to CCI three times in succession. A higher factor compensates more for lag. After a sharp move the smoothed line can overshoot recent CCI values.</value>
+  </data>
+  <data name="T3CCI.T3_Hot.Effect.ru" xml:space="preserve">
+    <value>Если коэффициент равен нулю, блок трижды сглаживает CCI с помощью экспоненциальной скользящей средней. Чем выше коэффициент, тем сильнее поправка на запаздывание. При резком движении сглаженная линия может выйти за пределы недавних значений CCI.</value>
+  </data>
 </root>
