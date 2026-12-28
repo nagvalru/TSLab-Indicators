@@ -14091,4 +14091,184 @@
   <data name="LaguerreFilter.Gamma.Effect.ru" xml:space="preserve">
     <value>Чем выше коэффициент, тем медленнее линия реагирует на изменение цены. При 0 фильтр берёт четыре последние цены с весами 1, 2, 2 и 1 и делит сумму на 6. Пока цен меньше четырёх, он подставляет первую цену вместо недостающих. При 1 линия остаётся на уровне первой цены.</value>
   </data>
+  <data name="LeManTrend.Name" xml:space="preserve">
+    <value>Three Ranges (LeManTrend)</value>
+  </data>
+  <data name="LeManTrend.Name.en" xml:space="preserve">
+    <value>Three Ranges (LeManTrend)</value>
+  </data>
+  <data name="LeManTrend.Name.ru" xml:space="preserve">
+    <value>Три диапазона (LeManTrend)</value>
+  </data>
+  <data name="LeManTrend.Description" xml:space="preserve">
+    <value>Compares the current bar’s high or low with the edges of three price ranges. Each block plots one smoothed line. Compare the two lines to see whether bars tend to move toward the tops or bottoms of the ranges.</value>
+  </data>
+  <data name="LeManTrend.Description.en" xml:space="preserve">
+    <value>Compares the current bar’s high or low with the edges of three price ranges. Each block plots one smoothed line. Compare the two lines to see whether bars tend to move toward the tops or bottoms of the ranges.</value>
+  </data>
+  <data name="LeManTrend.Description.ru" xml:space="preserve">
+    <value>Сравнивает максимум или минимум текущей свечи с границами трёх ценовых диапазонов. Каждый блок строит одну сглаженную линию. По взаимному положению двух линий можно судить о том, к каким границам смещаются свечи.</value>
+  </data>
+  <data name="LeManTrend.Formula" xml:space="preserve">
+    <value>Each of the three periods includes the current bar. For the line based on highs, the block subtracts the highest price in each period from the current bar’s high. For the line based on lows, it subtracts the current bar’s low from the lowest price in each period. In either case, it adds the three differences and smooths the sum with JsMA. If there are too few bars for a full period, the block uses all available bars.</value>
+  </data>
+  <data name="LeManTrend.Formula.en" xml:space="preserve">
+    <value>Each of the three periods includes the current bar. For the line based on highs, the block subtracts the highest price in each period from the current bar’s high. For the line based on lows, it subtracts the current bar’s low from the lowest price in each period. In either case, it adds the three differences and smooths the sum with JsMA. If there are too few bars for a full period, the block uses all available bars.</value>
+  </data>
+  <data name="LeManTrend.Formula.ru" xml:space="preserve">
+    <value>В каждый из трёх периодов входит текущая свеча. Для линии по максимумам блок вычитает из максимума текущей свечи самую высокую цену за каждый период. Для линии по минимумам он вычитает минимум текущей свечи из самой низкой цены за каждый период. В обоих случаях блок складывает три разности и сглаживает сумму по методу JsMA. Если для полного периода свечей пока не хватает, блок берёт все доступные свечи.</value>
+  </data>
+  <data name="LeManTrend.Meaning" xml:space="preserve">
+    <value>When the line based on highs is above the line based on lows, the bars tend toward the tops of the ranges. The reverse suggests a shift toward the bottoms. Smoothing can delay a crossover. In a sideways market, the lines can cross repeatedly without a lasting change in direction.</value>
+  </data>
+  <data name="LeManTrend.Meaning.en" xml:space="preserve">
+    <value>When the line based on highs is above the line based on lows, the bars tend toward the tops of the ranges. The reverse suggests a shift toward the bottoms. Smoothing can delay a crossover. In a sideways market, the lines can cross repeatedly without a lasting change in direction.</value>
+  </data>
+  <data name="LeManTrend.Meaning.ru" xml:space="preserve">
+    <value>Если выше проходит линия по максимумам, это указывает на смещение свечей к верхним границам диапазонов. Если выше линия по минимумам, свечи смещены к нижним границам. Из-за сглаживания пересечение может запаздывать. В боковом движении линии могут часто пересекаться без устойчивой смены направления.</value>
+  </data>
+  <data name="LeManTrend.Plot" xml:space="preserve">
+    <value>Connect the instrument to two blocks. Enable Use lows in the second block. Plot both lines on a separate pane with a shared scale. Use the same periods and smoothing for both blocks.</value>
+  </data>
+  <data name="LeManTrend.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to two blocks. Enable Use lows in the second block. Plot both lines on a separate pane with a shared scale. Use the same periods and smoothing for both blocks.</value>
+  </data>
+  <data name="LeManTrend.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к двум блокам. Во втором включите «По минимумам». Выведите линии на отдельную панель с общей шкалой. У обоих блоков задайте одинаковые периоды и сглаживание.</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Name" xml:space="preserve">
+    <value>Short period</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Name.en" xml:space="preserve">
+    <value>Short period</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Name.ru" xml:space="preserve">
+    <value>Короткий период</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Description" xml:space="preserve">
+    <value>Number of bars in the first range. Choose from 5 to 50 bars. The default is 13.</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars in the first range. Choose from 5 to 50 bars. The default is 13.</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей в первом диапазоне. Можно задать от 5 до 50 свечей. По умолчанию 13.</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Effect" xml:space="preserve">
+    <value>With a shorter period, recent peaks and troughs drop out of the first range sooner.</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, recent peaks and troughs drop out of the first range sooner.</value>
+  </data>
+  <data name="LeManTrend.MinPeriod.Effect.ru" xml:space="preserve">
+    <value>Если уменьшить период, недавние вершины и впадины раньше выйдут из расчёта первого диапазона.</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Name" xml:space="preserve">
+    <value>Medium period</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Name.en" xml:space="preserve">
+    <value>Medium period</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Name.ru" xml:space="preserve">
+    <value>Средний период</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Description" xml:space="preserve">
+    <value>Number of bars in the second range. Choose from 5 to 50 bars. The default is 21.</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Description.en" xml:space="preserve">
+    <value>Number of bars in the second range. Choose from 5 to 50 bars. The default is 21.</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей во втором диапазоне. Можно задать от 5 до 50 свечей. По умолчанию 21.</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Effect" xml:space="preserve">
+    <value>A longer period lets earlier highs and lows define the second range for longer.</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Effect.en" xml:space="preserve">
+    <value>A longer period lets earlier highs and lows define the second range for longer.</value>
+  </data>
+  <data name="LeManTrend.MiddlePeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше старые максимумы и минимумы могут определять границы второго диапазона.</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Name" xml:space="preserve">
+    <value>Long period</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Name.en" xml:space="preserve">
+    <value>Long period</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Name.ru" xml:space="preserve">
+    <value>Длинный период</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Description" xml:space="preserve">
+    <value>Number of bars in the third range. Choose from 5 to 50 bars. The default is 34.</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars in the third range. Choose from 5 to 50 bars. The default is 34.</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей в третьем диапазоне. Можно задать от 5 до 50 свечей. По умолчанию 34.</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Effect" xml:space="preserve">
+    <value>A longer period can bring an earlier peak or trough into the third range and change the distance between the lines.</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period can bring an earlier peak or trough into the third range and change the distance between the lines.</value>
+  </data>
+  <data name="LeManTrend.MaxPeriod.Effect.ru" xml:space="preserve">
+    <value>Если увеличить период, третий диапазон может охватить более раннюю вершину или впадину. Из-за этого может измениться расстояние между линиями.</value>
+  </data>
+  <data name="LeManTrend.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="LeManTrend.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="LeManTrend.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="LeManTrend.Smooth.Description" xml:space="preserve">
+    <value>JsMA smoothing period for the sum of the three differences. Choose a value from 3 to 10. The default is 3.</value>
+  </data>
+  <data name="LeManTrend.Smooth.Description.en" xml:space="preserve">
+    <value>JsMA smoothing period for the sum of the three differences. Choose a value from 3 to 10. The default is 3.</value>
+  </data>
+  <data name="LeManTrend.Smooth.Description.ru" xml:space="preserve">
+    <value>Период сглаживания суммы трёх разностей по методу JsMA. Можно задать от 3 до 10. По умолчанию 3.</value>
+  </data>
+  <data name="LeManTrend.Smooth.Effect" xml:space="preserve">
+    <value>Increasing the period can filter out brief crossovers. It can also delay a crossover when price reverses.</value>
+  </data>
+  <data name="LeManTrend.Smooth.Effect.en" xml:space="preserve">
+    <value>Increasing the period can filter out brief crossovers. It can also delay a crossover when price reverses.</value>
+  </data>
+  <data name="LeManTrend.Smooth.Effect.ru" xml:space="preserve">
+    <value>Увеличение периода может убрать кратковременные пересечения линий. При развороте линии могут пересечься позже.</value>
+  </data>
+  <data name="LeManTrend.Down.Name" xml:space="preserve">
+    <value>Use lows</value>
+  </data>
+  <data name="LeManTrend.Down.Name.en" xml:space="preserve">
+    <value>Use lows</value>
+  </data>
+  <data name="LeManTrend.Down.Name.ru" xml:space="preserve">
+    <value>По минимумам</value>
+  </data>
+  <data name="LeManTrend.Down.Description" xml:space="preserve">
+    <value>Selects which side of the ranges to use. By default, the block uses bar highs.</value>
+  </data>
+  <data name="LeManTrend.Down.Description.en" xml:space="preserve">
+    <value>Selects which side of the ranges to use. By default, the block uses bar highs.</value>
+  </data>
+  <data name="LeManTrend.Down.Description.ru" xml:space="preserve">
+    <value>Выбор границ для расчёта линии. По умолчанию используется максимум каждой свечи.</value>
+  </data>
+  <data name="LeManTrend.Down.Effect" xml:space="preserve">
+    <value>Enable this option to compare the current low with the lower boundaries of all three ranges. Leave it off to compare the current high with the upper boundaries.</value>
+  </data>
+  <data name="LeManTrend.Down.Effect.en" xml:space="preserve">
+    <value>Enable this option to compare the current low with the lower boundaries of all three ranges. Leave it off to compare the current high with the upper boundaries.</value>
+  </data>
+  <data name="LeManTrend.Down.Effect.ru" xml:space="preserve">
+    <value>Включите, чтобы сравнить минимум свечи с нижними границами трёх диапазонов. Оставьте выключенным для сравнения максимума с верхними границами.</value>
+  </data>
 </root>
