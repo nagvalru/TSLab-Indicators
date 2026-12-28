@@ -155,6 +155,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Fractal Efficiency with EMA](Indicators/PFEv3/PFEv3.cs) measures how closely the price follows a straight line and accounts for the direction of the move over the full period. The indicator rounds each reading to the nearest integer and smooths the series with an exponential moving average.
 - [Percentage Price Oscillator (PPO)](Indicators/PPO/PPO.cs) measures the difference between two exponential moving averages as a percentage of the second average. The default periods are 12 and 26 bars.
 - [Price Volume Trend (PVT)](Indicators/PVT/PVT.cs) keeps a running total of each bar’s volume multiplied by the relative change in the closing price. By default, it compares consecutive closes.
+- [Smoothed RSI with Signal Line (QQE)](Indicators/QQE/QQE.cs) returns either Wilder’s Relative Strength Index (RSI) with additional smoothing or a signal line whose offset depends on recent swings in smoothed RSI.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 

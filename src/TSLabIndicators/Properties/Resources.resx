@@ -15504,4 +15504,130 @@
   <data name="PVT.Period.Effect.ru" xml:space="preserve">
     <value>При периоде 5 блок сравнивает текущую цену закрытия с ценой закрытия пять баров назад. Даже на спаде PVT может расти, если текущая цена закрытия всё ещё выше, чем пять баров назад. Для каждого приращения блок берёт объём только текущей свечи.</value>
   </data>
+  <data name="QQE.Name" xml:space="preserve">
+    <value>Smoothed RSI with Signal Line (QQE)</value>
+  </data>
+  <data name="QQE.Name.en" xml:space="preserve">
+    <value>Smoothed RSI with Signal Line (QQE)</value>
+  </data>
+  <data name="QQE.Name.ru" xml:space="preserve">
+    <value>Сглаженный RSI с сигнальной линией (QQE)</value>
+  </data>
+  <data name="QQE.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. By default, the block returns the smoothed Relative Strength Index (RSI). To see when it crosses the signal line, connect a second QQE block to the same series and turn on DrawSignalLine in that block.</value>
+  </data>
+  <data name="QQE.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. By default, the block returns the smoothed Relative Strength Index (RSI). To see when it crosses the signal line, connect a second QQE block to the same series and turn on DrawSignalLine in that block.</value>
+  </data>
+  <data name="QQE.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. По умолчанию блок возвращает сглаженный индекс относительной силы (RSI). Чтобы увидеть, когда он пересекает сигнальную линию, подключите к тому же ряду второй блок QQE и включите в нём настройку DrawSignalLine.</value>
+  </data>
+  <data name="QQE.Formula" xml:space="preserve">
+    <value>The indicator applies an exponential moving average to Wilder’s RSI. An RSI period of N requires N changes in the input series, so the block returns NaN (no value yet) for the first N bars. On the next bar, both lines start at the first RSI reading, which is 50 if the input has stayed flat. To calculate the signal line offset, the indicator takes the absolute change in smoothed RSI over one bar, smooths it twice, and multiplies the result by 4.236. Each of these two smoothing steps gives the latest value a weight of 1/N.</value>
+  </data>
+  <data name="QQE.Formula.en" xml:space="preserve">
+    <value>The indicator applies an exponential moving average to Wilder’s RSI. An RSI period of N requires N changes in the input series, so the block returns NaN (no value yet) for the first N bars. On the next bar, both lines start at the first RSI reading, which is 50 if the input has stayed flat. To calculate the signal line offset, the indicator takes the absolute change in smoothed RSI over one bar, smooths it twice, and multiplies the result by 4.236. Each of these two smoothing steps gives the latest value a weight of 1/N.</value>
+  </data>
+  <data name="QQE.Formula.ru" xml:space="preserve">
+    <value>Индикатор сглаживает RSI Уайлдера с помощью экспоненциальной скользящей средней. При периоде RSI, равном N, для расчёта нужны N изменений входного ряда. Поэтому на первых N барах блок возвращает NaN (значение пока недоступно). На следующем баре обе линии начинаются с первого значения RSI. Если за это время входной ряд не менялся, оно равно 50. Чтобы рассчитать отступ для сигнальной линии, индикатор берёт модуль изменения сглаженного RSI за бар, дважды сглаживает его и умножает результат на 4,236. На каждом этапе сглаживания изменений вес нового значения равен 1/N.</value>
+  </data>
+  <data name="QQE.Meaning" xml:space="preserve">
+    <value>While smoothed RSI stays above the signal line, the indicator subtracts the offset from smoothed RSI and compares the result with the previous signal line value. It uses the higher of the two, so the signal line can hold steady even as smoothed RSI dips. When smoothed RSI falls below the signal line, the indicator adds the offset to smoothed RSI. As long as smoothed RSI stays below the line, the line can only fall or hold steady.</value>
+  </data>
+  <data name="QQE.Meaning.en" xml:space="preserve">
+    <value>While smoothed RSI stays above the signal line, the indicator subtracts the offset from smoothed RSI and compares the result with the previous signal line value. It uses the higher of the two, so the signal line can hold steady even as smoothed RSI dips. When smoothed RSI falls below the signal line, the indicator adds the offset to smoothed RSI. As long as smoothed RSI stays below the line, the line can only fall or hold steady.</value>
+  </data>
+  <data name="QQE.Meaning.ru" xml:space="preserve">
+    <value>Пока сглаженный RSI остаётся выше сигнальной линии, индикатор вычитает из него отступ и сравнивает результат с предыдущим значением сигнальной линии. Он выбирает большее из двух чисел. Поэтому даже при снижении индекса сигнальная линия может остаться на месте. Когда индекс опускается ниже сигнальной линии, индикатор прибавляет к нему отступ. Пока индекс остаётся под линией, она может только снижаться или стоять на месте.</value>
+  </data>
+  <data name="QQE.Plot" xml:space="preserve">
+    <value>Set RSIperiod (the RSI period) and SF (the smoothing period) to the same values in both blocks. Plot both lines in one pane below the price chart. Find a point where smoothed RSI crossed above the signal line but stayed below 50. If you wait for smoothed RSI to rise above 50, discard the signal if it crosses back below the signal line first. This can filter out a brief upswing, but if smoothed RSI keeps rising and clears 50, you get the signal later.</value>
+  </data>
+  <data name="QQE.Plot.en" xml:space="preserve">
+    <value>Set RSIperiod (the RSI period) and SF (the smoothing period) to the same values in both blocks. Plot both lines in one pane below the price chart. Find a point where smoothed RSI crossed above the signal line but stayed below 50. If you wait for smoothed RSI to rise above 50, discard the signal if it crosses back below the signal line first. This can filter out a brief upswing, but if smoothed RSI keeps rising and clears 50, you get the signal later.</value>
+  </data>
+  <data name="QQE.Plot.ru" xml:space="preserve">
+    <value>В обоих блоках задайте одинаковые значения параметров RSIperiod (период RSI) и SF (период сглаживания). Выведите обе линии на одну панель под графиком цены. Найдите участок, где сглаженный RSI пересёк сигнальную линию снизу вверх, но остался ниже 50. Попробуйте дождаться, пока индекс поднимется выше 50. Если раньше он вернётся под сигнальную линию, отбросьте этот сигнал. Так можно отсеять короткий подъём. Если же индекс продолжит расти и превысит 50, вы получите сигнал позже.</value>
+  </data>
+  <data name="QQE.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="QQE.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="QQE.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="QQE.RSIperiod.Description" xml:space="preserve">
+    <value>The period for Wilder’s RSI in bars. Choose an integer from 10 to 30. The default is 14.</value>
+  </data>
+  <data name="QQE.RSIperiod.Description.en" xml:space="preserve">
+    <value>The period for Wilder’s RSI in bars. Choose an integer from 10 to 30. The default is 14.</value>
+  </data>
+  <data name="QQE.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Период RSI Уайлдера в барах. Целое число от 10 до 30, по умолчанию 14.</value>
+  </data>
+  <data name="QQE.RSIperiod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest price change less weight. It also slows the adjustment of the signal line offset.</value>
+  </data>
+  <data name="QQE.RSIperiod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest price change less weight. It also slows the adjustment of the signal line offset.</value>
+  </data>
+  <data name="QQE.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем меньше вес последнего изменения цены и тем медленнее отступ сигнальной линии реагирует на колебания индекса.</value>
+  </data>
+  <data name="QQE.SF.Name" xml:space="preserve">
+    <value>RSI smoothing</value>
+  </data>
+  <data name="QQE.SF.Name.en" xml:space="preserve">
+    <value>RSI smoothing</value>
+  </data>
+  <data name="QQE.SF.Name.ru" xml:space="preserve">
+    <value>Сглаживание RSI</value>
+  </data>
+  <data name="QQE.SF.Description" xml:space="preserve">
+    <value>The period of the exponential moving average applied to RSI. Choose an integer from 1 to 60. The default is 5.</value>
+  </data>
+  <data name="QQE.SF.Description.en" xml:space="preserve">
+    <value>The period of the exponential moving average applied to RSI. Choose an integer from 1 to 60. The default is 5.</value>
+  </data>
+  <data name="QQE.SF.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной скользящей средней, которая сглаживает RSI. Целое число от 1 до 60, по умолчанию 5.</value>
+  </data>
+  <data name="QQE.SF.Effect" xml:space="preserve">
+    <value>At 1, you get RSI without additional smoothing. A longer period dampens short swings and makes smoothed RSI respond more slowly to price reversals.</value>
+  </data>
+  <data name="QQE.SF.Effect.en" xml:space="preserve">
+    <value>At 1, you get RSI without additional smoothing. A longer period dampens short swings and makes smoothed RSI respond more slowly to price reversals.</value>
+  </data>
+  <data name="QQE.SF.Effect.ru" xml:space="preserve">
+    <value>При значении 1 вы получаете RSI без дополнительного сглаживания. Чем длиннее период, тем слабее проявляются короткие колебания и тем медленнее сглаженный RSI реагирует на разворот цены.</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Description" xml:space="preserve">
+    <value>Turn this setting on to get the signal line instead of smoothed RSI. It is off by default.</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Description.en" xml:space="preserve">
+    <value>Turn this setting on to get the signal line instead of smoothed RSI. It is off by default.</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Description.ru" xml:space="preserve">
+    <value>Включите настройку, чтобы получить сигнальную линию вместо сглаженного RSI. По умолчанию настройка выключена.</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Effect" xml:space="preserve">
+    <value>The block returns one series. To compare the two lines, leave this setting off in one block and turn it on in the other.</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Effect.en" xml:space="preserve">
+    <value>The block returns one series. To compare the two lines, leave this setting off in one block and turn it on in the other.</value>
+  </data>
+  <data name="QQE.DrawSignalLine.Effect.ru" xml:space="preserve">
+    <value>Блок возвращает один ряд. Чтобы сравнить обе линии, оставьте настройку выключенной в одном блоке и включите её в другом.</value>
+  </data>
 </root>
