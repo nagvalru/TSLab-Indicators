@@ -16944,4 +16944,103 @@
   <data name="StDevNrm.NormalizationPeriod.Effect.ru" xml:space="preserve">
     <value>Чем длиннее период, тем дольше прежние экстремумы влияют на шкалу. Само стандартное отклонение при этом не меняется.</value>
   </data>
+  <data name="StDevRatio.Name" xml:space="preserve">
+    <value>Standard Deviation Ratio</value>
+  </data>
+  <data name="StDevRatio.Name.en" xml:space="preserve">
+    <value>Standard Deviation Ratio</value>
+  </data>
+  <data name="StDevRatio.Name.ru" xml:space="preserve">
+    <value>Отношение стандартных отклонений</value>
+  </data>
+  <data name="StDevRatio.Description" xml:space="preserve">
+    <value>This indicator compares how much the values in one series vary over two periods. Connect a numeric series such as closing prices to the block. By default, the indicator divides the standard deviation over the last 5 bars by the standard deviation over the last 50 bars. A reading above one means the values vary more over 5 bars than over 50. If all 50 values are identical, the ratio is undefined (NaN).</value>
+  </data>
+  <data name="StDevRatio.Description.en" xml:space="preserve">
+    <value>This indicator compares how much the values in one series vary over two periods. Connect a numeric series such as closing prices to the block. By default, the indicator divides the standard deviation over the last 5 bars by the standard deviation over the last 50 bars. A reading above one means the values vary more over 5 bars than over 50. If all 50 values are identical, the ratio is undefined (NaN).</value>
+  </data>
+  <data name="StDevRatio.Description.ru" xml:space="preserve">
+    <value>Индикатор сравнивает разброс значений одного ряда за два периода. Подключите к блоку числовой ряд, например цены закрытия. По умолчанию индикатор делит стандартное отклонение за последние 5 баров на стандартное отклонение за последние 50 баров. Если отношение выше единицы, разброс за 5 баров больше, чем за 50. Если все значения за 50 баров одинаковы, отношение не определено (NaN).</value>
+  </data>
+  <data name="StDevRatio.Formula" xml:space="preserve">
+    <value>The indicator divides the sample standard deviation over ShortStDevPeriod bars by the sample standard deviation over LongStDevPeriod bars. Both periods include the current bar. For each period, k is the number of values available within that period. When k ≥ 2, the indicator finds the mean of those values, divides the sum of squared deviations from the mean by k − 1, and takes the square root. It treats the standard deviation of a single value as zero. The result is NaN on the first bar and whenever the denominator is zero. If the input is NaN or infinite, the block returns NaN and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="StDevRatio.Formula.en" xml:space="preserve">
+    <value>The indicator divides the sample standard deviation over ShortStDevPeriod bars by the sample standard deviation over LongStDevPeriod bars. Both periods include the current bar. For each period, k is the number of values available within that period. When k ≥ 2, the indicator finds the mean of those values, divides the sum of squared deviations from the mean by k − 1, and takes the square root. It treats the standard deviation of a single value as zero. The result is NaN on the first bar and whenever the denominator is zero. If the input is NaN or infinite, the block returns NaN and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="StDevRatio.Formula.ru" xml:space="preserve">
+    <value>Индикатор делит выборочное стандартное отклонение за ShortStDevPeriod баров на выборочное стандартное отклонение за LongStDevPeriod баров. Оба периода включают текущий бар. Число значений k в каждом расчёте равно заданному периоду или числу доступных баров, если их пока меньше. При k ≥ 2 индикатор находит среднее арифметическое этих значений, делит сумму квадратов отклонений от среднего на k − 1 и извлекает квадратный корень. Для одного значения индикатор принимает стандартное отклонение равным нулю. Если знаменатель равен нулю, в том числе на первом баре, блок возвращает NaN. Если на вход поступает NaN или бесконечность, блок возвращает NaN и со следующего корректного значения начинает расчёт заново.</value>
+  </data>
+  <data name="StDevRatio.Meaning" xml:space="preserve">
+    <value>Equal nonzero standard deviations give a reading of one. If only the numerator is zero, the reading is zero. With the default settings, for example, this happens when the last 5 bars all closed at the same price but some of the last 50 bars closed at a different price. Check the price chart for direction.</value>
+  </data>
+  <data name="StDevRatio.Meaning.en" xml:space="preserve">
+    <value>Equal nonzero standard deviations give a reading of one. If only the numerator is zero, the reading is zero. With the default settings, for example, this happens when the last 5 bars all closed at the same price but some of the last 50 bars closed at a different price. Check the price chart for direction.</value>
+  </data>
+  <data name="StDevRatio.Meaning.ru" xml:space="preserve">
+    <value>При равных ненулевых стандартных отклонениях отношение равно единице. Если нулю равен только числитель, индикатор показывает ноль. Например, при настройках по умолчанию так бывает, когда последние 5 свечей закрылись по одной цене, а среди последних 50 свечей были и другие цены закрытия. Направление движения определяйте по графику цены.</value>
+  </data>
+  <data name="StDevRatio.Plot" xml:space="preserve">
+    <value>Plot the indicator below the candles. During a sharp decline, the 50-bar standard deviation can rise above the 5-bar standard deviation. With the default settings, the line then drops below one even if the price keeps falling.</value>
+  </data>
+  <data name="StDevRatio.Plot.en" xml:space="preserve">
+    <value>Plot the indicator below the candles. During a sharp decline, the 50-bar standard deviation can rise above the 5-bar standard deviation. With the default settings, the line then drops below one even if the price keeps falling.</value>
+  </data>
+  <data name="StDevRatio.Plot.ru" xml:space="preserve">
+    <value>Выведите линию индикатора под свечами. При резком падении цены разброс за 50 баров может вырасти настолько, что превысит разброс за 5 баров. Тогда при настройках по умолчанию линия опустится ниже единицы, даже если цена продолжает снижаться.</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Name" xml:space="preserve">
+    <value>Numerator period</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Name.en" xml:space="preserve">
+    <value>Numerator period</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Name.ru" xml:space="preserve">
+    <value>Период числителя</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the standard deviation in the numerator. Range 1 to 30. Default 5.</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the standard deviation in the numerator. Range 1 to 30. Default 5.</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта стандартного отклонения в числителе. От 1 до 30, по умолчанию 5.</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Effect" xml:space="preserve">
+    <value>The shorter the period, the sooner older values drop out of the calculation. With a period of 1, the numerator is always zero.</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Effect.en" xml:space="preserve">
+    <value>The shorter the period, the sooner older values drop out of the calculation. With a period of 1, the numerator is always zero.</value>
+  </data>
+  <data name="StDevRatio.ShortStDevPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше старые значения выходят из расчёта. При периоде 1 числитель всегда равен нулю.</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Name" xml:space="preserve">
+    <value>Denominator period</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Name.en" xml:space="preserve">
+    <value>Denominator period</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Name.ru" xml:space="preserve">
+    <value>Период знаменателя</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the standard deviation in the denominator. Range 10 to 100. Default 50.</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the standard deviation in the denominator. Range 10 to 100. Default 50.</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта стандартного отклонения в знаменателе. От 10 до 100, по умолчанию 50.</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Effect" xml:space="preserve">
+    <value>A longer period keeps prices from before a sharp move in the calculation for more bars. The order of division stays the same even if you set this period shorter than the numerator period.</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period keeps prices from before a sharp move in the calculation for more bars. The order of division stays the same even if you set this period shorter than the numerator period.</value>
+  </data>
+  <data name="StDevRatio.LongStDevPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше индикатор учитывает цены, которые были на рынке до резкого движения. Даже если вы зададите здесь меньше баров, чем для числителя, блок сохранит порядок деления.</value>
+  </data>
 </root>
