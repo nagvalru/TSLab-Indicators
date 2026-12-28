@@ -16620,4 +16620,157 @@
   <data name="SGMAR.Output.Effect.ru" xml:space="preserve">
     <value>Если вы выбрали 2, на пересечении средних разность меняет знак. Когда значения средних совпадают, разность равна нулю.</value>
   </data>
+  <data name="ShaffTrend.Name" xml:space="preserve">
+    <value>Schaff Trend Cycle (STC)</value>
+  </data>
+  <data name="ShaffTrend.Name.en" xml:space="preserve">
+    <value>Schaff Trend Cycle (STC)</value>
+  </data>
+  <data name="ShaffTrend.Name.ru" xml:space="preserve">
+    <value>Цикл тренда Шаффа (STC)</value>
+  </data>
+  <data name="ShaffTrend.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates two exponential moving averages (EMAs), one fast and one slow. STC tracks how the spread between them moves within its recent range on a scale of 0 to 100.</value>
+  </data>
+  <data name="ShaffTrend.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates two exponential moving averages (EMAs), one fast and one slow. STC tracks how the spread between them moves within its recent range on a scale of 0 to 100.</value>
+  </data>
+  <data name="ShaffTrend.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок рассчитывает две экспоненциальные скользящие средние (EMA) — быструю и медленную. На шкале от 0 до 100 STC показывает, как меняется разность между ними в пределах недавнего диапазона.</value>
+  </data>
+  <data name="ShaffTrend.Formula" xml:space="preserve">
+    <value>Both EMAs start at the first input value. The block subtracts the slow EMA from the fast EMA and applies exponential smoothing to the spread using CDPeriod. A setting of 1 leaves the spread unchanged. The block finds the minimum and maximum of the resulting series over the last STCPeriod bars. It expresses the current value’s position in that range as a percentage using 100 × (value − minimum) / (maximum − minimum). If the limits are equal, it keeps the previous unsmoothed percentage, initially zero. It averages the current percentage with the previous smoothed value. It then finds the range of this new series, calculates the percentage and smooths it the same way. Until the window fills, the block uses all available bars. If an input is missing, the block returns NaN and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="ShaffTrend.Formula.en" xml:space="preserve">
+    <value>Both EMAs start at the first input value. The block subtracts the slow EMA from the fast EMA and applies exponential smoothing to the spread using CDPeriod. A setting of 1 leaves the spread unchanged. The block finds the minimum and maximum of the resulting series over the last STCPeriod bars. It expresses the current value’s position in that range as a percentage using 100 × (value − minimum) / (maximum − minimum). If the limits are equal, it keeps the previous unsmoothed percentage, initially zero. It averages the current percentage with the previous smoothed value. It then finds the range of this new series, calculates the percentage and smooths it the same way. Until the window fills, the block uses all available bars. If an input is missing, the block returns NaN and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="ShaffTrend.Formula.ru" xml:space="preserve">
+    <value>Начальное значение обеих EMA равно первому значению ряда. Блок вычитает медленную EMA из быстрой и экспоненциально сглаживает разность с периодом CDPeriod. При CDPeriod = 1 разность остаётся без изменений. Затем блок находит минимум и максимум полученного ряда за последние STCPeriod баров. Положение текущего значения в этом диапазоне он выражает в процентах по формуле 100 × (значение − минимум) / (максимум − минимум). Если границы совпадают, блок берёт предыдущую долю до сглаживания. В начале она равна нулю. Блок усредняет текущую долю и предыдущий сглаженный результат. Для полученного ряда он заново находит границы, рассчитывает долю и так же её сглаживает. Пока баров меньше, чем задано в STCPeriod, блок использует все доступные бары. При пропуске блок возвращает NaN и со следующего допустимого значения начинает расчёт заново.</value>
+  </data>
+  <data name="ShaffTrend.Meaning" xml:space="preserve">
+    <value>After a price drop, the fast EMA can still be below the slow EMA as the gap narrows. The spread rises and can reach the top of its recent range while still negative. That’s why STC can climb above 75 well before the fast EMA crosses above the slow EMA.</value>
+  </data>
+  <data name="ShaffTrend.Meaning.en" xml:space="preserve">
+    <value>After a price drop, the fast EMA can still be below the slow EMA as the gap narrows. The spread rises and can reach the top of its recent range while still negative. That’s why STC can climb above 75 well before the fast EMA crosses above the slow EMA.</value>
+  </data>
+  <data name="ShaffTrend.Meaning.ru" xml:space="preserve">
+    <value>После падения цены быстрая EMA может оставаться ниже медленной, хотя разрыв между ними уже сокращается. Разность при этом растёт и может достичь максимума за последние несколько баров, оставаясь отрицательной. Поэтому STC может подняться выше 75 задолго до пересечения линий EMA.</value>
+  </data>
+  <data name="ShaffTrend.Plot" xml:space="preserve">
+    <value>Plot STC in a separate pane below the price chart. Add horizontal lines at 25 and 75. When STC crosses above 25, mark the high of that bar. See whether a later bar closes above that high before STC drops back below 25.</value>
+  </data>
+  <data name="ShaffTrend.Plot.en" xml:space="preserve">
+    <value>Plot STC in a separate pane below the price chart. Add horizontal lines at 25 and 75. When STC crosses above 25, mark the high of that bar. See whether a later bar closes above that high before STC drops back below 25.</value>
+  </data>
+  <data name="ShaffTrend.Plot.ru" xml:space="preserve">
+    <value>Выведите STC на отдельную панель под графиком цены. Добавьте горизонтальные линии на уровнях 25 и 75. Когда STC пересечёт уровень 25 снизу вверх, отметьте максимум этой свечи. Посмотрите, закроется ли одна из следующих свечей выше этой отметки, прежде чем STC вернётся под 25.</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Name" xml:space="preserve">
+    <value>Fast EMA period</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Name.en" xml:space="preserve">
+    <value>Fast EMA period</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Name.ru" xml:space="preserve">
+    <value>Период быстрой EMA</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Description" xml:space="preserve">
+    <value>FastMAPeriod sets the fast EMA period from 5 to 100 bars. The default is 23.</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Description.en" xml:space="preserve">
+    <value>FastMAPeriod sets the fast EMA period from 5 to 100 bars. The default is 23.</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Description.ru" xml:space="preserve">
+    <value>FastMAPeriod задаёт период быстрой EMA от 5 до 100 баров. По умолчанию 23.</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Effect" xml:space="preserve">
+    <value>A shorter period makes this average respond faster to price changes.</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period makes this average respond faster to price changes.</value>
+  </data>
+  <data name="ShaffTrend.FastMAPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем меньше период, тем быстрее эта EMA реагирует на изменение цены.</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Name" xml:space="preserve">
+    <value>Slow EMA period</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Name.en" xml:space="preserve">
+    <value>Slow EMA period</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Name.ru" xml:space="preserve">
+    <value>Период медленной EMA</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Description" xml:space="preserve">
+    <value>SlowMAPeriod sets the slow EMA period from 20 to 200 bars. The default is 50.</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Description.en" xml:space="preserve">
+    <value>SlowMAPeriod sets the slow EMA period from 20 to 200 bars. The default is 50.</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Description.ru" xml:space="preserve">
+    <value>SlowMAPeriod задаёт период медленной EMA от 20 до 200 баров. По умолчанию 50.</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Effect" xml:space="preserve">
+    <value>If both periods are equal, the averages coincide and STC stays at zero. If the slow EMA has the shorter period, it responds faster to price changes.</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Effect.en" xml:space="preserve">
+    <value>If both periods are equal, the averages coincide and STC stays at zero. If the slow EMA has the shorter period, it responds faster to price changes.</value>
+  </data>
+  <data name="ShaffTrend.SlowMAPeriod.Effect.ru" xml:space="preserve">
+    <value>При одинаковых периодах обе EMA совпадают и STC равен нулю. Если у медленной EMA период короче, чем у быстрой, медленная EMA будет быстрее реагировать на изменение цены.</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Name" xml:space="preserve">
+    <value>Spread smoothing</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Name.en" xml:space="preserve">
+    <value>Spread smoothing</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Name.ru" xml:space="preserve">
+    <value>Сглаживание разности</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Description" xml:space="preserve">
+    <value>CDPeriod sets the exponential smoothing period for the spread between the EMAs, from 1 to 25 bars. The default is 1.</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Description.en" xml:space="preserve">
+    <value>CDPeriod sets the exponential smoothing period for the spread between the EMAs, from 1 to 25 bars. The default is 1.</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Description.ru" xml:space="preserve">
+    <value>CDPeriod задаёт период экспоненциального сглаживания разности EMA от 1 до 25 баров. По умолчанию 1.</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Effect" xml:space="preserve">
+    <value>At 1, the block uses the spread as is. Increase the period to reduce the effect of brief spikes before STC is calculated.</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Effect.en" xml:space="preserve">
+    <value>At 1, the block uses the spread as is. Increase the period to reduce the effect of brief spikes before STC is calculated.</value>
+  </data>
+  <data name="ShaffTrend.CDPeriod.Effect.ru" xml:space="preserve">
+    <value>При 1 блок использует саму разность. Увеличьте период, чтобы ослабить влияние кратких скачков перед расчётом STC.</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Name" xml:space="preserve">
+    <value>Cycle period</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Name.en" xml:space="preserve">
+    <value>Cycle period</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Name.ru" xml:space="preserve">
+    <value>Период цикла</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Description" xml:space="preserve">
+    <value>STCPeriod sets the number of bars used to find the high and low at both stages. The range is 5 to 30 and the default is 10.</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Description.en" xml:space="preserve">
+    <value>STCPeriod sets the number of bars used to find the high and low at both stages. The range is 5 to 30 and the default is 10.</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Description.ru" xml:space="preserve">
+    <value>STCPeriod задаёт число баров для поиска минимума и максимума на каждом из двух этапов. Диапазон от 5 до 30, по умолчанию 10.</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Effect" xml:space="preserve">
+    <value>Increasing the period lets earlier highs and lows influence STC for longer.</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period lets earlier highs and lows influence STC for longer.</value>
+  </data>
+  <data name="ShaffTrend.STCPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде прежние максимумы и минимумы дольше влияют на показания.</value>
+  </data>
 </root>
