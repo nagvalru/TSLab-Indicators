@@ -14550,4 +14550,103 @@
   <data name="MFI_Williams_max.Period.Effect.ru" xml:space="preserve">
     <value>При периоде 1 блок делит размах каждой свечи на её объём. Чем больше период, тем дольше свеча с большим объёмом может влиять на индекс.</value>
   </data>
+  <data name="MomentumAnchored.Name" xml:space="preserve">
+    <value>Anchored Momentum</value>
+  </data>
+  <data name="MomentumAnchored.Name.en" xml:space="preserve">
+    <value>Anchored Momentum</value>
+  </data>
+  <data name="MomentumAnchored.Name.ru" xml:space="preserve">
+    <value>Моментум с опорной средней</value>
+  </data>
+  <data name="MomentumAnchored.Description" xml:space="preserve">
+    <value>Shows how far the price is above or below a simple moving average, expressed as a percentage of that average. You can smooth the price before the comparison. The block accepts any numeric series.</value>
+  </data>
+  <data name="MomentumAnchored.Description.en" xml:space="preserve">
+    <value>Shows how far the price is above or below a simple moving average, expressed as a percentage of that average. You can smooth the price before the comparison. The block accepts any numeric series.</value>
+  </data>
+  <data name="MomentumAnchored.Description.ru" xml:space="preserve">
+    <value>Показывает, на сколько процентов цена отклоняется от простой скользящей средней. Перед сравнением цену можно сгладить. К блоку можно подключить любой числовой ряд.</value>
+  </data>
+  <data name="MomentumAnchored.Formula" xml:space="preserve">
+    <value>For a momentum period of N, the reference is the simple moving average of the original input over the last 2N + 1 bars, including the current bar. The block divides the current input by this average, subtracts 1, and multiplies the result by 100. With smoothing enabled, the numerator is the exponential moving average of the same input series. The block returns NaN until it has 2N + 1 consecutive values or if the reference average is zero. The calculation restarts after a gap.</value>
+  </data>
+  <data name="MomentumAnchored.Formula.en" xml:space="preserve">
+    <value>For a momentum period of N, the reference is the simple moving average of the original input over the last 2N + 1 bars, including the current bar. The block divides the current input by this average, subtracts 1, and multiplies the result by 100. With smoothing enabled, the numerator is the exponential moving average of the same input series. The block returns NaN until it has 2N + 1 consecutive values or if the reference average is zero. The calculation restarts after a gap.</value>
+  </data>
+  <data name="MomentumAnchored.Formula.ru" xml:space="preserve">
+    <value>Пусть N — период моментума. Опорой служит простая скользящая средняя исходного ряда за последние 2N + 1 баров, включая текущий. Блок делит текущее значение ряда на эту среднюю, вычитает 1 и умножает результат на 100. Если вы включите сглаживание, в числителе будет экспоненциальная скользящая средняя того же ряда. Блок возвращает NaN, пока в ряду нет 2N + 1 значений подряд, а также при нулевой опорной средней. После пропуска расчёт начинается заново.</value>
+  </data>
+  <data name="MomentumAnchored.Meaning" xml:space="preserve">
+    <value>With smoothing off and a positive reference average, momentum crosses above zero when the price crosses above that average. With smoothing enabled, the smoothed price must cross above the same average. A brief rise may produce no signal, and a sustained rise may trigger a later signal.</value>
+  </data>
+  <data name="MomentumAnchored.Meaning.en" xml:space="preserve">
+    <value>With smoothing off and a positive reference average, momentum crosses above zero when the price crosses above that average. With smoothing enabled, the smoothed price must cross above the same average. A brief rise may produce no signal, and a sustained rise may trigger a later signal.</value>
+  </data>
+  <data name="MomentumAnchored.Meaning.ru" xml:space="preserve">
+    <value>Если опорная средняя положительна, переход моментума через ноль снизу вверх указывает на пересечение линии опорной средней. Без сглаживания её пересекает снизу вверх сама цена, со сглаживанием — сглаженная цена. Поэтому при кратком подъёме сигнал может не появиться, а при продолжительном — запоздать.</value>
+  </data>
+  <data name="MomentumAnchored.Plot" xml:space="preserve">
+    <value>Connect the closing price to the block and plot momentum in a separate chart pane with a zero line.</value>
+  </data>
+  <data name="MomentumAnchored.Plot.en" xml:space="preserve">
+    <value>Connect the closing price to the block and plot momentum in a separate chart pane with a zero line.</value>
+  </data>
+  <data name="MomentumAnchored.Plot.ru" xml:space="preserve">
+    <value>Подключите к блоку цену закрытия и выведите линию моментума на отдельную панель графика с нулевой линией.</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Name" xml:space="preserve">
+    <value>Momentum period</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Name.en" xml:space="preserve">
+    <value>Momentum period</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Name.ru" xml:space="preserve">
+    <value>Период моментума</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Description" xml:space="preserve">
+    <value>Specifies how many bars back the midpoint of the simple moving average window falls. The default is 11.</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Description.en" xml:space="preserve">
+    <value>Specifies how many bars back the midpoint of the simple moving average window falls. The default is 11.</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Description.ru" xml:space="preserve">
+    <value>Указывает, сколько баров назад находится середина периода расчёта опорной средней. По умолчанию 11.</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Effect" xml:space="preserve">
+    <value>A period of 11 gives a 23-bar simple moving average. Increasing the period by one adds two earlier bars to the window.</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Effect.en" xml:space="preserve">
+    <value>A period of 11 gives a 23-bar simple moving average. Increasing the period by one adds two earlier bars to the window.</value>
+  </data>
+  <data name="MomentumAnchored.MomPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 11 блок усредняет значения за последние 23 бара. Если увеличить период на единицу, в расчёт войдут ещё два более ранних бара.</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Description" xml:space="preserve">
+    <value>Period of the exponential moving average in the numerator. The default is 6.</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average in the numerator. The default is 6.</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной скользящей средней в числителе. По умолчанию 6.</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Effect" xml:space="preserve">
+    <value>At 0 or 1, the block uses the input directly. A longer period makes the average respond more slowly to price changes.</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Effect.en" xml:space="preserve">
+    <value>At 0 or 1, the block uses the input directly. A longer period makes the average respond more slowly to price changes.</value>
+  </data>
+  <data name="MomentumAnchored.Smooth.Effect.ru" xml:space="preserve">
+    <value>При 0 или 1 блок использует входное значение без сглаживания. Чем больше период сглаживания, тем медленнее экспоненциальная скользящая средняя реагирует на изменения цены.</value>
+  </data>
 </root>

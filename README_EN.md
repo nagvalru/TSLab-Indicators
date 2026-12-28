@@ -144,6 +144,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Three Ranges (LeManTrend)](Indicators/LeManTrend/LeManTrend.cs) compares the current high or low with the boundaries of three price ranges. Use two blocks to see whether bars tend toward the tops or bottoms of the ranges.
 - [Direct and Inverse RSI (MARSICD)](Indicators/MARSICD/MARSICD.cs) compares the weighted averages of the direct and inverse RSI. It can return their difference or a crossover signal.
 - [Williams Market Facilitation Index](Indicators/MFI_Williams_max/MFI_Williams_max.cs) divides the price range by the highest single-bar volume over the same period. A period of 1 gives the original indicator.
+- [Anchored Momentum](Indicators/MomentumAnchored/MomentumAnchored.cs) measures the percentage deviation of price from a simple moving average. You can smooth the price before comparing it with the average.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
