@@ -16449,4 +16449,49 @@
   <data name="RWI.postSmooth.Effect.ru" xml:space="preserve">
     <value>Если вы включите сглаживание, первые postSmooth + 60 значений индекса останутся без изменений. При postSmooth = 5 сглаживание начнётся с 66-го значения. Обычно оно уменьшает высоту резких пиков.</value>
   </data>
+  <data name="Sadukey.Name" xml:space="preserve">
+    <value>Sadukey Trend Direction</value>
+  </data>
+  <data name="Sadukey.Name.en" xml:space="preserve">
+    <value>Sadukey Trend Direction</value>
+  </data>
+  <data name="Sadukey.Name.ru" xml:space="preserve">
+    <value>Направление движения (Sadukey)</value>
+  </data>
+  <data name="Sadukey.Description" xml:space="preserve">
+    <value>Connect an instrument. The indicator calculates a weighted sum of open-to-close price changes for the last 66 candles. It returns +1 if the sum is positive, −1 if it is negative, and 0 if it is zero.</value>
+  </data>
+  <data name="Sadukey.Description.en" xml:space="preserve">
+    <value>Connect an instrument. The indicator calculates a weighted sum of open-to-close price changes for the last 66 candles. It returns +1 if the sum is positive, −1 if it is negative, and 0 if it is zero.</value>
+  </data>
+  <data name="Sadukey.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Индикатор вычисляет взвешенную сумму изменений цены от открытия до закрытия каждой из последних 66 свечей. Если сумма положительна, индикатор показывает +1, если отрицательна — −1, если равна нулю — 0.</value>
+  </data>
+  <data name="Sadukey.Formula" xml:space="preserve">
+    <value>For each of the 66 candles, the indicator subtracts the open from the close and multiplies the difference by a weight that depends on the candle’s age. When the weight is negative, a gain reduces the sum and a loss increases it. The indicator can therefore show −1 even if the price rose over the 66 candles. The block returns NaN for the first 65 candles because it needs all 66 to calculate the sum.</value>
+  </data>
+  <data name="Sadukey.Formula.en" xml:space="preserve">
+    <value>For each of the 66 candles, the indicator subtracts the open from the close and multiplies the difference by a weight that depends on the candle’s age. When the weight is negative, a gain reduces the sum and a loss increases it. The indicator can therefore show −1 even if the price rose over the 66 candles. The block returns NaN for the first 65 candles because it needs all 66 to calculate the sum.</value>
+  </data>
+  <data name="Sadukey.Formula.ru" xml:space="preserve">
+    <value>Для каждой из 66 свечей индикатор вычитает цену открытия из цены закрытия и умножает разность на вес свечи. Вес зависит от того, сколько свечей появилось после неё. При отрицательном весе рост цены уменьшает сумму, а снижение увеличивает её. Поэтому даже при росте цены за 66 свечей индикатор может показать −1. На первых 65 свечах данных для расчёта ещё недостаточно, и блок возвращает NaN.</value>
+  </data>
+  <data name="Sadukey.Meaning" xml:space="preserve">
+    <value>Whether the sum is barely above zero or strongly positive, the indicator shows +1. Waiting for two consecutive closes with a reading of +1 filters out signals that last just one candle, but the price may rise substantially while you wait.</value>
+  </data>
+  <data name="Sadukey.Meaning.en" xml:space="preserve">
+    <value>Whether the sum is barely above zero or strongly positive, the indicator shows +1. Waiting for two consecutive closes with a reading of +1 filters out signals that last just one candle, but the price may rise substantially while you wait.</value>
+  </data>
+  <data name="Sadukey.Meaning.ru" xml:space="preserve">
+    <value>Индикатор показывает +1 и при сумме чуть выше нуля, и при большой положительной сумме. Если вы дождётесь двух закрытий подряд с показанием +1, то пропустите сигналы, которые длятся всего одну свечу. За время ожидания цена может заметно вырасти.</value>
+  </data>
+  <data name="Sadukey.Plot" xml:space="preserve">
+    <value>Plot the indicator in a separate pane below the price chart. Find a switch from −1 to +1 and follow the price while the line stays at +1.</value>
+  </data>
+  <data name="Sadukey.Plot.en" xml:space="preserve">
+    <value>Plot the indicator in a separate pane below the price chart. Find a switch from −1 to +1 and follow the price while the line stays at +1.</value>
+  </data>
+  <data name="Sadukey.Plot.ru" xml:space="preserve">
+    <value>Выведите индикатор на отдельную панель под графиком цены. Найдите переход с −1 на +1 и посмотрите, как меняется цена, пока линия остаётся на +1.</value>
+  </data>
 </root>
