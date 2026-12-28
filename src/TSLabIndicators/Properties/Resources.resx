@@ -12453,4 +12453,103 @@
   <data name="CrsOscillator.SignalLine.Effect.ru" xml:space="preserve">
     <value>Включите, чтобы получить сигнальную линию вместо основной.</value>
   </data>
+  <data name="DeMarker.Name" xml:space="preserve">
+    <value>DeMarker Oscillator</value>
+  </data>
+  <data name="DeMarker.Name.en" xml:space="preserve">
+    <value>DeMarker Oscillator</value>
+  </data>
+  <data name="DeMarker.Name.ru" xml:space="preserve">
+    <value>Осциллятор Демарка (DeMarker)</value>
+  </data>
+  <data name="DeMarker.Description" xml:space="preserve">
+    <value>DeMarker compares each bar with the previous one. It measures how much the high rose and how much the low fell. If a bar has both a higher high and a lower low, both changes count.</value>
+  </data>
+  <data name="DeMarker.Description.en" xml:space="preserve">
+    <value>DeMarker compares each bar with the previous one. It measures how much the high rose and how much the low fell. If a bar has both a higher high and a lower low, both changes count.</value>
+  </data>
+  <data name="DeMarker.Description.ru" xml:space="preserve">
+    <value>Индикатор сравнивает каждую свечу с предыдущей. Он учитывает, насколько вырос максимум и насколько снизился минимум. Если на одной свече максимум стал выше, а минимум ниже, в расчёт попадут оба изменения.</value>
+  </data>
+  <data name="DeMarker.Formula" xml:space="preserve">
+    <value>DeMarker adds up increases in highs and decreases in lows separately over the selected period. It divides the total increase by the combined magnitude of the increases and decreases. If both totals are zero, the reading before smoothing is 0.5. With a period of 15, the first reading appears on bar 16.</value>
+  </data>
+  <data name="DeMarker.Formula.en" xml:space="preserve">
+    <value>DeMarker adds up increases in highs and decreases in lows separately over the selected period. It divides the total increase by the combined magnitude of the increases and decreases. If both totals are zero, the reading before smoothing is 0.5. With a period of 15, the first reading appears on bar 16.</value>
+  </data>
+  <data name="DeMarker.Formula.ru" xml:space="preserve">
+    <value>За выбранный период индикатор отдельно суммирует повышения максимумов и снижения минимумов. Сумму повышений он делит на общую величину всех учтённых изменений. Если обе суммы равны нулю, до сглаживания индикатор показывает 0,5. При периоде 15 первое значение появляется на 16-й свече.</value>
+  </data>
+  <data name="DeMarker.Meaning" xml:space="preserve">
+    <value>Without smoothing, readings range from 0 to 1. A reading of 0.7 means that increases in highs account for 70% of the total movement DeMarker measures. During a sustained advance, the line can stay above that level for a long time.</value>
+  </data>
+  <data name="DeMarker.Meaning.en" xml:space="preserve">
+    <value>Without smoothing, readings range from 0 to 1. A reading of 0.7 means that increases in highs account for 70% of the total movement DeMarker measures. During a sustained advance, the line can stay above that level for a long time.</value>
+  </data>
+  <data name="DeMarker.Meaning.ru" xml:space="preserve">
+    <value>Без сглаживания показания лежат в пределах от 0 до 1. Значение 0,7 означает, что на рост максимумов приходится 70 % общей величины учтённых изменений. При устойчивом росте цены линия может долго оставаться выше этого уровня.</value>
+  </data>
+  <data name="DeMarker.Plot" xml:space="preserve">
+    <value>Connect the instrument source and plot DeMarker below the price chart. When the line crosses above 0.7, check whether price continues to make new highs while the line stays above that level.</value>
+  </data>
+  <data name="DeMarker.Plot.en" xml:space="preserve">
+    <value>Connect the instrument source and plot DeMarker below the price chart. When the line crosses above 0.7, check whether price continues to make new highs while the line stays above that level.</value>
+  </data>
+  <data name="DeMarker.Plot.ru" xml:space="preserve">
+    <value>Подключите источник инструмента и выведите линию индикатора под графиком цены. Когда линия поднимется выше 0,7, проследите, продолжает ли цена обновлять максимумы, пока линия остаётся выше этого уровня.</value>
+  </data>
+  <data name="DeMarker.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DeMarker.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DeMarker.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="DeMarker.Period.Description" xml:space="preserve">
+    <value>Number of consecutive bar pairs to compare. The default is 15.</value>
+  </data>
+  <data name="DeMarker.Period.Description.en" xml:space="preserve">
+    <value>Number of consecutive bar pairs to compare. The default is 15.</value>
+  </data>
+  <data name="DeMarker.Period.Description.ru" xml:space="preserve">
+    <value>Число сравнений соседних свечей. По умолчанию 15.</value>
+  </data>
+  <data name="DeMarker.Period.Effect" xml:space="preserve">
+    <value>With a shorter period, a large increase in the high or decrease in the low drops out of the calculation sooner.</value>
+  </data>
+  <data name="DeMarker.Period.Effect.en" xml:space="preserve">
+    <value>With a shorter period, a large increase in the high or decrease in the low drops out of the calculation sooner.</value>
+  </data>
+  <data name="DeMarker.Period.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше резкое повышение максимума или снижение минимума перестаёт влиять на расчёт.</value>
+  </data>
+  <data name="DeMarker.postSmooth.Name" xml:space="preserve">
+    <value>JMA smoothing</value>
+  </data>
+  <data name="DeMarker.postSmooth.Name.en" xml:space="preserve">
+    <value>JMA smoothing</value>
+  </data>
+  <data name="DeMarker.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание JMA</value>
+  </data>
+  <data name="DeMarker.postSmooth.Description" xml:space="preserve">
+    <value>The period of the JMA adaptive moving average. The default is 0, which turns smoothing off.</value>
+  </data>
+  <data name="DeMarker.postSmooth.Description.en" xml:space="preserve">
+    <value>The period of the JMA adaptive moving average. The default is 0, which turns smoothing off.</value>
+  </data>
+  <data name="DeMarker.postSmooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной скользящей средней JMA. По умолчанию он равен 0, и сглаживание выключено.</value>
+  </data>
+  <data name="DeMarker.postSmooth.Effect" xml:space="preserve">
+    <value>When smoothing is on, JMA leaves the first 60 readings unchanged, plus one more for each bar in the JMA period. For example, a period of 7 leaves the first 67 readings unchanged. After that, the smoothed line can fall below 0 or rise above 1.</value>
+  </data>
+  <data name="DeMarker.postSmooth.Effect.en" xml:space="preserve">
+    <value>When smoothing is on, JMA leaves the first 60 readings unchanged, plus one more for each bar in the JMA period. For example, a period of 7 leaves the first 67 readings unchanged. After that, the smoothed line can fall below 0 or rise above 1.</value>
+  </data>
+  <data name="DeMarker.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Если включить сглаживание, JMA оставит без изменений первые 60 показаний и ещё по одному за каждый бар периода JMA. Например, при периоде 7 это 60 + 7 = 67 показаний. Затем сглаженная линия может опускаться ниже 0 или подниматься выше 1.</value>
+  </data>
 </root>

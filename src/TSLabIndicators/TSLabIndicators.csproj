@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.133.0.0</FileVersion>
-    <Version>1.133.0</Version>
+    <FileVersion>1.134.0.0</FileVersion>
+    <Version>1.134.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -118,6 +118,7 @@
     <Compile Include="..\..\Indicators\Camarilla\Camarilla.cs" />
     <Compile Include="..\..\Indicators\ChoppyMarketIndex\ChoppyMarketIndex.cs" />
     <Compile Include="..\..\Indicators\CrsOscillator\CrsOscillator.cs" />
+    <Compile Include="..\..\Indicators\DeMarker\DeMarker.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
