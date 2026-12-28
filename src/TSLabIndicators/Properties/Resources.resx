@@ -17592,4 +17592,103 @@
   <data name="TrueSI.Second_S.Effect.ru" xml:space="preserve">
     <value>Вторая EMA сглаживает значения первой EMA. Увеличьте период второго сглаживания, чтобы уменьшить вес последнего значения первой EMA.</value>
   </data>
+  <data name="TSI.Name" xml:space="preserve">
+    <value>Average of Interval Highs</value>
+  </data>
+  <data name="TSI.Name.en" xml:space="preserve">
+    <value>Average of Interval Highs</value>
+  </data>
+  <data name="TSI.Name.ru" xml:space="preserve">
+    <value>Среднее максимумов по интервалам</value>
+  </data>
+  <data name="TSI.Description" xml:space="preserve">
+    <value>The indicator divides recent bars into intervals and finds the highest price in each interval. The line on the chart shows the average of those highs.</value>
+  </data>
+  <data name="TSI.Description.en" xml:space="preserve">
+    <value>The indicator divides recent bars into intervals and finds the highest price in each interval. The line on the chart shows the average of those highs.</value>
+  </data>
+  <data name="TSI.Description.ru" xml:space="preserve">
+    <value>Индикатор делит последние бары на интервалы и находит самую высокую цену в каждом из них. Линия на графике показывает среднее арифметическое этих максимумов.</value>
+  </data>
+  <data name="TSI.Formula" xml:space="preserve">
+    <value>By default, the indicator counts back 10 intervals of 6 bars each, starting with the current bar. Each bar belongs to just one interval. At the start of the series, the indicator uses the earliest interval even if it is incomplete. If a bar’s high is missing, the block returns NaN (not a number) as long as that bar remains in the calculation.</value>
+  </data>
+  <data name="TSI.Formula.en" xml:space="preserve">
+    <value>By default, the indicator counts back 10 intervals of 6 bars each, starting with the current bar. Each bar belongs to just one interval. At the start of the series, the indicator uses the earliest interval even if it is incomplete. If a bar’s high is missing, the block returns NaN (not a number) as long as that bar remains in the calculation.</value>
+  </data>
+  <data name="TSI.Formula.ru" xml:space="preserve">
+    <value>По умолчанию индикатор отсчитывает от текущего бара назад 10 интервалов по 6 баров. Каждый бар входит только в один интервал. В начале истории индикатор учитывает и самый ранний интервал, даже если он неполный. Если у бара нет значения High (максимальной цены), блок выдаёт NaN (нет значения), пока этот бар участвует в расчёте.</value>
+  </data>
+  <data name="TSI.Meaning" xml:space="preserve">
+    <value>A bar can close above the line well before the price breaks above the previous high. This can help you spot a rally early, but a brief bounce can also take the close above the line. To check for a breakout, compare the close with the highest price over the preceding bars. With the default settings, use the previous 60 bars, excluding the current one.</value>
+  </data>
+  <data name="TSI.Meaning.en" xml:space="preserve">
+    <value>A bar can close above the line well before the price breaks above the previous high. This can help you spot a rally early, but a brief bounce can also take the close above the line. To check for a breakout, compare the close with the highest price over the preceding bars. With the default settings, use the previous 60 bars, excluding the current one.</value>
+  </data>
+  <data name="TSI.Meaning.ru" xml:space="preserve">
+    <value>Свеча может закрыться выше линии задолго до того, как цена превысит предыдущий максимум. Это помогает раньше заметить подъём, но такое закрытие возможно и при коротком отскоке. Если вы ждёте пробоя, сравните цену закрытия с максимумом за предыдущие бары. При настройках по умолчанию для такого сравнения возьмите 60 баров без текущего.</value>
+  </data>
+  <data name="TSI.Plot" xml:space="preserve">
+    <value>Connect a security and plot the result on the price chart. Each new bar shifts all interval boundaries forward by one bar. The line can move even if the price makes no new high.</value>
+  </data>
+  <data name="TSI.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the result on the price chart. Each new bar shifts all interval boundaries forward by one bar. The line can move even if the price makes no new high.</value>
+  </data>
+  <data name="TSI.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат на график цены. С каждым новым баром границы всех интервалов сдвигаются на один бар. Из-за этого линия может измениться, даже если цена не обновила максимум.</value>
+  </data>
+  <data name="TSI.IntervalCount.Name" xml:space="preserve">
+    <value>Number of intervals</value>
+  </data>
+  <data name="TSI.IntervalCount.Name.en" xml:space="preserve">
+    <value>Number of intervals</value>
+  </data>
+  <data name="TSI.IntervalCount.Name.ru" xml:space="preserve">
+    <value>Число интервалов</value>
+  </data>
+  <data name="TSI.IntervalCount.Description" xml:space="preserve">
+    <value>Choose 2 to 20 intervals. The default is 10 and the optimization step is 2.</value>
+  </data>
+  <data name="TSI.IntervalCount.Description.en" xml:space="preserve">
+    <value>Choose 2 to 20 intervals. The default is 10 and the optimization step is 2.</value>
+  </data>
+  <data name="TSI.IntervalCount.Description.ru" xml:space="preserve">
+    <value>От 2 до 20 интервалов, по умолчанию 10. Шаг оптимизации 2.</value>
+  </data>
+  <data name="TSI.IntervalCount.Effect" xml:space="preserve">
+    <value>Each interval high carries equal weight. Once there are enough bars for all intervals, increasing the number of intervals reduces the effect of a single price spike on the average.</value>
+  </data>
+  <data name="TSI.IntervalCount.Effect.en" xml:space="preserve">
+    <value>Each interval high carries equal weight. Once there are enough bars for all intervals, increasing the number of intervals reduces the effect of a single price spike on the average.</value>
+  </data>
+  <data name="TSI.IntervalCount.Effect.ru" xml:space="preserve">
+    <value>Все максимумы имеют одинаковый вес. Когда истории хватает на все интервалы, увеличение их числа уменьшает влияние отдельного пика на среднее значение.</value>
+  </data>
+  <data name="TSI.IntervalSize.Name" xml:space="preserve">
+    <value>Bars per interval</value>
+  </data>
+  <data name="TSI.IntervalSize.Name.en" xml:space="preserve">
+    <value>Bars per interval</value>
+  </data>
+  <data name="TSI.IntervalSize.Name.ru" xml:space="preserve">
+    <value>Баров в интервале</value>
+  </data>
+  <data name="TSI.IntervalSize.Description" xml:space="preserve">
+    <value>Choose 2 to 20 bars per interval in steps of 1. The default is 6.</value>
+  </data>
+  <data name="TSI.IntervalSize.Description.en" xml:space="preserve">
+    <value>Choose 2 to 20 bars per interval in steps of 1. The default is 6.</value>
+  </data>
+  <data name="TSI.IntervalSize.Description.ru" xml:space="preserve">
+    <value>От 2 до 20 баров, по умолчанию 6. Шаг 1 бар.</value>
+  </data>
+  <data name="TSI.IntervalSize.Effect" xml:space="preserve">
+    <value>A longer interval gives the indicator more bars to search for each high. With the same number of intervals, the calculation covers more history.</value>
+  </data>
+  <data name="TSI.IntervalSize.Effect.en" xml:space="preserve">
+    <value>A longer interval gives the indicator more bars to search for each high. With the same number of intervals, the calculation covers more history.</value>
+  </data>
+  <data name="TSI.IntervalSize.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее интервал, тем больше баров индикатор учитывает при поиске каждого максимума. При том же числе интервалов расчёт охватывает более длинный участок истории.</value>
+  </data>
 </root>

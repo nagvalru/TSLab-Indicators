@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.183.0.0</FileVersion>
-    <Version>1.183.0</Version>
+    <FileVersion>1.184.0.0</FileVersion>
+    <Version>1.184.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -169,6 +169,7 @@
     <Compile Include="..\..\Indicators\TrendMagic\TrendMagic.cs" />
     <Compile Include="..\..\Indicators\TrendValue\TrendValue.cs" />
     <Compile Include="..\..\Indicators\TrueSI\TrueSI.cs" />
+    <Compile Include="..\..\Indicators\TSI\TSI.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
