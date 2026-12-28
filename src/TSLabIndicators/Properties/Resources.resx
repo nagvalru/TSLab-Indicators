@@ -16323,4 +16323,130 @@
   <data name="RVI.Trigger.Effect.ru" xml:space="preserve">
     <value>Линия сдвигается на одну свечу вправо. При периоде 20 первое значение появляется на 24-й свече.</value>
   </data>
+  <data name="RWI.Name" xml:space="preserve">
+    <value>Random Walk Index (RWI)</value>
+  </data>
+  <data name="RWI.Name.en" xml:space="preserve">
+    <value>Random Walk Index (RWI)</value>
+  </data>
+  <data name="RWI.Name.ru" xml:space="preserve">
+    <value>Индекс случайного блуждания (RWI)</value>
+  </data>
+  <data name="RWI.Description" xml:space="preserve">
+    <value>Connect an instrument. The indicator measures how far the price has risen from a past low or fallen from a past high relative to the typical range of previous candles. Each block plots one direction.</value>
+  </data>
+  <data name="RWI.Description.en" xml:space="preserve">
+    <value>Connect an instrument. The indicator measures how far the price has risen from a past low or fallen from a past high relative to the typical range of previous candles. Each block plots one direction.</value>
+  </data>
+  <data name="RWI.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Индикатор показывает, насколько далеко цена поднялась от прежнего минимума или опустилась от прежнего максимума с учётом обычного размаха предыдущих свечей. Один блок строит линию для одного направления.</value>
+  </data>
+  <data name="RWI.Formula" xml:space="preserve">
+    <value>The indicator checks every period from 2 candles through RWIperiod. For each period, it measures the rise from the first candle’s low to the current candle’s high or the drop from the first candle’s high to the current candle’s low. True range spans a candle’s high and low and the previous close. The indicator divides the move by the average true range of the same number of candles immediately before the current one and by the square root of the number of candles in the period. It skips periods with zero average true range. The unsmoothed result is the maximum of zero and all the ratios. The block returns NaN until it has enough data.</value>
+  </data>
+  <data name="RWI.Formula.en" xml:space="preserve">
+    <value>The indicator checks every period from 2 candles through RWIperiod. For each period, it measures the rise from the first candle’s low to the current candle’s high or the drop from the first candle’s high to the current candle’s low. True range spans a candle’s high and low and the previous close. The indicator divides the move by the average true range of the same number of candles immediately before the current one and by the square root of the number of candles in the period. It skips periods with zero average true range. The unsmoothed result is the maximum of zero and all the ratios. The block returns NaN until it has enough data.</value>
+  </data>
+  <data name="RWI.Formula.ru" xml:space="preserve">
+    <value>Индикатор проверяет все периоды от 2 до RWIperiod свечей. Для каждого периода он измеряет рост от минимума первой свечи до максимума текущей свечи или снижение от максимума первой свечи до минимума текущей свечи. Истинный диапазон свечи охватывает её максимум, минимум и цену закрытия предыдущей свечи. Индикатор делит величину движения на средний истинный диапазон за столько же свечей перед текущей и на квадратный корень из числа свечей в периоде. Периоды с нулевым средним диапазоном он пропускает. Результат до сглаживания — наибольшее из полученных отношений и нуля. Пока данных недостаточно, блок возвращает NaN.</value>
+  </data>
+  <data name="RWI.Meaning" xml:space="preserve">
+    <value>A single wide candle after a quiet spell can cause a spike in RWI. Its range enters the average true range only on the next candle. The line for upward moves can then fall even if the price makes a new high.</value>
+  </data>
+  <data name="RWI.Meaning.en" xml:space="preserve">
+    <value>A single wide candle after a quiet spell can cause a spike in RWI. Its range enters the average true range only on the next candle. The line for upward moves can then fall even if the price makes a new high.</value>
+  </data>
+  <data name="RWI.Meaning.ru" xml:space="preserve">
+    <value>После затишья одна широкая свеча может вызвать пик RWI. Её размах войдёт в средний истинный диапазон только на следующей свече. Тогда линия роста может опуститься, даже если цена обновит максимум.</value>
+  </data>
+  <data name="RWI.Plot" xml:space="preserve">
+    <value>Plot both lines in a separate pane. Connect two blocks to the same instrument and enable Lows only on the second block. Use the same period and smoothing for both.</value>
+  </data>
+  <data name="RWI.Plot.en" xml:space="preserve">
+    <value>Plot both lines in a separate pane. Connect two blocks to the same instrument and enable Lows only on the second block. Use the same period and smoothing for both.</value>
+  </data>
+  <data name="RWI.Plot.ru" xml:space="preserve">
+    <value>Выведите обе линии на отдельную панель. Для этого подключите два блока к одному инструменту и включите Lows только у второго блока. Задайте обоим блокам одинаковый период и сглаживание.</value>
+  </data>
+  <data name="RWI.RWIperiod.Name" xml:space="preserve">
+    <value>Maximum period</value>
+  </data>
+  <data name="RWI.RWIperiod.Name.en" xml:space="preserve">
+    <value>Maximum period</value>
+  </data>
+  <data name="RWI.RWIperiod.Name.ru" xml:space="preserve">
+    <value>Максимальный период</value>
+  </data>
+  <data name="RWI.RWIperiod.Description" xml:space="preserve">
+    <value>RWIperiod sets the longest interval to examine. Choose 3 to 40 candles. The default is 20.</value>
+  </data>
+  <data name="RWI.RWIperiod.Description.en" xml:space="preserve">
+    <value>RWIperiod sets the longest interval to examine. Choose 3 to 40 candles. The default is 20.</value>
+  </data>
+  <data name="RWI.RWIperiod.Description.ru" xml:space="preserve">
+    <value>RWIperiod задаёт наибольшее число свечей для сравнения. Выберите от 3 до 40. По умолчанию задано 20.</value>
+  </data>
+  <data name="RWI.RWIperiod.Effect" xml:space="preserve">
+    <value>With RWIperiod set to 20, the first reading appears on the 21st candle. Even at this setting, a two-candle move can produce the highest ratio and cause a spike in the index.</value>
+  </data>
+  <data name="RWI.RWIperiod.Effect.en" xml:space="preserve">
+    <value>With RWIperiod set to 20, the first reading appears on the 21st candle. Even at this setting, a two-candle move can produce the highest ratio and cause a spike in the index.</value>
+  </data>
+  <data name="RWI.RWIperiod.Effect.ru" xml:space="preserve">
+    <value>При RWIperiod = 20 первое значение появится на 21-й свече. Даже при таком периоде движение за две свечи может дать наибольшее значение и вызвать пик индекса.</value>
+  </data>
+  <data name="RWI.Lows.Name" xml:space="preserve">
+    <value>Downward movement</value>
+  </data>
+  <data name="RWI.Lows.Name.en" xml:space="preserve">
+    <value>Downward movement</value>
+  </data>
+  <data name="RWI.Lows.Name.ru" xml:space="preserve">
+    <value>Движение вниз</value>
+  </data>
+  <data name="RWI.Lows.Description" xml:space="preserve">
+    <value>By default, the block measures upward moves. Enable Lows to measure downward moves.</value>
+  </data>
+  <data name="RWI.Lows.Description.en" xml:space="preserve">
+    <value>By default, the block measures upward moves. Enable Lows to measure downward moves.</value>
+  </data>
+  <data name="RWI.Lows.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок измеряет рост цены. Включите Lows, чтобы измерять снижение.</value>
+  </data>
+  <data name="RWI.Lows.Effect" xml:space="preserve">
+    <value>The larger the drop relative to the preceding ranges, the higher the downward movement line rises.</value>
+  </data>
+  <data name="RWI.Lows.Effect.en" xml:space="preserve">
+    <value>The larger the drop relative to the preceding ranges, the higher the downward movement line rises.</value>
+  </data>
+  <data name="RWI.Lows.Effect.ru" xml:space="preserve">
+    <value>Чем сильнее снижение относительно прежнего размаха, тем выше поднимается линия снижения.</value>
+  </data>
+  <data name="RWI.postSmooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="RWI.postSmooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="RWI.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="RWI.postSmooth.Description" xml:space="preserve">
+    <value>postSmooth sets the period for JMA smoothing of the index with the phase set to 0. The default of 0 turns smoothing off. The maximum is 20.</value>
+  </data>
+  <data name="RWI.postSmooth.Description.en" xml:space="preserve">
+    <value>postSmooth sets the period for JMA smoothing of the index with the phase set to 0. The default of 0 turns smoothing off. The maximum is 20.</value>
+  </data>
+  <data name="RWI.postSmooth.Description.ru" xml:space="preserve">
+    <value>Параметр postSmooth задаёт период сглаживания индекса по методу JMA с фазой 0. По умолчанию postSmooth равен 0, и сглаживание выключено. Максимальное значение — 20.</value>
+  </data>
+  <data name="RWI.postSmooth.Effect" xml:space="preserve">
+    <value>When you enable smoothing, the first postSmooth + 60 index readings remain unchanged. With postSmooth set to 5, smoothing starts with the 66th reading. It usually reduces the height of sharp peaks.</value>
+  </data>
+  <data name="RWI.postSmooth.Effect.en" xml:space="preserve">
+    <value>When you enable smoothing, the first postSmooth + 60 index readings remain unchanged. With postSmooth set to 5, smoothing starts with the 66th reading. It usually reduces the height of sharp peaks.</value>
+  </data>
+  <data name="RWI.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Если вы включите сглаживание, первые postSmooth + 60 значений индекса останутся без изменений. При postSmooth = 5 сглаживание начнётся с 66-го значения. Обычно оно уменьшает высоту резких пиков.</value>
+  </data>
 </root>
