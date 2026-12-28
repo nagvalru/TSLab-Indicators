@@ -15432,4 +15432,76 @@
   <data name="PPO.Period2.Effect.ru" xml:space="preserve">
     <value>Чем больше этот период, тем медленнее вторая EMA реагирует на изменение цены. Если периоды совпадают, PPO равен нулю на всех барах, где вторая EMA отлична от нуля.</value>
   </data>
+  <data name="PVT.Name" xml:space="preserve">
+    <value>Price Volume Trend (PVT)</value>
+  </data>
+  <data name="PVT.Name.en" xml:space="preserve">
+    <value>Price Volume Trend (PVT)</value>
+  </data>
+  <data name="PVT.Name.ru" xml:space="preserve">
+    <value>Тренд цены и объёма (PVT)</value>
+  </data>
+  <data name="PVT.Description" xml:space="preserve">
+    <value>Connect an instrument. PVT weights relative changes in closing prices by volume. When the price closes at a new high, compare PVT on that bar with its value at the previous closing high. A higher PVT reading confirms the move.</value>
+  </data>
+  <data name="PVT.Description.en" xml:space="preserve">
+    <value>Connect an instrument. PVT weights relative changes in closing prices by volume. When the price closes at a new high, compare PVT on that bar with its value at the previous closing high. A higher PVT reading confirms the move.</value>
+  </data>
+  <data name="PVT.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. PVT учитывает и изменение цены закрытия, и объём каждой свечи. Когда цена закрытия обновит максимум, сравните PVT на этом баре и на баре предыдущего максимума цены закрытия. Если PVT стал выше, он подтверждает рост цены.</value>
+  </data>
+  <data name="PVT.Formula" xml:space="preserve">
+    <value>For a period of N bars, the block subtracts the close N bars ago from the current close. It divides the difference by the earlier close, multiplies by the current volume and adds the result to the running total. The first N readings are zero.</value>
+  </data>
+  <data name="PVT.Formula.en" xml:space="preserve">
+    <value>For a period of N bars, the block subtracts the close N bars ago from the current close. It divides the difference by the earlier close, multiplies by the current volume and adds the result to the running total. The first N readings are zero.</value>
+  </data>
+  <data name="PVT.Formula.ru" xml:space="preserve">
+    <value>При периоде N блок вычитает из текущей цены закрытия цену закрытия N баров назад. Разность он делит на более раннюю цену, умножает результат на объём текущей свечи и прибавляет полученное значение к сумме. Первые N значений PVT равны нулю.</value>
+  </data>
+  <data name="PVT.Meaning" xml:space="preserve">
+    <value>If the close rises 1% over the selected period, the block adds one hundredth of the current bar’s volume to the total. If the earlier close is zero or a required value is missing, the block returns NaN. The next valid contribution starts a new total.</value>
+  </data>
+  <data name="PVT.Meaning.en" xml:space="preserve">
+    <value>If the close rises 1% over the selected period, the block adds one hundredth of the current bar’s volume to the total. If the earlier close is zero or a required value is missing, the block returns NaN. The next valid contribution starts a new total.</value>
+  </data>
+  <data name="PVT.Meaning.ru" xml:space="preserve">
+    <value>Если цена закрытия выросла за выбранный период на 1 %, блок прибавляет к сумме сотую часть объёма текущей свечи. Если более ранняя цена равна нулю или для расчёта не хватает данных, блок возвращает NaN. Новую сумму блок начинает с первого приращения, которое удастся рассчитать после пропуска.</value>
+  </data>
+  <data name="PVT.Plot" xml:space="preserve">
+    <value>Plot PVT in a separate pane below the price chart. Compare readings within a continuous stretch of data. The level depends on where the history starts.</value>
+  </data>
+  <data name="PVT.Plot.en" xml:space="preserve">
+    <value>Plot PVT in a separate pane below the price chart. Compare readings within a continuous stretch of data. The level depends on where the history starts.</value>
+  </data>
+  <data name="PVT.Plot.ru" xml:space="preserve">
+    <value>Выведите PVT на отдельную панель под графиком цены. Сравнивайте показания на одном непрерывном участке. Уровень линии зависит от начала истории.</value>
+  </data>
+  <data name="PVT.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PVT.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="PVT.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="PVT.Period.Description" xml:space="preserve">
+    <value>Set how many bars to look back for the closing price to compare with the current close. Choose a whole number from 1 to 20. The default is 1.</value>
+  </data>
+  <data name="PVT.Period.Description.en" xml:space="preserve">
+    <value>Set how many bars to look back for the closing price to compare with the current close. Choose a whole number from 1 to 20. The default is 1.</value>
+  </data>
+  <data name="PVT.Period.Description.ru" xml:space="preserve">
+    <value>Период показывает, сколько баров нужно отсчитать назад от текущей свечи, чтобы найти цену закрытия для сравнения. Допустимы целые числа от 1 до 20, по умолчанию 1.</value>
+  </data>
+  <data name="PVT.Period.Effect" xml:space="preserve">
+    <value>With a period of 5, the block compares the current close with the close five bars ago. PVT can rise on a pullback if the price is still above that earlier close. Only the current bar’s volume enters the calculation.</value>
+  </data>
+  <data name="PVT.Period.Effect.en" xml:space="preserve">
+    <value>With a period of 5, the block compares the current close with the close five bars ago. PVT can rise on a pullback if the price is still above that earlier close. Only the current bar’s volume enters the calculation.</value>
+  </data>
+  <data name="PVT.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 5 блок сравнивает текущую цену закрытия с ценой закрытия пять баров назад. Даже на спаде PVT может расти, если текущая цена закрытия всё ещё выше, чем пять баров назад. Для каждого приращения блок берёт объём только текущей свечи.</value>
+  </data>
 </root>
