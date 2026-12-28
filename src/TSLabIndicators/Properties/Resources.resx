@@ -17493,4 +17493,103 @@
   <data name="TrendValue.shiftPercent.Effect.ru" xml:space="preserve">
     <value>При смещении 1 % индикатор увеличивает среднюю максимумов на 1 % и уменьшает среднюю минимумов на 1 %. Линия остаётся на тех же свечах.</value>
   </data>
+  <data name="TrueSI.Name" xml:space="preserve">
+    <value>True Strength Index (TSI)</value>
+  </data>
+  <data name="TrueSI.Name.en" xml:space="preserve">
+    <value>True Strength Index (TSI)</value>
+  </data>
+  <data name="TrueSI.Name.ru" xml:space="preserve">
+    <value>Индекс истинной силы (TSI)</value>
+  </data>
+  <data name="TrueSI.Description" xml:space="preserve">
+    <value>The True Strength Index (TSI) compares gains and losses after double smoothing. TSI is positive when gains outweigh losses and negative when losses outweigh gains. When the two nearly offset each other, TSI is close to zero.</value>
+  </data>
+  <data name="TrueSI.Description.en" xml:space="preserve">
+    <value>The True Strength Index (TSI) compares gains and losses after double smoothing. TSI is positive when gains outweigh losses and negative when losses outweigh gains. When the two nearly offset each other, TSI is close to zero.</value>
+  </data>
+  <data name="TrueSI.Description.ru" xml:space="preserve">
+    <value>Индекс истинной силы (TSI) сравнивает движения цены вверх и вниз после двойного сглаживания. Если TSI выше нуля, преобладает рост, если ниже — снижение. Когда движения почти компенсируют друг друга, TSI близок к нулю.</value>
+  </data>
+  <data name="TrueSI.Formula" xml:space="preserve">
+    <value>The block subtracts the previous input value from the current one. It applies two successive exponential moving averages (EMAs) to these changes and separately to their absolute values. It divides the smoothed change by the smoothed absolute change and multiplies the result by 100. TSI stays at zero until the input first changes. For a missing input, the block returns NaN (not a number). The calculation restarts at the next valid value.</value>
+  </data>
+  <data name="TrueSI.Formula.en" xml:space="preserve">
+    <value>The block subtracts the previous input value from the current one. It applies two successive exponential moving averages (EMAs) to these changes and separately to their absolute values. It divides the smoothed change by the smoothed absolute change and multiplies the result by 100. TSI stays at zero until the input first changes. For a missing input, the block returns NaN (not a number). The calculation restarts at the next valid value.</value>
+  </data>
+  <data name="TrueSI.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает из текущего значения входного ряда предыдущее. Затем он дважды сглаживает разности и отдельно их модули с помощью двух экспоненциальных скользящих средних (EMA). Блок делит сглаженную разность на сглаженный модуль и умножает результат на 100. До первого изменения TSI равен нулю. На месте пропуска блок возвращает NaN (нет значения). Со следующего доступного значения расчёт начинается заново.</value>
+  </data>
+  <data name="TrueSI.Meaning" xml:space="preserve">
+    <value>After a decline, you can use a move above zero as a condition for entering a long position. Even a brief bounce can push TSI above zero. For confirmation, you can plot a second TSI line with a longer period for the first EMA. You may miss part of the rally while you wait for this line to cross above zero.</value>
+  </data>
+  <data name="TrueSI.Meaning.en" xml:space="preserve">
+    <value>After a decline, you can use a move above zero as a condition for entering a long position. Even a brief bounce can push TSI above zero. For confirmation, you can plot a second TSI line with a longer period for the first EMA. You may miss part of the rally while you wait for this line to cross above zero.</value>
+  </data>
+  <data name="TrueSI.Meaning.ru" xml:space="preserve">
+    <value>После снижения цены вы можете использовать пересечение нуля снизу вверх как условие входа в длинную позицию. TSI может подняться выше нуля и на коротком отскоке. Для подтверждения можно вывести вторую линию TSI с более длинным периодом первой EMA. Если вы дождётесь, пока и эта линия поднимется выше нуля, то можете пропустить часть подъёма.</value>
+  </data>
+  <data name="TrueSI.Plot" xml:space="preserve">
+    <value>Connect closing prices or another numeric series. Plot TSI in a separate chart pane and add a zero line. TSI ranges from −100 to 100. On the first change, TSI reaches 100 if the input rises or −100 if it falls, no matter how small the change.</value>
+  </data>
+  <data name="TrueSI.Plot.en" xml:space="preserve">
+    <value>Connect closing prices or another numeric series. Plot TSI in a separate chart pane and add a zero line. TSI ranges from −100 to 100. On the first change, TSI reaches 100 if the input rises or −100 if it falls, no matter how small the change.</value>
+  </data>
+  <data name="TrueSI.Plot.ru" xml:space="preserve">
+    <value>Подключите цену закрытия или другой числовой ряд. Выведите TSI на отдельную панель графика и отметьте нулевой уровень. Значения TSI лежат в диапазоне от −100 до 100. Даже если первое изменение ряда невелико, TSI сразу достигает 100 при росте или −100 при снижении.</value>
+  </data>
+  <data name="TrueSI.First_R.Name" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="TrueSI.First_R.Name.en" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="TrueSI.First_R.Name.ru" xml:space="preserve">
+    <value>Период первой EMA</value>
+  </data>
+  <data name="TrueSI.First_R.Description" xml:space="preserve">
+    <value>Set the first exponential moving average period to any whole number from 3 to 50 bars. The default is 5 bars.</value>
+  </data>
+  <data name="TrueSI.First_R.Description.en" xml:space="preserve">
+    <value>Set the first exponential moving average period to any whole number from 3 to 50 bars. The default is 5 bars.</value>
+  </data>
+  <data name="TrueSI.First_R.Description.ru" xml:space="preserve">
+    <value>Период первой экспоненциальной скользящей средней от 3 до 50 баров. По умолчанию 5 баров, шаг 1 бар.</value>
+  </data>
+  <data name="TrueSI.First_R.Effect" xml:space="preserve">
+    <value>When you increase the period, the effect of a recent decline lasts longer. TSI can stay below zero even as the price recovers.</value>
+  </data>
+  <data name="TrueSI.First_R.Effect.en" xml:space="preserve">
+    <value>When you increase the period, the effect of a recent decline lasts longer. TSI can stay below zero even as the price recovers.</value>
+  </data>
+  <data name="TrueSI.First_R.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода недавнее снижение дольше влияет на результат. Индекс может оставаться ниже нуля, когда цена уже растёт.</value>
+  </data>
+  <data name="TrueSI.Second_S.Name" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="TrueSI.Second_S.Name.en" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="TrueSI.Second_S.Name.ru" xml:space="preserve">
+    <value>Период второй EMA</value>
+  </data>
+  <data name="TrueSI.Second_S.Description" xml:space="preserve">
+    <value>Set the second exponential moving average period to any whole number from 6 to 20 bars. The default is 8 bars.</value>
+  </data>
+  <data name="TrueSI.Second_S.Description.en" xml:space="preserve">
+    <value>Set the second exponential moving average period to any whole number from 6 to 20 bars. The default is 8 bars.</value>
+  </data>
+  <data name="TrueSI.Second_S.Description.ru" xml:space="preserve">
+    <value>Период второй экспоненциальной скользящей средней от 6 до 20 баров. По умолчанию 8 баров, шаг 1 бар.</value>
+  </data>
+  <data name="TrueSI.Second_S.Effect" xml:space="preserve">
+    <value>The second EMA smooths the values of the first EMA. Increasing the second period gives less weight to the latest value of the first EMA.</value>
+  </data>
+  <data name="TrueSI.Second_S.Effect.en" xml:space="preserve">
+    <value>The second EMA smooths the values of the first EMA. Increasing the second period gives less weight to the latest value of the first EMA.</value>
+  </data>
+  <data name="TrueSI.Second_S.Effect.ru" xml:space="preserve">
+    <value>Вторая EMA сглаживает значения первой EMA. Увеличьте период второго сглаживания, чтобы уменьшить вес последнего значения первой EMA.</value>
+  </data>
 </root>
