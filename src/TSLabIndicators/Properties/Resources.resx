@@ -14748,4 +14748,130 @@
   <data name="MomentumReg.MomPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем слабее последняя цена влияет на изменение средней цены.</value>
   </data>
+  <data name="NRTRWATR.Name" xml:space="preserve">
+    <value>ATR Reversal Level (NRTR)</value>
+  </data>
+  <data name="NRTRWATR.Name.en" xml:space="preserve">
+    <value>ATR Reversal Level (NRTR)</value>
+  </data>
+  <data name="NRTRWATR.Name.ru" xml:space="preserve">
+    <value>Уровень разворота по ATR (NRTR)</value>
+  </data>
+  <data name="NRTRWATR.Description" xml:space="preserve">
+    <value>Connect a security to the block’s input. The output is a reversal level in price units. The line switches sides only when a bar closes beyond the previous bar’s level. The offset is the average true range (ATR) times the ATR multiplier.</value>
+  </data>
+  <data name="NRTRWATR.Description.en" xml:space="preserve">
+    <value>Connect a security to the block’s input. The output is a reversal level in price units. The line switches sides only when a bar closes beyond the previous bar’s level. The offset is the average true range (ATR) times the ATR multiplier.</value>
+  </data>
+  <data name="NRTRWATR.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент к входу блока. На выходе вы получите уровень разворота в единицах цены. Линия меняет сторону, только когда свеча закрывается за уровнем предыдущей свечи. Отступ от цены закрытия равен среднему истинному диапазону (ATR), умноженному на заданный коэффициент.</value>
+  </data>
+  <data name="NRTRWATR.Formula" xml:space="preserve">
+    <value>On the first bar with an ATR value, the indicator subtracts the offset from the close if the bar closes above the open. Otherwise, it adds the offset to the close. While the line is below price, the indicator subtracts the offset from the close and keeps the previous level if the result is lower. While the line is above price, it adds the offset to the close and keeps the previous level if the result is higher. When a bar closes beyond the previous level, the indicator applies the offset on the opposite side of the close. If ATR is zero, the line can coincide with the close.</value>
+  </data>
+  <data name="NRTRWATR.Formula.en" xml:space="preserve">
+    <value>On the first bar with an ATR value, the indicator subtracts the offset from the close if the bar closes above the open. Otherwise, it adds the offset to the close. While the line is below price, the indicator subtracts the offset from the close and keeps the previous level if the result is lower. While the line is above price, it adds the offset to the close and keeps the previous level if the result is higher. When a bar closes beyond the previous level, the indicator applies the offset on the opposite side of the close. If ATR is zero, the line can coincide with the close.</value>
+  </data>
+  <data name="NRTRWATR.Formula.ru" xml:space="preserve">
+    <value>На первой свече с доступным ATR индикатор вычитает отступ из цены закрытия, если она выше цены открытия. Иначе он прибавляет отступ к цене закрытия. Пока линия под ценой, индикатор выбирает большее из двух значений — прежний уровень или цену закрытия за вычетом отступа. Пока линия над ценой, он выбирает меньшее из двух значений — прежний уровень или цену закрытия плюс отступ. Если свеча закрывается за прежним уровнем, индикатор откладывает отступ по другую сторону от цены закрытия. При нулевом ATR линия может совпасть с ценой закрытия.</value>
+  </data>
+  <data name="NRTRWATR.Meaning" xml:space="preserve">
+    <value>Compare the close with the previous bar’s level. For example, if the line was below price and the next bar dips below that level but closes above it, the line stays below price. A close exactly at the level also leaves the direction unchanged.</value>
+  </data>
+  <data name="NRTRWATR.Meaning.en" xml:space="preserve">
+    <value>Compare the close with the previous bar’s level. For example, if the line was below price and the next bar dips below that level but closes above it, the line stays below price. A close exactly at the level also leaves the direction unchanged.</value>
+  </data>
+  <data name="NRTRWATR.Meaning.ru" xml:space="preserve">
+    <value>Сравните цену закрытия с уровнем предыдущей свечи. Например, если линия была под ценой, а следующая свеча опустилась ниже уровня и закрылась выше него, линия останется под ценой. Закрытие точно на уровне также не меняет направления.</value>
+  </data>
+  <data name="NRTRWATR.Plot" xml:space="preserve">
+    <value>Plot the level and the bars on the same price scale.</value>
+  </data>
+  <data name="NRTRWATR.Plot.en" xml:space="preserve">
+    <value>Plot the level and the bars on the same price scale.</value>
+  </data>
+  <data name="NRTRWATR.Plot.ru" xml:space="preserve">
+    <value>Выведите уровень на график вместе со свечами на общей шкале цен.</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to calculate the average true range. The default is 10.</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate the average true range. The default is 10.</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта среднего истинного диапазона. По умолчанию 10.</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of a single wide bar on the offset.</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of a single wide bar on the offset.</value>
+  </data>
+  <data name="NRTRWATR.AtrPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде отдельная широкая свеча слабее влияет на отступ.</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Description" xml:space="preserve">
+    <value>The block multiplies ATR by this factor to get the offset in price units. The default is 1.</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Description.en" xml:space="preserve">
+    <value>The block multiplies ATR by this factor to get the offset in price units. The default is 1.</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Description.ru" xml:space="preserve">
+    <value>Чтобы получить отступ в единицах цены, блок умножает ATR на этот коэффициент. По умолчанию 1.</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Effect" xml:space="preserve">
+    <value>A larger multiplier places the new level farther from the close when the line switches sides.</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Effect.en" xml:space="preserve">
+    <value>A larger multiplier places the new level farther from the close when the line switches sides.</value>
+  </data>
+  <data name="NRTRWATR.Coeff.Effect.ru" xml:space="preserve">
+    <value>Чем больше множитель, тем дальше от цены закрытия блок ставит новый уровень после смены направления.</value>
+  </data>
+  <data name="NRTRWATR.WATR.Name" xml:space="preserve">
+    <value>Weighted ATR</value>
+  </data>
+  <data name="NRTRWATR.WATR.Name.en" xml:space="preserve">
+    <value>Weighted ATR</value>
+  </data>
+  <data name="NRTRWATR.WATR.Name.ru" xml:space="preserve">
+    <value>Взвешенный ATR</value>
+  </data>
+  <data name="NRTRWATR.WATR.Description" xml:space="preserve">
+    <value>By default, the indicator starts with a simple average of true range, then uses Wilder’s smoothing. Select this option to use a linearly weighted moving average (LWMA) of true range.</value>
+  </data>
+  <data name="NRTRWATR.WATR.Description.en" xml:space="preserve">
+    <value>By default, the indicator starts with a simple average of true range, then uses Wilder’s smoothing. Select this option to use a linearly weighted moving average (LWMA) of true range.</value>
+  </data>
+  <data name="NRTRWATR.WATR.Description.ru" xml:space="preserve">
+    <value>По умолчанию индикатор сначала считает простое среднее истинных диапазонов, затем сглаживает их по методу Уайлдера, как блок «ATR (старый)». Установите флажок, чтобы использовать линейно-взвешенную скользящую среднюю (LWMA) истинного диапазона.</value>
+  </data>
+  <data name="NRTRWATR.WATR.Effect" xml:space="preserve">
+    <value>With this option selected, the latest bar has the most weight. The line starts as soon as the number of bars reaches the ATR period.</value>
+  </data>
+  <data name="NRTRWATR.WATR.Effect.en" xml:space="preserve">
+    <value>With this option selected, the latest bar has the most weight. The line starts as soon as the number of bars reaches the ATR period.</value>
+  </data>
+  <data name="NRTRWATR.WATR.Effect.ru" xml:space="preserve">
+    <value>При включённом флажке наибольший вес получает последняя свеча. Линия начинается, как только наберётся указанное число свечей.</value>
+  </data>
 </root>

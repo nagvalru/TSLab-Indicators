@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.154.0.0</FileVersion>
-    <Version>1.154.0</Version>
+    <FileVersion>1.155.0.0</FileVersion>
+    <Version>1.155.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -140,6 +140,7 @@
     <Compile Include="..\..\Indicators\MFI_Williams_max\MFI_Williams_max.cs" />
     <Compile Include="..\..\Indicators\MomentumAnchored\MomentumAnchored.cs" />
     <Compile Include="..\..\Indicators\MomentumReg\MomentumReg.cs" />
+    <Compile Include="..\..\Indicators\NRTRWATR\NRTRWATR.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

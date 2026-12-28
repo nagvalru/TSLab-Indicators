@@ -146,6 +146,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Williams Market Facilitation Index](Indicators/MFI_Williams_max/MFI_Williams_max.cs) divides the price range by the highest single-bar volume over the same period. A period of 1 gives the original indicator.
 - [Anchored Momentum](Indicators/MomentumAnchored/MomentumAnchored.cs) measures the percentage deviation of price from a simple moving average. You can smooth the price before comparing it with the average.
 - [Regularized Momentum](Indicators/MomentumReg/MomentumReg.cs) measures the one-bar change in smoothed price as a percentage of its current value.
+- [ATR Reversal Level (NRTR)](Indicators/NRTRWATR/NRTRWATR.cs) plots a trailing level that never falls while below price or rises while above price. The line switches sides when a bar closes beyond the previous level.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
