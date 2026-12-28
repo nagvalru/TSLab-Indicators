@@ -17169,4 +17169,76 @@
   <data name="T3CCI.T3_Hot.Effect.ru" xml:space="preserve">
     <value>Если коэффициент равен нулю, блок трижды сглаживает CCI с помощью экспоненциальной скользящей средней. Чем выше коэффициент, тем сильнее поправка на запаздывание. При резком движении сглаженная линия может выйти за пределы недавних значений CCI.</value>
   </data>
+  <data name="AbsoluteChangeEMA.Name" xml:space="preserve">
+    <value>EMA of Absolute Changes</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Name.en" xml:space="preserve">
+    <value>EMA of Absolute Changes</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Name.ru" xml:space="preserve">
+    <value>EMA абсолютного изменения</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Description" xml:space="preserve">
+    <value>The indicator measures the average size of bar-to-bar changes in a numeric series. For example, if you connect closing prices to the block, a three-point rise and a three-point drop have the same effect on the reading.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Description.en" xml:space="preserve">
+    <value>The indicator measures the average size of bar-to-bar changes in a numeric series. For example, if you connect closing prices to the block, a three-point rise and a three-point drop have the same effect on the reading.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, на сколько в среднем меняется значение ряда от бара к бару. Подключите к блоку, например, цены закрытия. Рост и снижение цены на три пункта индикатор учитывает одинаково.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Formula" xml:space="preserve">
+    <value>The indicator calculates the absolute difference between consecutive values and applies an exponential moving average (EMA) to the resulting series. Each new change has a weight of 2 / (Period + 1). The calculation starts at zero. If the input is NaN or infinite, the block returns NaN. The indicator resets to zero at the first finite value after the gap and resumes smoothing changes at the second.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Formula.en" xml:space="preserve">
+    <value>The indicator calculates the absolute difference between consecutive values and applies an exponential moving average (EMA) to the resulting series. Each new change has a weight of 2 / (Period + 1). The calculation starts at zero. If the input is NaN or infinite, the block returns NaN. The indicator resets to zero at the first finite value after the gap and resumes smoothing changes at the second.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Formula.ru" xml:space="preserve">
+    <value>Индикатор берёт модуль разности двух соседних значений и сглаживает полученный ряд с помощью экспоненциальной скользящей средней (EMA). Вес каждого нового изменения равен 2 / (Период + 1). Расчёт начинается с нуля. Если на вход поступает NaN или бесконечность, блок выдаёт NaN. На первом конечном значении после пропуска индикатор снова показывает ноль, а со второго начинает учитывать изменения.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Meaning" xml:space="preserve">
+    <value>With closing prices as the input, subtract the recent high from the closing price when a bar closes above that high. Compare the difference with the previous bar’s reading. If the difference is no greater than that reading, you could wait for a stronger breakout. This may help you avoid buying just before a reversal, but you may pay more if the rally continues.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Meaning.en" xml:space="preserve">
+    <value>With closing prices as the input, subtract the recent high from the closing price when a bar closes above that high. Compare the difference with the previous bar’s reading. If the difference is no greater than that reading, you could wait for a stronger breakout. This may help you avoid buying just before a reversal, but you may pay more if the rally continues.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Meaning.ru" xml:space="preserve">
+    <value>Подключите цены закрытия. Если свеча закрылась выше недавнего максимума, вычтите этот максимум из цены закрытия. Если разница не превышает показания индикатора на предыдущем баре, можно дождаться более сильного пробоя. Так вы можете избежать покупки перед разворотом, но при продолжении роста рискуете купить дороже.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Plot" xml:space="preserve">
+    <value>Plot the line in a separate chart pane. The output uses the same units as the input. If you connect closing prices, long candle wicks do not affect the reading.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate chart pane. The output uses the same units as the input. If you connect closing prices, long candle wicks do not affect the reading.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель графика. Индикатор показывает результат в тех же единицах, что и входной ряд. Если вы подключили цены закрытия, длина теней свечи не влияет на результат.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Description" xml:space="preserve">
+    <value>Set the EMA period to a value between 5 and 100 bars. The default is 14 bars, and the step size is 5 bars.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Description.en" xml:space="preserve">
+    <value>Set the EMA period to a value between 5 and 100 bars. The default is 14 bars, and the step size is 5 bars.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Description.ru" xml:space="preserve">
+    <value>Задайте период EMA от 5 до 100 баров. По умолчанию он равен 14 барам. Шаг изменения — 5 баров.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest change less weight. If the price changes just once in the entire series, the line rises less and falls more slowly toward zero.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest change less weight. If the price changes just once in the entire series, the line rises less and falls more slowly toward zero.</value>
+  </data>
+  <data name="AbsoluteChangeEMA.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес последнего изменения. Если цена изменится только один раз за всю историю, линия поднимется слабее и будет медленнее снижаться к нулю.</value>
+  </data>
 </root>
