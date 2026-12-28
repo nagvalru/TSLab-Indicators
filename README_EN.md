@@ -157,6 +157,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Price Volume Trend (PVT)](Indicators/PVT/PVT.cs) keeps a running total of each bar’s volume multiplied by the relative change in the closing price. By default, it compares consecutive closes.
 - [Smoothed RSI with Signal Line (QQE)](Indicators/QQE/QQE.cs) returns either Wilder’s Relative Strength Index (RSI) with additional smoothing or a signal line whose offset depends on recent swings in smoothed RSI.
 - [Simple Moving Average Spread (RAVI)](Indicators/RAVI/RAVI.cs) shows the difference between two simple moving averages as a percentage of the second. The block keeps the sign of the result. The default periods are 7 and 65 bars.
+- [Range Bound Channel Index (RBCI)](Indicators/RBCI/RBCI.cs) calculates a weighted sum of the last 56 closing prices. The line can turn up while the price is still falling.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 

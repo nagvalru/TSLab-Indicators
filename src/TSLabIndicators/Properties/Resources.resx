@@ -15729,4 +15729,49 @@
   <data name="RAVI.Period2.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше вес каждой цены. При одинаковых периодах RAVI равен нулю везде, где вторая средняя отлична от нуля.</value>
   </data>
+  <data name="RBCI.Name" xml:space="preserve">
+    <value>Range Bound Channel Index (RBCI)</value>
+  </data>
+  <data name="RBCI.Name.en" xml:space="preserve">
+    <value>Range Bound Channel Index (RBCI)</value>
+  </data>
+  <data name="RBCI.Name.ru" xml:space="preserve">
+    <value>Индекс канала RBCI</value>
+  </data>
+  <data name="RBCI.Description" xml:space="preserve">
+    <value>Connect an instrument. RBCI tracks swings in closing prices. Compare turns in the line with price movements. The index can turn up even as the price continues to fall.</value>
+  </data>
+  <data name="RBCI.Description.en" xml:space="preserve">
+    <value>Connect an instrument. RBCI tracks swings in closing prices. Compare turns in the line with price movements. The index can turn up even as the price continues to fall.</value>
+  </data>
+  <data name="RBCI.Description.ru" xml:space="preserve">
+    <value>Подключите инструмент. Индекс RBCI показывает колебания цен закрытия. Сравните повороты линии с движением цены. Индекс может повернуть вверх, даже если цена продолжает снижаться.</value>
+  </data>
+  <data name="RBCI.Formula" xml:space="preserve">
+    <value>The block multiplies each of the last 56 closing prices by a fixed weight and adds the products. The weights are assigned in order, starting with the current bar and working backward. The block returns NaN (no value) for the first 55 bars and whenever a close is missing from the 56-bar window.</value>
+  </data>
+  <data name="RBCI.Formula.en" xml:space="preserve">
+    <value>The block multiplies each of the last 56 closing prices by a fixed weight and adds the products. The weights are assigned in order, starting with the current bar and working backward. The block returns NaN (no value) for the first 55 bars and whenever a close is missing from the 56-bar window.</value>
+  </data>
+  <data name="RBCI.Formula.ru" xml:space="preserve">
+    <value>Блок умножает каждую из последних 56 цен закрытия на соответствующий вес и складывает результаты. Первый вес относится к текущему бару, второй — к предыдущему и так далее. Все 56 весов фиксированы. На первых 55 барах и при отсутствии хотя бы одной из 56 цен закрытия блок возвращает NaN (значение недоступно).</value>
+  </data>
+  <data name="RBCI.Meaning" xml:space="preserve">
+    <value>The weights add up to about −1. If all 56 closing prices are 100, the index is about −100. The sign of the index alone cannot tell you which way the price is trending. Each new bar changes the weight assigned to an earlier close. Even if the price stays flat after a jump, the line can change direction several times.</value>
+  </data>
+  <data name="RBCI.Meaning.en" xml:space="preserve">
+    <value>The weights add up to about −1. If all 56 closing prices are 100, the index is about −100. The sign of the index alone cannot tell you which way the price is trending. Each new bar changes the weight assigned to an earlier close. Even if the price stays flat after a jump, the line can change direction several times.</value>
+  </data>
+  <data name="RBCI.Meaning.ru" xml:space="preserve">
+    <value>Сумма весов близка к −1. Если все 56 цен закрытия равны 100, индекс равен примерно −100. Поэтому по знаку индекса нельзя определить направление тренда. С каждым новым баром вес одной и той же цены меняется. Даже если после скачка цена остаётся на месте, линия может несколько раз сменить направление.</value>
+  </data>
+  <data name="RBCI.Plot" xml:space="preserve">
+    <value>Plot RBCI below the price chart. When the line first rises after a decline, check whether the candle closed above the previous candle’s high. Even a close above that high does not guarantee further gains.</value>
+  </data>
+  <data name="RBCI.Plot.en" xml:space="preserve">
+    <value>Plot RBCI below the price chart. When the line first rises after a decline, check whether the candle closed above the previous candle’s high. Even a close above that high does not guarantee further gains.</value>
+  </data>
+  <data name="RBCI.Plot.ru" xml:space="preserve">
+    <value>Выведите RBCI под графиком цены. Когда линия впервые поднимется после снижения, проверьте, закрылась ли свеча выше максимума предыдущей свечи. Даже если свеча закрылась выше этого уровня, рост может не продолжиться.</value>
+  </data>
 </root>
