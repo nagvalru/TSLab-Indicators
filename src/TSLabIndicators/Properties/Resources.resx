@@ -12552,4 +12552,130 @@
   <data name="DeMarker.postSmooth.Effect.ru" xml:space="preserve">
     <value>Если включить сглаживание, JMA оставит без изменений первые 60 показаний и ещё по одному за каждый бар периода JMA. Например, при периоде 7 это 60 + 7 = 67 показаний. Затем сглаженная линия может опускаться ниже 0 или подниматься выше 1.</value>
   </data>
+  <data name="DetrendedPriceOscillator.Name" xml:space="preserve">
+    <value>Detrended Price Oscillator (DPO)</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Name.en" xml:space="preserve">
+    <value>Detrended Price Oscillator (DPO)</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Name.ru" xml:space="preserve">
+    <value>Ценовой осциллятор без тренда (DPO)</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Description" xml:space="preserve">
+    <value>DPO helps you estimate how many bars typically separate successive troughs or successive peaks.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Description.en" xml:space="preserve">
+    <value>DPO helps you estimate how many bars typically separate successive troughs or successive peaks.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Description.ru" xml:space="preserve">
+    <value>DPO помогает оценить, сколько свечей обычно проходит от одной впадины до следующей или от одной вершины до следующей.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Formula" xml:space="preserve">
+    <value>The block subtracts the simple moving average of closing prices through the current bar from an earlier close. To find how many bars to count back, divide the period by two, round down, and add one. With a period of 14, the first DPO reading appears on bar 14. It equals the close of bar 6 minus the average close of the first 14 bars.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Formula.en" xml:space="preserve">
+    <value>The block subtracts the simple moving average of closing prices through the current bar from an earlier close. To find how many bars to count back, divide the period by two, round down, and add one. With a period of 14, the first DPO reading appears on bar 14. It equals the close of bar 6 minus the average close of the first 14 bars.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает из цены закрытия более ранней свечи среднюю цену закрытия за выбранный период, включая текущую свечу. Чтобы узнать, сколько свечей отсчитать назад, разделите период пополам, отбросьте дробную часть и прибавьте единицу. При периоде 14 первое значение DPO появится на 14-й свече. Для него блок возьмёт цену закрытия 6-й свечи и вычтет из неё среднюю цену закрытия первых 14 свечей.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Meaning" xml:space="preserve">
+    <value>With smoothing off, a positive DPO means the earlier close was above the average close for the selected period. The sign of DPO alone cannot tell you whether the price is rising now.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Meaning.en" xml:space="preserve">
+    <value>With smoothing off, a positive DPO means the earlier close was above the average close for the selected period. The sign of DPO alone cannot tell you whether the price is rising now.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Meaning.ru" xml:space="preserve">
+    <value>Если сглаживание выключено и DPO выше нуля, цена закрытия более ранней свечи превышает среднюю цену закрытия за выбранный период. По знаку DPO нельзя определить, растёт ли цена сейчас.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Plot" xml:space="preserve">
+    <value>Connect the instrument source to the block and plot DPO below the price chart. Count the bars between successive troughs on the DPO line. If the intervals vary widely, they offer little guidance on when to expect the next price low.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Plot.en" xml:space="preserve">
+    <value>Connect the instrument source to the block and plot DPO below the price chart. Count the bars between successive troughs on the DPO line. If the intervals vary widely, they offer little guidance on when to expect the next price low.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Plot.ru" xml:space="preserve">
+    <value>Подключите источник инструмента ко входу блока и выведите DPO под графиком цены. Посчитайте, сколько свечей проходит между соседними впадинами линии DPO. Если интервалы сильно различаются, по ним трудно оценить, когда ждать следующего минимума цены.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the average close. The default is 14.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the average close. The default is 14.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей, по которым блок рассчитывает среднюю цену закрытия. По умолчанию 14.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Effect" xml:space="preserve">
+    <value>If you increase the period from 14 to 16, the block averages the last 16 closes and compares that average with the close nine bars ago instead of eight.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Effect.en" xml:space="preserve">
+    <value>If you increase the period from 14 to 16, the block averages the last 16 closes and compares that average with the close nine bars ago instead of eight.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Period.Effect.ru" xml:space="preserve">
+    <value>Если увеличить период с 14 до 16, блок рассчитает среднюю цену закрытия за 16 свечей. Для сравнения он возьмёт цену закрытия девять свечей назад вместо восьми.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Name" xml:space="preserve">
+    <value>JMA smoothing</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Name.en" xml:space="preserve">
+    <value>JMA smoothing</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание JMA</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Description" xml:space="preserve">
+    <value>Period of the adaptive moving average (JMA) used to smooth DPO. Set it to 0 to turn smoothing off.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Description.en" xml:space="preserve">
+    <value>Period of the adaptive moving average (JMA) used to smooth DPO. Set it to 0 to turn smoothing off.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной скользящей средней JMA, которая сглаживает линию DPO. При значении 0 сглаживание выключено.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Effect" xml:space="preserve">
+    <value>Smoothing makes small swings less visible. Add 60 to the smoothing period to find how many initial DPO readings the block leaves unchanged. For example, with a smoothing period of 7, smoothing starts at the 68th DPO reading.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Effect.en" xml:space="preserve">
+    <value>Smoothing makes small swings less visible. Add 60 to the smoothing period to find how many initial DPO readings the block leaves unchanged. For example, with a smoothing period of 7, smoothing starts at the 68th DPO reading.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.Smooth.Effect.ru" xml:space="preserve">
+    <value>Сглаживание делает мелкие колебания менее заметными. Чтобы узнать, сколько первых значений DPO блок оставит без изменений, прибавьте к периоду сглаживания 60. Например, при периоде 7 сглаживание начнётся с 68-го значения DPO.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Name" xml:space="preserve">
+    <value>JMA phase</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Name.en" xml:space="preserve">
+    <value>JMA phase</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Name.ru" xml:space="preserve">
+    <value>Фаза JMA</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Description" xml:space="preserve">
+    <value>Phase controls how quickly the smoothed line responds to changes in DPO. You can set it from −100 to 100. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Description.en" xml:space="preserve">
+    <value>Phase controls how quickly the smoothed line responds to changes in DPO. You can set it from −100 to 100. Phase has no effect when smoothing is off.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Description.ru" xml:space="preserve">
+    <value>Фаза регулирует, насколько быстро сглаженная линия реагирует на изменения DPO. Вы можете задать значение от −100 до 100. При выключенном сглаживании фаза не влияет на результат.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Effect" xml:space="preserve">
+    <value>A higher phase setting usually reduces lag, but the smoothed line may rise above a peak or dip below a trough in the original DPO line.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Effect.en" xml:space="preserve">
+    <value>A higher phase setting usually reduces lag, but the smoothed line may rise above a peak or dip below a trough in the original DPO line.</value>
+  </data>
+  <data name="DetrendedPriceOscillator.SmoothPhase.Effect.ru" xml:space="preserve">
+    <value>При более высокой фазе сглаженная линия обычно меньше запаздывает, но на повороте может подняться выше вершины исходной линии DPO или опуститься ниже её впадины.</value>
+  </data>
 </root>
