@@ -14019,4 +14019,76 @@
   <data name="LaguerreCCI.NormaPeriod.Effect.ru" xml:space="preserve">
     <value>При включённой нормировке индикатор делит положительный CCI на максимум CCI за период, а отрицательный — на модуль минимума CCI за тот же период. Затем индикатор умножает результат на 100. Значение +100 соответствует положительному максимуму, а −100 — отрицательному минимуму.</value>
   </data>
+  <data name="LaguerreFilter.Name" xml:space="preserve">
+    <value>Laguerre Filter (LaguerreFilter)</value>
+  </data>
+  <data name="LaguerreFilter.Name.en" xml:space="preserve">
+    <value>Laguerre Filter (LaguerreFilter)</value>
+  </data>
+  <data name="LaguerreFilter.Name.ru" xml:space="preserve">
+    <value>Фильтр Лагерра (LaguerreFilter)</value>
+  </data>
+  <data name="LaguerreFilter.Description" xml:space="preserve">
+    <value>Smooths a numeric series. With closing prices as the input, the filter line helps you track the direction of price movement.</value>
+  </data>
+  <data name="LaguerreFilter.Description.en" xml:space="preserve">
+    <value>Smooths a numeric series. With closing prices as the input, the filter line helps you track the direction of price movement.</value>
+  </data>
+  <data name="LaguerreFilter.Description.ru" xml:space="preserve">
+    <value>Сглаживает числовой ряд. Если вы подключили цены закрытия, по линии фильтра удобно следить за направлением движения цены.</value>
+  </data>
+  <data name="LaguerreFilter.Formula" xml:space="preserve">
+    <value>The filter processes the input in four stages. It weights the four outputs by 1, 2, 2 and 1, then divides the sum by 6. At the start of the series and after each gap, all four stages start with the first available input value.</value>
+  </data>
+  <data name="LaguerreFilter.Formula.en" xml:space="preserve">
+    <value>The filter processes the input in four stages. It weights the four outputs by 1, 2, 2 and 1, then divides the sum by 6. At the start of the series and after each gap, all four stages start with the first available input value.</value>
+  </data>
+  <data name="LaguerreFilter.Formula.ru" xml:space="preserve">
+    <value>Фильтр сглаживает входной ряд в четыре этапа. Он умножает результаты этих этапов на 1, 2, 2 и 1 соответственно и делит сумму на 6. В начале ряда и после каждого пропуска фильтр задаёт всем четырём этапам одно и то же начальное значение — первое доступное число на входе.</value>
+  </data>
+  <data name="LaguerreFilter.Meaning" xml:space="preserve">
+    <value>Suppose you exit a long position when a candle closes below the filter line. A lower smoothing factor makes the line follow price more closely, so a candle may close below it even on a brief pullback. With a higher setting, you may exit later, after a substantial drop.</value>
+  </data>
+  <data name="LaguerreFilter.Meaning.en" xml:space="preserve">
+    <value>Suppose you exit a long position when a candle closes below the filter line. A lower smoothing factor makes the line follow price more closely, so a candle may close below it even on a brief pullback. With a higher setting, you may exit later, after a substantial drop.</value>
+  </data>
+  <data name="LaguerreFilter.Meaning.ru" xml:space="preserve">
+    <value>Допустим, вы выходите из длинной позиции, когда свеча закрывается ниже линии фильтра. Чем меньше коэффициент сглаживания, тем быстрее линия следует за ценой. Тогда даже при коротком откате свеча может закрыться ниже линии. При большем коэффициенте вы рискуете выйти позже, когда цена уже заметно снизилась.</value>
+  </data>
+  <data name="LaguerreFilter.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the filter line on the same scale as the input series.</value>
+  </data>
+  <data name="LaguerreFilter.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the filter line on the same scale as the input series.</value>
+  </data>
+  <data name="LaguerreFilter.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите линию фильтра на одну шкалу с входным рядом.</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Name" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Name.en" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Name.ru" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Description" xml:space="preserve">
+    <value>Smoothing factor from 0 to 1. The default is 0.7.</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Description.en" xml:space="preserve">
+    <value>Smoothing factor from 0 to 1. The default is 0.7.</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Description.ru" xml:space="preserve">
+    <value>Коэффициент сглаживания от 0 до 1. По умолчанию 0,7.</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Effect" xml:space="preserve">
+    <value>Higher values make the line respond more slowly to price changes. At 0, the filter weights the last four prices by 1, 2, 2 and 1 and divides the sum by 6. Until four prices are available, it uses the first price for any missing values. At 1, the line stays at the first price.</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Effect.en" xml:space="preserve">
+    <value>Higher values make the line respond more slowly to price changes. At 0, the filter weights the last four prices by 1, 2, 2 and 1 and divides the sum by 6. Until four prices are available, it uses the first price for any missing values. At 1, the line stays at the first price.</value>
+  </data>
+  <data name="LaguerreFilter.Gamma.Effect.ru" xml:space="preserve">
+    <value>Чем выше коэффициент, тем медленнее линия реагирует на изменение цены. При 0 фильтр берёт четыре последние цены с весами 1, 2, 2 и 1 и делит сумму на 6. Пока цен меньше четырёх, он подставляет первую цену вместо недостающих. При 1 линия остаётся на уровне первой цены.</value>
+  </data>
 </root>

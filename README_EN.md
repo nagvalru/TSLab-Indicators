@@ -140,6 +140,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Variation Index (iVAR)](Indicators/iVAR/iVAR.cs) helps distinguish a directional move from repeated swings through the same price range.
 - [Change in JFatl (JFatlSpeed)](Indicators/JFatlSpeed/JFatlSpeed.cs) shows the smoothed difference between two JFatl readings in the units of the input series.
 - [Laguerre CCI (LaguerreCCI)](Indicators/LaguerreCCI/LaguerreCCI.cs) compares the distance between price and the Laguerre filter line with the average distance over the selected period.
+- [Laguerre Filter (LaguerreFilter)](Indicators/LaguerreFilter/LaguerreFilter.cs) smooths a numeric series. Gamma controls how quickly the line responds to changes in the input.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
