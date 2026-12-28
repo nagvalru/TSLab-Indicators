@@ -16494,4 +16494,130 @@
   <data name="Sadukey.Plot.ru" xml:space="preserve">
     <value>Выведите индикатор на отдельную панель под графиком цены. Найдите переход с −1 на +1 и посмотрите, как меняется цена, пока линия остаётся на +1.</value>
   </data>
+  <data name="SGMAR.Name" xml:space="preserve">
+    <value>RSI Averages and Spread (SGMAR)</value>
+  </data>
+  <data name="SGMAR.Name.en" xml:space="preserve">
+    <value>RSI Averages and Spread (SGMAR)</value>
+  </data>
+  <data name="SGMAR.Name.ru" xml:space="preserve">
+    <value>Средние RSI и их разность (SGMAR)</value>
+  </data>
+  <data name="SGMAR.Description" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates the Relative Strength Index (RSI) and two moving averages of RSI over the same period. Select the simple moving average (SMA), the exponential moving average (EMA), or the spread between them (EMA minus SMA).</value>
+  </data>
+  <data name="SGMAR.Description.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. The block calculates the Relative Strength Index (RSI) and two moving averages of RSI over the same period. Select the simple moving average (SMA), the exponential moving average (EMA), or the spread between them (EMA minus SMA).</value>
+  </data>
+  <data name="SGMAR.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Блок рассчитывает индекс относительной силы (RSI) и две его скользящие средние за один и тот же период. Выберите простую среднюю (SMA), экспоненциальную среднюю (EMA) или разность EMA и SMA.</value>
+  </data>
+  <data name="SGMAR.Formula" xml:space="preserve">
+    <value>The block smooths gains and losses in the input series separately. The latest change has a weight of 2 / (RSIPeriod + 1). RSI stays at 50 until the input first changes. After that, RSI = 100 × average gain / (average gain + average loss). The SMA gives equal weight to the last MAPeriod RSI readings. If fewer readings are available, it uses all of them. The EMA starts at the first RSI reading and moves 2 / (MAPeriod + 1) of the way toward each new reading. If an input value is missing, the block returns NaN and restarts the calculation at the next available value.</value>
+  </data>
+  <data name="SGMAR.Formula.en" xml:space="preserve">
+    <value>The block smooths gains and losses in the input series separately. The latest change has a weight of 2 / (RSIPeriod + 1). RSI stays at 50 until the input first changes. After that, RSI = 100 × average gain / (average gain + average loss). The SMA gives equal weight to the last MAPeriod RSI readings. If fewer readings are available, it uses all of them. The EMA starts at the first RSI reading and moves 2 / (MAPeriod + 1) of the way toward each new reading. If an input value is missing, the block returns NaN and restarts the calculation at the next available value.</value>
+  </data>
+  <data name="SGMAR.Formula.ru" xml:space="preserve">
+    <value>Блок отдельно сглаживает величины роста и снижения входного ряда. Вес нового изменения равен 2 / (RSIPeriod + 1). До первого изменения ряда RSI равен 50. Затем RSI = 100 × средний рост / (средний рост + среднее снижение). SMA учитывает последние MAPeriod значений RSI с одинаковым весом. Пока значений меньше, SMA учитывает все доступные. Начальное значение EMA равно первому значению RSI. На каждом следующем баре EMA сдвигается к новому значению RSI на долю 2 / (MAPeriod + 1) расстояния между ними. При пропуске во входном ряду блок возвращает NaN и со следующего доступного значения начинает расчёт заново.</value>
+  </data>
+  <data name="SGMAR.Meaning" xml:space="preserve">
+    <value>A positive spread means the EMA is above the SMA. Both can still be falling. When a high RSI reading drops out of the SMA window, the SMA can fall faster than the EMA.</value>
+  </data>
+  <data name="SGMAR.Meaning.en" xml:space="preserve">
+    <value>A positive spread means the EMA is above the SMA. Both can still be falling. When a high RSI reading drops out of the SMA window, the SMA can fall faster than the EMA.</value>
+  </data>
+  <data name="SGMAR.Meaning.ru" xml:space="preserve">
+    <value>Положительная разность означает, что EMA выше SMA. Обе линии при этом могут снижаться. Так бывает, когда из расчёта SMA выходит высокое значение RSI и SMA опускается быстрее EMA.</value>
+  </data>
+  <data name="SGMAR.Plot" xml:space="preserve">
+    <value>Connect three blocks to the same numeric series. Use the same RSI period and the same moving average period across all three blocks. Set Output to 0 (SMA) in the first block, 1 (EMA) in the second, and 2 (spread) in the third. Plot both averages together below the price chart and the spread in a separate pane with a zero line.</value>
+  </data>
+  <data name="SGMAR.Plot.en" xml:space="preserve">
+    <value>Connect three blocks to the same numeric series. Use the same RSI period and the same moving average period across all three blocks. Set Output to 0 (SMA) in the first block, 1 (EMA) in the second, and 2 (spread) in the third. Plot both averages together below the price chart and the spread in a separate pane with a zero line.</value>
+  </data>
+  <data name="SGMAR.Plot.ru" xml:space="preserve">
+    <value>Подключите три блока к одному числовому ряду. Во всех трёх задайте один и тот же период RSI и один и тот же период средних. В поле «Выход» первого блока укажите 0 (SMA), второго — 1 (EMA), третьего — 2 (EMA − SMA). Покажите обе линии на одной панели под графиком цены, а разность — на отдельной панели с нулевой линией.</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Description" xml:space="preserve">
+    <value>RSIPeriod sets the smoothing period for gains and losses. Enter a whole number from 6 to 25. The default is 14.</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Description.en" xml:space="preserve">
+    <value>RSIPeriod sets the smoothing period for gains and losses. Enter a whole number from 6 to 25. The default is 14.</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Description.ru" xml:space="preserve">
+    <value>RSIPeriod задаёт период сглаживания роста и снижения. Допустимы целые числа от 6 до 25. По умолчанию 14.</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest price change less weight in RSI, affecting both averages and the spread.</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest price change less weight in RSI, affecting both averages and the spread.</value>
+  </data>
+  <data name="SGMAR.RSIPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде последнее изменение цены получает меньший вес в расчёте RSI. Это влияет на обе средние и их разность.</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Name" xml:space="preserve">
+    <value>Moving average period</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Name.en" xml:space="preserve">
+    <value>Moving average period</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Name.ru" xml:space="preserve">
+    <value>Период средних</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Description" xml:space="preserve">
+    <value>MAPeriod sets the period for both the SMA and the EMA. Enter a whole number from 5 to 25. The default is 8.</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Description.en" xml:space="preserve">
+    <value>MAPeriod sets the period for both the SMA and the EMA. Enter a whole number from 5 to 25. The default is 8.</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Description.ru" xml:space="preserve">
+    <value>MAPeriod задаёт общий период SMA и EMA. Допустимы целые числа от 5 до 25. По умолчанию 8.</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Effect" xml:space="preserve">
+    <value>Increase the period to include more RSI readings in the SMA and make the EMA respond more slowly to the latest reading.</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Effect.en" xml:space="preserve">
+    <value>Increase the period to include more RSI readings in the SMA and make the EMA respond more slowly to the latest reading.</value>
+  </data>
+  <data name="SGMAR.MAPeriod.Effect.ru" xml:space="preserve">
+    <value>Увеличьте период, чтобы SMA учитывала больше значений RSI, а EMA медленнее реагировала на новое значение.</value>
+  </data>
+  <data name="SGMAR.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="SGMAR.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="SGMAR.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="SGMAR.Output.Description" xml:space="preserve">
+    <value>Choose which series to return. Set Output to 0 for the SMA, 1 for the EMA, or 2 for the spread (EMA minus SMA) in RSI points. The default is 0.</value>
+  </data>
+  <data name="SGMAR.Output.Description.en" xml:space="preserve">
+    <value>Choose which series to return. Set Output to 0 for the SMA, 1 for the EMA, or 2 for the spread (EMA minus SMA) in RSI points. The default is 0.</value>
+  </data>
+  <data name="SGMAR.Output.Description.ru" xml:space="preserve">
+    <value>Выберите, какой ряд вернёт блок. Укажите 0 для SMA, 1 для EMA или 2 для разности EMA − SMA в пунктах RSI. По умолчанию выбран выход 0.</value>
+  </data>
+  <data name="SGMAR.Output.Effect" xml:space="preserve">
+    <value>With Output set to 2, the spread changes sign when the averages cross. It is zero when the two readings are equal.</value>
+  </data>
+  <data name="SGMAR.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 2, the spread changes sign when the averages cross. It is zero when the two readings are equal.</value>
+  </data>
+  <data name="SGMAR.Output.Effect.ru" xml:space="preserve">
+    <value>Если вы выбрали 2, на пересечении средних разность меняет знак. Когда значения средних совпадают, разность равна нулю.</value>
+  </data>
 </root>
