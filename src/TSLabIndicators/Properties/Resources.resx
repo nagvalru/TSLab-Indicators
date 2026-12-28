@@ -16845,4 +16845,103 @@
   <data name="SSL.Lb.Effect.ru" xml:space="preserve">
     <value>При периоде 1 границами служат максимум и минимум предыдущей свечи. С увеличением периода каждая отдельная свеча слабее влияет на уровни.</value>
   </data>
+  <data name="StDevNrm.Name" xml:space="preserve">
+    <value>Normalized Standard Deviation</value>
+  </data>
+  <data name="StDevNrm.Name.en" xml:space="preserve">
+    <value>Normalized Standard Deviation</value>
+  </data>
+  <data name="StDevNrm.Name.ru" xml:space="preserve">
+    <value>Нормированное стандартное отклонение</value>
+  </data>
+  <data name="StDevNrm.Description" xml:space="preserve">
+    <value>Shows how close the current standard deviation is to its recent low or high. Connect a numeric series such as closing prices. Standard deviation measures how widely the values vary around their mean. The lowest standard deviation in the comparison period maps to 0 and the highest to 100. If the two are equal, the block returns 50.</value>
+  </data>
+  <data name="StDevNrm.Description.en" xml:space="preserve">
+    <value>Shows how close the current standard deviation is to its recent low or high. Connect a numeric series such as closing prices. Standard deviation measures how widely the values vary around their mean. The lowest standard deviation in the comparison period maps to 0 and the highest to 100. If the two are equal, the block returns 50.</value>
+  </data>
+  <data name="StDevNrm.Description.ru" xml:space="preserve">
+    <value>Показывает, насколько близок текущий разброс значений к недавнему минимуму или максимуму. Подключите числовой ряд, например цены закрытия. Блок измеряет разброс вокруг среднего с помощью стандартного отклонения. На шкале от 0 до 100 минимуму стандартного отклонения за период сравнения соответствует 0, максимуму — 100. Если минимум и максимум совпадают, блок показывает 50.</value>
+  </data>
+  <data name="StDevNrm.Formula" xml:space="preserve">
+    <value>The block calculates the sample standard deviation over StdPeriod bars. For k values, it divides the sum of squared deviations from the mean by k − 1 and takes the square root. For k = 1, it uses zero as the standard deviation. It then finds the lowest and highest standard deviations over NormalizationPeriod bars. The result is 100 × (current standard deviation − low) / (high − low). Both periods include the current bar. The block starts with the bars available. If the low and high are equal, it returns 50. This happens on the first valid bar and, if either period is 1, on every valid bar. If the input is NaN or infinite, the block returns NaN and clears both windows. The calculation restarts at the next valid value.</value>
+  </data>
+  <data name="StDevNrm.Formula.en" xml:space="preserve">
+    <value>The block calculates the sample standard deviation over StdPeriod bars. For k values, it divides the sum of squared deviations from the mean by k − 1 and takes the square root. For k = 1, it uses zero as the standard deviation. It then finds the lowest and highest standard deviations over NormalizationPeriod bars. The result is 100 × (current standard deviation − low) / (high − low). Both periods include the current bar. The block starts with the bars available. If the low and high are equal, it returns 50. This happens on the first valid bar and, if either period is 1, on every valid bar. If the input is NaN or infinite, the block returns NaN and clears both windows. The calculation restarts at the next valid value.</value>
+  </data>
+  <data name="StDevNrm.Formula.ru" xml:space="preserve">
+    <value>Блок вычисляет выборочное стандартное отклонение за StdPeriod баров. Для k значений он делит сумму квадратов отклонений от среднего на k − 1 и извлекает квадратный корень. При k = 1 блок принимает стандартное отклонение равным нулю. Затем он находит минимум и максимум стандартного отклонения за NormalizationPeriod баров. Результат равен 100 × (текущее стандартное отклонение − минимум) / (максимум − минимум). Оба периода включают текущий бар. В начале расчёта блок использует доступные бары. Если границы совпадают, блок возвращает 50. Поэтому на первом баре с корректным значением результат равен 50. Если хотя бы один период равен 1, блок показывает 50 на каждом баре с корректным значением. Если на вход поступает NaN или бесконечность, блок возвращает NaN и очищает оба окна расчёта. Со следующего корректного значения расчёт начинается заново.</value>
+  </data>
+  <data name="StDevNrm.Meaning" xml:space="preserve">
+    <value>After a quiet stretch, even a small move can push the line to 100. This means the standard deviation has reached a recent high. Check the candles to see which way the price moved and whether it stayed outside the previous trading range.</value>
+  </data>
+  <data name="StDevNrm.Meaning.en" xml:space="preserve">
+    <value>After a quiet stretch, even a small move can push the line to 100. This means the standard deviation has reached a recent high. Check the candles to see which way the price moved and whether it stayed outside the previous trading range.</value>
+  </data>
+  <data name="StDevNrm.Meaning.ru" xml:space="preserve">
+    <value>После затишья даже небольшое движение может поднять линию до 100. Это означает, что разброс достиг недавнего максимума. Чтобы определить направление движения и увидеть, удержалась ли цена за границей прежнего диапазона, посмотрите на свечи.</value>
+  </data>
+  <data name="StDevNrm.Plot" xml:space="preserve">
+    <value>Plot the line below the price chart. If it reaches 100 as prices fall again, keep the deviation period unchanged and extend the comparison period to include the earlier sharp drop. If the reading on that bar falls below 100, the standard deviation matched the high for the shorter period but fell short of the high for the longer one.</value>
+  </data>
+  <data name="StDevNrm.Plot.en" xml:space="preserve">
+    <value>Plot the line below the price chart. If it reaches 100 as prices fall again, keep the deviation period unchanged and extend the comparison period to include the earlier sharp drop. If the reading on that bar falls below 100, the standard deviation matched the high for the shorter period but fell short of the high for the longer one.</value>
+  </data>
+  <data name="StDevNrm.Plot.ru" xml:space="preserve">
+    <value>Выведите линию под графиком цены. Если при повторном снижении цены линия достигла 100, оставьте период отклонения прежним и увеличьте период сравнения так, чтобы он охватил предыдущее резкое падение. Если на том же баре показание стало ниже 100, разброс достиг максимума только за короткий период.</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Name" xml:space="preserve">
+    <value>Deviation period</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Name.en" xml:space="preserve">
+    <value>Deviation period</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Name.ru" xml:space="preserve">
+    <value>Период отклонения</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the standard deviation. Range 1 to 30. Default 10.</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the standard deviation. Range 1 to 30. Default 10.</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта стандартного отклонения. От 1 до 30, по умолчанию 10.</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Effect" xml:space="preserve">
+    <value>With a shorter period, older prices drop out of the calculation sooner. After a jump, the standard deviation can fall quickly if the price stays near its new level.</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, older prices drop out of the calculation sooner. After a jump, the standard deviation can fall quickly if the price stays near its new level.</value>
+  </data>
+  <data name="StDevNrm.StdPeriod.Effect.ru" xml:space="preserve">
+    <value>При коротком периоде старые цены раньше выходят из расчёта. После скачка цены разброс может быстро сократиться, если цена останется на новом уровне.</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Name" xml:space="preserve">
+    <value>Comparison period</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Name.en" xml:space="preserve">
+    <value>Comparison period</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Name.ru" xml:space="preserve">
+    <value>Период сравнения</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Description" xml:space="preserve">
+    <value>Number of recent standard deviation values used to find the low and high. Range 1 to 30. Default 10.</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Description.en" xml:space="preserve">
+    <value>Number of recent standard deviation values used to find the low and high. Range 1 to 30. Default 10.</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних значений стандартного отклонения, среди которых блок ищет минимум и максимум. От 1 до 30, по умолчанию 10.</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Effect" xml:space="preserve">
+    <value>A longer period keeps earlier highs and lows in the comparison longer. The standard deviation itself stays the same.</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period keeps earlier highs and lows in the comparison longer. The standard deviation itself stays the same.</value>
+  </data>
+  <data name="StDevNrm.NormalizationPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше прежние экстремумы влияют на шкалу. Само стандартное отклонение при этом не меняется.</value>
+  </data>
 </root>
