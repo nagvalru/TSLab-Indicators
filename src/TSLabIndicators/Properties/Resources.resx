@@ -17340,4 +17340,157 @@
   <data name="TrendMagic.PeriodCCI.Effect.ru" xml:space="preserve">
     <value>Чем короче период, тем сильнее недавние свечи влияют на среднюю типичную цену. Во время отката CCI с коротким периодом может стать отрицательным, пока CCI с длинным периодом ещё положителен.</value>
   </data>
+  <data name="TrendValue.Name" xml:space="preserve">
+    <value>Trend Value</value>
+  </data>
+  <data name="TrendValue.Name.en" xml:space="preserve">
+    <value>Trend Value</value>
+  </data>
+  <data name="TrendValue.Name.ru" xml:space="preserve">
+    <value>Граница тренда Trend Value</value>
+  </data>
+  <data name="TrendValue.Description" xml:space="preserve">
+    <value>The indicator calculates two bands and plots one at a time. While the line follows the lower band, it can only rise or stay flat. If a bar closes below the previous bar’s lower band, the line switches to the upper band. You can use this switch as a signal to exit a long position.</value>
+  </data>
+  <data name="TrendValue.Description.en" xml:space="preserve">
+    <value>The indicator calculates two bands and plots one at a time. While the line follows the lower band, it can only rise or stay flat. If a bar closes below the previous bar’s lower band, the line switches to the upper band. You can use this switch as a signal to exit a long position.</value>
+  </data>
+  <data name="TrendValue.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает две границы и показывает на графике одну из них. Пока линия идёт по нижней границе, она может подниматься или оставаться на месте. Если цена закрытия опускается ниже уровня этой границы на предыдущей свече, линия переходит на верхнюю границу. Вы можете использовать этот переход как сигнал к выходу из длинной позиции.</value>
+  </data>
+  <data name="TrendValue.Formula" xml:space="preserve">
+    <value>The indicator calculates separate linearly weighted averages of bar highs and lows. The latest bar carries the most weight. The indicator adds an offset to the average of the highs and subtracts an offset from the average of the lows. Each offset is a percentage of the corresponding average plus Wilder’s average true range (ATR) multiplied by sensitivity squared. The line starts on the lower band using the bars available. A close above the previous bar’s upper band selects the lower band. A close below the previous bar’s lower band selects the upper band. A close between the bands or exactly on either band leaves the selection unchanged. For the selected band, the indicator compares the new value with that band’s previous value. It keeps the higher value for the lower band and the lower value for the upper band. This rule applies even on the bar where the line switches. The other band has no such limit.</value>
+  </data>
+  <data name="TrendValue.Formula.en" xml:space="preserve">
+    <value>The indicator calculates separate linearly weighted averages of bar highs and lows. The latest bar carries the most weight. The indicator adds an offset to the average of the highs and subtracts an offset from the average of the lows. Each offset is a percentage of the corresponding average plus Wilder’s average true range (ATR) multiplied by sensitivity squared. The line starts on the lower band using the bars available. A close above the previous bar’s upper band selects the lower band. A close below the previous bar’s lower band selects the upper band. A close between the bands or exactly on either band leaves the selection unchanged. For the selected band, the indicator compares the new value with that band’s previous value. It keeps the higher value for the lower band and the lower value for the upper band. This rule applies even on the bar where the line switches. The other band has no such limit.</value>
+  </data>
+  <data name="TrendValue.Formula.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает линейно-взвешенные средние максимумов и минимумов. У последней свечи самый большой вес. Для верхней границы индикатор прибавляет отступ к средней максимумов, а для нижней границы вычитает отступ из средней минимумов. Каждый отступ включает заданный процент от соответствующей средней и средний истинный диапазон (ATR) по Уайлдеру, умноженный на квадрат чувствительности. Расчёт начинается с нижней границы по доступным данным. Если цена закрытия выше верхней границы предыдущей свечи, индикатор выбирает нижнюю границу. Если цена закрытия ниже нижней границы предыдущей свечи, он выбирает верхнюю границу. В остальных случаях, включая равенство, выбор сохраняется. У выбранной границы индикатор сравнивает новое значение с её предыдущим значением. Для нижней границы он берёт большее из двух значений, для верхней — меньшее. Это правило действует и на свече переключения. Вторую границу индикатор рассчитывает без такого ограничения.</value>
+  </data>
+  <data name="TrendValue.Meaning" xml:space="preserve">
+    <value>Setting the lower band closer to the price can give you an earlier exit signal as the price falls, even on a brief pullback. A band farther away can help you ride out the pullback but may delay the signal in a sustained decline.</value>
+  </data>
+  <data name="TrendValue.Meaning.en" xml:space="preserve">
+    <value>Setting the lower band closer to the price can give you an earlier exit signal as the price falls, even on a brief pullback. A band farther away can help you ride out the pullback but may delay the signal in a sustained decline.</value>
+  </data>
+  <data name="TrendValue.Meaning.ru" xml:space="preserve">
+    <value>Чем ближе нижняя граница к цене, тем раньше вы можете получить сигнал к выходу при снижении цены. Но вы рискуете выйти на коротком откате. Более далёкая граница помогает переждать такой откат, хотя при затяжном снижении сигнал может прийти позже.</value>
+  </data>
+  <data name="TrendValue.Plot" xml:space="preserve">
+    <value>Connect a security to the block and plot the line on the price chart. To check when the line switches, compare the bar’s close with the line’s value on the previous bar. The bar that triggers a switch already shows the opposite band.</value>
+  </data>
+  <data name="TrendValue.Plot.en" xml:space="preserve">
+    <value>Connect a security to the block and plot the line on the price chart. To check when the line switches, compare the bar’s close with the line’s value on the previous bar. The bar that triggers a switch already shows the opposite band.</value>
+  </data>
+  <data name="TrendValue.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к блоку и выведите линию на график цены. Чтобы определить момент переключения, сравните цену закрытия свечи с уровнем линии на предыдущей свече. На свече переключения линия уже показывает другую границу.</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Description" xml:space="preserve">
+    <value>Set the average true range period from 1 to 30 bars in steps of 1 bar. The default is 10 bars.</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Description.en" xml:space="preserve">
+    <value>Set the average true range period from 1 to 30 bars in steps of 1 bar. The default is 10 bars.</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Description.ru" xml:space="preserve">
+    <value>Период среднего истинного диапазона от 1 до 30 баров. По умолчанию 10 баров, шаг 1 бар.</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Effect" xml:space="preserve">
+    <value>With a period of 1, ATR equals the current bar’s true range. A longer period reduces the effect of a single wide bar on ATR.</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 1, ATR equals the current bar’s true range. A longer period reduces the effect of a single wide bar on ATR.</value>
+  </data>
+  <data name="TrendValue.atrPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 ATR равен истинному диапазону текущей свечи. Чем больше период, тем слабее отдельная широкая свеча влияет на ATR.</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Name" xml:space="preserve">
+    <value>Sensitivity</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Name.en" xml:space="preserve">
+    <value>Sensitivity</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Name.ru" xml:space="preserve">
+    <value>Чувствительность</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Description" xml:space="preserve">
+    <value>The coefficient ranges from 0.1 to 3 in steps of 0.1. The default is 1.5. The indicator multiplies ATR by the square of this coefficient.</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Description.en" xml:space="preserve">
+    <value>The coefficient ranges from 0.1 to 3 in steps of 0.1. The default is 1.5. The indicator multiplies ATR by the square of this coefficient.</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Description.ru" xml:space="preserve">
+    <value>Коэффициент от 0,1 до 3 с шагом 0,1. По умолчанию 1,5. Индикатор умножает ATR на квадрат коэффициента.</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Effect" xml:space="preserve">
+    <value>At a sensitivity of 1, the offset from each average is 1 ATR. At 1.5, it is 2.25 ATR. The indicator then adds the percentage offset and applies the limit based on the selected band’s previous value.</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Effect.en" xml:space="preserve">
+    <value>At a sensitivity of 1, the offset from each average is 1 ATR. At 1.5, it is 2.25 ATR. The indicator then adds the percentage offset and applies the limit based on the selected band’s previous value.</value>
+  </data>
+  <data name="TrendValue.atrSensitivity.Effect.ru" xml:space="preserve">
+    <value>При чувствительности 1 индикатор отступает от каждой средней на 1 ATR, при 1,5 — на 2,25 ATR. Затем он учитывает процентное смещение и ограничивает выбранную границу её предыдущим значением.</value>
+  </data>
+  <data name="TrendValue.Period.Name" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="TrendValue.Period.Name.en" xml:space="preserve">
+    <value>Average period</value>
+  </data>
+  <data name="TrendValue.Period.Name.ru" xml:space="preserve">
+    <value>Период средних</value>
+  </data>
+  <data name="TrendValue.Period.Description" xml:space="preserve">
+    <value>Both weighted averages use the same period, from 5 to 40 bars in steps of 1. The default is 13 bars.</value>
+  </data>
+  <data name="TrendValue.Period.Description.en" xml:space="preserve">
+    <value>Both weighted averages use the same period, from 5 to 40 bars in steps of 1. The default is 13 bars.</value>
+  </data>
+  <data name="TrendValue.Period.Description.ru" xml:space="preserve">
+    <value>Период обеих взвешенных средних от 5 до 40 баров. По умолчанию 13 баров, шаг 1 бар.</value>
+  </data>
+  <data name="TrendValue.Period.Effect" xml:space="preserve">
+    <value>A shorter period makes the averages respond faster to new highs and lows.</value>
+  </data>
+  <data name="TrendValue.Period.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the averages respond faster to new highs and lows.</value>
+  </data>
+  <data name="TrendValue.Period.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем быстрее средние реагируют на новые максимумы и минимумы.</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Name" xml:space="preserve">
+    <value>Offset, %</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Name.en" xml:space="preserve">
+    <value>Offset, %</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Name.ru" xml:space="preserve">
+    <value>Смещение, %</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Description" xml:space="preserve">
+    <value>Set an additional offset of 0 to 5% of each average in steps of 0.1 percentage points. The default is 0%.</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Description.en" xml:space="preserve">
+    <value>Set an additional offset of 0 to 5% of each average in steps of 0.1 percentage points. The default is 0%.</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Description.ru" xml:space="preserve">
+    <value>Дополнительное смещение составляет от 0 до 5 % от значения каждой средней. По умолчанию 0 %, шаг 0,1 процентного пункта.</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Effect" xml:space="preserve">
+    <value>An offset of 1% raises the average of the highs by 1% and lowers the average of the lows by 1% for the band calculation. The line stays on the same bars.</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Effect.en" xml:space="preserve">
+    <value>An offset of 1% raises the average of the highs by 1% and lowers the average of the lows by 1% for the band calculation. The line stays on the same bars.</value>
+  </data>
+  <data name="TrendValue.shiftPercent.Effect.ru" xml:space="preserve">
+    <value>При смещении 1 % индикатор увеличивает среднюю максимумов на 1 % и уменьшает среднюю минимумов на 1 %. Линия остаётся на тех же свечах.</value>
+  </data>
 </root>
