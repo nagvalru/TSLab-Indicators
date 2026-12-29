@@ -18681,4 +18681,49 @@
   <data name="WATrend.Set.Effect.ru" xml:space="preserve">
     <value>При значении 1 средние медленнее реагируют на цену. После короткого отскока столбцы могут остаться ниже нуля. Период полос в обоих случаях равен 20 свечам.</value>
   </data>
+  <data name="WeightedClose.Name" xml:space="preserve">
+    <value>Weighted Close</value>
+  </data>
+  <data name="WeightedClose.Name.en" xml:space="preserve">
+    <value>Weighted Close</value>
+  </data>
+  <data name="WeightedClose.Name.ru" xml:space="preserve">
+    <value>Взвешенная цена закрытия</value>
+  </data>
+  <data name="WeightedClose.Description" xml:space="preserve">
+    <value>The block calculates a price for each candle using its high, low and close. The close carries twice the weight of either the high or the low.</value>
+  </data>
+  <data name="WeightedClose.Description.en" xml:space="preserve">
+    <value>The block calculates a price for each candle using its high, low and close. The close carries twice the weight of either the high or the low.</value>
+  </data>
+  <data name="WeightedClose.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает цену каждой свечи по её максимуму, минимуму и цене закрытия. Цена закрытия получает вдвое больший вес, чем каждая из двух других цен.</value>
+  </data>
+  <data name="WeightedClose.Formula" xml:space="preserve">
+    <value>Add the high, the low and twice the close, then divide by four. The calculation uses just one candle.</value>
+  </data>
+  <data name="WeightedClose.Formula.en" xml:space="preserve">
+    <value>Add the high, the low and twice the close, then divide by four. The calculation uses just one candle.</value>
+  </data>
+  <data name="WeightedClose.Formula.ru" xml:space="preserve">
+    <value>Сложите максимум, минимум и удвоенную цену закрытия. Разделите сумму на четыре. Для расчёта достаточно одной свечи.</value>
+  </data>
+  <data name="WeightedClose.Meaning" xml:space="preserve">
+    <value>The weighted close lies halfway between the close and the midpoint of the candle’s range. When the candle closes near its high, the weighted close is lower than the close. When it closes near its low, the weighted close is higher. Volume has no effect.</value>
+  </data>
+  <data name="WeightedClose.Meaning.en" xml:space="preserve">
+    <value>The weighted close lies halfway between the close and the midpoint of the candle’s range. When the candle closes near its high, the weighted close is lower than the close. When it closes near its low, the weighted close is higher. Volume has no effect.</value>
+  </data>
+  <data name="WeightedClose.Meaning.ru" xml:space="preserve">
+    <value>Взвешенная цена делит пополам расстояние от цены закрытия до середины диапазона свечи. Если свеча закрывается у максимума, взвешенная цена ниже цены закрытия, а если у минимума — выше. Объём на результат не влияет.</value>
+  </data>
+  <data name="WeightedClose.Plot" xml:space="preserve">
+    <value>Plot the weighted close and a moving average of closing prices on the price chart. If the candle closes above the moving average but the weighted close stays below it, a rule that requires both prices to be above the line gives no signal.</value>
+  </data>
+  <data name="WeightedClose.Plot.en" xml:space="preserve">
+    <value>Plot the weighted close and a moving average of closing prices on the price chart. If the candle closes above the moving average but the weighted close stays below it, a rule that requires both prices to be above the line gives no signal.</value>
+  </data>
+  <data name="WeightedClose.Plot.ru" xml:space="preserve">
+    <value>Выведите на график взвешенную цену и скользящую среднюю по ценам закрытия. Если свеча закрылась выше линии скользящей средней, а взвешенная цена осталась ниже, условие «обе цены выше линии» ещё не выполнено.</value>
+  </data>
 </root>
