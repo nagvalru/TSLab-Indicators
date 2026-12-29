@@ -31,6 +31,10 @@ public sealed class LaguerreFilter : IStreamHandler, IOneSourceHandler, IDoubleR
     {
         ArgumentNullException.ThrowIfNull(source);
         double gamma = Gamma;
+        // The control panel accumulates roundoff when stepping by 0.1 or 0.05.
+        // Restore only nearby grid points before checking the endpoints.
+        double tick = Math.Round(gamma * 20) / 20;
+        if (Math.Abs(gamma - tick) <= 4 * (Math.BitIncrement(1d) - 1d)) gamma = tick;
         if (!double.IsFinite(gamma) || gamma is < 0 or > 1)
             throw new ArgumentOutOfRangeException(nameof(Gamma));
 

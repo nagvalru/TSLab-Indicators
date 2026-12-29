@@ -30,6 +30,25 @@ Require(fir.Execute(new[] { 100d, 106, 106, 106, 106, 106 }).SequenceEqual(
     new[] { 100d, 101, 103, 105, 106, 106 }), "first price padding and settled value");
 var ones = new LaguerreFilter { Gamma = 1 };
 Require(ones.Execute(new[] { 12d, -7, 3, 0, 5 }).All(x => x == 12), "fixed at first");
+// Reproduce both directions of the UpDown control with steps of 0.05.
+double[] probe = { 12, 14, 11, 0, double.NaN, -5, 2, 6 };
+double panel = 0.6;
+for (int i = 0; i < 8; ++i) panel += 0.05;
+Require(panel > 1, "reproduces panel drift beyond one");
+for (int j = 20; j >= 0; --j, panel -= 0.05)
+{
+    var expected = new LaguerreFilter { Gamma = j / 20d }.Execute(probe);
+    var actual = new LaguerreFilter { Gamma = panel }.Execute(probe);
+    Require(actual.SequenceEqual(expected), $"panel step {j}, gamma {panel:R}");
+}
+foreach (double g in new[] { -1e-12, 1 + 1e-12 })
+{
+    try { new LaguerreFilter { Gamma = g }.Execute(probe); throw new Exception("range"); }
+    catch (ArgumentOutOfRangeException) { ++checks; }
+}
+Require(!new LaguerreFilter { Gamma = 0.6 + 1e-12 }.Execute(probe).SequenceEqual(
+    new LaguerreFilter { Gamma = 0.6 }.Execute(probe)),
+    "preserve coefficient away from the rounding error");
 double[] jump = Enumerable.Repeat(100d, 120).Concat(Enumerable.Repeat(120d, 1000)).ToArray();
 double[] pulse = new double[301];
 pulse[80] = 60;
