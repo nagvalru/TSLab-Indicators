@@ -19284,4 +19284,238 @@
   <data name="MACDHistoAdv.RedHistogram.Effect.ru" xml:space="preserve">
     <value>Со снятым флажком блок возвращает значение гистограммы, когда оно равно значению фильтра или превышает его. С установленным флажком блок возвращает только значения ниже фильтра. Если условие не выполнено, блок выдаёт ноль. При пропуске данных оба блока возвращают NaN. Цвет задайте на графике.</value>
   </data>
+  <data name="MacdRsiAdaptive.Name" xml:space="preserve">
+    <value>RSI Adaptive MACD</value>
+  </data>
+  <data name="MacdRsiAdaptive.Name.en" xml:space="preserve">
+    <value>RSI Adaptive MACD</value>
+  </data>
+  <data name="MacdRsiAdaptive.Name.ru" xml:space="preserve">
+    <value>Адаптивная MACD по RSI</value>
+  </data>
+  <data name="MacdRsiAdaptive.Description" xml:space="preserve">
+    <value>The MACD line shows the difference between two moving averages. The indicator calculates a separate relative strength index (RSI) for each one. The farther RSI is from 50, the more closely that moving average follows price. You can plot MACD or its smoothed version, the signal line.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Description.en" xml:space="preserve">
+    <value>The MACD line shows the difference between two moving averages. The indicator calculates a separate relative strength index (RSI) for each one. The farther RSI is from 50, the more closely that moving average follows price. You can plot MACD or its smoothed version, the signal line.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Description.ru" xml:space="preserve">
+    <value>Основная линия MACD показывает разность двух скользящих средних. Для каждой из них индикатор рассчитывает свой индекс относительной силы (RSI). Чем дальше RSI от 50, тем сильнее соответствующая скользящая средняя реагирует на изменение цены. Вы можете вывести основную линию или её сглаженный вариант — сигнальную линию.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Formula" xml:space="preserve">
+    <value>Each moving average equals the price for the first N bars, where N is its own RSI period. On each subsequent bar, the average moves a fraction of the distance from its previous value to the current price. That fraction is speed × |RSI − 50| / 100, capped at 1. MACD is the first average minus the second. The signal line is a simple moving average of MACD. Until a full period is available, the indicator averages the available MACD values. The block returns NaN for a missing value and restarts the calculation at the next valid price.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Formula.en" xml:space="preserve">
+    <value>Each moving average equals the price for the first N bars, where N is its own RSI period. On each subsequent bar, the average moves a fraction of the distance from its previous value to the current price. That fraction is speed × |RSI − 50| / 100, capped at 1. MACD is the first average minus the second. The signal line is a simple moving average of MACD. Until a full period is available, the indicator averages the available MACD values. The block returns NaN for a missing value and restarts the calculation at the next valid price.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Formula.ru" xml:space="preserve">
+    <value>На первых N барах каждая скользящая средняя равна цене, где N — период RSI для этой средней. Начиная со следующего бара средняя проходит часть расстояния от своего предыдущего значения до текущей цены. Доля равна скорости, умноженной на |RSI − 50| / 100, но не может превышать 1. Чтобы получить MACD, индикатор вычитает вторую среднюю из первой. Сигнальная линия — простая скользящая средняя MACD. Пока баров меньше заданного периода, индикатор усредняет доступные значения MACD. При пропуске блок выдаёт NaN и с первой доступной цены начинает расчёт заново.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Meaning" xml:space="preserve">
+    <value>When MACD is positive, the first average is above the second. If MACD falls but stays positive, the gap is narrowing. This can happen even as price rises if the second average is catching up.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Meaning.en" xml:space="preserve">
+    <value>When MACD is positive, the first average is above the second. If MACD falls but stays positive, the gap is narrowing. This can happen even as price rises if the second average is catching up.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Meaning.ru" xml:space="preserve">
+    <value>При положительной MACD первая средняя выше второй. Если MACD снижается, оставаясь выше нуля, средние сближаются. Это возможно даже при росте цены, когда вторая средняя догоняет первую.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Plot" xml:space="preserve">
+    <value>Connect the same series to two blocks. Copy the RSI periods and speeds for both moving averages from the first block to the second. Set Output to 0 in the first block for MACD and to 1 in the second for the signal line. Plot both lines in the same pane below the price chart.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Plot.en" xml:space="preserve">
+    <value>Connect the same series to two blocks. Copy the RSI periods and speeds for both moving averages from the first block to the second. Set Output to 0 in the first block for MACD and to 1 in the second for the signal line. Plot both lines in the same pane below the price chart.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд к двум блокам. Перенесите из первого блока во второй периоды RSI и скорости обеих скользящих средних. Для основной линии задайте Output = 0 в первом блоке, для сигнальной — Output = 1 во втором. Выведите обе линии на одной панели под графиком цены.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Name" xml:space="preserve">
+    <value>RSI period for the first average</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Name.en" xml:space="preserve">
+    <value>RSI period for the first average</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Name.ru" xml:space="preserve">
+    <value>Период RSI первой средней</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Description" xml:space="preserve">
+    <value>RSI period in bars for the first average. The default is 14.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Description.en" xml:space="preserve">
+    <value>RSI period in bars for the first average. The default is 14.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Description.ru" xml:space="preserve">
+    <value>Период RSI первой средней в барах. По умолчанию 14.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Effect" xml:space="preserve">
+    <value>A shorter period makes the moving average switch sooner from tracking price exactly to using RSI. It also gives recent price changes more weight in the RSI calculation.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the moving average switch sooner from tracking price exactly to using RSI. It also gives recent price changes more weight in the RSI calculation.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod1.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше индикатор начинает учитывать RSI при расчёте скользящей средней. При этом последние изменения цены сильнее влияют на RSI.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Name" xml:space="preserve">
+    <value>Speed of the first average</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Name.en" xml:space="preserve">
+    <value>Speed of the first average</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Name.ru" xml:space="preserve">
+    <value>Скорость первой средней</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Description" xml:space="preserve">
+    <value>Speed factor for the first average. The default is 1.2.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Description.en" xml:space="preserve">
+    <value>Speed factor for the first average. The default is 1.2.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Description.ru" xml:space="preserve">
+    <value>Коэффициент для первой средней. По умолчанию 1,2.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Effect" xml:space="preserve">
+    <value>After the initial period, the moving average holds its previous value when RSI is 50. For a given RSI above or below 50, increasing the speed lets the average move closer to the current price without overshooting it.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Effect.en" xml:space="preserve">
+    <value>After the initial period, the moving average holds its previous value when RSI is 50. For a given RSI above or below 50, increasing the speed lets the average move closer to the current price without overshooting it.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed1.Effect.ru" xml:space="preserve">
+    <value>После начального периода при RSI = 50 скользящая средняя сохраняет прежнее значение. Если RSI выше или ниже 50, увеличение скорости при том же RSI приближает среднюю к текущей цене. Даже при максимальной скорости средняя не перескочит через цену на этом баре.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Name" xml:space="preserve">
+    <value>RSI period for the second average</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Name.en" xml:space="preserve">
+    <value>RSI period for the second average</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Name.ru" xml:space="preserve">
+    <value>Период RSI второй средней</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Description" xml:space="preserve">
+    <value>RSI period in bars for the second average. The default is 34.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Description.en" xml:space="preserve">
+    <value>RSI period in bars for the second average. The default is 34.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Description.ru" xml:space="preserve">
+    <value>Период RSI второй средней в барах. По умолчанию 34.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Effect" xml:space="preserve">
+    <value>A shorter period makes the moving average switch sooner from tracking price exactly to using RSI. It also gives recent price changes more weight in the RSI calculation.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the moving average switch sooner from tracking price exactly to using RSI. It also gives recent price changes more weight in the RSI calculation.</value>
+  </data>
+  <data name="MacdRsiAdaptive.RSIperiod2.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше индикатор начинает учитывать RSI при расчёте скользящей средней. При этом последние изменения цены сильнее влияют на RSI.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Name" xml:space="preserve">
+    <value>Speed of the second average</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Name.en" xml:space="preserve">
+    <value>Speed of the second average</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Name.ru" xml:space="preserve">
+    <value>Скорость второй средней</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Description" xml:space="preserve">
+    <value>Speed factor for the second average. The default is 0.8.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Description.en" xml:space="preserve">
+    <value>Speed factor for the second average. The default is 0.8.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Description.ru" xml:space="preserve">
+    <value>Коэффициент для второй средней. По умолчанию 0,8.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Effect" xml:space="preserve">
+    <value>After the initial period, the moving average holds its previous value when RSI is 50. For a given RSI above or below 50, increasing the speed lets the average move closer to the current price without overshooting it.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Effect.en" xml:space="preserve">
+    <value>After the initial period, the moving average holds its previous value when RSI is 50. For a given RSI above or below 50, increasing the speed lets the average move closer to the current price without overshooting it.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Speed2.Effect.ru" xml:space="preserve">
+    <value>После начального периода при RSI = 50 скользящая средняя сохраняет прежнее значение. Если RSI выше или ниже 50, увеличение скорости при том же RSI приближает среднюю к текущей цене. Даже при максимальной скорости средняя не перескочит через цену на этом баре.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Description" xml:space="preserve">
+    <value>Number of MACD bars to average. The default is 9.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Description.en" xml:space="preserve">
+    <value>Number of MACD bars to average. The default is 9.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для усреднения MACD. По умолчанию 9.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Effect" xml:space="preserve">
+    <value>A longer period generally produces a smoother signal line. When SignalMethod is 1, the period also sets the delay in bars.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period generally produces a smoother signal line. When SignalMethod is 1, the period also sets the delay in bars.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем плавнее обычно меняется сигнальная линия. При SignalMethod = 1 период также задаёт задержку в барах.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Name" xml:space="preserve">
+    <value>Signal method</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Name.en" xml:space="preserve">
+    <value>Signal method</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Name.ru" xml:space="preserve">
+    <value>Расчёт сигнальной линии</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Description" xml:space="preserve">
+    <value>0 uses a simple moving average of MACD. 1 uses the same average with a delay. The default is 0.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Description.en" xml:space="preserve">
+    <value>0 uses a simple moving average of MACD. 1 uses the same average with a delay. The default is 0.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Description.ru" xml:space="preserve">
+    <value>0 — простая скользящая средняя MACD, 1 — эта же средняя с задержкой. По умолчанию 0.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Effect" xml:space="preserve">
+    <value>Mode 1 delays the simple moving average of MACD by SignalPeriod bars. For example, if SignalPeriod is 9, the first nine values are zero. On the tenth bar, you see the value that mode 0 showed on the first bar. This setting does not affect MACD.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Effect.en" xml:space="preserve">
+    <value>Mode 1 delays the simple moving average of MACD by SignalPeriod bars. For example, if SignalPeriod is 9, the first nine values are zero. On the tenth bar, you see the value that mode 0 showed on the first bar. This setting does not affect MACD.</value>
+  </data>
+  <data name="MacdRsiAdaptive.SignalMethod.Effect.ru" xml:space="preserve">
+    <value>В режиме 1 блок показывает простую скользящую среднюю MACD с задержкой на SignalPeriod баров. Например, при SignalPeriod = 9 первые девять значений равны нулю. На десятом баре вы увидите значение, которое в режиме 0 появилось на первом баре. На основную линию выбор режима не влияет.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Description" xml:space="preserve">
+    <value>0 returns MACD and 1 returns the signal line. The default is 0.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Description.en" xml:space="preserve">
+    <value>0 returns MACD and 1 returns the signal line. The default is 0.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Description.ru" xml:space="preserve">
+    <value>0 — основная линия MACD, 1 — сигнальная линия. По умолчанию 0.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Effect" xml:space="preserve">
+    <value>The signal period and method affect only output 1. Both lines use the same units as the input.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Effect.en" xml:space="preserve">
+    <value>The signal period and method affect only output 1. Both lines use the same units as the input.</value>
+  </data>
+  <data name="MacdRsiAdaptive.Output.Effect.ru" xml:space="preserve">
+    <value>Период и способ расчёта сигнальной линии влияют только на выход 1. Оба ряда измеряются в единицах входного ряда.</value>
+  </data>
 </root>

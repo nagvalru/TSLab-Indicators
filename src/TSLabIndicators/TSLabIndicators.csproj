@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.199.0.0</FileVersion>
-    <Version>1.199.0</Version>
+    <FileVersion>1.200.0.0</FileVersion>
+    <Version>1.200.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -185,6 +185,7 @@
     <Compile Include="..\..\Indicators\LeaderMACD\LeaderMACD.cs" />
     <Compile Include="..\..\Indicators\MACDDemaDiNapoli\MACDDemaDiNapoli.cs" />
     <Compile Include="..\..\Indicators\MACDHistoAdv\MACDHistoAdv.cs" />
+    <Compile Include="..\..\Indicators\MacdRsiAdaptive\MacdRsiAdaptive.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
