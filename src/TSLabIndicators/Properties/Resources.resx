@@ -17907,4 +17907,103 @@
   <data name="VHF.N.Effect.ru" xml:space="preserve">
     <value>При большем периоде прежние максимумы и минимумы дольше остаются в расчёте. Первое значение при периоде 28 возможно на 29-м баре.</value>
   </data>
+  <data name="VininCyberCycle.Name" xml:space="preserve">
+    <value>Inverse Fisher Cyber Cycle</value>
+  </data>
+  <data name="VininCyberCycle.Name.en" xml:space="preserve">
+    <value>Inverse Fisher Cyber Cycle</value>
+  </data>
+  <data name="VininCyberCycle.Name.ru" xml:space="preserve">
+    <value>Киберцикл с обратным преобразованием Фишера</value>
+  </data>
+  <data name="VininCyberCycle.Description" xml:space="preserve">
+    <value>The Cyber Cycle isolates swings in the input series. The inverse Fisher transform maps the cycle to a scale from −100 to +100. The line crosses zero when the cycle changes sign. Price may still be below a recent high when the line turns positive.</value>
+  </data>
+  <data name="VininCyberCycle.Description.en" xml:space="preserve">
+    <value>The Cyber Cycle isolates swings in the input series. The inverse Fisher transform maps the cycle to a scale from −100 to +100. The line crosses zero when the cycle changes sign. Price may still be below a recent high when the line turns positive.</value>
+  </data>
+  <data name="VininCyberCycle.Description.ru" xml:space="preserve">
+    <value>Киберцикл выделяет колебания цены. Обратное преобразование Фишера переводит значения киберцикла на шкалу от −100 до +100. Когда киберцикл меняет знак, линия пересекает ноль. Она может подняться выше нуля, пока цена ещё ниже недавнего максимума.</value>
+  </data>
+  <data name="VininCyberCycle.Formula" xml:space="preserve">
+    <value>The first two readings at the start of the series and after each gap are missing (NaN). On bars 3 through 6, the indicator subtracts the previous price change from the current one and divides the difference by four. From bar 7 on, it calculates Ehlers’ Cyber Cycle using a weighted average of the four most recent prices, with weights of 1, 2, 2 and 1. Betta sets the scale of the swings. The output is 100 × tanh(Betta × cycle), where tanh is the hyperbolic tangent.</value>
+  </data>
+  <data name="VininCyberCycle.Formula.en" xml:space="preserve">
+    <value>The first two readings at the start of the series and after each gap are missing (NaN). On bars 3 through 6, the indicator subtracts the previous price change from the current one and divides the difference by four. From bar 7 on, it calculates Ehlers’ Cyber Cycle using a weighted average of the four most recent prices, with weights of 1, 2, 2 and 1. Betta sets the scale of the swings. The output is 100 × tanh(Betta × cycle), where tanh is the hyperbolic tangent.</value>
+  </data>
+  <data name="VininCyberCycle.Formula.ru" xml:space="preserve">
+    <value>В начале ряда и после каждого пропуска первые два бара остаются без показаний (NaN). На барах с третьего по шестой индикатор вычитает предыдущее изменение цены из текущего и делит разность на четыре. С седьмого бара он рассчитывает киберцикл Элерса по сглаженной цене. При сглаживании четыре последние цены получают веса 1, 2, 2 и 1. Параметр Betta задаёт масштаб колебаний. Результат равен 100 × tanh(Betta × киберцикл), где tanh — гиперболический тангенс.</value>
+  </data>
+  <data name="VininCyberCycle.Meaning" xml:space="preserve">
+    <value>Near either end of the scale, swings of different sizes can look almost identical. The units of the input series matter, too. For example, if you switch from dollars to cents without changing the settings, the line may spend most of its time near −100 and +100.</value>
+  </data>
+  <data name="VininCyberCycle.Meaning.en" xml:space="preserve">
+    <value>Near either end of the scale, swings of different sizes can look almost identical. The units of the input series matter, too. For example, if you switch from dollars to cents without changing the settings, the line may spend most of its time near −100 and +100.</value>
+  </data>
+  <data name="VininCyberCycle.Meaning.ru" xml:space="preserve">
+    <value>У границ шкалы даже разные по величине колебания могут выглядеть почти одинаково. Высота линии зависит и от единиц измерения цены. Например, если при тех же настройках перейти от рублей к копейкам, линия может почти всё время оставаться возле отметок −100 и +100.</value>
+  </data>
+  <data name="VininCyberCycle.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the indicator in a separate pane below the candles and add a horizontal line at zero.</value>
+  </data>
+  <data name="VininCyberCycle.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the indicator in a separate pane below the candles and add a horizontal line at zero.</value>
+  </data>
+  <data name="VininCyberCycle.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Выведите линию индикатора на отдельную панель под свечами и добавьте на неё нулевой уровень.</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Name" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Name.en" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Name.ru" xml:space="preserve">
+    <value>Коэффициент фильтра</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Description" xml:space="preserve">
+    <value>Alpha determines how long earlier price changes affect the cycle. It ranges from 0.01 to 0.10 in steps of 0.01. The default is 0.01.</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Description.en" xml:space="preserve">
+    <value>Alpha determines how long earlier price changes affect the cycle. It ranges from 0.01 to 0.10 in steps of 0.01. The default is 0.01.</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Description.ru" xml:space="preserve">
+    <value>Alpha задаёт, как долго прежние изменения цены влияют на киберцикл. Диапазон от 0,01 до 0,10 с шагом 0,01. По умолчанию 0,01.</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Effect" xml:space="preserve">
+    <value>A higher Alpha makes the effect of earlier changes fade faster. The line may cross zero on a different bar.</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Effect.en" xml:space="preserve">
+    <value>A higher Alpha makes the effect of earlier changes fade faster. The line may cross zero on a different bar.</value>
+  </data>
+  <data name="VininCyberCycle.Alpha.Effect.ru" xml:space="preserve">
+    <value>Чем больше значение Alpha, тем быстрее ослабевает влияние прошлых изменений цены. Линия может пересечь ноль на другой свече.</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Name" xml:space="preserve">
+    <value>Cycle scale</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Name.en" xml:space="preserve">
+    <value>Cycle scale</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Name.ru" xml:space="preserve">
+    <value>Масштаб колебаний</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Description" xml:space="preserve">
+    <value>The block multiplies the cycle by Betta before the transform. Betta ranges from 0.01 to 0.10 in steps of 0.01. The default is 0.01.</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Description.en" xml:space="preserve">
+    <value>The block multiplies the cycle by Betta before the transform. Betta ranges from 0.01 to 0.10 in steps of 0.01. The default is 0.01.</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Description.ru" xml:space="preserve">
+    <value>Блок умножает киберцикл на Betta перед преобразованием. Диапазон от 0,01 до 0,10 с шагом 0,01. По умолчанию 0,01.</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Effect" xml:space="preserve">
+    <value>Increase Betta to make small swings around zero easier to see. Peaks and troughs near the limits of the scale flatten, but the line still crosses zero on the same bars.</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Effect.en" xml:space="preserve">
+    <value>Increase Betta to make small swings around zero easier to see. Peaks and troughs near the limits of the scale flatten, but the line still crosses zero on the same bars.</value>
+  </data>
+  <data name="VininCyberCycle.Betta.Effect.ru" xml:space="preserve">
+    <value>Увеличьте Betta, чтобы отчётливее видеть небольшие колебания возле нуля. У границ шкалы вершины и впадины при этом становятся более плоскими. Линия пересекает ноль на тех же свечах.</value>
+  </data>
 </root>
