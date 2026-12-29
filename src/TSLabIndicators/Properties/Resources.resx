@@ -17691,4 +17691,76 @@
   <data name="TSI.IntervalSize.Effect.ru" xml:space="preserve">
     <value>Чем длиннее интервал, тем больше баров индикатор учитывает при поиске каждого максимума. При том же числе интервалов расчёт охватывает более длинный участок истории.</value>
   </data>
+  <data name="TSIndicator.Name" xml:space="preserve">
+    <value>Trend Strength in ATR Units</value>
+  </data>
+  <data name="TSIndicator.Name.en" xml:space="preserve">
+    <value>Trend Strength in ATR Units</value>
+  </data>
+  <data name="TSIndicator.Name.ru" xml:space="preserve">
+    <value>Сила тренда по ATR</value>
+  </data>
+  <data name="TSIndicator.Description" xml:space="preserve">
+    <value>The indicator measures how much the closing price typically changes over the selected number of bars. It expresses that distance in units of average true range (ATR), which accounts for each bar’s range and gaps from the previous close. The line can rise during a sustained decline.</value>
+  </data>
+  <data name="TSIndicator.Description.en" xml:space="preserve">
+    <value>The indicator measures how much the closing price typically changes over the selected number of bars. It expresses that distance in units of average true range (ATR), which accounts for each bar’s range and gaps from the previous close. The line can rise during a sustained decline.</value>
+  </data>
+  <data name="TSIndicator.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, насколько обычно меняется цена закрытия за выбранное число баров. Изменение измеряется в единицах среднего истинного диапазона (ATR). Он учитывает размах свечи и разрыв относительно предыдущего закрытия. При затяжном снижении цены линия может расти.</value>
+  </data>
+  <data name="TSIndicator.Formula" xml:space="preserve">
+    <value>With a 10-bar lookback, the block divides the absolute difference between the current close and the close 10 bars ago by the 10-bar ATR. It then applies a 10-bar simple moving average followed by a 100-bar simple moving average. If there are too few bars to compare the two closes or ATR is zero, the first average receives a zero. The calculation restarts after a missing price.</value>
+  </data>
+  <data name="TSIndicator.Formula.en" xml:space="preserve">
+    <value>With a 10-bar lookback, the block divides the absolute difference between the current close and the close 10 bars ago by the 10-bar ATR. It then applies a 10-bar simple moving average followed by a 100-bar simple moving average. If there are too few bars to compare the two closes or ATR is zero, the first average receives a zero. The calculation restarts after a missing price.</value>
+  </data>
+  <data name="TSIndicator.Formula.ru" xml:space="preserve">
+    <value>При периоде 10 баров блок сравнивает текущую цену закрытия с ценой закрытия 10 баров назад. Модуль разности он делит на ATR за тот же период. Затем блок вычисляет простую скользящую среднюю за 10 баров и по её значениям — за 100 баров. Если для сравнения не хватает истории или ATR равен нулю, в расчёт первой средней поступает ноль. После пропуска в ценах расчёт начинается заново.</value>
+  </data>
+  <data name="TSIndicator.Meaning" xml:space="preserve">
+    <value>When price returns near its starting level, the change in closing price is small even if individual bars have wide ranges. A sustained move in either direction can lift the line. Use the price chart to tell which way the market moved. After a reversal, the earlier move still affects the averages.</value>
+  </data>
+  <data name="TSIndicator.Meaning.en" xml:space="preserve">
+    <value>When price returns near its starting level, the change in closing price is small even if individual bars have wide ranges. A sustained move in either direction can lift the line. Use the price chart to tell which way the market moved. After a reversal, the earlier move still affects the averages.</value>
+  </data>
+  <data name="TSIndicator.Meaning.ru" xml:space="preserve">
+    <value>Если цена за несколько баров возвращается к исходному уровню, расстояние между закрытиями мало даже при широких свечах. Если она долго движется в одну сторону, линия может подняться. Направление движения определяйте по цене. После разворота линия ещё некоторое время учитывает предыдущее движение.</value>
+  </data>
+  <data name="TSIndicator.Plot" xml:space="preserve">
+    <value>Connect a security and plot the result in a separate pane below the price chart. With a 10-bar lookback, the initial zeros no longer affect the line from bar 119 onward.</value>
+  </data>
+  <data name="TSIndicator.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the result in a separate pane below the price chart. With a 10-bar lookback, the initial zeros no longer affect the line from bar 119 onward.</value>
+  </data>
+  <data name="TSIndicator.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат на отдельную панель под графиком цены. При периоде 10 баров начальные нули перестают влиять на линию с 119-го бара.</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Name" xml:space="preserve">
+    <value>Lookback period</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Name.en" xml:space="preserve">
+    <value>Lookback period</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Description" xml:space="preserve">
+    <value>Choose 1 to 100 bars. The default is 10 and the optimization step is 5 bars.</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Description.en" xml:space="preserve">
+    <value>Choose 1 to 100 bars. The default is 10 and the optimization step is 5 bars.</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Description.ru" xml:space="preserve">
+    <value>От 1 до 100 баров, по умолчанию 10. Шаг оптимизации 5 баров.</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Effect" xml:space="preserve">
+    <value>The period sets both the number of bars between the two closes and the ATR lookback. Changing the period can change the scale of the readings. The two smoothing periods stay at 10 and 100 bars.</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Effect.en" xml:space="preserve">
+    <value>The period sets both the number of bars between the two closes and the ATR lookback. Changing the period can change the scale of the readings. The two smoothing periods stay at 10 and 100 bars.</value>
+  </data>
+  <data name="TSIndicator.LookBackPeriod.Effect.ru" xml:space="preserve">
+    <value>Настройка задаёт число баров между двумя закрытиями и период расчёта ATR. При смене периода может измениться и масштаб показаний. Периоды сглаживания останутся равными 10 и 100 барам.</value>
+  </data>
 </root>
