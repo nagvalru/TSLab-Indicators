@@ -20949,4 +20949,103 @@
   <data name="RSX.Length.Effect.ru" xml:space="preserve">
     <value>При увеличении периода линия слабее реагирует на короткие откаты. Поворот после смены направления цены может стать заметен позже.</value>
   </data>
+  <data name="InverseFisherRSI.Name" xml:space="preserve">
+    <value>Inverse Fisher RSI</value>
+  </data>
+  <data name="InverseFisherRSI.Name.en" xml:space="preserve">
+    <value>Inverse Fisher RSI</value>
+  </data>
+  <data name="InverseFisherRSI.Name.ru" xml:space="preserve">
+    <value>Обратное преобразование Фишера для RSI</value>
+  </data>
+  <data name="InverseFisherRSI.Description" xml:space="preserve">
+    <value>The indicator shows how the balance between gains and losses changes. It maps a smoothed RSI to a scale from −1 to +1. Connect a numeric series such as closing prices.</value>
+  </data>
+  <data name="InverseFisherRSI.Description.en" xml:space="preserve">
+    <value>The indicator shows how the balance between gains and losses changes. It maps a smoothed RSI to a scale from −1 to +1. Connect a numeric series such as closing prices.</value>
+  </data>
+  <data name="InverseFisherRSI.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, как меняется соотношение роста и снижения цены. Он переводит сглаженный RSI на шкалу от −1 до +1. Подключите числовой ряд, например цены закрытия.</value>
+  </data>
+  <data name="InverseFisherRSI.Formula" xml:space="preserve">
+    <value>The indicator sets RSI to 50 until the first price change. It then calculates RSI with a smoothing factor of 2 / (RSI period + 1). To average the RSI readings, it assigns a weight of 1 to the oldest reading, 2 to the next, and so on up to the most recent reading. It subtracts 50 from the weighted average, divides the difference by 10, and takes the hyperbolic tangent of the result.</value>
+  </data>
+  <data name="InverseFisherRSI.Formula.en" xml:space="preserve">
+    <value>The indicator sets RSI to 50 until the first price change. It then calculates RSI with a smoothing factor of 2 / (RSI period + 1). To average the RSI readings, it assigns a weight of 1 to the oldest reading, 2 to the next, and so on up to the most recent reading. It subtracts 50 from the weighted average, divides the difference by 10, and takes the hyperbolic tangent of the result.</value>
+  </data>
+  <data name="InverseFisherRSI.Formula.ru" xml:space="preserve">
+    <value>До первого изменения цены индикатор принимает RSI равным 50. Затем он рассчитывает RSI с коэффициентом сглаживания 2 / (период RSI + 1). Для усреднения RSI индикатор присваивает самому старому значению вес 1, следующему — 2 и так далее до самого нового. Из взвешенного среднего он вычитает 50, делит разность на 10 и вычисляет гиперболический тангенс результата.</value>
+  </data>
+  <data name="InverseFisherRSI.Meaning" xml:space="preserve">
+    <value>The block returns zero until it has enough bars to calculate the average. After that, zero corresponds to a smoothed RSI of 50. Near −1 or +1, the line may barely move even as the price continues to fall or rise. If the input is NaN or infinity, the block returns NaN and starts over at the next finite value.</value>
+  </data>
+  <data name="InverseFisherRSI.Meaning.en" xml:space="preserve">
+    <value>The block returns zero until it has enough bars to calculate the average. After that, zero corresponds to a smoothed RSI of 50. Near −1 or +1, the line may barely move even as the price continues to fall or rise. If the input is NaN or infinity, the block returns NaN and starts over at the next finite value.</value>
+  </data>
+  <data name="InverseFisherRSI.Meaning.ru" xml:space="preserve">
+    <value>Пока для расчёта среднего не хватает баров, блок выдаёт ноль. После этого линия находится на нуле, когда сглаженный RSI равен 50. Вблизи −1 и +1 линия может почти не двигаться, хотя цена продолжает падать или расти. Если на вход поступает NaN или бесконечность, блок возвращает NaN и начинает расчёт заново со следующего конечного числа.</value>
+  </data>
+  <data name="InverseFisherRSI.Plot" xml:space="preserve">
+    <value>Plot the indicator below the price chart. After a price decline, find the bar where the line crossed above −0.5. If it later crossed above +0.5, compare the closing prices of the two bars.</value>
+  </data>
+  <data name="InverseFisherRSI.Plot.en" xml:space="preserve">
+    <value>Plot the indicator below the price chart. After a price decline, find the bar where the line crossed above −0.5. If it later crossed above +0.5, compare the closing prices of the two bars.</value>
+  </data>
+  <data name="InverseFisherRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите линию индикатора под графиком цены. После снижения цены найдите бар, на котором линия пересекла −0,5 снизу вверх. Если затем она пересекла и +0,5 снизу вверх, сравните цены закрытия этих двух баров.</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Description" xml:space="preserve">
+    <value>Set the RSI period to a value from 3 to 25 bars. The default is 5.</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Description.en" xml:space="preserve">
+    <value>Set the RSI period to a value from 3 to 25 bars. The default is 5.</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Description.ru" xml:space="preserve">
+    <value>Задайте период расчёта RSI от 3 до 25 баров. По умолчанию он равен 5.</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest price change less influence on RSI. The line may stay below zero after a brief rebound.</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest price change less influence on RSI. The line may stay below zero after a brief rebound.</value>
+  </data>
+  <data name="InverseFisherRSI.RSI_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше влияние последнего изменения цены на RSI. После короткого отскока линия может остаться ниже нуля.</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Description" xml:space="preserve">
+    <value>Choose how many recent RSI readings to average, from 3 to 50. With the default of 9, the first average is available on the ninth bar.</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Description.en" xml:space="preserve">
+    <value>Choose how many recent RSI readings to average, from 3 to 50. With the default of 9, the first average is available on the ninth bar.</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Description.ru" xml:space="preserve">
+    <value>Укажите, сколько последних значений RSI включить в среднее. Диапазон от 3 до 50 баров. По умолчанию индикатор использует 9 значений и впервые рассчитывает среднее на девятом баре.</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Effect" xml:space="preserve">
+    <value>A longer averaging period reduces the effect of brief price moves. After a price reversal, the line may cross your chosen level later.</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Effect.en" xml:space="preserve">
+    <value>A longer averaging period reduces the effect of brief price moves. After a price reversal, the line may cross your chosen level later.</value>
+  </data>
+  <data name="InverseFisherRSI.MA_Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода линия меньше реагирует на короткие движения. После разворота цены она может пересечь выбранный уровень позже.</value>
+  </data>
 </root>
