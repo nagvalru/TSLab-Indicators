@@ -20553,4 +20553,76 @@
   <data name="LaguerreRSIvar.Smooth.Effect.ru" xml:space="preserve">
     <value>Блок складывает текущее значение RSI, удвоенное значение на предыдущем баре и значение два бара назад. Затем он делит сумму на 4. В начале ряда блок подставляет нули вместо недостающих значений RSI. Если отключить сглаживание, вы увидите RSI за выбранный период.</value>
   </data>
+  <data name="RapidRSI.Name" xml:space="preserve">
+    <value>Rapid RSI</value>
+  </data>
+  <data name="RapidRSI.Name.en" xml:space="preserve">
+    <value>Rapid RSI</value>
+  </data>
+  <data name="RapidRSI.Name.ru" xml:space="preserve">
+    <value>Быстрый RSI</value>
+  </data>
+  <data name="RapidRSI.Description" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The Rapid Relative Strength Index (RSI) shows how much of the total movement over the selected period came from gains. It takes the size of each move into account.</value>
+  </data>
+  <data name="RapidRSI.Description.en" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices. The Rapid Relative Strength Index (RSI) shows how much of the total movement over the selected period came from gains. It takes the size of each move into account.</value>
+  </data>
+  <data name="RapidRSI.Description.ru" xml:space="preserve">
+    <value>Подключите числовой ряд, например цены закрытия. Быстрый индекс относительной силы (RSI) показывает, какая доля движения за выбранный период пришлась на рост. Он учитывает величину каждого изменения.</value>
+  </data>
+  <data name="RapidRSI.Formula" xml:space="preserve">
+    <value>The indicator subtracts the previous value from the current value and totals gains and losses separately over the selected period. It counts losses as positive amounts. RSI = 100 × total gains / (total gains + total losses). For example, with changes of +3 and −1 over two bars, RSI is 75. If all changes are zero, the indicator returns 50.</value>
+  </data>
+  <data name="RapidRSI.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the previous value from the current value and totals gains and losses separately over the selected period. It counts losses as positive amounts. RSI = 100 × total gains / (total gains + total losses). For example, with changes of +3 and −1 over two bars, RSI is 75. If all changes are zero, the indicator returns 50.</value>
+  </data>
+  <data name="RapidRSI.Formula.ru" xml:space="preserve">
+    <value>Индикатор находит разность между текущим и предыдущим значениями ряда. За выбранный период он отдельно складывает приросты и величины снижений. RSI = 100 × сумма приростов / (сумма приростов + сумма снижений по модулю). Например, при изменениях +3 и −1 за два бара RSI равен 75. Если все изменения равны нулю, индикатор показывает 50.</value>
+  </data>
+  <data name="RapidRSI.Meaning" xml:space="preserve">
+    <value>RSI is above 50 if the current value is higher than it was at the start of the period, below 50 if it is lower, and exactly 50 if the two values match. At the start of the series and whenever a value is missing, the block returns NaN until it has a full period of consecutive changes. For example, with a period of 20, the first reading appears on the 21st consecutive bar with data.</value>
+  </data>
+  <data name="RapidRSI.Meaning.en" xml:space="preserve">
+    <value>RSI is above 50 if the current value is higher than it was at the start of the period, below 50 if it is lower, and exactly 50 if the two values match. At the start of the series and whenever a value is missing, the block returns NaN until it has a full period of consecutive changes. For example, with a period of 20, the first reading appears on the 21st consecutive bar with data.</value>
+  </data>
+  <data name="RapidRSI.Meaning.ru" xml:space="preserve">
+    <value>Сравните текущее значение ряда со значением в начале периода. Если текущее значение выше, RSI больше 50, если ниже — меньше 50. При равенстве значений RSI равен 50. В начале ряда и при пропуске данных блок выдаёт NaN, пока не накопится полный период изменений. Например, при периоде 20 первое показание появится на 21-м баре без пропусков.</value>
+  </data>
+  <data name="RapidRSI.Plot" xml:space="preserve">
+    <value>Plot RSI below the candles and mark the 50 level. When RSI crosses 50, compare the current price with the price at the start of the period. For a period of 20, look back 20 bars. The starting point moves forward with each new bar. When a large loss drops out of the calculation, RSI can rise above 50 even if the price barely moves.</value>
+  </data>
+  <data name="RapidRSI.Plot.en" xml:space="preserve">
+    <value>Plot RSI below the candles and mark the 50 level. When RSI crosses 50, compare the current price with the price at the start of the period. For a period of 20, look back 20 bars. The starting point moves forward with each new bar. When a large loss drops out of the calculation, RSI can rise above 50 even if the price barely moves.</value>
+  </data>
+  <data name="RapidRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите RSI под свечами и отметьте уровень 50. Когда линия пересечёт его, сравните текущую цену с ценой в начале периода. При периоде 20 это цена 20 баров назад. С каждым новым баром начало периода сдвигается на один бар. Если из расчёта выходит крупное снижение, RSI может подняться выше 50, даже когда текущая цена почти не изменилась.</value>
+  </data>
+  <data name="RapidRSI.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RapidRSI.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RapidRSI.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="RapidRSI.Period.Description" xml:space="preserve">
+    <value>The number of changes to include. The minimum is 1 and the default is 20.</value>
+  </data>
+  <data name="RapidRSI.Period.Description.en" xml:space="preserve">
+    <value>The number of changes to include. The minimum is 1 and the default is 20.</value>
+  </data>
+  <data name="RapidRSI.Period.Description.ru" xml:space="preserve">
+    <value>Число изменений, которые учитывает индикатор. Минимум 1, по умолчанию 20.</value>
+  </data>
+  <data name="RapidRSI.Period.Effect" xml:space="preserve">
+    <value>A period of N requires N + 1 values to calculate N changes. A longer period keeps each change in the calculation longer. When a change drops out, RSI can jump even if the price barely moves.</value>
+  </data>
+  <data name="RapidRSI.Period.Effect.en" xml:space="preserve">
+    <value>A period of N requires N + 1 values to calculate N changes. A longer period keeps each change in the calculation longer. When a change drops out, RSI can jump even if the price barely moves.</value>
+  </data>
+  <data name="RapidRSI.Period.Effect.ru" xml:space="preserve">
+    <value>Чтобы найти N изменений, индикатор берёт N + 1 последовательных значений ряда. Чем длиннее период, тем дольше каждое изменение влияет на результат. Когда оно выходит из расчёта, RSI может резко измениться даже при небольшом движении цены.</value>
+  </data>
 </root>
