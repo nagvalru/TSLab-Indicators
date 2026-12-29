@@ -181,6 +181,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Vertical Horizontal Filter (VHF)](Indicators/VHF/VHF.cs) compares the high-to-low range with the sum of absolute changes in the closing price. The line can rise during a selloff.
 - [Inverse Fisher Cyber Cycle](Indicators/VininCyberCycle/VininCyberCycle.cs) displays price swings on a scale from −100 to +100. Adjusting the Betta parameter changes the amplitude without shifting the zero crossings.
 - [Inverse Fisher Williams %R](Indicators/VininI_WPR_FO/VininI_WPR_FO.cs) tracks the smoothed position of the close within its recent range on a scale from −1 to +1.
+- [Open-to-Close Momentum](Indicators/VininImpulse/VininImpulse.cs) compares recent closes with earlier opens and divides the difference between their averages by the lookback in bars.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 

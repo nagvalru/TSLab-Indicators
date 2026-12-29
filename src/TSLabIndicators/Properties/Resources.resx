@@ -18105,4 +18105,103 @@
   <data name="VininI_WPR_FO.MA_Period.Effect.ru" xml:space="preserve">
     <value>Чем длиннее период, тем меньше вес нового значения (%R + 50) / 10 в скользящей средней. При коротком отскоке линия может не успеть пересечь выбранный уровень.</value>
   </data>
+  <data name="VininImpulse.Name" xml:space="preserve">
+    <value>Open-to-Close Momentum</value>
+  </data>
+  <data name="VininImpulse.Name.en" xml:space="preserve">
+    <value>Open-to-Close Momentum</value>
+  </data>
+  <data name="VininImpulse.Name.ru" xml:space="preserve">
+    <value>Импульс от цены открытия</value>
+  </data>
+  <data name="VininImpulse.Description" xml:space="preserve">
+    <value>The block subtracts an earlier bar’s opening price from the current close. You choose how many bars to look back. The block divides the difference by that number and smooths the result with a simple moving average.</value>
+  </data>
+  <data name="VininImpulse.Description.en" xml:space="preserve">
+    <value>The block subtracts an earlier bar’s opening price from the current close. You choose how many bars to look back. The block divides the difference by that number and smooths the result with a simple moving average.</value>
+  </data>
+  <data name="VininImpulse.Description.ru" xml:space="preserve">
+    <value>Блок вычитает из текущей цены закрытия цену открытия более ранней свечи. Вы задаёте смещение в барах между этими свечами. Блок делит разность цен на число баров смещения и сглаживает результат простой скользящей средней.</value>
+  </data>
+  <data name="VininImpulse.Formula" xml:space="preserve">
+    <value>With a 30-bar lookback and a smoothing period of 5, the first reading appears on bar 35. The block subtracts the average open of bars 1 through 5 from the average close of bars 31 through 35 and divides the difference by 30. Both groups move forward one bar at a time. If a price is missing, readings resume once both groups contain all the required prices.</value>
+  </data>
+  <data name="VininImpulse.Formula.en" xml:space="preserve">
+    <value>With a 30-bar lookback and a smoothing period of 5, the first reading appears on bar 35. The block subtracts the average open of bars 1 through 5 from the average close of bars 31 through 35 and divides the difference by 30. Both groups move forward one bar at a time. If a price is missing, readings resume once both groups contain all the required prices.</value>
+  </data>
+  <data name="VininImpulse.Formula.ru" xml:space="preserve">
+    <value>При смещении 30 и периоде сглаживания 5 первое показание появится на 35-й свече. Блок вычислит среднюю цену закрытия свечей с 31-й по 35-ю и вычтет из неё среднюю цену открытия первых пяти свечей. Затем он разделит разность на 30. С каждой новой свечой обе группы сдвигаются на один бар вперёд. Если одной из цен нет, показания возобновятся, когда в обеих группах будут все нужные цены.</value>
+  </data>
+  <data name="VininImpulse.Meaning" xml:space="preserve">
+    <value>The line is above zero when the average close of the latest bars exceeds the average open of the earlier bars. When a lower opening price replaces a higher one in the calculation, the line can cross above zero even if the average close stays the same.</value>
+  </data>
+  <data name="VininImpulse.Meaning.en" xml:space="preserve">
+    <value>The line is above zero when the average close of the latest bars exceeds the average open of the earlier bars. When a lower opening price replaces a higher one in the calculation, the line can cross above zero even if the average close stays the same.</value>
+  </data>
+  <data name="VininImpulse.Meaning.ru" xml:space="preserve">
+    <value>Линия выше нуля, когда средняя цена закрытия последних свечей выше средней цены открытия более ранних свечей. Если в расчёте высокую цену открытия сменит более низкая, линия может пересечь ноль снизу вверх даже при неизменной средней цене закрытия.</value>
+  </data>
+  <data name="VininImpulse.Plot" xml:space="preserve">
+    <value>Connect a security. Plot the indicator and a zero line in a pane below the price chart. To compare momentum over different time spans, connect a second instance of the block to the same security. Change the lookback and keep the smoothing period the same.</value>
+  </data>
+  <data name="VininImpulse.Plot.en" xml:space="preserve">
+    <value>Connect a security. Plot the indicator and a zero line in a pane below the price chart. To compare momentum over different time spans, connect a second instance of the block to the same security. Change the lookback and keep the smoothing period the same.</value>
+  </data>
+  <data name="VininImpulse.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. Выведите линию индикатора и нулевой уровень на отдельную панель под свечами. Чтобы сравнить импульс за разные периоды, подключите к тому же инструменту второй экземпляр блока с другим смещением и тем же периодом сглаживания.</value>
+  </data>
+  <data name="VininImpulse.Period.Name" xml:space="preserve">
+    <value>Lookback</value>
+  </data>
+  <data name="VininImpulse.Period.Name.en" xml:space="preserve">
+    <value>Lookback</value>
+  </data>
+  <data name="VininImpulse.Period.Name.ru" xml:space="preserve">
+    <value>Смещение</value>
+  </data>
+  <data name="VininImpulse.Period.Description" xml:space="preserve">
+    <value>How many bars to look back from each bar to find the opening price. The range is 30 to 180 in steps of 10. The default is 30.</value>
+  </data>
+  <data name="VininImpulse.Period.Description.en" xml:space="preserve">
+    <value>How many bars to look back from each bar to find the opening price. The range is 30 to 180 in steps of 10. The default is 30.</value>
+  </data>
+  <data name="VininImpulse.Period.Description.ru" xml:space="preserve">
+    <value>На сколько баров отступить от каждой свечи, чтобы взять цену открытия. От 30 до 180 с шагом 10. По умолчанию 30.</value>
+  </data>
+  <data name="VininImpulse.Period.Effect" xml:space="preserve">
+    <value>If you increase the lookback, the block uses earlier opening prices and divides the price difference by a larger number.</value>
+  </data>
+  <data name="VininImpulse.Period.Effect.en" xml:space="preserve">
+    <value>If you increase the lookback, the block uses earlier opening prices and divides the price difference by a larger number.</value>
+  </data>
+  <data name="VininImpulse.Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении смещения блок берёт более ранние цены открытия и делит разность цен на большее число.</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Description" xml:space="preserve">
+    <value>Number of momentum readings in the simple moving average. The range is 1 to 30 in steps of 1. The default is 5.</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Description.en" xml:space="preserve">
+    <value>Number of momentum readings in the simple moving average. The range is 1 to 30 in steps of 1. The default is 5.</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Сколько значений импульса входит в простую скользящую среднюю. От 1 до 30 с шагом 1. По умолчанию 5.</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Effect" xml:space="preserve">
+    <value>A period of 1 disables smoothing. Increase the period to reduce the influence of a single bar. The line may then cross zero later.</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Effect.en" xml:space="preserve">
+    <value>A period of 1 disables smoothing. Increase the period to reduce the influence of a single bar. The line may then cross zero later.</value>
+  </data>
+  <data name="VininImpulse.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок не сглаживает значения импульса. Увеличьте период, чтобы отдельная свеча меньше влияла на линию. При этом линия может позже пересечь ноль.</value>
+  </data>
 </root>

@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.189.0.0</FileVersion>
-    <Version>1.189.0</Version>
+    <FileVersion>1.190.0.0</FileVersion>
+    <Version>1.190.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -175,6 +175,7 @@
     <Compile Include="..\..\Indicators\VHF\VHF.cs" />
     <Compile Include="..\..\Indicators\VininCyberCycle\VininCyberCycle.cs" />
     <Compile Include="..\..\Indicators\VininI_WPR_FO\VininI_WPR_FO.cs" />
+    <Compile Include="..\..\Indicators\VininImpulse\VininImpulse.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
