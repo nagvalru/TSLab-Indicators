@@ -19104,4 +19104,184 @@
   <data name="MACDDemaDiNapoli.Output.Effect.ru" xml:space="preserve">
     <value>В режиме 4 блок сравнивает линии на каждом баре. Если MACD выше сигнальной линии, блок возвращает +1, если ниже — −1, а при равенстве — 0. Например, смена −1 на +1 на соседних барах означает, что линия MACD пересекла сигнальную линию снизу вверх.</value>
   </data>
+  <data name="MACDHistoAdv.Name" xml:space="preserve">
+    <value>DEMA MACD Histogram</value>
+  </data>
+  <data name="MACDHistoAdv.Name.en" xml:space="preserve">
+    <value>DEMA MACD Histogram</value>
+  </data>
+  <data name="MACDHistoAdv.Name.ru" xml:space="preserve">
+    <value>Гистограмма MACD на DEMA</value>
+  </data>
+  <data name="MACDHistoAdv.Description" xml:space="preserve">
+    <value>The histogram shows the difference between the MACD line and the signal line. The indicator uses double exponential moving averages (DEMA) to calculate both lines. Use two instances of the block to plot the bars in two colors.</value>
+  </data>
+  <data name="MACDHistoAdv.Description.en" xml:space="preserve">
+    <value>The histogram shows the difference between the MACD line and the signal line. The indicator uses double exponential moving averages (DEMA) to calculate both lines. Use two instances of the block to plot the bars in two colors.</value>
+  </data>
+  <data name="MACDHistoAdv.Description.ru" xml:space="preserve">
+    <value>Гистограмма показывает разность между линией MACD и сигнальной линией. Обе линии индикатор рассчитывает с помощью двойной экспоненциальной скользящей средней (DEMA). Чтобы показать столбцы двумя цветами, используйте два экземпляра блока.</value>
+  </data>
+  <data name="MACDHistoAdv.Formula" xml:space="preserve">
+    <value>The indicator subtracts the slow DEMA from the fast DEMA to get the MACD line. The signal line is a DEMA of MACD. Subtracting the signal line from the MACD line gives the histogram. The filter is an exponential moving average (EMA) of the histogram. If the input is missing (NaN), the block returns NaN. The histogram and filter both start at zero on the first valid bar and reset to zero on the first valid bar after each gap.</value>
+  </data>
+  <data name="MACDHistoAdv.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the slow DEMA from the fast DEMA to get the MACD line. The signal line is a DEMA of MACD. Subtracting the signal line from the MACD line gives the histogram. The filter is an exponential moving average (EMA) of the histogram. If the input is missing (NaN), the block returns NaN. The histogram and filter both start at zero on the first valid bar and reset to zero on the first valid bar after each gap.</value>
+  </data>
+  <data name="MACDHistoAdv.Formula.ru" xml:space="preserve">
+    <value>Чтобы получить линию MACD, индикатор вычитает медленную DEMA из быстрой DEMA. Сигнальная линия — это DEMA значений MACD. Индикатор вычитает сигнальную линию из линии MACD и сглаживает полученную разность с помощью экспоненциальной скользящей средней (EMA). Эта EMA служит фильтром. При пропуске данных (NaN) блок возвращает NaN. На первом баре с данными в начале истории и после каждого пропуска гистограмма и фильтр равны нулю.</value>
+  </data>
+  <data name="MACDHistoAdv.Meaning" xml:space="preserve">
+    <value>A bar above zero means the MACD line is above the signal line. A bar below zero means it is below the signal line. In this example, bars are green when the histogram is at or above the filter and red when it is below. Even on a green bar, the histogram value can be lower than on the previous bar.</value>
+  </data>
+  <data name="MACDHistoAdv.Meaning.en" xml:space="preserve">
+    <value>A bar above zero means the MACD line is above the signal line. A bar below zero means it is below the signal line. In this example, bars are green when the histogram is at or above the filter and red when it is below. Even on a green bar, the histogram value can be lower than on the previous bar.</value>
+  </data>
+  <data name="MACDHistoAdv.Meaning.ru" xml:space="preserve">
+    <value>Если столбец выше нуля, линия MACD проходит выше сигнальной линии. Если столбец ниже нуля, линия MACD проходит ниже неё. В примере столбец зелёный, если значение гистограммы равно значению фильтра или выше него, и красный, если ниже. Значение гистограммы на зелёном столбце может быть ниже, чем на предыдущем баре.</value>
+  </data>
+  <data name="MACDHistoAdv.Plot" xml:space="preserve">
+    <value>Connect the same numeric series to two blocks with matching periods. Select Red bars (RedHistogram) only on the second block. In a single pane below the price chart, plot the first output as green bars and the second as red bars.</value>
+  </data>
+  <data name="MACDHistoAdv.Plot.en" xml:space="preserve">
+    <value>Connect the same numeric series to two blocks with matching periods. Select Red bars (RedHistogram) only on the second block. In a single pane below the price chart, plot the first output as green bars and the second as red bars.</value>
+  </data>
+  <data name="MACDHistoAdv.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же числовой ряд к двум блокам с одинаковыми периодами. Установите флажок «Красные столбцы» (RedHistogram) только во втором блоке. На одной панели под графиком цены выведите результат первого блока зелёными столбцами, а второго — красными.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Name" xml:space="preserve">
+    <value>Fast DEMA period</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Name.en" xml:space="preserve">
+    <value>Fast DEMA period</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Name.ru" xml:space="preserve">
+    <value>Период быстрой DEMA</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Name" xml:space="preserve">
+    <value>Slow DEMA period</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Name.en" xml:space="preserve">
+    <value>Slow DEMA period</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Name.ru" xml:space="preserve">
+    <value>Период медленной DEMA</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Name" xml:space="preserve">
+    <value>Filter period</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Name.en" xml:space="preserve">
+    <value>Filter period</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Name.ru" xml:space="preserve">
+    <value>Период фильтра</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Name" xml:space="preserve">
+    <value>Red bars</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Name.en" xml:space="preserve">
+    <value>Red bars</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Name.ru" xml:space="preserve">
+    <value>Красные столбцы</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Description" xml:space="preserve">
+    <value>The fast DEMA period in bars. The default is 12.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Description.en" xml:space="preserve">
+    <value>The fast DEMA period in bars. The default is 12.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Description.ru" xml:space="preserve">
+    <value>Период быстрой DEMA в барах. По умолчанию 12.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Effect" xml:space="preserve">
+    <value>A shorter period makes the fast DEMA more sensitive to the latest change in the input series.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the fast DEMA more sensitive to the latest change in the input series.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAfp.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее быстрая DEMA реагирует на последнее изменение входного значения.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Description" xml:space="preserve">
+    <value>The slow DEMA period in bars. The default is 26.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Description.en" xml:space="preserve">
+    <value>The slow DEMA period in bars. The default is 26.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Description.ru" xml:space="preserve">
+    <value>Период медленной DEMA в барах. По умолчанию 26.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Effect" xml:space="preserve">
+    <value>When the two periods are equal, the DEMAs coincide, so MACD and the histogram stay at zero.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Effect.en" xml:space="preserve">
+    <value>When the two periods are equal, the DEMAs coincide, so MACD and the histogram stay at zero.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsp.Effect.ru" xml:space="preserve">
+    <value>При равных периодах обе DEMA совпадают, поэтому MACD и гистограмма равны нулю.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Description" xml:space="preserve">
+    <value>The period of the DEMA that smooths MACD. The default is 9 bars.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Description.en" xml:space="preserve">
+    <value>The period of the DEMA that smooths MACD. The default is 9 bars.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Description.ru" xml:space="preserve">
+    <value>Период DEMA, которая сглаживает MACD. По умолчанию 9 баров.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Effect" xml:space="preserve">
+    <value>A shorter period makes the signal line respond faster to changes in MACD. A period of 1 keeps the histogram at zero.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the signal line respond faster to changes in MACD. A period of 1 keeps the histogram at zero.</value>
+  </data>
+  <data name="MACDHistoAdv.EMAsignal.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем быстрее сигнальная линия реагирует на изменения MACD. При периоде 1 гистограмма равна нулю.</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Description" xml:space="preserve">
+    <value>The period of the EMA of the histogram. The default is 5 bars.</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Description.en" xml:space="preserve">
+    <value>The period of the EMA of the histogram. The default is 5 bars.</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Description.ru" xml:space="preserve">
+    <value>Период EMA значений гистограммы. По умолчанию 5 баров.</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Effect" xml:space="preserve">
+    <value>Changing the filter period can change a bar’s color. Its height and sign stay the same. With a period of 1, the filter equals the histogram, so the block with Red bars cleared returns all the bars.</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Effect.en" xml:space="preserve">
+    <value>Changing the filter period can change a bar’s color. Its height and sign stay the same. With a period of 1, the filter equals the histogram, so the block with Red bars cleared returns all the bars.</value>
+  </data>
+  <data name="MACDHistoAdv.EMANoiseFilter.Effect.ru" xml:space="preserve">
+    <value>Период фильтра может повлиять на цвет столбца. Его высота и знак сохраняются. При периоде 1 фильтр совпадает с гистограммой, поэтому все столбцы выводит блок со снятым флажком «Красные столбцы».</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Description" xml:space="preserve">
+    <value>Selects which part of the histogram to return. Off by default.</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Description.en" xml:space="preserve">
+    <value>Selects which part of the histogram to return. Off by default.</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Description.ru" xml:space="preserve">
+    <value>Выбирает часть гистограммы. По умолчанию выключено.</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Effect" xml:space="preserve">
+    <value>With the box cleared, the block returns the histogram value when it is at or above the filter. With the box checked, it returns the value only when it is below the filter. If the condition is false, the output is zero. Both blocks return NaN for missing input. Set the colors on the chart.</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Effect.en" xml:space="preserve">
+    <value>With the box cleared, the block returns the histogram value when it is at or above the filter. With the box checked, it returns the value only when it is below the filter. If the condition is false, the output is zero. Both blocks return NaN for missing input. Set the colors on the chart.</value>
+  </data>
+  <data name="MACDHistoAdv.RedHistogram.Effect.ru" xml:space="preserve">
+    <value>Со снятым флажком блок возвращает значение гистограммы, когда оно равно значению фильтра или превышает его. С установленным флажком блок возвращает только значения ниже фильтра. Если условие не выполнено, блок выдаёт ноль. При пропуске данных оба блока возвращают NaN. Цвет задайте на графике.</value>
+  </data>
 </root>
