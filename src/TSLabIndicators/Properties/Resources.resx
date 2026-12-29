@@ -18798,4 +18798,157 @@
   <data name="DigitalMACD.SignalMAPeriod.Effect.ru" xml:space="preserve">
     <value>Чем длиннее период, тем дольше в расчёте остаются прежние разности. При коротком отскоке линия может остаться ниже нуля, а при продолжительном росте — пересечь ноль позже.</value>
   </data>
+  <data name="LeaderMACD.Name" xml:space="preserve">
+    <value>MACD Leader</value>
+  </data>
+  <data name="LeaderMACD.Name.en" xml:space="preserve">
+    <value>MACD Leader</value>
+  </data>
+  <data name="LeaderMACD.Name.ru" xml:space="preserve">
+    <value>Опережающая линия MACD</value>
+  </data>
+  <data name="LeaderMACD.Description" xml:space="preserve">
+    <value>After a price reversal, MACD Leader can cross zero before the standard MACD does. Even a brief bounce can trigger a crossing.</value>
+  </data>
+  <data name="LeaderMACD.Description.en" xml:space="preserve">
+    <value>After a price reversal, MACD Leader can cross zero before the standard MACD does. Even a brief bounce can trigger a crossing.</value>
+  </data>
+  <data name="LeaderMACD.Description.ru" xml:space="preserve">
+    <value>После разворота цены опережающая линия MACD (Leader) может пересечь ноль раньше обычной MACD. Иногда для этого хватает короткого отскока.</value>
+  </data>
+  <data name="LeaderMACD.Formula" xml:space="preserve">
+    <value>For each of the two periods, the indicator calculates an exponential moving average (EMA) of price. It adds an EMA of the difference between price and that average, using the same period. The result is a double exponential moving average (DEMA). Leader equals the fast DEMA minus the slow DEMA.</value>
+  </data>
+  <data name="LeaderMACD.Formula.en" xml:space="preserve">
+    <value>For each of the two periods, the indicator calculates an exponential moving average (EMA) of price. It adds an EMA of the difference between price and that average, using the same period. The result is a double exponential moving average (DEMA). Leader equals the fast DEMA minus the slow DEMA.</value>
+  </data>
+  <data name="LeaderMACD.Formula.ru" xml:space="preserve">
+    <value>Для каждого из двух периодов индикатор рассчитывает экспоненциальную скользящую среднюю (EMA) цены. К ней он прибавляет EMA отклонений цены от этой средней за тот же период. Так получается двойная экспоненциальная скользящая средняя (DEMA). Чтобы получить линию Leader, индикатор вычитает медленную DEMA из быстрой DEMA.</value>
+  </data>
+  <data name="LeaderMACD.Meaning" xml:space="preserve">
+    <value>When Leader is positive, the fast DEMA is above the slow DEMA. The signal line is an EMA of Leader. The histogram shows how far Leader is above or below the signal line.</value>
+  </data>
+  <data name="LeaderMACD.Meaning.en" xml:space="preserve">
+    <value>When Leader is positive, the fast DEMA is above the slow DEMA. The signal line is an EMA of Leader. The histogram shows how far Leader is above or below the signal line.</value>
+  </data>
+  <data name="LeaderMACD.Meaning.ru" xml:space="preserve">
+    <value>Когда линия Leader выше нуля, быстрая DEMA выше медленной DEMA. Сигнальная линия — это EMA линии Leader. По гистограмме видно, насколько Leader выше или ниже сигнальной линии.</value>
+  </data>
+  <data name="LeaderMACD.Plot" xml:space="preserve">
+    <value>Connect closing prices to the block’s numeric input and set Output to 0. In a pane below the price chart, plot Leader and the standard MACD with the same periods. Add a horizontal line at zero to compare when each line crosses it.</value>
+  </data>
+  <data name="LeaderMACD.Plot.en" xml:space="preserve">
+    <value>Connect closing prices to the block’s numeric input and set Output to 0. In a pane below the price chart, plot Leader and the standard MACD with the same periods. Add a horizontal line at zero to compare when each line crosses it.</value>
+  </data>
+  <data name="LeaderMACD.Plot.ru" xml:space="preserve">
+    <value>Подайте на числовой вход блока цены закрытия. В поле Output оставьте 0. Под графиком цены выведите на одну панель линию Leader и обычную MACD с теми же периодами. Добавьте горизонтальную линию на уровне нуля и сравните, когда каждая из линий пересекает ноль.</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Name" xml:space="preserve">
+    <value>Fast DEMA period</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Name.en" xml:space="preserve">
+    <value>Fast DEMA period</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Name.ru" xml:space="preserve">
+    <value>Период быстрой DEMA</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Description" xml:space="preserve">
+    <value>The period of the fast DEMA in bars. The default is 12.</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Description.en" xml:space="preserve">
+    <value>The period of the fast DEMA in bars. The default is 12.</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Description.ru" xml:space="preserve">
+    <value>Период быстрой DEMA в барах. По умолчанию 12.</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Effect" xml:space="preserve">
+    <value>A shorter period makes the fast DEMA more sensitive to recent price changes.</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the fast DEMA more sensitive to recent price changes.</value>
+  </data>
+  <data name="LeaderMACD.FastEMA.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее быстрая DEMA реагирует на последние изменения цены.</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Name" xml:space="preserve">
+    <value>Slow DEMA period</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Name.en" xml:space="preserve">
+    <value>Slow DEMA period</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Name.ru" xml:space="preserve">
+    <value>Период медленной DEMA</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Description" xml:space="preserve">
+    <value>The period of the slow DEMA in bars. The default is 26.</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Description.en" xml:space="preserve">
+    <value>The period of the slow DEMA in bars. The default is 26.</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Description.ru" xml:space="preserve">
+    <value>Период медленной DEMA в барах. По умолчанию 26.</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Effect" xml:space="preserve">
+    <value>Equal periods keep Leader at zero. Swapping the periods reverses its sign.</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Effect.en" xml:space="preserve">
+    <value>Equal periods keep Leader at zero. Swapping the periods reverses its sign.</value>
+  </data>
+  <data name="LeaderMACD.SlowEMA.Effect.ru" xml:space="preserve">
+    <value>Если у обеих DEMA одинаковые периоды, значение Leader равно нулю. Если поменять периоды местами, знак разности изменится на противоположный.</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Description" xml:space="preserve">
+    <value>The period in bars for the EMA of Leader. The default is 9.</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Description.en" xml:space="preserve">
+    <value>The period in bars for the EMA of Leader. The default is 9.</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Description.ru" xml:space="preserve">
+    <value>Период EMA линии Leader в барах. По умолчанию 9.</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Effect" xml:space="preserve">
+    <value>A longer period produces a smoother signal line. Changing the period can affect the height of the histogram bars and when the signal line crosses zero. Leader itself stays the same.</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Effect.en" xml:space="preserve">
+    <value>A longer period produces a smoother signal line. Changing the period can affect the height of the histogram bars and when the signal line crosses zero. Leader itself stays the same.</value>
+  </data>
+  <data name="LeaderMACD.SignalEMA.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем плавнее сигнальная линия. От периода зависят высота столбцов гистограммы и моменты пересечения нуля сигнальной линией. Сама линия Leader остаётся прежней.</value>
+  </data>
+  <data name="LeaderMACD.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="LeaderMACD.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="LeaderMACD.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="LeaderMACD.Output.Description" xml:space="preserve">
+    <value>0 returns Leader, 1 returns the histogram (Leader minus the signal line), and 2 marks zero crossings of the signal line.</value>
+  </data>
+  <data name="LeaderMACD.Output.Description.en" xml:space="preserve">
+    <value>0 returns Leader, 1 returns the histogram (Leader minus the signal line), and 2 marks zero crossings of the signal line.</value>
+  </data>
+  <data name="LeaderMACD.Output.Description.ru" xml:space="preserve">
+    <value>0 — линия Leader, 1 — гистограмма (Leader минус сигнальная линия), 2 — отметки на барах, где сигнальная линия пересекает ноль.</value>
+  </data>
+  <data name="LeaderMACD.Output.Effect" xml:space="preserve">
+    <value>With Output set to 2, the block compares signal line values on consecutive bars. It returns +1 for a move from negative to positive, −1 for the reverse move, and 0 if the signs match or either value is zero. In all modes, the block returns NaN for a missing input and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="LeaderMACD.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 2, the block compares signal line values on consecutive bars. It returns +1 for a move from negative to positive, −1 for the reverse move, and 0 if the signs match or either value is zero. In all modes, the block returns NaN for a missing input and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="LeaderMACD.Output.Effect.ru" xml:space="preserve">
+    <value>В режиме 2 блок сравнивает значения сигнальной линии на двух соседних барах. Если значение сменилось с отрицательного на положительное, блок возвращает +1, при обратном переходе — −1. При одинаковых знаках или нуле хотя бы на одном из двух баров результат равен 0. Во всех режимах при пропуске во входном ряду блок возвращает NaN и со следующего доступного значения начинает расчёт заново.</value>
+  </data>
 </root>

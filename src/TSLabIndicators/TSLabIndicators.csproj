@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.196.0.0</FileVersion>
-    <Version>1.196.0</Version>
+    <FileVersion>1.197.0.0</FileVersion>
+    <Version>1.197.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -182,6 +182,7 @@
     <Compile Include="..\..\Indicators\WATrend\WATrend.cs" />
     <Compile Include="..\..\Indicators\WeightedClose\WeightedClose.cs" />
     <Compile Include="..\..\Indicators\DigitalMACD\DigitalMACD.cs" />
+    <Compile Include="..\..\Indicators\LeaderMACD\LeaderMACD.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
