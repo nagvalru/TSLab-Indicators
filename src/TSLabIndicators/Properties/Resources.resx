@@ -20400,4 +20400,157 @@
   <data name="Laguerre.Smooth.Effect.ru" xml:space="preserve">
     <value>При Smooth &gt; 0 блок выводит первые 60 + Smooth значений RSI без сглаживания. Например, при Smooth = 1 сглаживание начинается на 62-м баре. Сглаженная линия может пересечь уровень позже, опуститься ниже 0 или подняться выше 100.</value>
   </data>
+  <data name="LaguerreRSIvar.Name" xml:space="preserve">
+    <value>Laguerre RSI by stage pair</value>
+  </data>
+  <data name="LaguerreRSIvar.Name.en" xml:space="preserve">
+    <value>Laguerre RSI by stage pair</value>
+  </data>
+  <data name="LaguerreRSIvar.Name.ru" xml:space="preserve">
+    <value>RSI Лагерра по паре ступеней</value>
+  </data>
+  <data name="LaguerreRSIvar.Description" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices, to the block. The Laguerre filter produces four series called stages. Choose two adjacent stages. On each bar, the indicator subtracts the value of the second stage from that of the first. The relative strength index (RSI) expresses the sum of positive differences as a percentage of the sum of all absolute differences over the selected period. By default, the block smooths the result over three bars.</value>
+  </data>
+  <data name="LaguerreRSIvar.Description.en" xml:space="preserve">
+    <value>Connect a numeric series, such as closing prices, to the block. The Laguerre filter produces four series called stages. Choose two adjacent stages. On each bar, the indicator subtracts the value of the second stage from that of the first. The relative strength index (RSI) expresses the sum of positive differences as a percentage of the sum of all absolute differences over the selected period. By default, the block smooths the result over three bars.</value>
+  </data>
+  <data name="LaguerreRSIvar.Description.ru" xml:space="preserve">
+    <value>Подключите к блоку числовой ряд, например цены закрытия. Фильтр Лагерра рассчитывает по нему четыре ряда значений, которые называют ступенями. Выберите две соседние ступени. На каждом баре индикатор вычитает значение второй ступени из значения первой. Индекс относительной силы (RSI) показывает, какой процент от суммы модулей всех разностей за выбранный период составляют положительные разности. По умолчанию блок сглаживает результат по трём барам.</value>
+  </data>
+  <data name="LaguerreRSIvar.Formula" xml:space="preserve">
+    <value>All four stages, L0 through L3, start at the first input value. On subsequent bars, x is the current input, g is the filter coefficient and [−1] refers to the previous bar. The first stage is L0 = (1 − g) × x + g × L0[−1]. Each subsequent stage follows the formula Lk = P[−1] + g × (Lk[−1] − P), where P is the stage immediately before Lk. For example, P is L1 when calculating L2. If you select pair 0, the difference on each bar is L0 − L1. The indicator divides the sum of positive differences by the sum of all absolute differences over the same period and multiplies the result by 100. If all differences are zero, unsmoothed RSI is 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.Formula.en" xml:space="preserve">
+    <value>All four stages, L0 through L3, start at the first input value. On subsequent bars, x is the current input, g is the filter coefficient and [−1] refers to the previous bar. The first stage is L0 = (1 − g) × x + g × L0[−1]. Each subsequent stage follows the formula Lk = P[−1] + g × (Lk[−1] − P), where P is the stage immediately before Lk. For example, P is L1 when calculating L2. If you select pair 0, the difference on each bar is L0 − L1. The indicator divides the sum of positive differences by the sum of all absolute differences over the same period and multiplies the result by 100. If all differences are zero, unsmoothed RSI is 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.Formula.ru" xml:space="preserve">
+    <value>На первом баре все четыре ступени L0, L1, L2 и L3 равны первому входному значению. На следующих барах x обозначает текущее входное значение, g — коэффициент фильтра, а [−1] указывает на предыдущий бар. Для первой ступени L0 = (1 − g) × x + g × L0[−1]. Для каждой следующей ступени Lk = P[−1] + g × (Lk[−1] − P), где P — ступень перед Lk. Например, для L2 это L1. Если вы выбрали пару 0, разность на каждом баре равна L0 − L1. Индикатор делит сумму положительных разностей за период на сумму модулей всех разностей за тот же период и умножает результат на 100. Если все разности равны нулю, RSI до сглаживания равен 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.Meaning" xml:space="preserve">
+    <value>Both the sign and the size of each difference matter. For example, with a period of 2 and differences of +3 and −1, unsmoothed RSI is 3 / (3 + 1) × 100 = 75. A reading of 100 before smoothing means the first stage in the pair was above the second at least once and never below it. If the first stage never exceeded the second, unsmoothed RSI is 0. The block starts with the available bars. It returns NaN for a missing input and starts over at the next valid value.</value>
+  </data>
+  <data name="LaguerreRSIvar.Meaning.en" xml:space="preserve">
+    <value>Both the sign and the size of each difference matter. For example, with a period of 2 and differences of +3 and −1, unsmoothed RSI is 3 / (3 + 1) × 100 = 75. A reading of 100 before smoothing means the first stage in the pair was above the second at least once and never below it. If the first stage never exceeded the second, unsmoothed RSI is 0. The block starts with the available bars. It returns NaN for a missing input and starts over at the next valid value.</value>
+  </data>
+  <data name="LaguerreRSIvar.Meaning.ru" xml:space="preserve">
+    <value>В расчёте важны и знак, и величина разности. Например, при периоде 2 и разностях +3 и −1 до сглаживания получим RSI = 3 / (3 + 1) × 100 = 75. До сглаживания значение 100 означает, что первая ступень пары хотя бы раз была выше второй и ни разу не была ниже. Если первая ступень ни разу не была выше второй, RSI до сглаживания равен 0. В начале ряда блок учитывает доступные бары. На месте пропуска он выдаёт NaN и со следующего доступного значения начинает расчёт заново.</value>
+  </data>
+  <data name="LaguerreRSIvar.Plot" xml:space="preserve">
+    <value>Connect the same series of closing prices to two blocks. Select pair 0 in one block and pair 2 in the other. Keep all other settings the same. Plot both lines below the candles. During the same pullback, compare how far the price has fallen by the time each line drops below 50.</value>
+  </data>
+  <data name="LaguerreRSIvar.Plot.en" xml:space="preserve">
+    <value>Connect the same series of closing prices to two blocks. Select pair 0 in one block and pair 2 in the other. Keep all other settings the same. Plot both lines below the candles. During the same pullback, compare how far the price has fallen by the time each line drops below 50.</value>
+  </data>
+  <data name="LaguerreRSIvar.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд цен закрытия к двум блокам. Выберите пару 0 в одном блоке и пару 2 в другом. Остальные настройки оставьте одинаковыми. Выведите обе линии под свечами. На одном и том же откате сравните, насколько снизилась цена к моменту, когда каждая линия опустилась ниже 50.</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Name" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Name.en" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Name.ru" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Description" xml:space="preserve">
+    <value>The filter coefficient ranges from 0 to 1. The default is 0.6.</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Description.en" xml:space="preserve">
+    <value>The filter coefficient ranges from 0 to 1. The default is 0.6.</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Description.ru" xml:space="preserve">
+    <value>Коэффициент фильтра от 0 до 1. По умолчанию 0,6.</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Effect" xml:space="preserve">
+    <value>When Gamma is 0, pair 0 compares the current input with the previous one. When Gamma is 1, all stages stay at the first input value, so RSI stays at 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Effect.en" xml:space="preserve">
+    <value>When Gamma is 0, pair 0 compares the current input with the previous one. When Gamma is 1, all stages stay at the first input value, so RSI stays at 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.Gamma.Effect.ru" xml:space="preserve">
+    <value>При гамме 0 пара 0 сравнивает текущее входное значение с предыдущим. При гамме 1 все ступени сохраняют первое входное значение, поэтому RSI остаётся равным 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Name" xml:space="preserve">
+    <value>Stage pair</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Name.en" xml:space="preserve">
+    <value>Stage pair</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Name.ru" xml:space="preserve">
+    <value>Пара ступеней</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Description" xml:space="preserve">
+    <value>Selects two adjacent filter stages. The default is 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Description.en" xml:space="preserve">
+    <value>Selects two adjacent filter stages. The default is 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Description.ru" xml:space="preserve">
+    <value>Номер пары соседних ступеней фильтра. По умолчанию 0.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Effect" xml:space="preserve">
+    <value>Pair 0 uses L0 − L1, pair 1 uses L1 − L2 and pair 2 uses L2 − L3. The pair you choose affects when RSI responds to a price reversal.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Effect.en" xml:space="preserve">
+    <value>Pair 0 uses L0 − L1, pair 1 uses L1 − L2 and pair 2 uses L2 − L3. The pair you choose affects when RSI responds to a price reversal.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIDataLevel.Effect.ru" xml:space="preserve">
+    <value>Для пары 0 блок вычисляет L0 − L1, для пары 1 — L1 − L2, для пары 2 — L2 − L3. От выбора пары зависит, когда линия отреагирует на разворот цены.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Description" xml:space="preserve">
+    <value>The number of bars in the calculation, including the current bar. The range is 1 to 20 and the default is 8.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars in the calculation, including the current bar. The range is 1 to 20 and the default is 8.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Description.ru" xml:space="preserve">
+    <value>Выберите от 1 до 20 баров, включая текущий. По умолчанию 8.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Effect" xml:space="preserve">
+    <value>With a period of 1, unsmoothed RSI can only be 0 or 100. Longer periods also account for the size of the differences on earlier bars.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 1, unsmoothed RSI can only be 0 or 100. Longer periods also account for the size of the differences on earlier bars.</value>
+  </data>
+  <data name="LaguerreRSIvar.RSIPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 до сглаживания возможны только 0 и 100. При большем периоде блок учитывает и величину разностей на предыдущих барах.</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Description" xml:space="preserve">
+    <value>Smooths RSI over three bars. Enabled by default.</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Description.en" xml:space="preserve">
+    <value>Smooths RSI over three bars. Enabled by default.</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Description.ru" xml:space="preserve">
+    <value>Сглаживание RSI по трём барам. По умолчанию включено.</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Effect" xml:space="preserve">
+    <value>The block adds the current RSI, twice the previous bar’s RSI and the RSI from two bars ago, then divides the sum by 4. It uses zeros for unavailable RSI values at the start of the series. Turn smoothing off to see the RSI for the selected period.</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Effect.en" xml:space="preserve">
+    <value>The block adds the current RSI, twice the previous bar’s RSI and the RSI from two bars ago, then divides the sum by 4. It uses zeros for unavailable RSI values at the start of the series. Turn smoothing off to see the RSI for the selected period.</value>
+  </data>
+  <data name="LaguerreRSIvar.Smooth.Effect.ru" xml:space="preserve">
+    <value>Блок складывает текущее значение RSI, удвоенное значение на предыдущем баре и значение два бара назад. Затем он делит сумму на 4. В начале ряда блок подставляет нули вместо недостающих значений RSI. Если отключить сглаживание, вы увидите RSI за выбранный период.</value>
+  </data>
 </root>
