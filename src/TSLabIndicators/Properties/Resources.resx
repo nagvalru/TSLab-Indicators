@@ -19518,4 +19518,157 @@
   <data name="MacdRsiAdaptive.Output.Effect.ru" xml:space="preserve">
     <value>Период и способ расчёта сигнальной линии влияют только на выход 1. Оба ряда измеряются в единицах входного ряда.</value>
   </data>
+  <data name="ZeroLagMACD.Name" xml:space="preserve">
+    <value>DEMA MACD</value>
+  </data>
+  <data name="ZeroLagMACD.Name.en" xml:space="preserve">
+    <value>DEMA MACD</value>
+  </data>
+  <data name="ZeroLagMACD.Name.ru" xml:space="preserve">
+    <value>MACD на DEMA</value>
+  </data>
+  <data name="ZeroLagMACD.Description" xml:space="preserve">
+    <value>The MACD line shows the difference between two double exponential moving averages (DEMAs). The signal line smooths that difference. A DEMA typically responds faster to price changes than an exponential moving average (EMA) with the same period. After a sharp drop, even a brief bounce can push the MACD line above zero.</value>
+  </data>
+  <data name="ZeroLagMACD.Description.en" xml:space="preserve">
+    <value>The MACD line shows the difference between two double exponential moving averages (DEMAs). The signal line smooths that difference. A DEMA typically responds faster to price changes than an exponential moving average (EMA) with the same period. After a sharp drop, even a brief bounce can push the MACD line above zero.</value>
+  </data>
+  <data name="ZeroLagMACD.Description.ru" xml:space="preserve">
+    <value>Основная линия MACD показывает разность двух двойных экспоненциальных скользящих средних (DEMA). Сигнальная линия сглаживает эту разность. DEMA обычно реагирует на изменение цены быстрее экспоненциальной скользящей средней (EMA) с тем же периодом. После резкого падения даже короткого отскока может хватить, чтобы основная линия пересекла ноль снизу вверх.</value>
+  </data>
+  <data name="ZeroLagMACD.Formula" xml:space="preserve">
+    <value>To calculate a DEMA, apply an EMA to the input series, then apply another EMA with the same period to the result. Subtract the second EMA from twice the first. The MACD line is the FP-period DEMA minus the SP-period DEMA. The signal line is a DEMA of the MACD line with a period of SignalP.</value>
+  </data>
+  <data name="ZeroLagMACD.Formula.en" xml:space="preserve">
+    <value>To calculate a DEMA, apply an EMA to the input series, then apply another EMA with the same period to the result. Subtract the second EMA from twice the first. The MACD line is the FP-period DEMA minus the SP-period DEMA. The signal line is a DEMA of the MACD line with a period of SignalP.</value>
+  </data>
+  <data name="ZeroLagMACD.Formula.ru" xml:space="preserve">
+    <value>DEMA рассчитывают в два шага. Сначала находят EMA входного ряда и ещё раз сглаживают полученный ряд с помощью EMA с тем же периодом. Затем из удвоенного значения первой EMA вычитают значение второй. Чтобы получить основную линию MACD, из DEMA с периодом FP вычитают DEMA с периодом SP. Сигнальная линия — это DEMA основной линии с периодом SignalP.</value>
+  </data>
+  <data name="ZeroLagMACD.Meaning" xml:space="preserve">
+    <value>When MACD is positive, the FP-period DEMA is above the SP-period DEMA. MACD can still be below the signal line if the difference is smaller than its smoothed value. Both lines use the same units as the input. If the input is NaN or infinite, the block returns NaN. Both lines start at zero on the first finite input value and restart at zero on the first finite value after each gap.</value>
+  </data>
+  <data name="ZeroLagMACD.Meaning.en" xml:space="preserve">
+    <value>When MACD is positive, the FP-period DEMA is above the SP-period DEMA. MACD can still be below the signal line if the difference is smaller than its smoothed value. Both lines use the same units as the input. If the input is NaN or infinite, the block returns NaN. Both lines start at zero on the first finite input value and restart at zero on the first finite value after each gap.</value>
+  </data>
+  <data name="ZeroLagMACD.Meaning.ru" xml:space="preserve">
+    <value>Если основная линия выше нуля, DEMA с периодом FP выше DEMA с периодом SP. При этом основная линия может быть ниже сигнальной, если разность уже меньше своего сглаженного значения. Обе линии измеряются в тех же единицах, что и входной ряд. Если на входе NaN или бесконечность, блок выдаёт NaN. В начале ряда и после каждого пропуска обе линии начинаются с нуля на первом баре с конечным числом.</value>
+  </data>
+  <data name="ZeroLagMACD.Plot" xml:space="preserve">
+    <value>Connect the same input series to two blocks. Use the same pair of periods for both, for example FP = 12 and SP = 26. Turn on SignalLine only in the second block. Plot both lines in the same pane below the price chart.</value>
+  </data>
+  <data name="ZeroLagMACD.Plot.en" xml:space="preserve">
+    <value>Connect the same input series to two blocks. Use the same pair of periods for both, for example FP = 12 and SP = 26. Turn on SignalLine only in the second block. Plot both lines in the same pane below the price chart.</value>
+  </data>
+  <data name="ZeroLagMACD.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд к двум блокам. В обоих блоках задайте одну и ту же пару периодов, например FP = 12 и SP = 26. Включите SignalLine только во втором блоке. Выведите обе линии на одной панели под графиком цены.</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Name" xml:space="preserve">
+    <value>Fast DEMA period</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Name.en" xml:space="preserve">
+    <value>Fast DEMA period</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Name.ru" xml:space="preserve">
+    <value>Период быстрой DEMA</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Description" xml:space="preserve">
+    <value>The period of the first DEMA in bars. The minimum is 1 bar and the default is 12.</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Description.en" xml:space="preserve">
+    <value>The period of the first DEMA in bars. The minimum is 1 bar and the default is 12.</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Description.ru" xml:space="preserve">
+    <value>Период первой DEMA в барах. Минимум 1 бар, по умолчанию 12.</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Effect" xml:space="preserve">
+    <value>A shorter period makes the first DEMA respond faster to changes in the input. FP is usually shorter than SP.</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the first DEMA respond faster to changes in the input. FP is usually shorter than SP.</value>
+  </data>
+  <data name="ZeroLagMACD.FP.Effect.ru" xml:space="preserve">
+    <value>Чем меньше период, тем быстрее первая DEMA реагирует на изменение входного ряда. Обычно FP меньше SP.</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Name" xml:space="preserve">
+    <value>Slow DEMA period</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Name.en" xml:space="preserve">
+    <value>Slow DEMA period</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Name.ru" xml:space="preserve">
+    <value>Период медленной DEMA</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Description" xml:space="preserve">
+    <value>The period of the second DEMA in bars. The minimum is 1 bar and the default is 26.</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Description.en" xml:space="preserve">
+    <value>The period of the second DEMA in bars. The minimum is 1 bar and the default is 26.</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Description.ru" xml:space="preserve">
+    <value>Период второй DEMA в барах. Минимум 1 бар, по умолчанию 26.</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Effect" xml:space="preserve">
+    <value>When FP and SP are equal, the difference is zero. Swapping the periods reverses the sign of both lines.</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Effect.en" xml:space="preserve">
+    <value>When FP and SP are equal, the difference is zero. Swapping the periods reverses the sign of both lines.</value>
+  </data>
+  <data name="ZeroLagMACD.SP.Effect.ru" xml:space="preserve">
+    <value>При одинаковых FP и SP разность равна нулю. Если поменять периоды местами, обе линии сменят знак.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Description" xml:space="preserve">
+    <value>The period of the DEMA applied to MACD. The minimum is 1 bar and the default is 9.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Description.en" xml:space="preserve">
+    <value>The period of the DEMA applied to MACD. The minimum is 1 bar and the default is 9.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Description.ru" xml:space="preserve">
+    <value>Период DEMA, которая сглаживает MACD. Минимум 1 бар, по умолчанию 9.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Effect" xml:space="preserve">
+    <value>Shorten the period to make the signal line respond faster to changes in MACD. The MACD line stays the same.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Effect.en" xml:space="preserve">
+    <value>Shorten the period to make the signal line respond faster to changes in MACD. The MACD line stays the same.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalP.Effect.ru" xml:space="preserve">
+    <value>Уменьшите период, чтобы сигнальная линия быстрее реагировала на изменения MACD. Основная линия останется прежней.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Description" xml:space="preserve">
+    <value>Selects the line the block returns.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Description.en" xml:space="preserve">
+    <value>Selects the line the block returns.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Description.ru" xml:space="preserve">
+    <value>Выбирает, какую линию выдаёт блок.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Effect" xml:space="preserve">
+    <value>The block returns the MACD line by default. Turn on SignalLine to get the signal line.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Effect.en" xml:space="preserve">
+    <value>The block returns the MACD line by default. Turn on SignalLine to get the signal line.</value>
+  </data>
+  <data name="ZeroLagMACD.SignalLine.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок выдаёт основную линию MACD. Включите SignalLine, чтобы получить сигнальную линию.</value>
+  </data>
 </root>
