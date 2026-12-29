@@ -18726,4 +18726,76 @@
   <data name="WeightedClose.Plot.ru" xml:space="preserve">
     <value>Выведите на график взвешенную цену и скользящую среднюю по ценам закрытия. Если свеча закрылась выше линии скользящей средней, а взвешенная цена осталась ниже, условие «обе цены выше линии» ещё не выполнено.</value>
   </data>
+  <data name="DigitalMACD.Name" xml:space="preserve">
+    <value>Digital MACD Signal Line</value>
+  </data>
+  <data name="DigitalMACD.Name.en" xml:space="preserve">
+    <value>Digital MACD Signal Line</value>
+  </data>
+  <data name="DigitalMACD.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия цифровой MACD</value>
+  </data>
+  <data name="DigitalMACD.Description" xml:space="preserve">
+    <value>The indicator shows the average difference between two price estimates. Two digital filters multiply prices in the same series by different sets of weights and sum the results. The fast estimate responds more strongly to recent price changes than the slow estimate does.</value>
+  </data>
+  <data name="DigitalMACD.Description.en" xml:space="preserve">
+    <value>The indicator shows the average difference between two price estimates. Two digital filters multiply prices in the same series by different sets of weights and sum the results. The fast estimate responds more strongly to recent price changes than the slow estimate does.</value>
+  </data>
+  <data name="DigitalMACD.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает среднюю разность между быстрой и медленной оценками цены. Оба цифровых фильтра умножают цены одного ряда на заданные веса и складывают результаты. Веса подобраны так, что быстрая оценка сильнее реагирует на недавние изменения цены.</value>
+  </data>
+  <data name="DigitalMACD.Formula" xml:space="preserve">
+    <value>The fast estimate uses the last 65 prices and the slow estimate uses the last 64. On each bar, the indicator subtracts the slow estimate from the fast one. The signal line shows the simple average of these differences over the selected period. The first difference is available on bar 65, so with a period of 5 the line starts on bar 69.</value>
+  </data>
+  <data name="DigitalMACD.Formula.en" xml:space="preserve">
+    <value>The fast estimate uses the last 65 prices and the slow estimate uses the last 64. On each bar, the indicator subtracts the slow estimate from the fast one. The signal line shows the simple average of these differences over the selected period. The first difference is available on bar 65, so with a period of 5 the line starts on bar 69.</value>
+  </data>
+  <data name="DigitalMACD.Formula.ru" xml:space="preserve">
+    <value>На каждой свече индикатор вычитает из быстрой оценки по последним 65 ценам медленную оценку по последним 64 ценам. Сигнальная линия показывает простое среднее этих разностей за выбранный период. Первая разность известна на 65-й свече, поэтому при периоде 5 линия начинается на 69-й свече.</value>
+  </data>
+  <data name="DigitalMACD.Meaning" xml:space="preserve">
+    <value>When the line is above zero, the fast price estimate exceeds the slow estimate on average over the selected period. Positive differences on earlier bars can keep the line above zero even after the price starts to fall.</value>
+  </data>
+  <data name="DigitalMACD.Meaning.en" xml:space="preserve">
+    <value>When the line is above zero, the fast price estimate exceeds the slow estimate on average over the selected period. Positive differences on earlier bars can keep the line above zero even after the price starts to fall.</value>
+  </data>
+  <data name="DigitalMACD.Meaning.ru" xml:space="preserve">
+    <value>Если линия выше нуля, за выбранный период быстрая оценка цены в среднем превышает медленную оценку. Даже когда цена уже снижается, положительные разности за предыдущие свечи могут удерживать линию выше нуля.</value>
+  </data>
+  <data name="DigitalMACD.Plot" xml:space="preserve">
+    <value>Connect the closing price series to the block’s input. Plot the signal line in a separate pane below the price chart and add a horizontal line at zero in that pane. Find a price bounce and check whether the signal line crossed above zero before the bounce ended.</value>
+  </data>
+  <data name="DigitalMACD.Plot.en" xml:space="preserve">
+    <value>Connect the closing price series to the block’s input. Plot the signal line in a separate pane below the price chart and add a horizontal line at zero in that pane. Find a price bounce and check whether the signal line crossed above zero before the bounce ended.</value>
+  </data>
+  <data name="DigitalMACD.Plot.ru" xml:space="preserve">
+    <value>Подключите к входу блока цены закрытия. Выведите сигнальную линию на отдельную панель под графиком цены и добавьте на неё горизонтальную линию на уровне нуля. Найдите отскок цены и посмотрите, успела ли сигнальная линия подняться выше нуля до конца отскока.</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Description" xml:space="preserve">
+    <value>The number of recent differences to average. The default is 5.</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Description.en" xml:space="preserve">
+    <value>The number of recent differences to average. The default is 5.</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних разностей, по которым блок рассчитывает среднее. По умолчанию 5.</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Effect" xml:space="preserve">
+    <value>As you increase the period, earlier differences stay in the average longer. The line may stay below zero during a brief bounce or cross above zero later in a sustained rally.</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Effect.en" xml:space="preserve">
+    <value>As you increase the period, earlier differences stay in the average longer. The line may stay below zero during a brief bounce or cross above zero later in a sustained rally.</value>
+  </data>
+  <data name="DigitalMACD.SignalMAPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше в расчёте остаются прежние разности. При коротком отскоке линия может остаться ниже нуля, а при продолжительном росте — пересечь ноль позже.</value>
+  </data>
 </root>
