@@ -18609,4 +18609,76 @@
   <data name="vTrend.Histogram.Effect.ru" xml:space="preserve">
     <value>До первого изменения уровня результат равен 0. Когда линия поднимается, блок выдаёт +1, когда опускается, −1. На горизонтальном участке знак сохраняется до следующего движения линии.</value>
   </data>
+  <data name="WATrend.Name" xml:space="preserve">
+    <value>MACD Change Weighted by Band Width</value>
+  </data>
+  <data name="WATrend.Name.en" xml:space="preserve">
+    <value>MACD Change Weighted by Band Width</value>
+  </data>
+  <data name="WATrend.Name.ru" xml:space="preserve">
+    <value>Изменение MACD с учётом ширины полос</value>
+  </data>
+  <data name="WATrend.Description" xml:space="preserve">
+    <value>The indicator shows how much the MACD line changed over one bar. For the same change in MACD, wider Bollinger Bands produce a longer histogram bar.</value>
+  </data>
+  <data name="WATrend.Description.en" xml:space="preserve">
+    <value>The indicator shows how much the MACD line changed over one bar. For the same change in MACD, wider Bollinger Bands produce a longer histogram bar.</value>
+  </data>
+  <data name="WATrend.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, как изменилась линия MACD за одну свечу. При одинаковом изменении MACD столбец гистограммы тем длиннее, чем шире полосы Боллинджера.</value>
+  </data>
+  <data name="WATrend.Formula" xml:space="preserve">
+    <value>The MACD line is the difference between two exponential moving averages (EMAs). The block subtracts the slow EMA from the fast EMA, multiplies the one-bar change in MACD by the distance between the Bollinger Bands, and divides the product by 1,000. The bands are four standard deviations apart, based on the last 20 input values. The first 19 readings are zero.</value>
+  </data>
+  <data name="WATrend.Formula.en" xml:space="preserve">
+    <value>The MACD line is the difference between two exponential moving averages (EMAs). The block subtracts the slow EMA from the fast EMA, multiplies the one-bar change in MACD by the distance between the Bollinger Bands, and divides the product by 1,000. The bands are four standard deviations apart, based on the last 20 input values. The first 19 readings are zero.</value>
+  </data>
+  <data name="WATrend.Formula.ru" xml:space="preserve">
+    <value>Линия MACD показывает разность двух экспоненциальных скользящих средних. Блок вычитает значение медленной средней из значения быстрой средней. Затем он умножает изменение MACD за одну свечу на расстояние между полосами Боллинджера и делит произведение на 1000. Расстояние между полосами равно четырём стандартным отклонениям входного ряда за последние 20 свечей. На первых 19 свечах блок выдаёт 0.</value>
+  </data>
+  <data name="WATrend.Meaning" xml:space="preserve">
+    <value>A histogram bar above zero means the MACD line rose. If the fast EMA is still below the slow EMA, the gap has narrowed, but the lines haven’t crossed.</value>
+  </data>
+  <data name="WATrend.Meaning.en" xml:space="preserve">
+    <value>A histogram bar above zero means the MACD line rose. If the fast EMA is still below the slow EMA, the gap has narrowed, but the lines haven’t crossed.</value>
+  </data>
+  <data name="WATrend.Meaning.ru" xml:space="preserve">
+    <value>Столбец выше нуля означает, что линия MACD поднялась. Если быстрая средняя всё ещё ниже медленной, расстояние между ними сократилось, но линии пока не пересеклись.</value>
+  </data>
+  <data name="WATrend.Plot" xml:space="preserve">
+    <value>Connect the closing price to the block’s input and plot the output as a histogram below the price chart. Change Set from 0 to 1 to use longer EMA periods. Compare when the first histogram bar above zero appears after a price decline.</value>
+  </data>
+  <data name="WATrend.Plot.en" xml:space="preserve">
+    <value>Connect the closing price to the block’s input and plot the output as a histogram below the price chart. Change Set from 0 to 1 to use longer EMA periods. Compare when the first histogram bar above zero appears after a price decline.</value>
+  </data>
+  <data name="WATrend.Plot.ru" xml:space="preserve">
+    <value>Подключите к входу блока цену закрытия и выведите результат в виде гистограммы под графиком цены. Чтобы увеличить периоды средних, измените значение параметра Set с 0 на 1. Сравните, когда после снижения цены появляется первый столбец выше нуля при каждой настройке.</value>
+  </data>
+  <data name="WATrend.Set.Name" xml:space="preserve">
+    <value>Set</value>
+  </data>
+  <data name="WATrend.Set.Name.en" xml:space="preserve">
+    <value>Set</value>
+  </data>
+  <data name="WATrend.Set.Name.ru" xml:space="preserve">
+    <value>Набор периодов</value>
+  </data>
+  <data name="WATrend.Set.Description" xml:space="preserve">
+    <value>Set controls the fast and slow EMA periods used to calculate MACD. With Set at 0 (the default), the periods are 12 and 26 bars. With Set at 1, they are 20 and 40 bars.</value>
+  </data>
+  <data name="WATrend.Set.Description.en" xml:space="preserve">
+    <value>Set controls the fast and slow EMA periods used to calculate MACD. With Set at 0 (the default), the periods are 12 and 26 bars. With Set at 1, they are 20 and 40 bars.</value>
+  </data>
+  <data name="WATrend.Set.Description.ru" xml:space="preserve">
+    <value>Параметр задаёт периоды быстрой и медленной средних для расчёта MACD. При значении 0 (по умолчанию) периоды равны 12 и 26 свечам, при значении 1 — 20 и 40 свечам.</value>
+  </data>
+  <data name="WATrend.Set.Effect" xml:space="preserve">
+    <value>With Set at 1, both averages respond more slowly to price. A brief bounce may leave the histogram below zero. Both settings use a 20-bar period for the bands.</value>
+  </data>
+  <data name="WATrend.Set.Effect.en" xml:space="preserve">
+    <value>With Set at 1, both averages respond more slowly to price. A brief bounce may leave the histogram below zero. Both settings use a 20-bar period for the bands.</value>
+  </data>
+  <data name="WATrend.Set.Effect.ru" xml:space="preserve">
+    <value>При значении 1 средние медленнее реагируют на цену. После короткого отскока столбцы могут остаться ниже нуля. Период полос в обоих случаях равен 20 свечам.</value>
+  </data>
 </root>
