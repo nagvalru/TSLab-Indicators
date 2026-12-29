@@ -19842,4 +19842,76 @@
   <data name="RsiAdaptiveAverage.RSIperiod.Effect.ru" xml:space="preserve">
     <value>При меньшем периоде последнее изменение цены сильнее влияет на RSI. После резкого разворота линия может быстрее последовать за ценой. При большем периоде дольше сказывается предыдущее движение.</value>
   </data>
+  <data name="DigitalRSI.Name" xml:space="preserve">
+    <value>Digitally Filtered RSI</value>
+  </data>
+  <data name="DigitalRSI.Name.en" xml:space="preserve">
+    <value>Digitally Filtered RSI</value>
+  </data>
+  <data name="DigitalRSI.Name.ru" xml:space="preserve">
+    <value>RSI с цифровым фильтром</value>
+  </data>
+  <data name="DigitalRSI.Description" xml:space="preserve">
+    <value>The digital filter smooths fluctuations in the relative strength index (RSI). If RSI briefly rises above 50, the filtered line may stay below that level. In a sustained rally, it may cross 50 later.</value>
+  </data>
+  <data name="DigitalRSI.Description.en" xml:space="preserve">
+    <value>The digital filter smooths fluctuations in the relative strength index (RSI). If RSI briefly rises above 50, the filtered line may stay below that level. In a sustained rally, it may cross 50 later.</value>
+  </data>
+  <data name="DigitalRSI.Description.ru" xml:space="preserve">
+    <value>Цифровой фильтр сглаживает колебания индекса относительной силы (RSI). Если RSI ненадолго поднимется выше 50, сглаженная линия может остаться ниже этого уровня. При продолжительном росте она может пересечь его с задержкой.</value>
+  </data>
+  <data name="DigitalRSI.Formula" xml:space="preserve">
+    <value>The indicator smooths gains and losses in the input series separately. Both start at zero on the first bar. For the first N bars, where N is the RSI period, the indicator calculates the running arithmetic mean of each. It then uses exponential smoothing, giving each new change a weight of 2/(N + 1). The block returns unfiltered RSI for the first 64 bars. Starting on bar 65, the filter calculates a weighted sum of the current RSI and the previous 63 outputs. If an input value is missing, the block returns NaN and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="DigitalRSI.Formula.en" xml:space="preserve">
+    <value>The indicator smooths gains and losses in the input series separately. Both start at zero on the first bar. For the first N bars, where N is the RSI period, the indicator calculates the running arithmetic mean of each. It then uses exponential smoothing, giving each new change a weight of 2/(N + 1). The block returns unfiltered RSI for the first 64 bars. Starting on bar 65, the filter calculates a weighted sum of the current RSI and the previous 63 outputs. If an input value is missing, the block returns NaN and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="DigitalRSI.Formula.ru" xml:space="preserve">
+    <value>Индикатор отдельно сглаживает рост и снижение входного ряда. На первом баре обе величины равны нулю. На первых N барах, где N — период RSI, индикатор вычисляет средние арифметические с начала расчёта. Затем он применяет экспоненциальное сглаживание с весом 2/(N + 1) для нового изменения. На первых 64 барах блок выдаёт RSI без фильтрации. С 65-го бара фильтр вычисляет взвешенную сумму текущего RSI и 63 предыдущих значений на выходе блока. При пропуске во входном ряду блок выдаёт NaN и со следующего доступного значения начинает расчёт заново.</value>
+  </data>
+  <data name="DigitalRSI.Meaning" xml:space="preserve">
+    <value>Unfiltered RSI is 50 when the average gain equals the average loss. It also stays at 50 until the first price change. The filtered line also reflects past values and may cross 50 later. Some filter weights are negative, so the line can fall below 0 or rise above 100.</value>
+  </data>
+  <data name="DigitalRSI.Meaning.en" xml:space="preserve">
+    <value>Unfiltered RSI is 50 when the average gain equals the average loss. It also stays at 50 until the first price change. The filtered line also reflects past values and may cross 50 later. Some filter weights are negative, so the line can fall below 0 or rise above 100.</value>
+  </data>
+  <data name="DigitalRSI.Meaning.ru" xml:space="preserve">
+    <value>Когда средний рост и среднее снижение совпадают, RSI до фильтрации равен 50. До первого изменения цены он тоже остаётся на уровне 50. Сглаженная линия учитывает предыдущие значения и может пересечь уровень 50 позже. Некоторые веса фильтра отрицательны, поэтому линия может опуститься ниже 0 или подняться выше 100.</value>
+  </data>
+  <data name="DigitalRSI.Plot" xml:space="preserve">
+    <value>Plot the indicator in a separate pane below the price chart. Add a constant of 50 to the same pane. Find the start of a rally and check how far the price had risen by the time the line crossed above 50.</value>
+  </data>
+  <data name="DigitalRSI.Plot.en" xml:space="preserve">
+    <value>Plot the indicator in a separate pane below the price chart. Add a constant of 50 to the same pane. Find the start of a rally and check how far the price had risen by the time the line crossed above 50.</value>
+  </data>
+  <data name="DigitalRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите линию индикатора на отдельную панель под графиком цены. Добавьте на эту панель константу 50. Найдите на графике начало подъёма и посмотрите, насколько выросла цена к тому моменту, когда линия пересекла уровень 50 снизу вверх.</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Description" xml:space="preserve">
+    <value>The period used to smooth gains and losses for RSI. The range is 2 to 30 bars. The default is 14.</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Description.en" xml:space="preserve">
+    <value>The period used to smooth gains and losses for RSI. The range is 2 to 30 bars. The default is 14.</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания роста и снижения для расчёта RSI. От 2 до 30 баров, по умолчанию 14.</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Effect" xml:space="preserve">
+    <value>With a shorter period, the latest change has more influence on RSI. The filter weights and the number of previous values stay the same.</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, the latest change has more influence on RSI. The filter weights and the number of previous values stay the same.</value>
+  </data>
+  <data name="DigitalRSI.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>При меньшем периоде последнее изменение сильнее влияет на RSI. Веса цифрового фильтра и количество предыдущих значений остаются прежними.</value>
+  </data>
 </root>
