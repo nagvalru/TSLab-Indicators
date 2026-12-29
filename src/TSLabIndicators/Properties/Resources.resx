@@ -20877,4 +20877,76 @@
   <data name="RSIFilter.DnTrendLevel.Effect.ru" xml:space="preserve">
     <value>При уровне 60 фильтр сохраняет −1, пока RSI ниже 60. Если вы выберете 50, для отмены сигнала достаточно подъёма RSI до 50.</value>
   </data>
+  <data name="RSX.Name" xml:space="preserve">
+    <value>Price momentum (RSX)</value>
+  </data>
+  <data name="RSX.Name.en" xml:space="preserve">
+    <value>Price momentum (RSX)</value>
+  </data>
+  <data name="RSX.Name.ru" xml:space="preserve">
+    <value>Сила движения цены (RSX)</value>
+  </data>
+  <data name="RSX.Description" xml:space="preserve">
+    <value>RSX shows whether gains or losses dominate and how that balance changes. Connect a numeric series such as closing prices. The output ranges from 0 to 100.</value>
+  </data>
+  <data name="RSX.Description.en" xml:space="preserve">
+    <value>RSX shows whether gains or losses dominate and how that balance changes. Connect a numeric series such as closing prices. The output ranges from 0 to 100.</value>
+  </data>
+  <data name="RSX.Description.ru" xml:space="preserve">
+    <value>RSX показывает, что преобладает в движении цены — рост или снижение. Подключите к блоку числовой ряд, например цены закрытия. Значения RSX лежат в диапазоне от 0 до 100.</value>
+  </data>
+  <data name="RSX.Formula" xml:space="preserve">
+    <value>RSX smooths the changes between consecutive values three times and applies the same smoothing separately to their absolute values. It divides the smoothed change by the smoothed absolute change, adds one, and multiplies the sum by 50. The result is limited to the range from 0 to 100. If the denominator is zero or negative, RSX skips the division and returns 50.</value>
+  </data>
+  <data name="RSX.Formula.en" xml:space="preserve">
+    <value>RSX smooths the changes between consecutive values three times and applies the same smoothing separately to their absolute values. It divides the smoothed change by the smoothed absolute change, adds one, and multiplies the sum by 50. The result is limited to the range from 0 to 100. If the denominator is zero or negative, RSX skips the division and returns 50.</value>
+  </data>
+  <data name="RSX.Formula.ru" xml:space="preserve">
+    <value>Индикатор трижды сглаживает разности между соседними значениями ряда и отдельно — модули этих разностей. Он делит сглаженную разность на сглаженный модуль, прибавляет к частному единицу и умножает сумму на 50. Результат ограничен диапазоном от 0 до 100. Если знаменатель равен нулю или отрицателен, индикатор вместо деления возвращает 50.</value>
+  </data>
+  <data name="RSX.Meaning" xml:space="preserve">
+    <value>Gains dominate when RSX is above 50, and losses dominate when it is below 50. If the line turns down but stays above 50, upward momentum is fading, though gains still outweigh losses. With a period of 14, the first 13 readings are 50. If the input is NaN or infinity, the block returns NaN and starts over at the next finite value.</value>
+  </data>
+  <data name="RSX.Meaning.en" xml:space="preserve">
+    <value>Gains dominate when RSX is above 50, and losses dominate when it is below 50. If the line turns down but stays above 50, upward momentum is fading, though gains still outweigh losses. With a period of 14, the first 13 readings are 50. If the input is NaN or infinity, the block returns NaN and starts over at the next finite value.</value>
+  </data>
+  <data name="RSX.Meaning.ru" xml:space="preserve">
+    <value>При RSX выше 50 преобладает рост, ниже 50 — снижение. Если линия поворачивает вниз, но остаётся выше 50, рост ослабевает, хотя по-прежнему преобладает. При периоде 14 первые 13 значений RSX равны 50. Если на вход поступает NaN или бесконечность, блок возвращает NaN. Со следующего конечного числа расчёт начинается заново.</value>
+  </data>
+  <data name="RSX.Plot" xml:space="preserve">
+    <value>Plot RSX below the price chart. After a rally, find a stretch where the line turned down but stayed above 50. Did the price resume its climb while RSX was still above 50?</value>
+  </data>
+  <data name="RSX.Plot.en" xml:space="preserve">
+    <value>Plot RSX below the price chart. After a rally, find a stretch where the line turned down but stayed above 50. Did the price resume its climb while RSX was still above 50?</value>
+  </data>
+  <data name="RSX.Plot.ru" xml:space="preserve">
+    <value>Выведите RSX под графиком цены. После подъёма найдите участок, где линия повернула вниз, но осталась выше 50. Посмотрите, успела ли цена возобновить рост, пока RSX оставался выше 50.</value>
+  </data>
+  <data name="RSX.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RSX.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="RSX.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="RSX.Length.Description" xml:space="preserve">
+    <value>Set the smoothing period to a value from 1 to 60 bars. The default is 14. RSX starts with a series of readings fixed at 50. The number of these readings is one less than the period, with a minimum of five.</value>
+  </data>
+  <data name="RSX.Length.Description.en" xml:space="preserve">
+    <value>Set the smoothing period to a value from 1 to 60 bars. The default is 14. RSX starts with a series of readings fixed at 50. The number of these readings is one less than the period, with a minimum of five.</value>
+  </data>
+  <data name="RSX.Length.Description.ru" xml:space="preserve">
+    <value>Задайте период сглаживания от 1 до 60 баров. По умолчанию он равен 14. В начале расчёта RSX показывает 50. Число таких начальных значений на единицу меньше периода, но не меньше пяти.</value>
+  </data>
+  <data name="RSX.Length.Effect" xml:space="preserve">
+    <value>A longer period makes the line less sensitive to brief pullbacks. When the price changes direction, the turn in RSX may appear later.</value>
+  </data>
+  <data name="RSX.Length.Effect.en" xml:space="preserve">
+    <value>A longer period makes the line less sensitive to brief pullbacks. When the price changes direction, the turn in RSX may appear later.</value>
+  </data>
+  <data name="RSX.Length.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода линия слабее реагирует на короткие откаты. Поворот после смены направления цены может стать заметен позже.</value>
+  </data>
 </root>
