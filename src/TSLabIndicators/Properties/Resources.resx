@@ -20724,4 +20724,157 @@
   <data name="RSIonEMA.Filter.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем слабее линия обычно реагирует на короткие движения. Чтобы узнать, сколько первых значений JMA оставит без сглаживания, прибавьте к периоду 60. При периоде 3 сглаживание начнётся с 64-го значения. Границы 0 и 100 действуют с первого показания.</value>
   </data>
+  <data name="RSIFilter.Name" xml:space="preserve">
+    <value>RSI trend filter</value>
+  </data>
+  <data name="RSIFilter.Name.en" xml:space="preserve">
+    <value>RSI trend filter</value>
+  </data>
+  <data name="RSIFilter.Name.ru" xml:space="preserve">
+    <value>Фильтр направления по RSI</value>
+  </data>
+  <data name="RSIFilter.Description" xml:space="preserve">
+    <value>During a pullback, the filter shows whether the Relative Strength Index (RSI) still signals an uptrend or a downtrend. Connect a numeric series such as closing prices. If you enable smoothing, the filter compares the smoothed RSI with the thresholds.</value>
+  </data>
+  <data name="RSIFilter.Description.en" xml:space="preserve">
+    <value>During a pullback, the filter shows whether the Relative Strength Index (RSI) still signals an uptrend or a downtrend. Connect a numeric series such as closing prices. If you enable smoothing, the filter compares the smoothed RSI with the thresholds.</value>
+  </data>
+  <data name="RSIFilter.Description.ru" xml:space="preserve">
+    <value>При откате фильтр показывает, сохраняется ли сигнал роста или снижения по индексу относительной силы (RSI). Подключите числовой ряд, например цены закрытия. Если вы включите сглаживание, блок будет сравнивать с уровнями сглаженный RSI.</value>
+  </data>
+  <data name="RSIFilter.Formula" xml:space="preserve">
+    <value>The filter starts with simple averages of gains and losses over the available bars. After the first RSI period, each new change gets a weight of 2 / (RSI period + 1). To smooth RSI, the filter uses an adaptive moving average (JMA) with the phase set to 100.</value>
+  </data>
+  <data name="RSIFilter.Formula.en" xml:space="preserve">
+    <value>The filter starts with simple averages of gains and losses over the available bars. After the first RSI period, each new change gets a weight of 2 / (RSI period + 1). To smooth RSI, the filter uses an adaptive moving average (JMA) with the phase set to 100.</value>
+  </data>
+  <data name="RSIFilter.Formula.ru" xml:space="preserve">
+    <value>Сначала блок отдельно усредняет рост и снижение цены по доступным барам. После первого периода RSI вес каждого нового изменения равен 2 / (период RSI + 1). Для сглаживания RSI блок использует адаптивную скользящую среднюю JMA с фазой 100.</value>
+  </data>
+  <data name="RSIFilter.Meaning" xml:space="preserve">
+    <value>The filter starts at 0. RSI above 70 signals an uptrend (+1). RSI below 30 signals a downtrend (−1). The signal stays active until RSI reaches the exit level for that trend. The filter then returns 0. If RSI jumps past the opposite threshold, the sign changes immediately. For a missing input, the filter returns NaN and restarts at the next valid value.</value>
+  </data>
+  <data name="RSIFilter.Meaning.en" xml:space="preserve">
+    <value>The filter starts at 0. RSI above 70 signals an uptrend (+1). RSI below 30 signals a downtrend (−1). The signal stays active until RSI reaches the exit level for that trend. The filter then returns 0. If RSI jumps past the opposite threshold, the sign changes immediately. For a missing input, the filter returns NaN and restarts at the next valid value.</value>
+  </data>
+  <data name="RSIFilter.Meaning.ru" xml:space="preserve">
+    <value>До первого сигнала фильтр выдаёт 0. При RSI выше 70 он показывает рост (+1), ниже 30 — снижение (−1). Сигнал сохраняется, пока RSI не достигнет уровня отмены для этого направления. Тогда фильтр вернёт 0, а при скачке за противоположную границу сразу сменит знак. При пропуске данных блок выдаёт NaN и начинает расчёт заново со следующего числа.</value>
+  </data>
+  <data name="RSIFilter.Plot" xml:space="preserve">
+    <value>Plot the output below the price chart. With the default settings, all three values are possible at an RSI of 50. You’ll see +1 if RSI has stayed above 40 since rising above 70, or −1 if it has stayed below 60 since falling below 30. Otherwise, you’ll see 0.</value>
+  </data>
+  <data name="RSIFilter.Plot.en" xml:space="preserve">
+    <value>Plot the output below the price chart. With the default settings, all three values are possible at an RSI of 50. You’ll see +1 if RSI has stayed above 40 since rising above 70, or −1 if it has stayed below 60 since falling below 30. Otherwise, you’ll see 0.</value>
+  </data>
+  <data name="RSIFilter.Plot.ru" xml:space="preserve">
+    <value>Выведите результат под графиком цены. Оставьте настройки по умолчанию. Допустим, RSI равен 50. Если после подъёма выше 70 RSI оставался выше 40, вы увидите +1. Если после падения ниже 30 он оставался ниже 60, вы увидите −1. В остальных случаях фильтр покажет 0.</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Description" xml:space="preserve">
+    <value>The period for averaging gains and losses, from 1 to 60 bars.</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Description.en" xml:space="preserve">
+    <value>The period for averaging gains and losses, from 1 to 60 bars.</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Description.ru" xml:space="preserve">
+    <value>Период усреднения роста и снижения цены, от 1 до 60 баров.</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Effect" xml:space="preserve">
+    <value>A shorter period gives more weight to the latest price change.</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period gives more weight to the latest price change.</value>
+  </data>
+  <data name="RSIFilter.RsiPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее на RSI влияет последнее изменение цены.</value>
+  </data>
+  <data name="RSIFilter.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="RSIFilter.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="RSIFilter.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="RSIFilter.Smooth.Description" xml:space="preserve">
+    <value>The RSI smoothing period, from 1 to 30 bars. Set it to 0 to turn smoothing off.</value>
+  </data>
+  <data name="RSIFilter.Smooth.Description.en" xml:space="preserve">
+    <value>The RSI smoothing period, from 1 to 30 bars. Set it to 0 to turn smoothing off.</value>
+  </data>
+  <data name="RSIFilter.Smooth.Description.ru" xml:space="preserve">
+    <value>Период сглаживания RSI, от 1 до 30 баров. Чтобы отключить сглаживание, укажите 0.</value>
+  </data>
+  <data name="RSIFilter.Smooth.Effect" xml:space="preserve">
+    <value>Smoothing starts after 60 bars plus the selected period. For example, with a period of 3, the filter uses raw RSI for the first 63 bars. Smoothing can then filter out a brief move past a threshold or delay a signal change.</value>
+  </data>
+  <data name="RSIFilter.Smooth.Effect.en" xml:space="preserve">
+    <value>Smoothing starts after 60 bars plus the selected period. For example, with a period of 3, the filter uses raw RSI for the first 63 bars. Smoothing can then filter out a brief move past a threshold or delay a signal change.</value>
+  </data>
+  <data name="RSIFilter.Smooth.Effect.ru" xml:space="preserve">
+    <value>Число баров до начала сглаживания равно 60 плюс выбранный период. Например, при периоде 3 первые 63 бара фильтр использует исходный RSI. Затем сглаживание может скрыть краткий выход RSI за границу или задержать смену сигнала.</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Name" xml:space="preserve">
+    <value>Uptrend exit</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Name.en" xml:space="preserve">
+    <value>Uptrend exit</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Name.ru" xml:space="preserve">
+    <value>Отмена роста</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Description" xml:space="preserve">
+    <value>The RSI level that cancels the uptrend signal. You define the rule for closing a position separately.</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Description.en" xml:space="preserve">
+    <value>The RSI level that cancels the uptrend signal. You define the rule for closing a position separately.</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Description.ru" xml:space="preserve">
+    <value>Уровень RSI, при котором фильтр отменяет сигнал роста. Правило выхода из позиции вы задаёте отдельно.</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Effect" xml:space="preserve">
+    <value>With an exit level of 40, the filter holds +1 while RSI stays above 40. If you set the level to 50, a drop to 50 is enough to cancel the signal.</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Effect.en" xml:space="preserve">
+    <value>With an exit level of 40, the filter holds +1 while RSI stays above 40. If you set the level to 50, a drop to 50 is enough to cancel the signal.</value>
+  </data>
+  <data name="RSIFilter.UpTrendLevel.Effect.ru" xml:space="preserve">
+    <value>При уровне 40 фильтр сохраняет +1, пока RSI выше 40. Если вы выберете 50, для отмены сигнала достаточно снижения RSI до 50.</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Name" xml:space="preserve">
+    <value>Downtrend exit</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Name.en" xml:space="preserve">
+    <value>Downtrend exit</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Name.ru" xml:space="preserve">
+    <value>Отмена снижения</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Description" xml:space="preserve">
+    <value>The RSI level that cancels the downtrend signal. You define the rule for closing a position separately.</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Description.en" xml:space="preserve">
+    <value>The RSI level that cancels the downtrend signal. You define the rule for closing a position separately.</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Description.ru" xml:space="preserve">
+    <value>Уровень RSI, при котором фильтр отменяет сигнал снижения. Правило выхода из позиции вы задаёте отдельно.</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Effect" xml:space="preserve">
+    <value>With an exit level of 60, the filter holds −1 while RSI stays below 60. If you set the level to 50, a rise to 50 is enough to cancel the signal.</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Effect.en" xml:space="preserve">
+    <value>With an exit level of 60, the filter holds −1 while RSI stays below 60. If you set the level to 50, a rise to 50 is enough to cancel the signal.</value>
+  </data>
+  <data name="RSIFilter.DnTrendLevel.Effect.ru" xml:space="preserve">
+    <value>При уровне 60 фильтр сохраняет −1, пока RSI ниже 60. Если вы выберете 50, для отмены сигнала достаточно подъёма RSI до 50.</value>
+  </data>
 </root>
