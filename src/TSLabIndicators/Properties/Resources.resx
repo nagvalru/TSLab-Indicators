@@ -19770,4 +19770,76 @@
   <data name="CenteredWilderRSI.RSIcaliber.Effect.ru" xml:space="preserve">
     <value>Множитель меняет шкалу. Моменты пересечения нуля остаются прежними. Если вы сравниваете результат с ненулевым порогом, измените порог в той же пропорции.</value>
   </data>
+  <data name="RsiAdaptiveAverage.Name" xml:space="preserve">
+    <value>RSI-Adaptive Moving Average</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Name.en" xml:space="preserve">
+    <value>RSI-Adaptive Moving Average</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Name.ru" xml:space="preserve">
+    <value>Средняя с адаптацией по RSI</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Description" xml:space="preserve">
+    <value>Connect the closing price. When gains and losses nearly balance out, the moving average barely moves. As gains or losses begin to dominate, the line closes more of the gap to the price on each bar.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Description.en" xml:space="preserve">
+    <value>Connect the closing price. When gains and losses nearly balance out, the moving average barely moves. As gains or losses begin to dominate, the line closes more of the gap to the price on each bar.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Description.ru" xml:space="preserve">
+    <value>Подключите цену закрытия. Когда рост и снижение цены почти уравновешивают друг друга, линия скользящей средней едва движется. Чем сильнее преобладает рост или снижение, тем большую долю расстояния до цены линия проходит за один бар.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Formula" xml:space="preserve">
+    <value>To calculate RSI, the indicator smooths gains and losses separately. Both averages start at zero. Each new change has a weight of 2/(N + 1), where N is the RSI period. The line matches the input for the first N + 1 bars. On each subsequent bar, it moves a fraction of the way from its previous value to the current input. That fraction is |RSI − 50| / 50. The calculation restarts after a missing input value.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Formula.en" xml:space="preserve">
+    <value>To calculate RSI, the indicator smooths gains and losses separately. Both averages start at zero. Each new change has a weight of 2/(N + 1), where N is the RSI period. The line matches the input for the first N + 1 bars. On each subsequent bar, it moves a fraction of the way from its previous value to the current input. That fraction is |RSI − 50| / 50. The calculation restarts after a missing input value.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Formula.ru" xml:space="preserve">
+    <value>Для расчёта RSI индикатор отдельно сглаживает величины роста и снижения входного ряда. Оба расчёта начинаются с нуля. Вес каждого нового изменения равен 2/(N + 1), где N — период RSI. На первых N + 1 барах линия повторяет входной ряд. Затем на каждом баре она проходит долю |RSI − 50| / 50 расстояния от своего предыдущего значения до текущего значения ряда. После пропуска во входном ряду расчёт начинается заново.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Meaning" xml:space="preserve">
+    <value>At an RSI of 50, the moving average stays flat. At 70 or 30, it covers 40% of the distance to the price in one bar. If you’re waiting for the price to return to the moving average’s current level, mark that level now. The line can move toward the price, so the price may touch the line before it reaches your mark.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Meaning.en" xml:space="preserve">
+    <value>At an RSI of 50, the moving average stays flat. At 70 or 30, it covers 40% of the distance to the price in one bar. If you’re waiting for the price to return to the moving average’s current level, mark that level now. The line can move toward the price, so the price may touch the line before it reaches your mark.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Meaning.ru" xml:space="preserve">
+    <value>При RSI = 50 линия скользящей средней остаётся на месте. При RSI = 70 или 30 она проходит 40 % расстояния до цены за один бар. Если вы ждёте возврата цены к текущему уровню линии, отметьте его на графике. Если линия сдвинется навстречу цене, цена может коснуться линии, ещё не достигнув отметки.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Plot" xml:space="preserve">
+    <value>If you use closing prices, plot the moving average on the candlestick chart. Find a stretch where the line is nearly flat. Mark its level and check whether the price has reached that level by the time it next touches the line.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Plot.en" xml:space="preserve">
+    <value>If you use closing prices, plot the moving average on the candlestick chart. Find a stretch where the line is nearly flat. Mark its level and check whether the price has reached that level by the time it next touches the line.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.Plot.ru" xml:space="preserve">
+    <value>Если вы подключили цену закрытия, выведите линию скользящей средней на один график со свечами. Найдите участок, где линия почти горизонтальна. Отметьте её уровень и посмотрите, достигла ли его цена к моменту следующего касания линии.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Description" xml:space="preserve">
+    <value>The period used to smooth gains and losses for RSI. The range is 2 to 30 bars. The default is 14.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Description.en" xml:space="preserve">
+    <value>The period used to smooth gains and losses for RSI. The range is 2 to 30 bars. The default is 14.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания роста и снижения при расчёте RSI. От 2 до 30 баров, по умолчанию 14.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Effect" xml:space="preserve">
+    <value>With a shorter period, the latest price change has more influence on RSI. The line can follow the price more quickly after a sharp reversal. With a longer period, earlier moves have a more lasting effect.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, the latest price change has more influence on RSI. The line can follow the price more quickly after a sharp reversal. With a longer period, earlier moves have a more lasting effect.</value>
+  </data>
+  <data name="RsiAdaptiveAverage.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>При меньшем периоде последнее изменение цены сильнее влияет на RSI. После резкого разворота линия может быстрее последовать за ценой. При большем периоде дольше сказывается предыдущее движение.</value>
+  </data>
 </root>
