@@ -20625,4 +20625,103 @@
   <data name="RapidRSI.Period.Effect.ru" xml:space="preserve">
     <value>Чтобы найти N изменений, индикатор берёт N + 1 последовательных значений ряда. Чем длиннее период, тем дольше каждое изменение влияет на результат. Когда оно выходит из расчёта, RSI может резко измениться даже при небольшом движении цены.</value>
   </data>
+  <data name="RSIonEMA.Name" xml:space="preserve">
+    <value>RSI-weighted EMA change</value>
+  </data>
+  <data name="RSIonEMA.Name.en" xml:space="preserve">
+    <value>RSI-weighted EMA change</value>
+  </data>
+  <data name="RSIonEMA.Name.ru" xml:space="preserve">
+    <value>Изменение EMA с весом RSI</value>
+  </data>
+  <data name="RSIonEMA.Description" xml:space="preserve">
+    <value>The indicator weights each change in the exponential moving average (EMA) by the Relative Strength Index (RSI) of closing prices. The larger the average gain relative to the average loss, the higher the RSI and the more weight the change receives. Connect an instrument with candle data and a known tick size.</value>
+  </data>
+  <data name="RSIonEMA.Description.en" xml:space="preserve">
+    <value>The indicator weights each change in the exponential moving average (EMA) by the Relative Strength Index (RSI) of closing prices. The larger the average gain relative to the average loss, the higher the RSI and the more weight the change receives. Connect an instrument with candle data and a known tick size.</value>
+  </data>
+  <data name="RSIonEMA.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, как меняется экспоненциальная скользящая средняя (EMA) с учётом силы роста цен закрытия. Чем больше средний прирост по сравнению со средней потерей, тем выше индекс относительной силы (RSI) и тем больший вес получает изменение EMA. Подключите к блоку инструмент со свечами и известным шагом цены.</value>
+  </data>
+  <data name="RSIonEMA.Formula" xml:space="preserve">
+    <value>For each candle, the indicator adds the high, the low, and twice the close, then divides the sum by four. It calculates the EMA of this series and Wilder’s RSI of closing prices. If closing prices rise at least once and never fall, RSI is 100. If all closes are equal, the weight is zero. The indicator multiplies the one-bar change in the EMA, measured in ticks, by RSI. It applies the JMA adaptive moving average (phase 100) to the product, then sets negative values to zero and caps the result at 100.</value>
+  </data>
+  <data name="RSIonEMA.Formula.en" xml:space="preserve">
+    <value>For each candle, the indicator adds the high, the low, and twice the close, then divides the sum by four. It calculates the EMA of this series and Wilder’s RSI of closing prices. If closing prices rise at least once and never fall, RSI is 100. If all closes are equal, the weight is zero. The indicator multiplies the one-bar change in the EMA, measured in ticks, by RSI. It applies the JMA adaptive moving average (phase 100) to the product, then sets negative values to zero and caps the result at 100.</value>
+  </data>
+  <data name="RSIonEMA.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи индикатор складывает максимум, минимум и удвоенную цену закрытия и делит сумму на четыре. По этим ценам он рассчитывает EMA, а по ценам закрытия — RSI Уайлдера. Если цена закрытия хотя бы раз выросла и ни разу не снизилась, RSI равен 100. Если цена закрытия ни разу не изменилась, вес равен нулю. Индикатор умножает изменение EMA за один бар в шагах цены на RSI и сглаживает произведение адаптивной скользящей средней JMA с фазой 100. Значения ниже нуля он заменяет нулём, а выше 100 — числом 100.</value>
+  </data>
+  <data name="RSIonEMA.Meaning" xml:space="preserve">
+    <value>With RSI at 50, a two-tick rise in the EMA gives 100 before smoothing. Smoothing can keep the line above zero even after the EMA starts to fall. A reading of zero means the result was zero or lower before the limits were applied. A reading of 100 means it was 100 or higher. The block returns NaN (no value) until it has enough candles to calculate RSI. It also returns NaN if data is missing or the tick size is invalid. The calculation restarts after a gap.</value>
+  </data>
+  <data name="RSIonEMA.Meaning.en" xml:space="preserve">
+    <value>With RSI at 50, a two-tick rise in the EMA gives 100 before smoothing. Smoothing can keep the line above zero even after the EMA starts to fall. A reading of zero means the result was zero or lower before the limits were applied. A reading of 100 means it was 100 or higher. The block returns NaN (no value) until it has enough candles to calculate RSI. It also returns NaN if data is missing or the tick size is invalid. The calculation restarts after a gap.</value>
+  </data>
+  <data name="RSIonEMA.Meaning.ru" xml:space="preserve">
+    <value>При RSI 50 рост EMA на два шага цены даёт 100 до сглаживания. Из-за сглаживания линия может оставаться выше нуля, даже когда EMA уже снижается. Ноль на графике означает, что результат до ограничения был нулевым или отрицательным, а 100 — что он достиг 100 или превысил этот уровень. Пока для расчёта RSI не хватает свечей, блок выдаёт NaN (нет значения). То же происходит при пропуске данных или неверном шаге цены. После пропуска расчёт начинается заново.</value>
+  </data>
+  <data name="RSIonEMA.Plot" xml:space="preserve">
+    <value>Plot the line below the candles. When the line rises from zero, check the candles to see whether price has broken above a recent high. With a small tick size, even a modest rise in the EMA can push the line to 100 without a breakout.</value>
+  </data>
+  <data name="RSIonEMA.Plot.en" xml:space="preserve">
+    <value>Plot the line below the candles. When the line rises from zero, check the candles to see whether price has broken above a recent high. With a small tick size, even a modest rise in the EMA can push the line to 100 without a breakout.</value>
+  </data>
+  <data name="RSIonEMA.Plot.ru" xml:space="preserve">
+    <value>Выведите линию под свечами. Когда она поднимется от нуля, проверьте по свечам, превысила ли цена недавний максимум. При малом шаге цены даже небольшой рост EMA может вывести линию на 100 без пробоя максимума.</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Name" xml:space="preserve">
+    <value>RSI and EMA period</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI and EMA period</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI и EMA</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Description" xml:space="preserve">
+    <value>The period shared by RSI and the EMA, from 6 to 30. The default is 14.</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Description.en" xml:space="preserve">
+    <value>The period shared by RSI and the EMA, from 6 to 30. The default is 14.</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Общий период RSI и EMA от 6 до 30. По умолчанию 14.</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Effect" xml:space="preserve">
+    <value>With a period of 14, the first reading requires 15 consecutive candles. A longer period gives the latest candle less weight in both calculations.</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Effect.en" xml:space="preserve">
+    <value>With a period of 14, the first reading requires 15 consecutive candles. A longer period gives the latest candle less weight in both calculations.</value>
+  </data>
+  <data name="RSIonEMA.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>При периоде 14 для первого показания нужно 15 свечей подряд. Чем длиннее период, тем меньше влияет на обе величины последняя свеча.</value>
+  </data>
+  <data name="RSIonEMA.Filter.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="RSIonEMA.Filter.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="RSIonEMA.Filter.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="RSIonEMA.Filter.Description" xml:space="preserve">
+    <value>The period of the JMA adaptive moving average, from 1 to 30. The default is 3.</value>
+  </data>
+  <data name="RSIonEMA.Filter.Description.en" xml:space="preserve">
+    <value>The period of the JMA adaptive moving average, from 1 to 30. The default is 3.</value>
+  </data>
+  <data name="RSIonEMA.Filter.Description.ru" xml:space="preserve">
+    <value>Период адаптивной средней JMA от 1 до 30. По умолчанию 3.</value>
+  </data>
+  <data name="RSIonEMA.Filter.Effect" xml:space="preserve">
+    <value>A longer period usually makes the line less sensitive to brief moves. Add 60 to the period to find how many initial values JMA leaves unchanged. With a period of 3, smoothing starts with the 64th value. The limits of 0 and 100 apply from the first reading.</value>
+  </data>
+  <data name="RSIonEMA.Filter.Effect.en" xml:space="preserve">
+    <value>A longer period usually makes the line less sensitive to brief moves. Add 60 to the period to find how many initial values JMA leaves unchanged. With a period of 3, smoothing starts with the 64th value. The limits of 0 and 100 apply from the first reading.</value>
+  </data>
+  <data name="RSIonEMA.Filter.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее линия обычно реагирует на короткие движения. Чтобы узнать, сколько первых значений JMA оставит без сглаживания, прибавьте к периоду 60. При периоде 3 сглаживание начнётся с 64-го значения. Границы 0 и 100 действуют с первого показания.</value>
+  </data>
 </root>
