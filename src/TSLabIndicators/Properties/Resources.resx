@@ -18204,4 +18204,157 @@
   <data name="VininImpulse.MaPeriod.Effect.ru" xml:space="preserve">
     <value>При периоде 1 блок не сглаживает значения импульса. Увеличьте период, чтобы отдельная свеча меньше влияла на линию. При этом линия может позже пересечь ноль.</value>
   </data>
+  <data name="VKWBandsIBS.Name" xml:space="preserve">
+    <value>IBS Channel</value>
+  </data>
+  <data name="VKWBandsIBS.Name.en" xml:space="preserve">
+    <value>IBS Channel</value>
+  </data>
+  <data name="VKWBandsIBS.Name.ru" xml:space="preserve">
+    <value>Канал IBS</value>
+  </data>
+  <data name="VKWBandsIBS.Description" xml:space="preserve">
+    <value>Internal Bar Strength (IBS) shows where bars close on average within their individual high–low ranges. The indicator builds a channel from recent IBS highs and lows. It signals when IBS crosses above the lower band or below the upper band.</value>
+  </data>
+  <data name="VKWBandsIBS.Description.en" xml:space="preserve">
+    <value>Internal Bar Strength (IBS) shows where bars close on average within their individual high–low ranges. The indicator builds a channel from recent IBS highs and lows. It signals when IBS crosses above the lower band or below the upper band.</value>
+  </data>
+  <data name="VKWBandsIBS.Description.ru" xml:space="preserve">
+    <value>IBS показывает, где в среднем закрываются свечи относительно своих минимумов и максимумов. Индикатор строит канал по недавним максимумам и минимумам IBS. Он отмечает, когда линия IBS пересекает нижнюю границу снизу вверх или верхнюю границу сверху вниз.</value>
+  </data>
+  <data name="VKWBandsIBS.Formula" xml:space="preserve">
+    <value>For each bar, the block divides the difference between the close and the low by the high–low range. If the high and low are equal, it uses 0.5. IBS is the average of these fractions, expressed as a percentage. The block finds the highest and lowest IBS readings over the lookback period, including the current bar. It then applies a simple moving average to each series. At the start of the series, the block uses the available bars. If a high, low, or close is missing, the calculation starts over with the next complete bar.</value>
+  </data>
+  <data name="VKWBandsIBS.Formula.en" xml:space="preserve">
+    <value>For each bar, the block divides the difference between the close and the low by the high–low range. If the high and low are equal, it uses 0.5. IBS is the average of these fractions, expressed as a percentage. The block finds the highest and lowest IBS readings over the lookback period, including the current bar. It then applies a simple moving average to each series. At the start of the series, the block uses the available bars. If a high, low, or close is missing, the calculation starts over with the next complete bar.</value>
+  </data>
+  <data name="VKWBandsIBS.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи блок вычитает из цены закрытия минимум и делит разность на диапазон свечи. Если максимум равен минимуму, блок берёт 0,5. Среднее этих долей в процентах даёт IBS. Блок находит наибольшее и наименьшее значения IBS за выбранный период с учётом текущей свечи. Затем он сглаживает каждый ряд простой скользящей средней. В начале истории блок использует доступные свечи. Если у свечи отсутствует максимум, минимум или цена закрытия, расчёт начинается заново со следующей свечи с полными данными.</value>
+  </data>
+  <data name="VKWBandsIBS.Meaning" xml:space="preserve">
+    <value>The block returns +2 if IBS was below the lower band on the previous bar and is above it on the current bar. It returns −2 if IBS was above the upper band and is now below it. Touching a band does not count as crossing it. As the lower band falls, IBS can cross above it even if the current bar closes lower than the previous one.</value>
+  </data>
+  <data name="VKWBandsIBS.Meaning.en" xml:space="preserve">
+    <value>The block returns +2 if IBS was below the lower band on the previous bar and is above it on the current bar. It returns −2 if IBS was above the upper band and is now below it. Touching a band does not count as crossing it. As the lower band falls, IBS can cross above it even if the current bar closes lower than the previous one.</value>
+  </data>
+  <data name="VKWBandsIBS.Meaning.ru" xml:space="preserve">
+    <value>Если на предыдущей свече IBS был ниже нижней границы, а на текущей стал выше неё, блок выдаёт +2. Если IBS был выше верхней границы, а стал ниже неё, блок выдаёт −2. Касание границы не считается её пересечением. Когда нижняя граница снижается, IBS может оказаться выше неё, даже если новая свеча закрылась ниже предыдущей.</value>
+  </data>
+  <data name="VKWBandsIBS.Plot" xml:space="preserve">
+    <value>Connect the same security to four IBS Channel blocks. Use the same periods for all four. Set Output to 0, 1, and 2 in the first three blocks, respectively. Plot the three lines together in one pane below the price chart. Set Output to 3 in the fourth block and plot the signals in a separate pane.</value>
+  </data>
+  <data name="VKWBandsIBS.Plot.en" xml:space="preserve">
+    <value>Connect the same security to four IBS Channel blocks. Use the same periods for all four. Set Output to 0, 1, and 2 in the first three blocks, respectively. Plot the three lines together in one pane below the price chart. Set Output to 3 in the fourth block and plot the signals in a separate pane.</value>
+  </data>
+  <data name="VKWBandsIBS.Plot.ru" xml:space="preserve">
+    <value>Подключите один инструмент к четырём блокам «Канал IBS». Задайте одинаковые периоды во всех четырёх блоках. В первых трёх задайте для параметра Output значения 0, 1 и 2 соответственно. Выведите три линии на одну панель под графиком цены. В четвёртом блоке выберите значение 3 и выведите сигналы на отдельную панель.</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Description" xml:space="preserve">
+    <value>Select the series to return. 0 gives IBS, 1 the upper band, 2 the lower band and 3 the signals. The default is 3.</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Description.en" xml:space="preserve">
+    <value>Select the series to return. 0 gives IBS, 1 the upper band, 2 the lower band and 3 the signals. The default is 3.</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Description.ru" xml:space="preserve">
+    <value>Какой ряд выдаёт блок. 0 — IBS, 1 — верхняя граница, 2 — нижняя граница, 3 — сигналы. По умолчанию 3.</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Effect" xml:space="preserve">
+    <value>With Output set to 3, the block returns +2 when IBS crosses above the lower band and −2 when it crosses below the upper band. Otherwise, it returns zero.</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 3, the block returns +2 when IBS crosses above the lower band and −2 when it crosses below the upper band. Otherwise, it returns zero.</value>
+  </data>
+  <data name="VKWBandsIBS.Output.Effect.ru" xml:space="preserve">
+    <value>При значении 3 блок выдаёт +2 при пересечении нижней границы снизу вверх и −2 при пересечении верхней границы сверху вниз. В остальных случаях результат равен нулю.</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Name" xml:space="preserve">
+    <value>IBS period</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Name.en" xml:space="preserve">
+    <value>IBS period</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Name.ru" xml:space="preserve">
+    <value>Период IBS</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Description" xml:space="preserve">
+    <value>Number of bars used to calculate IBS. The range is 1 to 10. The default is 5.</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate IBS. The range is 1 to 10. The default is 5.</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Description.ru" xml:space="preserve">
+    <value>Сколько свечей участвует в расчёте IBS. От 1 до 10, по умолчанию 5.</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Effect" xml:space="preserve">
+    <value>With a period of 1, IBS is 100 for a close at the high and 0 for a close at the low. A bar with a single price gives 50. Longer periods reduce the influence of a single bar.</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Effect.en" xml:space="preserve">
+    <value>With a period of 1, IBS is 100 for a close at the high and 0 for a close at the low. A bar with a single price gives 50. Longer periods reduce the influence of a single bar.</value>
+  </data>
+  <data name="VKWBandsIBS.Per.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 закрытие на максимуме свечи даёт 100, на минимуме 0. Если у свечи одна цена, результат равен 50. Чем больше период, тем меньше влияние одной свечи.</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Name" xml:space="preserve">
+    <value>Channel lookback</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Name.en" xml:space="preserve">
+    <value>Channel lookback</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Name.ru" xml:space="preserve">
+    <value>Период канала</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Description" xml:space="preserve">
+    <value>Number of bars to search for the highest and lowest IBS readings. The range is 5 to 50. The default is 25.</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Description.en" xml:space="preserve">
+    <value>Number of bars to search for the highest and lowest IBS readings. The range is 5 to 50. The default is 25.</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Description.ru" xml:space="preserve">
+    <value>За сколько баров искать максимум и минимум IBS. От 5 до 50, по умолчанию 25.</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Effect" xml:space="preserve">
+    <value>With a longer lookback, past IBS highs and lows affect the bands for more bars.</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Effect.en" xml:space="preserve">
+    <value>With a longer lookback, past IBS highs and lows affect the bands for more bars.</value>
+  </data>
+  <data name="VKWBandsIBS.RangePeriod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода давние максимумы и минимумы дольше влияют на границы канала.</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Name" xml:space="preserve">
+    <value>Band smoothing</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Name.en" xml:space="preserve">
+    <value>Band smoothing</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Name.ru" xml:space="preserve">
+    <value>Сглаживание границ</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to average the rolling IBS highs for the upper band and the rolling lows for the lower band. The range is 1 to 10. The default is 3.</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to average the rolling IBS highs for the upper band and the rolling lows for the lower band. The range is 1 to 10. The default is 3.</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Description.ru" xml:space="preserve">
+    <value>За сколько свечей усреднять максимумы IBS для верхней границы и минимумы для нижней. От 1 до 10, по умолчанию 3.</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Effect" xml:space="preserve">
+    <value>At 1, the bands immediately reflect new IBS highs and lows. IBS cannot move outside the channel, so there are no signals. With a period of 2 or more, the bands can lag behind IBS.</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Effect.en" xml:space="preserve">
+    <value>At 1, the bands immediately reflect new IBS highs and lows. IBS cannot move outside the channel, so there are no signals. With a period of 2 or more, the bands can lag behind IBS.</value>
+  </data>
+  <data name="VKWBandsIBS.SmoothPeriod.Effect.ru" xml:space="preserve">
+    <value>При значении 1 границы сразу учитывают новый максимум или минимум IBS. Линия не может выйти за них, поэтому сигналов нет. При сглаживании от двух баров границы могут отставать от линии.</value>
+  </data>
 </root>
