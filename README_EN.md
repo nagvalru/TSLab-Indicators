@@ -184,6 +184,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Open-to-Close Momentum](Indicators/VininImpulse/VininImpulse.cs) compares recent closes with earlier opens and divides the difference between their averages by the lookback in bars.
 - [IBS Channel](Indicators/VKWBandsIBS/VKWBandsIBS.cs) smooths the rolling highs and lows of Internal Bar Strength and signals when IBS crosses back above the lower band or below the upper band.
 - [Vortex Indicator](Indicators/Vortex/Vortex.cs) compares the highs and lows of consecutive bars to show whether upward or downward movement dominates over the selected period.
+- [Price Range Midpoint](Indicators/vTrend/vTrend.cs) returns the midpoint between the highest high and the lowest low over a chosen period or the direction of the midpoint’s last move.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 

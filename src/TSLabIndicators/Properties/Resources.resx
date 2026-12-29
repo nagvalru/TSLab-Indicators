@@ -18510,4 +18510,103 @@
   <data name="Vortex.Output.Effect.ru" xml:space="preserve">
     <value>При значении 2 блок сравнивает линии на каждой свече. Он выдаёт +1, пока VI+ выше VI−, и −1, пока VI− выше VI+. Если линии равны, блок выдаёт 0.</value>
   </data>
+  <data name="vTrend.Name" xml:space="preserve">
+    <value>Price Range Midpoint</value>
+  </data>
+  <data name="vTrend.Name.en" xml:space="preserve">
+    <value>Price Range Midpoint</value>
+  </data>
+  <data name="vTrend.Name.ru" xml:space="preserve">
+    <value>Середина ценового диапазона</value>
+  </data>
+  <data name="vTrend.Description" xml:space="preserve">
+    <value>The indicator plots a line halfway between the highest high and the lowest low over the selected period. Turn on the histogram to see whether the line’s last move was up or down.</value>
+  </data>
+  <data name="vTrend.Description.en" xml:space="preserve">
+    <value>The indicator plots a line halfway between the highest high and the lowest low over the selected period. Turn on the histogram to see whether the line’s last move was up or down.</value>
+  </data>
+  <data name="vTrend.Description.ru" xml:space="preserve">
+    <value>Линия индикатора проходит посередине между самой высокой и самой низкой ценой за выбранный период. Если включить гистограмму, вы увидите, куда в последний раз сдвинулась линия — вверх или вниз.</value>
+  </data>
+  <data name="vTrend.Formula" xml:space="preserve">
+    <value>On each bar, the indicator adds the highest high to the lowest low over the period and divides the sum by two. The calculation includes the current bar. Until a full period is available, the indicator uses all bars so far.</value>
+  </data>
+  <data name="vTrend.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator adds the highest high to the lowest low over the period and divides the sum by two. The calculation includes the current bar. Until a full period is available, the indicator uses all bars so far.</value>
+  </data>
+  <data name="vTrend.Formula.ru" xml:space="preserve">
+    <value>На каждой свече индикатор складывает максимум и минимум за период и делит сумму пополам. Текущая свеча входит в расчёт. Пока свечей меньше, чем задано в настройках, индикатор учитывает все свечи с начала истории.</value>
+  </data>
+  <data name="vTrend.Meaning" xml:space="preserve">
+    <value>If price falls below the line but both ends of the range stay the same, the line stays flat. The histogram can still show +1, meaning that the line’s last move was up.</value>
+  </data>
+  <data name="vTrend.Meaning.en" xml:space="preserve">
+    <value>If price falls below the line but both ends of the range stay the same, the line stays flat. The histogram can still show +1, meaning that the line’s last move was up.</value>
+  </data>
+  <data name="vTrend.Meaning.ru" xml:space="preserve">
+    <value>Если цена опустилась ниже линии, а обе границы диапазона остались на месте, линия не сдвинется. Гистограмма может по-прежнему показывать +1. Это значит, что в последний раз линия поднялась.</value>
+  </data>
+  <data name="vTrend.Plot" xml:space="preserve">
+    <value>Connect the same security to two instances of the block and set the same period for both. Leave Histogram off on the first block and plot the line on the price chart. Enable Histogram on the second block and display the result as columns below the price chart.</value>
+  </data>
+  <data name="vTrend.Plot.en" xml:space="preserve">
+    <value>Connect the same security to two instances of the block and set the same period for both. Leave Histogram off on the first block and plot the line on the price chart. Enable Histogram on the second block and display the result as columns below the price chart.</value>
+  </data>
+  <data name="vTrend.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же инструмент к двум экземплярам блока и задайте одинаковый период. В первом блоке оставьте Histogram выключенным и выведите линию на график цены. Во втором включите Histogram и покажите результат столбцами под графиком.</value>
+  </data>
+  <data name="vTrend.Length.Name" xml:space="preserve">
+    <value>Length</value>
+  </data>
+  <data name="vTrend.Length.Name.en" xml:space="preserve">
+    <value>Length</value>
+  </data>
+  <data name="vTrend.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="vTrend.Length.Description" xml:space="preserve">
+    <value>The number of bars used to find the highest high and lowest low. The default is 10.</value>
+  </data>
+  <data name="vTrend.Length.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the highest high and lowest low. The default is 10.</value>
+  </data>
+  <data name="vTrend.Length.Description.ru" xml:space="preserve">
+    <value>Число свечей, за которые блок ищет максимум и минимум. По умолчанию 10.</value>
+  </data>
+  <data name="vTrend.Length.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can keep the line flat for more bars.</value>
+  </data>
+  <data name="vTrend.Length.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can keep the line flat for more bars.</value>
+  </data>
+  <data name="vTrend.Length.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние максимумы и минимумы могут удерживать линию на одном уровне.</value>
+  </data>
+  <data name="vTrend.Histogram.Name" xml:space="preserve">
+    <value>Histogram</value>
+  </data>
+  <data name="vTrend.Histogram.Name.en" xml:space="preserve">
+    <value>Histogram</value>
+  </data>
+  <data name="vTrend.Histogram.Name.ru" xml:space="preserve">
+    <value>Гистограмма</value>
+  </data>
+  <data name="vTrend.Histogram.Description" xml:space="preserve">
+    <value>By default, this option is off and the block returns the midpoint as a price. Turn it on to return the direction of the last change in the midpoint.</value>
+  </data>
+  <data name="vTrend.Histogram.Description.en" xml:space="preserve">
+    <value>By default, this option is off and the block returns the midpoint as a price. Turn it on to return the direction of the last change in the midpoint.</value>
+  </data>
+  <data name="vTrend.Histogram.Description.ru" xml:space="preserve">
+    <value>По умолчанию флаг снят, и блок выдаёт середину диапазона в единицах цены. Установите флаг, чтобы получить направление последнего изменения уровня.</value>
+  </data>
+  <data name="vTrend.Histogram.Effect" xml:space="preserve">
+    <value>The result is 0 until the midpoint first changes. A rise sets the value to +1 and a fall sets it to −1. While the line is flat, the value stays the same.</value>
+  </data>
+  <data name="vTrend.Histogram.Effect.en" xml:space="preserve">
+    <value>The result is 0 until the midpoint first changes. A rise sets the value to +1 and a fall sets it to −1. While the line is flat, the value stays the same.</value>
+  </data>
+  <data name="vTrend.Histogram.Effect.ru" xml:space="preserve">
+    <value>До первого изменения уровня результат равен 0. Когда линия поднимается, блок выдаёт +1, когда опускается, −1. На горизонтальном участке знак сохраняется до следующего движения линии.</value>
+  </data>
 </root>
