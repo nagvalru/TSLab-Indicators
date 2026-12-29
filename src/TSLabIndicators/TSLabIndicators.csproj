@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.204.0.0</FileVersion>
-    <Version>1.204.0</Version>
+    <FileVersion>1.205.0.0</FileVersion>
+    <Version>1.205.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -190,6 +190,7 @@
     <Compile Include="..\..\Indicators\CenteredWilderRSI\CenteredWilderRSI.cs" />
     <Compile Include="..\..\Indicators\RsiAdaptiveAverage\RsiAdaptiveAverage.cs" />
     <Compile Include="..\..\Indicators\DigitalRSI\DigitalRSI.cs" />
+    <Compile Include="..\..\Indicators\DynamicZoneRSI\DynamicZoneRSI.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

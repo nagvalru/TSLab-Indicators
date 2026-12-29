@@ -19914,4 +19914,238 @@
   <data name="DigitalRSI.RSIperiod.Effect.ru" xml:space="preserve">
     <value>При меньшем периоде последнее изменение сильнее влияет на RSI. Веса цифрового фильтра и количество предыдущих значений остаются прежними.</value>
   </data>
+  <data name="DynamicZoneRSI.Name" xml:space="preserve">
+    <value>T3 RSI with Dynamic Bands</value>
+  </data>
+  <data name="DynamicZoneRSI.Name.en" xml:space="preserve">
+    <value>T3 RSI with Dynamic Bands</value>
+  </data>
+  <data name="DynamicZoneRSI.Name.ru" xml:space="preserve">
+    <value>RSI с фильтром T3 и динамическими границами</value>
+  </data>
+  <data name="DynamicZoneRSI.Description" xml:space="preserve">
+    <value>The indicator smooths the relative strength index (RSI) with the Tillson T3 filter. The bands move as the average and spread of the smoothed RSI (T3 RSI) change. When T3 RSI crosses back above the lower band, check whether T3 RSI has turned up. It may still be falling, with the lower band falling even faster.</value>
+  </data>
+  <data name="DynamicZoneRSI.Description.en" xml:space="preserve">
+    <value>The indicator smooths the relative strength index (RSI) with the Tillson T3 filter. The bands move as the average and spread of the smoothed RSI (T3 RSI) change. When T3 RSI crosses back above the lower band, check whether T3 RSI has turned up. It may still be falling, with the lower band falling even faster.</value>
+  </data>
+  <data name="DynamicZoneRSI.Description.ru" xml:space="preserve">
+    <value>Индикатор сглаживает индекс относительной силы (RSI) фильтром Тиллсона T3. Положение границ полосы зависит от среднего значения и разброса сглаженного RSI. Если линия вернулась в полосу снизу, проверьте, пошла ли она вверх. Бывает, что линия продолжает снижаться, а нижняя граница опускается ещё быстрее.</value>
+  </data>
+  <data name="DynamicZoneRSI.Formula" xml:space="preserve">
+    <value>The block calculates separate exponential moving averages (EMAs) of gains and losses in the input series. The latest change has a weight of 2/(rsiPeriod + 1). The block divides the average gain by the sum of the average gain and average loss, then multiplies the result by 100. RSI starts at 50 and stays there until the input first changes. The T3 filter applies six EMAs in sequence, each with a weight of 4/(T3period + 3). Each EMA starts at the first RSI value. The center line is the simple moving average of T3 RSI over the last BandsPeriod bars, including the current bar. The distance from the center line to each band equals the sample standard deviation of T3 RSI over the same period multiplied by BandsShift.</value>
+  </data>
+  <data name="DynamicZoneRSI.Formula.en" xml:space="preserve">
+    <value>The block calculates separate exponential moving averages (EMAs) of gains and losses in the input series. The latest change has a weight of 2/(rsiPeriod + 1). The block divides the average gain by the sum of the average gain and average loss, then multiplies the result by 100. RSI starts at 50 and stays there until the input first changes. The T3 filter applies six EMAs in sequence, each with a weight of 4/(T3period + 3). Each EMA starts at the first RSI value. The center line is the simple moving average of T3 RSI over the last BandsPeriod bars, including the current bar. The distance from the center line to each band equals the sample standard deviation of T3 RSI over the same period multiplied by BandsShift.</value>
+  </data>
+  <data name="DynamicZoneRSI.Formula.ru" xml:space="preserve">
+    <value>Блок отдельно рассчитывает экспоненциальные скользящие средние (EMA) величин роста и снижения входного ряда. Вес последнего изменения равен 2/(rsiPeriod + 1). Блок делит средний рост на сумму среднего роста и среднего снижения и умножает результат на 100. На первом баре и до первого изменения входного ряда RSI равен 50. Фильтр T3 последовательно применяет шесть EMA с весом 4/(T3period + 3). Начальное значение каждой из них равно первому значению RSI. Центр полосы — простая скользящая средняя сглаженного RSI за последние BandsPeriod баров, включая текущий. Расстояние от центра до каждой границы равно выборочному стандартному отклонению сглаженного RSI за тот же период, умноженному на BandsShift.</value>
+  </data>
+  <data name="DynamicZoneRSI.Meaning" xml:space="preserve">
+    <value>The bands narrow when T3 RSI readings cluster together and widen when the readings spread out. The block returns NaN for the center line and both bands until it has enough bars. If an input value is missing, the block returns NaN in every mode and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="DynamicZoneRSI.Meaning.en" xml:space="preserve">
+    <value>The bands narrow when T3 RSI readings cluster together and widen when the readings spread out. The block returns NaN for the center line and both bands until it has enough bars. If an input value is missing, the block returns NaN in every mode and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="DynamicZoneRSI.Meaning.ru" xml:space="preserve">
+    <value>Когда значения сглаженного RSI близки друг к другу, полоса сужается. При большом разбросе она расширяется. Пока для расчёта центра и границ не хватает баров, в этих режимах блок возвращает NaN. На баре с пропуском во входном ряду блок возвращает NaN в любом режиме. Со следующего доступного значения расчёт начинается заново.</value>
+  </data>
+  <data name="DynamicZoneRSI.Plot" xml:space="preserve">
+    <value>Connect the same closing price series to three copies of the block. Set Output to 0 for T3 RSI, 1 for the upper band, and 2 for the lower band. Link rsiPeriod, T3period, and T3Hot across all three blocks. Link BandsPeriod and BandsShift only between the two blocks that calculate the bands. Plot all three lines in the same pane below the price chart.</value>
+  </data>
+  <data name="DynamicZoneRSI.Plot.en" xml:space="preserve">
+    <value>Connect the same closing price series to three copies of the block. Set Output to 0 for T3 RSI, 1 for the upper band, and 2 for the lower band. Link rsiPeriod, T3period, and T3Hot across all three blocks. Link BandsPeriod and BandsShift only between the two blocks that calculate the bands. Plot all three lines in the same pane below the price chart.</value>
+  </data>
+  <data name="DynamicZoneRSI.Plot.ru" xml:space="preserve">
+    <value>Подайте один и тот же ряд цен закрытия на три экземпляра блока. В поле Output выберите 0 для сглаженного RSI, 1 для верхней границы и 2 для нижней границы. У всех трёх блоков свяжите одноимённые поля rsiPeriod, T3period и T3Hot. Поля BandsPeriod и BandsShift свяжите только у двух блоков, которые рассчитывают границы. Выведите все три линии на одну панель под графиком цены.</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Description" xml:space="preserve">
+    <value>The smoothing period for gains and losses, from 5 to 30 bars. The default is 13.</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Description.en" xml:space="preserve">
+    <value>The smoothing period for gains and losses, from 5 to 30 bars. The default is 13.</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Description.ru" xml:space="preserve">
+    <value>Период сглаживания роста и снижения от 5 до 30 баров. По умолчанию 13.</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest change less influence on RSI.</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest change less influence on RSI.</value>
+  </data>
+  <data name="DynamicZoneRSI.rsiPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше последнее изменение влияет на RSI.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Name" xml:space="preserve">
+    <value>T3 period</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Name.en" xml:space="preserve">
+    <value>T3 period</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Name.ru" xml:space="preserve">
+    <value>Период T3</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Description" xml:space="preserve">
+    <value>The Tillson filter period, from 1 to 8 bars. The default is 3.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Description.en" xml:space="preserve">
+    <value>The Tillson filter period, from 1 to 8 bars. The default is 3.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Description.ru" xml:space="preserve">
+    <value>Период фильтра Тиллсона от 1 до 8 баров. По умолчанию 3.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Effect" xml:space="preserve">
+    <value>At 1, the line follows RSI exactly. A longer period smooths the line more and can delay its response to a reversal.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Effect.en" xml:space="preserve">
+    <value>At 1, the line follows RSI exactly. A longer period smooths the line more and can delay its response to a reversal.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 линия повторяет RSI. Чем больше период, тем плавнее меняется линия и тем позже она может отреагировать на разворот RSI.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Name" xml:space="preserve">
+    <value>T3 factor</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Name.en" xml:space="preserve">
+    <value>T3 factor</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Name.ru" xml:space="preserve">
+    <value>Коэффициент T3</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Description" xml:space="preserve">
+    <value>The T3 factor ranges from 0.1 to 1. The default is 0.618.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Description.en" xml:space="preserve">
+    <value>The T3 factor ranges from 0.1 to 1. The default is 0.618.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Description.ru" xml:space="preserve">
+    <value>Коэффициент фильтра T3 от 0,1 до 1. По умолчанию 0,618.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Effect" xml:space="preserve">
+    <value>With a T3 period above 1, a higher factor reduces lag but can push the line below 0 or above 100 after a sharp move.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Effect.en" xml:space="preserve">
+    <value>With a T3 period above 1, a higher factor reduces lag but can push the line below 0 or above 100 after a sharp move.</value>
+  </data>
+  <data name="DynamicZoneRSI.T3Hot.Effect.ru" xml:space="preserve">
+    <value>При периоде T3 больше 1 повышение коэффициента уменьшает запаздывание, но после резкого движения линия может выйти за диапазон от 0 до 100.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Name" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Name.en" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Name.ru" xml:space="preserve">
+    <value>Период границ</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to calculate the center line and bands, from 8 to 25. The default is 18.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate the center line and bands, from 8 to 25. The default is 18.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Description.ru" xml:space="preserve">
+    <value>Для расчёта центра и границ полосы выберите от 8 до 25 баров. По умолчанию 18.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Effect" xml:space="preserve">
+    <value>With a longer period, earlier swings affect the bands for longer.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier swings affect the bands for longer.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsPeriod.Effect.ru" xml:space="preserve">
+    <value>При большем периоде прошлые колебания дольше влияют на положение границ.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Name" xml:space="preserve">
+    <value>Band multiplier</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Name.en" xml:space="preserve">
+    <value>Band multiplier</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Name.ru" xml:space="preserve">
+    <value>Ширина полосы</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Description" xml:space="preserve">
+    <value>The standard deviation multiplier ranges from 1 to 3. The default is 1.3185.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Description.en" xml:space="preserve">
+    <value>The standard deviation multiplier ranges from 1 to 3. The default is 1.3185.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Description.ru" xml:space="preserve">
+    <value>Множитель стандартного отклонения от 1 до 3. По умолчанию 1,3185.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Effect" xml:space="preserve">
+    <value>For the same nonzero standard deviation, a higher multiplier places the bands farther from the center.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Effect.en" xml:space="preserve">
+    <value>For the same nonzero standard deviation, a higher multiplier places the bands farther from the center.</value>
+  </data>
+  <data name="DynamicZoneRSI.BandsShift.Effect.ru" xml:space="preserve">
+    <value>Чем больше множитель, тем дальше границы от центра при том же ненулевом разбросе.</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Name" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Name.en" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период EMA</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Description" xml:space="preserve">
+    <value>The period of the exponential moving average of T3 RSI, from 1 to 25 bars. The default is 5.</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Description.en" xml:space="preserve">
+    <value>The period of the exponential moving average of T3 RSI, from 1 to 25 bars. The default is 5.</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней сглаженного RSI от 1 до 25 баров. По умолчанию 5.</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Effect" xml:space="preserve">
+    <value>This setting applies only when Output = 4. The EMA starts at the first T3 RSI value. With a period of 1, the EMA matches T3 RSI. Longer periods make the EMA less sensitive to the latest change.</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Effect.en" xml:space="preserve">
+    <value>This setting applies only when Output = 4. The EMA starts at the first T3 RSI value. With a period of 1, the EMA matches T3 RSI. Longer periods make the EMA less sensitive to the latest change.</value>
+  </data>
+  <data name="DynamicZoneRSI.EmaPeriod.Effect.ru" xml:space="preserve">
+    <value>Эта настройка влияет только на результат при Output = 4. Расчёт EMA начинается с первого значения сглаженного RSI. При периоде 1 линия EMA совпадает с линией сглаженного RSI. Чем больше период, тем слабее EMA реагирует на последнее изменение.</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Name" xml:space="preserve">
+    <value>Output series</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Name.en" xml:space="preserve">
+    <value>Output series</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Name.ru" xml:space="preserve">
+    <value>Выходной ряд</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Description" xml:space="preserve">
+    <value>0 returns T3 RSI, 1 the upper band, 2 the lower band, 3 the center line and 4 the exponential moving average of T3 RSI. The default is 0.</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Description.en" xml:space="preserve">
+    <value>0 returns T3 RSI, 1 the upper band, 2 the lower band, 3 the center line and 4 the exponential moving average of T3 RSI. The default is 0.</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Description.ru" xml:space="preserve">
+    <value>0 — RSI с фильтром T3, 1 — верхняя граница, 2 — нижняя граница, 3 — центр полосы, 4 — экспоненциальная средняя сглаженного RSI. По умолчанию 0.</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Effect" xml:space="preserve">
+    <value>Select the series to plot or pass to the next block. In modes 1, 2, and 3, the first reading appears as soon as the block has BandsPeriod consecutive bars with valid input.</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Effect.en" xml:space="preserve">
+    <value>Select the series to plot or pass to the next block. In modes 1, 2, and 3, the first reading appears as soon as the block has BandsPeriod consecutive bars with valid input.</value>
+  </data>
+  <data name="DynamicZoneRSI.Output.Effect.ru" xml:space="preserve">
+    <value>Выберите ряд для графика или следующего блока. В режимах 1, 2 и 3 первое значение появится, как только наберётся BandsPeriod баров подряд без пропусков.</value>
+  </data>
 </root>
