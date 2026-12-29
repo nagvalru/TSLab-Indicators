@@ -40,6 +40,45 @@ Check(h.Execute([100,102,101,101],[3,3,3,3]).SequenceEqual([100d,100,50,50]),"eq
 Check(h.Execute([100,100,100,100,102,101,101],[3,3,3,3,3,3,3]).SequenceEqual([100d,100,100,100,100,50,50]),"balance after a flat start");
 Check(h.Execute([100,102,101.00000000001],[3,3,3])[2] > 50, "near equality");
 Check(h.Execute([5,4,double.NaN,7,9],[3,3,3,3,3]).SequenceEqual([100d,0,0,0,94.11764705882354]), "undefined changes");
+// Cumulative RSI: the sum of three readings must remain stable when
+// both EMA components decay for hundreds of bars without a price change.
+void CheckAccumulatedRsi()
+{
+    var rsi = new VariablePeriodRSI();
+    var sum = new VariablePeriodSum();
+    double[] x = [50, 51, 50, 49, .. Enumerable.Repeat(53d, 1196), 52, 53];
+    double[] n = Enumerable.Repeat(2d, x.Length).ToArray();
+    double[] k = Enumerable.Repeat(3d, x.Length).ToArray();
+    var fast = rsi.Execute(x, n);
+    var total = sum.Execute(fast, k);
+    // EMA weights 1,3,9,27 for +1,-1,-1,+4. Gains = 109, losses = 12.
+    double expected = 100.0 * 109 / 121;
+    for (int i = 0; i < x.Length; ++i)
+    {
+        double f = rsi.Execute(x[i], n[i], i);
+        double value = sum.Execute(f, k[i], i);
+        Check(f == fast[i] && value == total[i], "accumulated RSI per bar");
+        if (i >= 4 && i < 1200) Check(Math.Abs(f - expected) < 1e-12, "flat RSI");
+        if (i >= 6 && i < 1200) Check(Math.Abs(value - 3 * expected) < 1e-12, "flat sum");
+    }
+    Check(fast[1200] == 0 && Math.Abs(fast[1201] - 75) < 1e-12, "new movement");
+    Check(rsi.Execute(51, 2, 1190) == 0 && rsi.Execute(53, 2, 1190) == fast[4], "replay flat");
+    n[1190] = 3;
+    Check(Math.Abs(rsi.Execute(x, n)[1190] - 100d * 33 / 39) < 1e-12, "select period during pause");
+    n[1190] = 2;
+    double[] balanced = [.. Enumerable.Repeat(100d,230),103,102,102,102,105,104,104,104];
+    var readings = rsi.Execute(balanced, n[..balanced.Length]);
+    var sums = sum.Execute(readings, k[..balanced.Length]);
+    Check(Math.Abs(sums[237] - 150) < 1e-12, "three balanced readings");
+    foreach (var missing in new[] { double.NaN, double.PositiveInfinity, double.NegativeInfinity })
+    {
+        double[] gaps = [10, 9, 10, missing, 12, 11, 12];
+        var y = rsi.Execute(gaps, n[..7]);
+        Check(y[2] == y[3] && y[3] == y[4] && y[5] < y[4] && y[6] > y[5], "missing changes");
+    }
+}
+CheckAccumulatedRsi();
+
 double Reference(double[] x, int i, double period)
 {
     int n = Math.Max(1, Convert.ToInt32(period));

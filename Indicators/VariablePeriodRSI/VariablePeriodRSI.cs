@@ -55,33 +55,46 @@ public sealed class VariablePeriodRSI : IStreamHandler, ITwoSourcesHandler, IDou
 
     private static int Length(double value) => Math.Max(1, Convert.ToInt32(value));
 
-    private readonly record struct State(int Index, double Up, double Down);
+    private readonly record struct State(int Index, double Up, double Down, double? FlatRsi);
 
     private static double Calculate(Dictionary<int, State> states, IList<double> source, int i, int n)
     {
         if (i == 0) return 100;
-        if (n == 1) return source[i] < source[i - 1] ? 0 : 100;
+        if (n == 1)
+            return double.IsFinite(source[i]) && double.IsFinite(source[i - 1]) &&
+                   source[i] < source[i - 1] ? 0 : 100;
 
         // Each period has a separate pair of EMAs. Advance it through all
         // changes since the last selection, including bars with other periods.
         double alpha = 2.0 / (n + 1.0);
         states.TryGetValue(n, out var state);
         double up = state.Up, down = state.Down;
+        double? flatRsi = state.FlatRsi;
         for (int j = state.Index + 1; j < i; j++)
-            Advance(source[j] - source[j - 1], alpha, ref up, ref down);
+            Advance(source[j] - source[j - 1], alpha, ref up, ref down, ref flatRsi);
 
         // Only closed bars belong to the cache. A new tick can replace bar i.
-        states[n] = new(i - 1, up, down);
-        Advance(source[i] - source[i - 1], alpha, ref up, ref down);
+        states[n] = new(i - 1, up, down, flatRsi);
+        Advance(source[i] - source[i - 1], alpha, ref up, ref down, ref flatRsi);
 
+        return flatRsi ?? Value(up, down);
+    }
+
+    private static double Value(double up, double down)
+    {
         // Equal, positive averages imply RS = 1, so RSI = 50.
         if (down == 0) return 100;
         return 100 - 100 / (1 + up / down);
     }
 
-    private static void Advance(double change, double alpha, ref double up, ref double down)
+    private static void Advance(double change, double alpha, ref double up, ref double down, ref double? flatRsi)
     {
-        // With an undefined change both contributions are zero.
+        // With no movement both averages decay by the same factor. Preserve
+        // their ratio even on a flat stretch long enough for both to underflow.
+        // Keep decaying the averages for the first new movement after the pause.
+        if (!double.IsFinite(change)) change = 0;
+        if (change == 0) flatRsi ??= Value(up, down);
+        else flatRsi = null;
         up += alpha * ((change > 0 ? change : 0) - up);
         down += alpha * ((change < 0 ? -change : 0) - down);
     }
