@@ -21048,4 +21048,211 @@
   <data name="InverseFisherRSI.MA_Period.Effect.ru" xml:space="preserve">
     <value>При увеличении периода линия меньше реагирует на короткие движения. После разворота цены она может пересечь выбранный уровень позже.</value>
   </data>
+  <data name="StepRSI.Name" xml:space="preserve">
+    <value>Step RSI</value>
+  </data>
+  <data name="StepRSI.Name.en" xml:space="preserve">
+    <value>Step RSI</value>
+  </data>
+  <data name="StepRSI.Name.ru" xml:space="preserve">
+    <value>Ступенчатый RSI</value>
+  </data>
+  <data name="StepRSI.Description" xml:space="preserve">
+    <value>By default, the block returns the smoothed Relative Strength Index (RSI). In the block properties, you can select one of two step lines. Both track RSI before the extra smoothing is applied.</value>
+  </data>
+  <data name="StepRSI.Description.en" xml:space="preserve">
+    <value>By default, the block returns the smoothed Relative Strength Index (RSI). In the block properties, you can select one of two step lines. Both track RSI before the extra smoothing is applied.</value>
+  </data>
+  <data name="StepRSI.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выдаёт сглаженный индекс относительной силы (RSI). В свойствах вы можете выбрать одну из двух ступенчатых линий. Обе следуют за RSI без дополнительного сглаживания.</value>
+  </data>
+  <data name="StepRSI.Formula" xml:space="preserve">
+    <value>All lines start at 50 and stay there until the input changes. The block smooths gains and losses with a factor of 2/(RSI period + 1). RSI is the smoothed gain divided by the sum of the smoothed gain and loss, expressed as a percentage. The default line applies JMA smoothing to RSI with the phase set to 100.</value>
+  </data>
+  <data name="StepRSI.Formula.en" xml:space="preserve">
+    <value>All lines start at 50 and stay there until the input changes. The block smooths gains and losses with a factor of 2/(RSI period + 1). RSI is the smoothed gain divided by the sum of the smoothed gain and loss, expressed as a percentage. The default line applies JMA smoothing to RSI with the phase set to 100.</value>
+  </data>
+  <data name="StepRSI.Formula.ru" xml:space="preserve">
+    <value>До первого изменения входного ряда все линии равны 50. Блок сглаживает приросты и потери с коэффициентом 2/(период RSI + 1). RSI равен доле сглаженных приростов в сумме сглаженных приростов и потерь, выраженной в процентах. Для основной линии блок сглаживает RSI методом JMA с фазой 100.</value>
+  </data>
+  <data name="StepRSI.Meaning" xml:space="preserve">
+    <value>With a step of 5, the line stays flat as long as RSI is within 5 points of it. Suppose RSI falls to 40 and the line drops to 45. If RSI rebounds to 50, the line stays at 45. When RSI reaches 51, the line rises to 46. The calculation restarts after a missing input value.</value>
+  </data>
+  <data name="StepRSI.Meaning.en" xml:space="preserve">
+    <value>With a step of 5, the line stays flat as long as RSI is within 5 points of it. Suppose RSI falls to 40 and the line drops to 45. If RSI rebounds to 50, the line stays at 45. When RSI reaches 51, the line rises to 46. The calculation restarts after a missing input value.</value>
+  </data>
+  <data name="StepRSI.Meaning.ru" xml:space="preserve">
+    <value>При шаге 5 линия остаётся на месте, пока RSI отклоняется от неё не больше чем на 5 пунктов. Допустим, RSI упал до 40, а линия опустилась до 45. Если RSI вернётся к 50, линия останется на 45. При RSI 51 она поднимется до 46. После пропуска во входном ряду расчёт начинается заново.</value>
+  </data>
+  <data name="StepRSI.Plot" xml:space="preserve">
+    <value>To compare the step lines, use the same closing prices and RSI period for both blocks. Select Fast line in one block and Slow line in the other. Plot both lines in one pane below the price chart.</value>
+  </data>
+  <data name="StepRSI.Plot.en" xml:space="preserve">
+    <value>To compare the step lines, use the same closing prices and RSI period for both blocks. Select Fast line in one block and Slow line in the other. Plot both lines in one pane below the price chart.</value>
+  </data>
+  <data name="StepRSI.Plot.ru" xml:space="preserve">
+    <value>Чтобы сравнить ступенчатые линии, подайте одни и те же цены закрытия на входы двух блоков и задайте одинаковый период RSI. В одном блоке выберите быструю линию, в другом — медленную. Выведите обе линии на одну панель под графиком цены.</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Description" xml:space="preserve">
+    <value>The RSI period in bars applies to all three lines.</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Description.en" xml:space="preserve">
+    <value>The RSI period in bars applies to all three lines.</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Период расчёта RSI в барах. Он действует на все три линии.</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Effect" xml:space="preserve">
+    <value>A longer period reduces the effect of a single price change on RSI.</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Effect.en" xml:space="preserve">
+    <value>A longer period reduces the effect of a single price change on RSI.</value>
+  </data>
+  <data name="StepRSI.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее RSI реагирует на отдельное изменение цены.</value>
+  </data>
+  <data name="StepRSI.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="StepRSI.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="StepRSI.Smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="StepRSI.Smooth.Description" xml:space="preserve">
+    <value>The JMA smoothing period in bars applies only to the default line.</value>
+  </data>
+  <data name="StepRSI.Smooth.Description.en" xml:space="preserve">
+    <value>The JMA smoothing period in bars applies only to the default line.</value>
+  </data>
+  <data name="StepRSI.Smooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивного сглаживания JMA в барах. Он действует только на основную линию.</value>
+  </data>
+  <data name="StepRSI.Smooth.Effect" xml:space="preserve">
+    <value>With a smoothing period of 3, the default line matches raw RSI for the first 63 bars. For any other period, add 60 bars to that period. Once smoothing begins, a longer period generally slows the response to changes in RSI.</value>
+  </data>
+  <data name="StepRSI.Smooth.Effect.en" xml:space="preserve">
+    <value>With a smoothing period of 3, the default line matches raw RSI for the first 63 bars. For any other period, add 60 bars to that period. Once smoothing begins, a longer period generally slows the response to changes in RSI.</value>
+  </data>
+  <data name="StepRSI.Smooth.Effect.ru" xml:space="preserve">
+    <value>При периоде сглаживания 3 основная линия совпадает с исходным RSI на первых 63 барах. Для любого другого периода прибавьте к нему 60 баров. Когда сглаживание начнётся, при большем периоде линия обычно будет медленнее реагировать на изменения RSI.</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Name" xml:space="preserve">
+    <value>Fast line</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Name.en" xml:space="preserve">
+    <value>Fast line</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Name.ru" xml:space="preserve">
+    <value>Быстрая линия</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Description" xml:space="preserve">
+    <value>Select this option to use the fast step line.</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Description.en" xml:space="preserve">
+    <value>Select this option to use the fast step line.</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Description.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы получить быструю ступенчатую линию.</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Effect" xml:space="preserve">
+    <value>If you select both lines, the block returns the fast line.</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Effect.en" xml:space="preserve">
+    <value>If you select both lines, the block returns the fast line.</value>
+  </data>
+  <data name="StepRSI.StepRSIfast.Effect.ru" xml:space="preserve">
+    <value>Если включены оба флажка, блок выдаёт быструю линию.</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Name" xml:space="preserve">
+    <value>Slow line</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Name.en" xml:space="preserve">
+    <value>Slow line</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Name.ru" xml:space="preserve">
+    <value>Медленная линия</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Description" xml:space="preserve">
+    <value>To use the slow step line, select this option and clear Fast line.</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Description.en" xml:space="preserve">
+    <value>To use the slow step line, select this option and clear Fast line.</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Description.ru" xml:space="preserve">
+    <value>Чтобы получить медленную ступенчатую линию, установите этот флажок и снимите флажок «Быстрая линия».</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Effect" xml:space="preserve">
+    <value>Clear both options to return the smoothed RSI.</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Effect.en" xml:space="preserve">
+    <value>Clear both options to return the smoothed RSI.</value>
+  </data>
+  <data name="StepRSI.StepRSIslow.Effect.ru" xml:space="preserve">
+    <value>Если снять оба флажка, блок выдаёт сглаженный RSI.</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Name" xml:space="preserve">
+    <value>Fast step</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Name.en" xml:space="preserve">
+    <value>Fast step</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Name.ru" xml:space="preserve">
+    <value>Шаг быстрой линии</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Description" xml:space="preserve">
+    <value>The maximum distance between the fast line and raw RSI, in RSI points.</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Description.en" xml:space="preserve">
+    <value>The maximum distance between the fast line and raw RSI, in RSI points.</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Description.ru" xml:space="preserve">
+    <value>Максимальное расстояние между быстрой линией и исходным RSI в пунктах RSI.</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Effect" xml:space="preserve">
+    <value>If the distance exceeds the step, the line moves toward RSI by the excess. Both step lines coincide when their step sizes and RSI periods match.</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Effect.en" xml:space="preserve">
+    <value>If the distance exceeds the step, the line moves toward RSI by the excess. Both step lines coincide when their step sizes and RSI periods match.</value>
+  </data>
+  <data name="StepRSI.StepSizeFast.Effect.ru" xml:space="preserve">
+    <value>Если расстояние превысит шаг, линия сдвинется вслед за RSI на величину превышения. При одинаковых шагах и периодах RSI обе ступенчатые линии совпадут.</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Name" xml:space="preserve">
+    <value>Slow step</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Name.en" xml:space="preserve">
+    <value>Slow step</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Name.ru" xml:space="preserve">
+    <value>Шаг медленной линии</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Description" xml:space="preserve">
+    <value>The maximum distance between the slow line and raw RSI, in RSI points.</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Description.en" xml:space="preserve">
+    <value>The maximum distance between the slow line and raw RSI, in RSI points.</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Description.ru" xml:space="preserve">
+    <value>Максимальное расстояние между медленной линией и исходным RSI в пунктах RSI.</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Effect" xml:space="preserve">
+    <value>If the distance exceeds the step, the line moves toward RSI by the excess. Both step lines coincide when their step sizes and RSI periods match.</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Effect.en" xml:space="preserve">
+    <value>If the distance exceeds the step, the line moves toward RSI by the excess. Both step lines coincide when their step sizes and RSI periods match.</value>
+  </data>
+  <data name="StepRSI.StepSizeSlow.Effect.ru" xml:space="preserve">
+    <value>Если расстояние превысит шаг, линия сдвинется вслед за RSI на величину превышения. При одинаковых шагах и периодах RSI обе ступенчатые линии совпадут.</value>
+  </data>
 </root>
