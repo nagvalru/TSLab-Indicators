@@ -17835,4 +17835,76 @@
   <data name="TTMTrend.TTMperiod.Effect.ru" xml:space="preserve">
     <value>При увеличении периода граница медленнее следует за ценой. В зависимости от того, где закрывается исходная свеча относительно новой границы, цвет может смениться раньше или позже.</value>
   </data>
+  <data name="VHF.Name" xml:space="preserve">
+    <value>Vertical Horizontal Filter (VHF)</value>
+  </data>
+  <data name="VHF.Name.en" xml:space="preserve">
+    <value>Vertical Horizontal Filter (VHF)</value>
+  </data>
+  <data name="VHF.Name.ru" xml:space="preserve">
+    <value>Фильтр направленного движения (VHF)</value>
+  </data>
+  <data name="VHF.Description" xml:space="preserve">
+    <value>VHF divides the high-to-low range over the last N bars by the sum of N absolute close-to-close changes. VHF can rise as price falls. Long wicks can push VHF above one. If any required data is missing or all N changes are zero, VHF has no value.</value>
+  </data>
+  <data name="VHF.Description.en" xml:space="preserve">
+    <value>VHF divides the high-to-low range over the last N bars by the sum of N absolute close-to-close changes. VHF can rise as price falls. Long wicks can push VHF above one. If any required data is missing or all N changes are zero, VHF has no value.</value>
+  </data>
+  <data name="VHF.Description.ru" xml:space="preserve">
+    <value>VHF делит размах цен за последние N баров на сумму модулей N последовательных изменений цены закрытия. Линия может расти и при падении цены. Длинные тени свечей могут поднять VHF выше единицы. Если данных не хватает или все N изменений равны нулю, значения нет.</value>
+  </data>
+  <data name="VHF.Formula" xml:space="preserve">
+    <value>Subtract the lowest low from the highest high of the last N bars. Divide by the sum of the absolute changes between N + 1 consecutive closes. If the sum is zero or a required price is missing, the block returns NaN.</value>
+  </data>
+  <data name="VHF.Formula.en" xml:space="preserve">
+    <value>Subtract the lowest low from the highest high of the last N bars. Divide by the sum of the absolute changes between N + 1 consecutive closes. If the sum is zero or a required price is missing, the block returns NaN.</value>
+  </data>
+  <data name="VHF.Formula.ru" xml:space="preserve">
+    <value>Найдите самую высокую и самую низкую цену за последние N баров. Разделите разность между ними на сумму модулей N последовательных изменений цены закрытия. Для этого нужны цены закрытия N + 1 бара. Если сумма равна нулю или не хватает хотя бы одной нужной цены, блок возвращает NaN.</value>
+  </data>
+  <data name="VHF.Meaning" xml:space="preserve">
+    <value>A higher VHF means the range is wider relative to the total distance traveled by the closing price. Use the price chart to determine direction. A long wick can widen the range even when the close barely changes, so VHF can exceed one.</value>
+  </data>
+  <data name="VHF.Meaning.en" xml:space="preserve">
+    <value>A higher VHF means the range is wider relative to the total distance traveled by the closing price. Use the price chart to determine direction. A long wick can widen the range even when the close barely changes, so VHF can exceed one.</value>
+  </data>
+  <data name="VHF.Meaning.ru" xml:space="preserve">
+    <value>Чем выше VHF, тем шире диапазон цен по сравнению с суммарным путём цены закрытия. Направление движения определяйте по графику цены. Тени свечей могут расширить диапазон, даже если цена закрытия почти не изменилась. Поэтому VHF может превышать единицу.</value>
+  </data>
+  <data name="VHF.Plot" xml:space="preserve">
+    <value>Connect a security and plot VHF in a separate pane below the price chart.</value>
+  </data>
+  <data name="VHF.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot VHF in a separate pane below the price chart.</value>
+  </data>
+  <data name="VHF.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. Выведите линию VHF на отдельную панель под свечами.</value>
+  </data>
+  <data name="VHF.N.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="VHF.N.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="VHF.N.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="VHF.N.Description" xml:space="preserve">
+    <value>Choose a period of 10 to 30 bars. The default is 28 bars. The optimization step is one bar.</value>
+  </data>
+  <data name="VHF.N.Description.en" xml:space="preserve">
+    <value>Choose a period of 10 to 30 bars. The default is 28 bars. The optimization step is one bar.</value>
+  </data>
+  <data name="VHF.N.Description.ru" xml:space="preserve">
+    <value>Выберите период от 10 до 30 баров. По умолчанию 28 баров. Шаг оптимизации — один бар.</value>
+  </data>
+  <data name="VHF.N.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows remain in the calculation longer. With a period of 28, the first value can appear on bar 29.</value>
+  </data>
+  <data name="VHF.N.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows remain in the calculation longer. With a period of 28, the first value can appear on bar 29.</value>
+  </data>
+  <data name="VHF.N.Effect.ru" xml:space="preserve">
+    <value>При большем периоде прежние максимумы и минимумы дольше остаются в расчёте. Первое значение при периоде 28 возможно на 29-м баре.</value>
+  </data>
 </root>
