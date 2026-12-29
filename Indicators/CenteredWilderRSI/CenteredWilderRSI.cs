@@ -44,6 +44,12 @@ public sealed class CenteredWilderRSI : IStreamHandler
         if (!double.IsFinite(scale) || scale is < 10 or > 50)
             throw new ArgumentOutOfRangeException(nameof(RSIcaliber));
 
+        return Calculate(source, period, 50 * scale);
+    }
+
+    // Shared Wilder kernel. Public blocks validate their own parameter ranges.
+    internal static double[] Calculate(IList<double> source, int period, double magnitude)
+    {
         var result = new double[source.Count];
         double previous = double.NaN, net = 0, total = 0, value = 0;
         int count = 0, power = 0;
@@ -93,7 +99,7 @@ public sealed class CenteredWilderRSI : IStreamHandler
             // RSI - 50 = 50 * (gains - losses) / (gains + losses).
             // A flat bar leaves the ratio unchanged. Before any move it is zero.
             if ((count == period || delta != 0) && total > 0)
-                value = (50 * scale) * Math.Clamp(net / total, -1, 1);
+                value = magnitude * Math.Clamp(net / total, -1, 1);
             result[i] = value;
         }
         return result;

@@ -20148,4 +20148,157 @@
   <data name="DynamicZoneRSI.Output.Effect.ru" xml:space="preserve">
     <value>Выберите ряд для графика или следующего блока. В режимах 1, 2 и 3 первое значение появится, как только наберётся BandsPeriod баров подряд без пропусков.</value>
   </data>
+  <data name="FigurelliRSI.Name" xml:space="preserve">
+    <value>Figurelli RSI with Variable Gain</value>
+  </data>
+  <data name="FigurelliRSI.Name.en" xml:space="preserve">
+    <value>Figurelli RSI with Variable Gain</value>
+  </data>
+  <data name="FigurelliRSI.Name.ru" xml:space="preserve">
+    <value>RSI Фигурелли с переменным усилением</value>
+  </data>
+  <data name="FigurelliRSI.Description" xml:space="preserve">
+    <value>The indicator amplifies deviations from 50 in Wilder’s relative strength index (RSI). This makes small fluctuations easier to see over long RSI periods. If the amplified reading falls below 0 or rises above 100, the indicator caps it at the nearest limit and reduces the gain starting on the next bar.</value>
+  </data>
+  <data name="FigurelliRSI.Description.en" xml:space="preserve">
+    <value>The indicator amplifies deviations from 50 in Wilder’s relative strength index (RSI). This makes small fluctuations easier to see over long RSI periods. If the amplified reading falls below 0 or rises above 100, the indicator caps it at the nearest limit and reduces the gain starting on the next bar.</value>
+  </data>
+  <data name="FigurelliRSI.Description.ru" xml:space="preserve">
+    <value>Индикатор усиливает отклонения индекса относительной силы (RSI) Уайлдера от 50. Так легче заметить небольшие колебания RSI при длинном периоде. Если после усиления значение оказывается ниже 0 или выше 100, индикатор ограничивает его ближайшей границей и уменьшает усиление со следующего бара.</value>
+  </data>
+  <data name="FigurelliRSI.Formula" xml:space="preserve">
+    <value>The indicator averages upward and downward moves separately over the first Period changes. It uses the absolute size of each move. A rise in the input contributes zero to the average decline, a fall contributes zero to the average rise, and an unchanged value contributes zero to both. On each subsequent bar, the indicator updates each average using (previous average × (Period − 1) + new move in that direction) / Period. RSI is 100 times the average rise divided by the sum of both averages. If the price has been flat since the calculation began, RSI is 50. If it has risen without falling, RSI is 100. The indicator then calculates 50 + (RSI − 50) × current gain. A result below 0 or above 100 reduces the gain by 0.1 starting on the next bar, down to a minimum of 1. A result of exactly 0 or 100 leaves the gain unchanged.</value>
+  </data>
+  <data name="FigurelliRSI.Formula.en" xml:space="preserve">
+    <value>The indicator averages upward and downward moves separately over the first Period changes. It uses the absolute size of each move. A rise in the input contributes zero to the average decline, a fall contributes zero to the average rise, and an unchanged value contributes zero to both. On each subsequent bar, the indicator updates each average using (previous average × (Period − 1) + new move in that direction) / Period. RSI is 100 times the average rise divided by the sum of both averages. If the price has been flat since the calculation began, RSI is 50. If it has risen without falling, RSI is 100. The indicator then calculates 50 + (RSI − 50) × current gain. A result below 0 or above 100 reduces the gain by 0.1 starting on the next bar, down to a minimum of 1. A result of exactly 0 or 100 leaves the gain unchanged.</value>
+  </data>
+  <data name="FigurelliRSI.Formula.ru" xml:space="preserve">
+    <value>За первые Period изменений индикатор отдельно вычисляет средний рост и среднее снижение по модулю. При росте входного значения снижение равно нулю, при снижении рост равен нулю. Если значение не изменилось, оба равны нулю. Затем индикатор обновляет каждое среднее по формуле (прежнее среднее × (Period − 1) + новое изменение соответствующего направления) / Period. RSI равен среднему росту, делённому на сумму обоих средних и умноженному на 100. Если цена с начала расчёта не менялась, RSI равен 50. Если цена росла без снижений, RSI равен 100. Индикатор вычисляет 50 + (RSI − 50) × текущее усиление. Если результат ниже 0 или выше 100, со следующего бара усиление уменьшается на 0,1 до минимума 1. При результате ровно 0 или 100 усиление сохраняется.</value>
+  </data>
+  <data name="FigurelliRSI.Meaning" xml:space="preserve">
+    <value>The first Period changes require Period + 1 bars. With Period set to 120, the first reading appears on bar 121. Until then and at any missing input value, the block returns NaN, meaning no numeric value is available. After a gap, the block resets RSI, both moving averages and the gain to their initial states. Changing the starting bar can change how often the reading exceeds the limits, so the gain may differ even where two charts overlap.</value>
+  </data>
+  <data name="FigurelliRSI.Meaning.en" xml:space="preserve">
+    <value>The first Period changes require Period + 1 bars. With Period set to 120, the first reading appears on bar 121. Until then and at any missing input value, the block returns NaN, meaning no numeric value is available. After a gap, the block resets RSI, both moving averages and the gain to their initial states. Changing the starting bar can change how often the reading exceeds the limits, so the gain may differ even where two charts overlap.</value>
+  </data>
+  <data name="FigurelliRSI.Meaning.ru" xml:space="preserve">
+    <value>Для первого расчёта нужно на один бар больше, чем указано в поле Period. При Period = 120 первое показание появится на 121-м баре. До этого и на месте пропуска блок выдаёт NaN, то есть числового значения нет. После пропуска блок заново рассчитывает RSI и обе скользящие средние и восстанавливает начальное усиление. Если изменить начало истории, число выходов за границы может измениться. Поэтому даже на общем участке двух графиков усиление может различаться.</value>
+  </data>
+  <data name="FigurelliRSI.Plot" xml:space="preserve">
+    <value>Feed the same closing prices to two copies of the block. Leave Gain at 0 on the first and set it to 1 on the second. Link the matching Period, preSmooth and postSmooth settings across the two blocks. Leave both smoothing settings at 0 and plot both lines below the candles. The second line shows Wilder’s RSI. Use it to see how far RSI moved from 50 when the first line reached a limit.</value>
+  </data>
+  <data name="FigurelliRSI.Plot.en" xml:space="preserve">
+    <value>Feed the same closing prices to two copies of the block. Leave Gain at 0 on the first and set it to 1 on the second. Link the matching Period, preSmooth and postSmooth settings across the two blocks. Leave both smoothing settings at 0 and plot both lines below the candles. The second line shows Wilder’s RSI. Use it to see how far RSI moved from 50 when the first line reached a limit.</value>
+  </data>
+  <data name="FigurelliRSI.Plot.ru" xml:space="preserve">
+    <value>Подайте одни и те же цены закрытия на два экземпляра блока. У первого оставьте Gain равным 0, у второго задайте 1. Свяжите одноимённые параметры Period, preSmooth и postSmooth. Оставьте оба параметра сглаживания равными 0 и выведите обе линии под свечами. Вторая линия покажет RSI Уайлдера. По ней вы увидите, насколько RSI отклонился от 50, когда первая линия достигла границы.</value>
+  </data>
+  <data name="FigurelliRSI.Period.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="FigurelliRSI.Period.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="FigurelliRSI.Period.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="FigurelliRSI.Period.Description" xml:space="preserve">
+    <value>The number of changes used to calculate RSI, from 10 to 300. The default is 120.</value>
+  </data>
+  <data name="FigurelliRSI.Period.Description.en" xml:space="preserve">
+    <value>The number of changes used to calculate RSI, from 10 to 300. The default is 120.</value>
+  </data>
+  <data name="FigurelliRSI.Period.Description.ru" xml:space="preserve">
+    <value>Число изменений для расчёта RSI от 10 до 300. По умолчанию 120.</value>
+  </data>
+  <data name="FigurelliRSI.Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest change less weight in RSI. When Gain is below 1, the period also determines the initial gain.</value>
+  </data>
+  <data name="FigurelliRSI.Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest change less weight in RSI. When Gain is below 1, the period also determines the initial gain.</value>
+  </data>
+  <data name="FigurelliRSI.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее последнее изменение влияет на RSI. Если Gain меньше 1, от периода зависит и начальное усиление.</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Name" xml:space="preserve">
+    <value>Initial gain</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Name.en" xml:space="preserve">
+    <value>Initial gain</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Name.ru" xml:space="preserve">
+    <value>Начальное усиление</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Description" xml:space="preserve">
+    <value>Choose a value from 0 to 10. The default is 0. For a setting below 1, the block divides Period by 5 and drops the fractional part. For settings from 1 to 10, the block uses the selected value as the initial gain.</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Description.en" xml:space="preserve">
+    <value>Choose a value from 0 to 10. The default is 0. For a setting below 1, the block divides Period by 5 and drops the fractional part. For settings from 1 to 10, the block uses the selected value as the initial gain.</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Description.ru" xml:space="preserve">
+    <value>Задайте значение от 0 до 10. По умолчанию 0. При значении меньше 1 блок делит Period на 5 и отбрасывает дробную часть. При значении от 1 до 10 блок берёт его за начальное усиление.</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Effect" xml:space="preserve">
+    <value>With a period of 120, a setting of 0 gives an initial gain of 24. A gain of 1 leaves the distance from 50 unchanged.</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Effect.en" xml:space="preserve">
+    <value>With a period of 120, a setting of 0 gives an initial gain of 24. A gain of 1 leaves the distance from 50 unchanged.</value>
+  </data>
+  <data name="FigurelliRSI.Gain.Effect.ru" xml:space="preserve">
+    <value>При периоде 120 ноль задаёт начальное усиление 24. Единица оставляет отклонение RSI от 50 без изменения.</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Name" xml:space="preserve">
+    <value>Input smoothing</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Name.en" xml:space="preserve">
+    <value>Input smoothing</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание входа</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Description" xml:space="preserve">
+    <value>The simple moving average period for the input, from 0 to 20 bars. The default is 0. At 0 or 1, the block uses the original input.</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Description.en" xml:space="preserve">
+    <value>The simple moving average period for the input, from 0 to 20 bars. The default is 0. At 0 or 1, the block uses the original input.</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Description.ru" xml:space="preserve">
+    <value>Период простой скользящей средней на входе от 0 до 20 баров. По умолчанию 0. При 0 и 1 блок использует исходные значения.</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Effect" xml:space="preserve">
+    <value>At settings from 2 to 20, the block averages the input before calculating RSI. Until the full window is available, it uses all available values. Smoothing can change how often the amplified reading exceeds the limits, which in turn affects the gain.</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Effect.en" xml:space="preserve">
+    <value>At settings from 2 to 20, the block averages the input before calculating RSI. Until the full window is available, it uses all available values. Smoothing can change how often the amplified reading exceeds the limits, which in turn affects the gain.</value>
+  </data>
+  <data name="FigurelliRSI.preSmooth.Effect.ru" xml:space="preserve">
+    <value>При значении от 2 до 20 блок сначала усредняет входные данные. Пока баров меньше заданного числа, он берёт все доступные значения. Сглаживание может изменить частоту выходов за границы и тем самым повлиять на усиление.</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Name" xml:space="preserve">
+    <value>Output smoothing</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Name.en" xml:space="preserve">
+    <value>Output smoothing</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание результата</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Description" xml:space="preserve">
+    <value>The simple moving average period for the output, from 0 to 20 bars. The default is 0. Settings of 0 and 1 turn smoothing off.</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Description.en" xml:space="preserve">
+    <value>The simple moving average period for the output, from 0 to 20 bars. The default is 0. Settings of 0 and 1 turn smoothing off.</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Description.ru" xml:space="preserve">
+    <value>Период простой скользящей средней на выходе от 0 до 20 баров. По умолчанию 0. При 0 и 1 сглаживание отключено.</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Effect" xml:space="preserve">
+    <value>The block averages readings after limiting them to the range from 0 to 100. Until the full window is available, it uses all available readings. A brief touch of a limit may disappear from the chart. Output smoothing has no effect on the gain.</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Effect.en" xml:space="preserve">
+    <value>The block averages readings after limiting them to the range from 0 to 100. Until the full window is available, it uses all available readings. A brief touch of a limit may disappear from the chart. Output smoothing has no effect on the gain.</value>
+  </data>
+  <data name="FigurelliRSI.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Блок усредняет показания после ограничения диапазона. Пока показаний меньше заданного числа, он берёт все доступные значения. Краткое касание границы может исчезнуть с графика. Это сглаживание не влияет на усиление.</value>
+  </data>
 </root>
