@@ -20301,4 +20301,103 @@
   <data name="FigurelliRSI.postSmooth.Effect.ru" xml:space="preserve">
     <value>Блок усредняет показания после ограничения диапазона. Пока показаний меньше заданного числа, он берёт все доступные значения. Краткое касание границы может исчезнуть с графика. Это сглаживание не влияет на усиление.</value>
   </data>
+  <data name="Laguerre.Name" xml:space="preserve">
+    <value>Laguerre RSI</value>
+  </data>
+  <data name="Laguerre.Name.en" xml:space="preserve">
+    <value>Laguerre RSI</value>
+  </data>
+  <data name="Laguerre.Name.ru" xml:space="preserve">
+    <value>RSI Лагерра</value>
+  </data>
+  <data name="Laguerre.Description" xml:space="preserve">
+    <value>The Laguerre relative strength index (RSI) compares the values of four Laguerre filter stages on the same bar. In a sustained move, the line can stay near 0 or 100. A move away from either extreme can help you spot a loss of momentum.</value>
+  </data>
+  <data name="Laguerre.Description.en" xml:space="preserve">
+    <value>The Laguerre relative strength index (RSI) compares the values of four Laguerre filter stages on the same bar. In a sustained move, the line can stay near 0 or 100. A move away from either extreme can help you spot a loss of momentum.</value>
+  </data>
+  <data name="Laguerre.Description.ru" xml:space="preserve">
+    <value>Индекс относительной силы (RSI) Лагерра сравнивает значения четырёх ступеней фильтра Лагерра на одном баре. При устойчивом движении линия может долго оставаться около 0 или 100. Возврат от границы помогает заметить ослабление движения.</value>
+  </data>
+  <data name="Laguerre.Formula" xml:space="preserve">
+    <value>On the first bar, the block sets all four filter stages to the first input value and sets RSI to 50. On each subsequent bar, it updates the stages in order. Let g stand for Gamma and x for the current input. The suffix [−1] denotes a value from the previous bar. The first two stages are L0 = (1 − g) × x + g × L0[−1] and L1 = L0[−1] + g × (L1[−1] − L0). To calculate L2, replace the pair L0 and L1 in the second formula with L1 and L2. For L3, use L2 and L3. The block calculates three differences on the current bar, L0 − L1, L1 − L2, and L2 − L3. It divides the sum of the positive differences by the sum of the absolute values of all three differences and multiplies the result by 100. If all three differences are zero, the block keeps the previous bar’s unsmoothed RSI.</value>
+  </data>
+  <data name="Laguerre.Formula.en" xml:space="preserve">
+    <value>On the first bar, the block sets all four filter stages to the first input value and sets RSI to 50. On each subsequent bar, it updates the stages in order. Let g stand for Gamma and x for the current input. The suffix [−1] denotes a value from the previous bar. The first two stages are L0 = (1 − g) × x + g × L0[−1] and L1 = L0[−1] + g × (L1[−1] − L0). To calculate L2, replace the pair L0 and L1 in the second formula with L1 and L2. For L3, use L2 and L3. The block calculates three differences on the current bar, L0 − L1, L1 − L2, and L2 − L3. It divides the sum of the positive differences by the sum of the absolute values of all three differences and multiplies the result by 100. If all three differences are zero, the block keeps the previous bar’s unsmoothed RSI.</value>
+  </data>
+  <data name="Laguerre.Formula.ru" xml:space="preserve">
+    <value>На первом баре блок приравнивает все четыре ступени фильтра к первому значению на входе и задаёт RSI начальное значение 50. На следующих барах блок обновляет ступени по порядку. Обозначим коэффициент Gamma через g, текущее значение на входе через x, а значения ступеней на предыдущем баре отметим индексом [−1]. Тогда L0 = (1 − g) × x + g × L0[−1] и L1 = L0[−1] + g × (L1[−1] − L0). Чтобы получить L2, в формуле для L1 замените пару L0 и L1 на L1 и L2. Для L3 используйте пару L2 и L3. На текущем баре блок вычисляет три разности L0 − L1, L1 − L2 и L2 − L3. Он делит сумму положительных разностей на сумму модулей всех трёх разностей и умножает результат на 100. Если все три разности равны нулю, блок сохраняет предыдущее значение несглаженного RSI.</value>
+  </data>
+  <data name="Laguerre.Meaning" xml:space="preserve">
+    <value>As long as all three differences are positive, unsmoothed RSI stays at 100, even if the differences shrink. When all three are negative, unsmoothed RSI is 0. A missing input produces NaN. The calculation restarts at 50 on the next valid input.</value>
+  </data>
+  <data name="Laguerre.Meaning.en" xml:space="preserve">
+    <value>As long as all three differences are positive, unsmoothed RSI stays at 100, even if the differences shrink. When all three are negative, unsmoothed RSI is 0. A missing input produces NaN. The calculation restarts at 50 on the next valid input.</value>
+  </data>
+  <data name="Laguerre.Meaning.ru" xml:space="preserve">
+    <value>Пока все три разности положительны, RSI без сглаживания остаётся на уровне 100, даже если разности уменьшаются. Если все три разности отрицательны, RSI без сглаживания равен 0. На месте пропуска блок выдаёт NaN. Со следующего доступного значения расчёт начинается заново с 50.</value>
+  </data>
+  <data name="Laguerre.Plot" xml:space="preserve">
+    <value>Connect a series of closing prices to the block and plot RSI below the candles. Find a stretch where RSI falls below 20 and then crosses back above it. Compare the closing prices on the two crossing bars to see how far the price moved while you waited for RSI to recover.</value>
+  </data>
+  <data name="Laguerre.Plot.en" xml:space="preserve">
+    <value>Connect a series of closing prices to the block and plot RSI below the candles. Find a stretch where RSI falls below 20 and then crosses back above it. Compare the closing prices on the two crossing bars to see how far the price moved while you waited for RSI to recover.</value>
+  </data>
+  <data name="Laguerre.Plot.ru" xml:space="preserve">
+    <value>Подключите к блоку ряд цен закрытия и выведите линию RSI под свечами. Найдите участок, где RSI опускается ниже 20, а затем возвращается выше этого уровня. Сравните цены закрытия на барах этих двух пересечений. Так вы увидите, насколько изменилась цена за время ожидания возврата.</value>
+  </data>
+  <data name="Laguerre.Gamma.Name" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="Laguerre.Gamma.Name.en" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="Laguerre.Gamma.Name.ru" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="Laguerre.Gamma.Description" xml:space="preserve">
+    <value>The filter coefficient ranges from 0 to 1. The default is 0.7.</value>
+  </data>
+  <data name="Laguerre.Gamma.Description.en" xml:space="preserve">
+    <value>The filter coefficient ranges from 0 to 1. The default is 0.7.</value>
+  </data>
+  <data name="Laguerre.Gamma.Description.ru" xml:space="preserve">
+    <value>Коэффициент фильтра от 0 до 1. По умолчанию 0,7.</value>
+  </data>
+  <data name="Laguerre.Gamma.Effect" xml:space="preserve">
+    <value>At zero, RSI uses the last three changes in the input. The closer the coefficient is to 1, the more slowly the filter stages respond. At 1, RSI stays at 50.</value>
+  </data>
+  <data name="Laguerre.Gamma.Effect.en" xml:space="preserve">
+    <value>At zero, RSI uses the last three changes in the input. The closer the coefficient is to 1, the more slowly the filter stages respond. At 1, RSI stays at 50.</value>
+  </data>
+  <data name="Laguerre.Gamma.Effect.ru" xml:space="preserve">
+    <value>При нуле RSI учитывает три последних изменения входа. Чем ближе коэффициент к единице, тем медленнее реагируют ступени фильтра. При единице RSI остаётся на 50.</value>
+  </data>
+  <data name="Laguerre.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="Laguerre.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="Laguerre.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="Laguerre.Smooth.Description" xml:space="preserve">
+    <value>The optional smoothing period for RSI ranges from 0 to 25 and defaults to 1. Zero turns smoothing off. Positive values apply the JMA adaptive moving average with its phase set to 100.</value>
+  </data>
+  <data name="Laguerre.Smooth.Description.en" xml:space="preserve">
+    <value>The optional smoothing period for RSI ranges from 0 to 25 and defaults to 1. Zero turns smoothing off. Positive values apply the JMA adaptive moving average with its phase set to 100.</value>
+  </data>
+  <data name="Laguerre.Smooth.Description.ru" xml:space="preserve">
+    <value>Период дополнительного сглаживания RSI от 0 до 25. По умолчанию 1. Ноль отключает сглаживание. При положительном значении блок применяет адаптивную среднюю JMA с фазой 100.</value>
+  </data>
+  <data name="Laguerre.Smooth.Effect" xml:space="preserve">
+    <value>When Smooth is greater than 0, the block displays the first 60 + Smooth RSI values without smoothing. For example, with Smooth set to 1, smoothing starts on bar 62. The smoothed line may cross a level later, dip below 0, or rise above 100.</value>
+  </data>
+  <data name="Laguerre.Smooth.Effect.en" xml:space="preserve">
+    <value>When Smooth is greater than 0, the block displays the first 60 + Smooth RSI values without smoothing. For example, with Smooth set to 1, smoothing starts on bar 62. The smoothed line may cross a level later, dip below 0, or rise above 100.</value>
+  </data>
+  <data name="Laguerre.Smooth.Effect.ru" xml:space="preserve">
+    <value>При Smooth &gt; 0 блок выводит первые 60 + Smooth значений RSI без сглаживания. Например, при Smooth = 1 сглаживание начинается на 62-м баре. Сглаженная линия может пересечь уровень позже, опуститься ниже 0 или подняться выше 100.</value>
+  </data>
 </root>
