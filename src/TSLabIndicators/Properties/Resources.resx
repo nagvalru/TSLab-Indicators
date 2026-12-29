@@ -18006,4 +18006,103 @@
   <data name="VininCyberCycle.Betta.Effect.ru" xml:space="preserve">
     <value>Увеличьте Betta, чтобы отчётливее видеть небольшие колебания возле нуля. У границ шкалы вершины и впадины при этом становятся более плоскими. Линия пересекает ноль на тех же свечах.</value>
   </data>
+  <data name="VininI_WPR_FO.Name" xml:space="preserve">
+    <value>Inverse Fisher Williams %R</value>
+  </data>
+  <data name="VininI_WPR_FO.Name.en" xml:space="preserve">
+    <value>Inverse Fisher Williams %R</value>
+  </data>
+  <data name="VininI_WPR_FO.Name.ru" xml:space="preserve">
+    <value>Williams %R с обратным преобразованием Фишера</value>
+  </data>
+  <data name="VininI_WPR_FO.Description" xml:space="preserve">
+    <value>The indicator tracks where each bar closes within the recent price range. On each bar, it finds the highest high and lowest low over the selected period and measures where the close falls between them. It smooths these readings and maps the result to a scale from −1 to +1.</value>
+  </data>
+  <data name="VininI_WPR_FO.Description.en" xml:space="preserve">
+    <value>The indicator tracks where each bar closes within the recent price range. On each bar, it finds the highest high and lowest low over the selected period and measures where the close falls between them. It smooths these readings and maps the result to a scale from −1 to +1.</value>
+  </data>
+  <data name="VininI_WPR_FO.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, где закрываются свечи относительно минимума и максимума за выбранный период. На каждой свече он заново определяет границы диапазона и положение цены закрытия внутри него. Индикатор сглаживает полученные значения и переводит результат на шкалу от −1 до +1.</value>
+  </data>
+  <data name="VininI_WPR_FO.Formula" xml:space="preserve">
+    <value>Williams %R is −100 when the bar closes at the low of the range, −50 at the midpoint and 0 at the high. If the high and low are equal, the indicator uses −50. It calculates the exponential moving average of (%R + 50) / 10 and applies the hyperbolic tangent to that average. The first reading appears once a full %R period is available. At the start and after a gap, the moving average starts with the first valid value of (%R + 50) / 10.</value>
+  </data>
+  <data name="VininI_WPR_FO.Formula.en" xml:space="preserve">
+    <value>Williams %R is −100 when the bar closes at the low of the range, −50 at the midpoint and 0 at the high. If the high and low are equal, the indicator uses −50. It calculates the exponential moving average of (%R + 50) / 10 and applies the hyperbolic tangent to that average. The first reading appears once a full %R period is available. At the start and after a gap, the moving average starts with the first valid value of (%R + 50) / 10.</value>
+  </data>
+  <data name="VininI_WPR_FO.Formula.ru" xml:space="preserve">
+    <value>Если свеча закрывается на минимуме диапазона, Williams %R равен −100, в середине диапазона — −50, на максимуме — 0. Если максимум равен минимуму, индикатор берёт −50. Он вычисляет экспоненциальную скользящую среднюю значений (%R + 50) / 10 и применяет к ней гиперболический тангенс. Первое показание появляется, когда для расчёта %R хватает свечей за весь период. В начале расчёта и после пропуска первое доступное значение (%R + 50) / 10 задаёт начальное значение средней.</value>
+  </data>
+  <data name="VininI_WPR_FO.Meaning" xml:space="preserve">
+    <value>The line can rise even when a bar closes below the previous close. This happens when the new value of (%R + 50) / 10 exceeds the previous moving average. If your entry requires a break above a previous high, check the price chart to see whether price cleared that high.</value>
+  </data>
+  <data name="VininI_WPR_FO.Meaning.en" xml:space="preserve">
+    <value>The line can rise even when a bar closes below the previous close. This happens when the new value of (%R + 50) / 10 exceeds the previous moving average. If your entry requires a break above a previous high, check the price chart to see whether price cleared that high.</value>
+  </data>
+  <data name="VininI_WPR_FO.Meaning.ru" xml:space="preserve">
+    <value>Даже если свеча закрылась ниже предыдущей, линия может подняться. Это происходит, когда новое значение (%R + 50) / 10 выше предыдущего значения скользящей средней. Если для входа нужен пробой предыдущего максимума, проверьте по свечам, превысила ли цена этот максимум.</value>
+  </data>
+  <data name="VininI_WPR_FO.Plot" xml:space="preserve">
+    <value>Connect a security and plot the line below the candles. To follow a rebound, add levels at −0.5 and +0.5 to the same pane.</value>
+  </data>
+  <data name="VininI_WPR_FO.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the line below the candles. To follow a rebound, add levels at −0.5 and +0.5 to the same pane.</value>
+  </data>
+  <data name="VininI_WPR_FO.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к входу блока. Выведите линию индикатора на отдельную панель под свечами. Чтобы проследить за отскоком, добавьте на эту панель уровни −0,5 и +0,5.</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Name" xml:space="preserve">
+    <value>Williams %R period</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Name.en" xml:space="preserve">
+    <value>Williams %R period</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Name.ru" xml:space="preserve">
+    <value>Период Williams %R</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low, including the current bar. The range is 3 to 25 in steps of 1. The default is 5.</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low, including the current bar. The range is 3 to 25 in steps of 1. The default is 5.</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Description.ru" xml:space="preserve">
+    <value>Число последних свечей, по которым блок находит максимум и минимум. Текущая свеча входит в расчёт. От 3 до 25 с шагом 1. По умолчанию 5.</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Effect" xml:space="preserve">
+    <value>Increase the period to keep earlier highs and lows in the range longer.</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Effect.en" xml:space="preserve">
+    <value>Increase the period to keep earlier highs and lows in the range longer.</value>
+  </data>
+  <data name="VininI_WPR_FO.WPR_Period.Effect.ru" xml:space="preserve">
+    <value>Увеличьте период, чтобы прежние вершины и впадины дольше влияли на границы диапазона.</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Description" xml:space="preserve">
+    <value>Period of the exponential moving average. The range is 3 to 50 in steps of 1. The default is 9.</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average. The range is 3 to 50 in steps of 1. The default is 9.</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней. От 3 до 50 с шагом 1. По умолчанию 9.</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Effect" xml:space="preserve">
+    <value>A longer period gives the latest value of (%R + 50) / 10 less weight in the moving average. A brief rebound may end before the line crosses the level you are watching.</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest value of (%R + 50) / 10 less weight in the moving average. A brief rebound may end before the line crosses the level you are watching.</value>
+  </data>
+  <data name="VininI_WPR_FO.MA_Period.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем меньше вес нового значения (%R + 50) / 10 в скользящей средней. При коротком отскоке линия может не успеть пересечь выбранный уровень.</value>
+  </data>
 </root>
