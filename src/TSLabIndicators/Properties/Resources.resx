@@ -18951,4 +18951,157 @@
   <data name="LeaderMACD.Output.Effect.ru" xml:space="preserve">
     <value>В режиме 2 блок сравнивает значения сигнальной линии на двух соседних барах. Если значение сменилось с отрицательного на положительное, блок возвращает +1, при обратном переходе — −1. При одинаковых знаках или нуле хотя бы на одном из двух баров результат равен 0. Во всех режимах при пропуске во входном ряду блок возвращает NaN и со следующего доступного значения начинает расчёт заново.</value>
   </data>
+  <data name="MACDDemaDiNapoli.Name" xml:space="preserve">
+    <value>DiNapoli MACD</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Name.en" xml:space="preserve">
+    <value>DiNapoli MACD</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Name.ru" xml:space="preserve">
+    <value>MACD ДиНаполи</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Description" xml:space="preserve">
+    <value>DiNapoli MACD shows the difference between a fast and a slow exponential moving average (EMA). You can use fractional periods.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Description.en" xml:space="preserve">
+    <value>DiNapoli MACD shows the difference between a fast and a slow exponential moving average (EMA). You can use fractional periods.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Description.ru" xml:space="preserve">
+    <value>MACD ДиНаполи показывает разность между быстрой и медленной экспоненциальными скользящими средними (EMA). Периоды можно задавать с дробной частью.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Formula" xml:space="preserve">
+    <value>The indicator subtracts the slow EMA from the fast EMA to get the MACD line. The signal line is an EMA of that difference. Both the fast and slow EMAs start at the first input value, so MACD and the signal line both start at zero. After a missing value, the calculation restarts with the next available value.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the slow EMA from the fast EMA to get the MACD line. The signal line is an EMA of that difference. Both the fast and slow EMAs start at the first input value, so MACD and the signal line both start at zero. After a missing value, the calculation restarts with the next available value.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Formula.ru" xml:space="preserve">
+    <value>Чтобы получить линию MACD, индикатор вычитает медленную EMA из быстрой EMA. Сигнальная линия — это EMA полученной разности. На первом баре обе EMA равны первому значению входного ряда, поэтому MACD и сигнальная линия начинаются с нуля. После пропуска расчёт начинается заново с первого доступного значения.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Meaning" xml:space="preserve">
+    <value>When MACD is positive, the fast EMA is above the slow EMA. MACD can cross above its signal line while still below zero. At that point, the fast EMA is still below the slow EMA.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Meaning.en" xml:space="preserve">
+    <value>When MACD is positive, the fast EMA is above the slow EMA. MACD can cross above its signal line while still below zero. At that point, the fast EMA is still below the slow EMA.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Meaning.ru" xml:space="preserve">
+    <value>Когда MACD выше нуля, быстрая EMA выше медленной EMA. Линия MACD может пересечь сигнальную линию снизу вверх, оставаясь ниже нуля. В этом случае быстрая EMA всё ещё ниже медленной EMA.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Plot" xml:space="preserve">
+    <value>Connect the same series of closing prices to two blocks with matching period settings. Set Output to 0 on the first block for the MACD line and to 1 on the second for the signal line. Plot both lines in the same pane below the candles and add a horizontal line at zero.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Plot.en" xml:space="preserve">
+    <value>Connect the same series of closing prices to two blocks with matching period settings. Set Output to 0 on the first block for the MACD line and to 1 on the second for the signal line. Plot both lines in the same pane below the candles and add a horizontal line at zero.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Plot.ru" xml:space="preserve">
+    <value>Подайте один и тот же ряд цен закрытия на два блока с одинаковыми настройками периодов. В поле Output первого блока задайте 0 для линии MACD, а во втором блоке укажите 1 для сигнальной линии. Выведите обе линии на один график под свечами и добавьте горизонтальную линию на уровне нуля.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Name" xml:space="preserve">
+    <value>Fast EMA period</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Name.en" xml:space="preserve">
+    <value>Fast EMA period</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Name.ru" xml:space="preserve">
+    <value>Период быстрой EMA</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Description" xml:space="preserve">
+    <value>The fast EMA period in bars. The default is 8.3896.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Description.en" xml:space="preserve">
+    <value>The fast EMA period in bars. The default is 8.3896.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Description.ru" xml:space="preserve">
+    <value>Период быстрой EMA в барах. По умолчанию 8,3896.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Effect" xml:space="preserve">
+    <value>A shorter period makes the fast EMA more responsive to the latest price change.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the fast EMA more responsive to the latest price change.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.FastEMA.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем сильнее быстрая EMA реагирует на последнее изменение цены.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Name" xml:space="preserve">
+    <value>Slow EMA period</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Name.en" xml:space="preserve">
+    <value>Slow EMA period</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Name.ru" xml:space="preserve">
+    <value>Период медленной EMA</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Description" xml:space="preserve">
+    <value>The slow EMA period in bars. The default is 17.5185.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Description.en" xml:space="preserve">
+    <value>The slow EMA period in bars. The default is 17.5185.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Description.ru" xml:space="preserve">
+    <value>Период медленной EMA в барах. По умолчанию 17,5185.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Effect" xml:space="preserve">
+    <value>Equal periods keep MACD at zero. Swapping the two periods reverses its sign.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Effect.en" xml:space="preserve">
+    <value>Equal periods keep MACD at zero. Swapping the two periods reverses its sign.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SlowEMA.Effect.ru" xml:space="preserve">
+    <value>Если периоды обеих EMA одинаковы, их разность равна нулю. При перестановке периодов MACD меняет знак.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Description" xml:space="preserve">
+    <value>The MACD smoothing period in bars. The default is 9.0503.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Description.en" xml:space="preserve">
+    <value>The MACD smoothing period in bars. The default is 9.0503.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Description.ru" xml:space="preserve">
+    <value>Период сглаживания MACD в барах. По умолчанию 9,0503.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Effect" xml:space="preserve">
+    <value>A longer period makes the signal line slower to respond when MACD turns. With a period of 1, the two lines coincide.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Effect.en" xml:space="preserve">
+    <value>A longer period makes the signal line slower to respond when MACD turns. With a period of 1, the two lines coincide.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.SignalEMA.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода сигнальная линия медленнее реагирует на повороты MACD. При периоде 1 она совпадает с MACD.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Description" xml:space="preserve">
+    <value>0 returns MACD, 1 the signal line, 2 the fast EMA, 3 the slow EMA and 4 the position of MACD relative to its signal line.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Description.en" xml:space="preserve">
+    <value>0 returns MACD, 1 the signal line, 2 the fast EMA, 3 the slow EMA and 4 the position of MACD relative to its signal line.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Description.ru" xml:space="preserve">
+    <value>0 — MACD, 1 — сигнальная линия, 2 — быстрая EMA, 3 — медленная EMA, 4 — положение MACD относительно сигнальной линии.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Effect" xml:space="preserve">
+    <value>With Output set to 4, the block compares the lines on every bar. It returns +1 when MACD is above the signal line, −1 when MACD is below it, and 0 when the two are equal. For example, a change from −1 to +1 on consecutive bars means MACD crossed above its signal line.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 4, the block compares the lines on every bar. It returns +1 when MACD is above the signal line, −1 when MACD is below it, and 0 when the two are equal. For example, a change from −1 to +1 on consecutive bars means MACD crossed above its signal line.</value>
+  </data>
+  <data name="MACDDemaDiNapoli.Output.Effect.ru" xml:space="preserve">
+    <value>В режиме 4 блок сравнивает линии на каждом баре. Если MACD выше сигнальной линии, блок возвращает +1, если ниже — −1, а при равенстве — 0. Например, смена −1 на +1 на соседних барах означает, что линия MACD пересекла сигнальную линию снизу вверх.</value>
+  </data>
 </root>

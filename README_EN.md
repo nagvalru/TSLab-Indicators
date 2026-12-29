@@ -189,6 +189,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Weighted Close](Indicators/WeightedClose/WeightedClose.cs) lies halfway between the close and the midpoint of the candle’s range.
 - [Digital MACD Signal Line](Indicators/DigitalMACD/DigitalMACD.cs) averages the difference between the fast and slow price estimates produced by two digital filters.
 - [MACD Leader](Indicators/LeaderMACD/LeaderMACD.cs) shows the difference between two double exponential moving averages (DEMAs). The block can also return the difference between Leader and its signal line as a histogram or mark the bars where the signal line crosses zero.
+- [DiNapoli MACD](Indicators/MACDDemaDiNapoli/MACDDemaDiNapoli.cs) lets you set fractional periods for the fast and slow EMAs and the signal line. The block can return the difference between the two EMAs (MACD), the signal line, or either EMA. It can also show whether MACD is above, below, or equal to the signal line on each bar.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 
