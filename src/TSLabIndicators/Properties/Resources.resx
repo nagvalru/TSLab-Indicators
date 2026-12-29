@@ -19671,4 +19671,103 @@
   <data name="ZeroLagMACD.SignalLine.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок выдаёт основную линию MACD. Включите SignalLine, чтобы получить сигнальную линию.</value>
   </data>
+  <data name="CenteredWilderRSI.Name" xml:space="preserve">
+    <value>Zero-Centered Wilder RSI</value>
+  </data>
+  <data name="CenteredWilderRSI.Name.en" xml:space="preserve">
+    <value>Zero-Centered Wilder RSI</value>
+  </data>
+  <data name="CenteredWilderRSI.Name.ru" xml:space="preserve">
+    <value>RSI Уайлдера с центром в нуле</value>
+  </data>
+  <data name="CenteredWilderRSI.Description" xml:space="preserve">
+    <value>The indicator is above zero when the average gain in the input series exceeds the average loss, and below zero when losses outweigh gains. Connect the MACD line to see how gains can outweigh losses while MACD is still negative.</value>
+  </data>
+  <data name="CenteredWilderRSI.Description.en" xml:space="preserve">
+    <value>The indicator is above zero when the average gain in the input series exceeds the average loss, and below zero when losses outweigh gains. Connect the MACD line to see how gains can outweigh losses while MACD is still negative.</value>
+  </data>
+  <data name="CenteredWilderRSI.Description.ru" xml:space="preserve">
+    <value>Линия индикатора выше нуля, когда средний рост входного ряда больше среднего снижения, и ниже нуля, когда преобладает снижение. Если подключить основную линию MACD, индикатор может подняться выше нуля, пока сама MACD ещё ниже нуля.</value>
+  </data>
+  <data name="CenteredWilderRSI.Formula" xml:space="preserve">
+    <value>The block tracks gains and losses separately from one bar to the next. When the input rises, the loss is zero. When it falls, the gain is zero. Both are zero if the input stays the same. The block takes the simple average of each series over the first N changes, where N is the RSI period (RSIperiod). It then updates both averages with a weight of 1/N for each new change. The block subtracts 50 from Wilder’s RSI and multiplies the difference by RSIcaliber.</value>
+  </data>
+  <data name="CenteredWilderRSI.Formula.en" xml:space="preserve">
+    <value>The block tracks gains and losses separately from one bar to the next. When the input rises, the loss is zero. When it falls, the gain is zero. Both are zero if the input stays the same. The block takes the simple average of each series over the first N changes, where N is the RSI period (RSIperiod). It then updates both averages with a weight of 1/N for each new change. The block subtracts 50 from Wilder’s RSI and multiplies the difference by RSIcaliber.</value>
+  </data>
+  <data name="CenteredWilderRSI.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок отдельно учитывает рост и снижение входного ряда по сравнению с предыдущим баром. При росте снижение равно нулю, при снижении рост равен нулю. Если ряд не изменился, обе величины равны нулю. За первые N изменений блок находит среднее арифметическое каждой величины. N — период RSI (RSIperiod). Затем блок обновляет оба средних, придавая новому изменению вес 1/N. Блок вычитает из RSI Уайлдера 50 и умножает разность на RSIcaliber.</value>
+  </data>
+  <data name="CenteredWilderRSI.Meaning" xml:space="preserve">
+    <value>Zero means the average gain equals the average loss. The result is also zero if the input has been flat since the start of the calculation. With a multiplier of 16, values range from −800 to +800. With a period of 5, the first result appears on the sixth consecutive bar with valid input. The block returns NaN until then and whenever an input value is missing. After a gap, the calculation starts over.</value>
+  </data>
+  <data name="CenteredWilderRSI.Meaning.en" xml:space="preserve">
+    <value>Zero means the average gain equals the average loss. The result is also zero if the input has been flat since the start of the calculation. With a multiplier of 16, values range from −800 to +800. With a period of 5, the first result appears on the sixth consecutive bar with valid input. The block returns NaN until then and whenever an input value is missing. After a gap, the calculation starts over.</value>
+  </data>
+  <data name="CenteredWilderRSI.Meaning.ru" xml:space="preserve">
+    <value>Ноль означает, что средний рост равен среднему снижению. Если с начала расчёта ряд не менялся, результат тоже равен нулю. При множителе 16 диапазон значений от −800 до +800. При периоде 5 первый результат появится на шестом баре подряд без пропусков. До этого и при пропуске данных блок выдаёт NaN. После пропуска расчёт начинается заново.</value>
+  </data>
+  <data name="CenteredWilderRSI.Plot" xml:space="preserve">
+    <value>Plot the result and a zero line in a separate chart pane. If MACD is the input, plot it in another pane so you can compare when each line crosses zero.</value>
+  </data>
+  <data name="CenteredWilderRSI.Plot.en" xml:space="preserve">
+    <value>Plot the result and a zero line in a separate chart pane. If MACD is the input, plot it in another pane so you can compare when each line crosses zero.</value>
+  </data>
+  <data name="CenteredWilderRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите результат и нулевую линию на отдельную панель графика. Если на входе MACD, покажите её на другой панели. Так вы сможете сравнить, когда каждая линия пересекает ноль.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Description" xml:space="preserve">
+    <value>Number of changes used to initialize RSI. The range is 5 to 30. The default is 5.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Description.en" xml:space="preserve">
+    <value>Number of changes used to initialize RSI. The range is 5 to 30. The default is 5.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Число изменений для начального расчёта RSI. От 5 до 30, по умолчанию 5.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest change less weight and delays the first result. For example, a period of 14 requires 15 consecutive bars with valid input.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest change less weight and delays the first result. For example, a period of 14 requires 15 consecutive bars with valid input.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес последнего изменения и тем дольше придётся ждать первого результата. Например, при периоде 14 для расчёта нужны 15 баров подряд без пропусков.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Name.ru" xml:space="preserve">
+    <value>Множитель</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Description" xml:space="preserve">
+    <value>The factor applied to the difference between RSI and 50. The range is 10 to 50. The default is 16.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Description.en" xml:space="preserve">
+    <value>The factor applied to the difference between RSI and 50. The range is 10 to 50. The default is 16.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Description.ru" xml:space="preserve">
+    <value>Число, на которое блок умножает разность между RSI и 50. От 10 до 50, по умолчанию 16.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Effect" xml:space="preserve">
+    <value>The multiplier changes the scale. Zero crossings stay on the same bars. If you use a nonzero threshold, adjust it in the same proportion as the multiplier.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Effect.en" xml:space="preserve">
+    <value>The multiplier changes the scale. Zero crossings stay on the same bars. If you use a nonzero threshold, adjust it in the same proportion as the multiplier.</value>
+  </data>
+  <data name="CenteredWilderRSI.RSIcaliber.Effect.ru" xml:space="preserve">
+    <value>Множитель меняет шкалу. Моменты пересечения нуля остаются прежними. Если вы сравниваете результат с ненулевым порогом, измените порог в той же пропорции.</value>
+  </data>
 </root>
