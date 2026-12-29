@@ -17763,4 +17763,76 @@
   <data name="TSIndicator.LookBackPeriod.Effect.ru" xml:space="preserve">
     <value>Настройка задаёт число баров между двумя закрытиями и период расчёта ATR. При смене периода может измениться и масштаб показаний. Периоды сглаживания останутся равными 10 и 100 барам.</value>
   </data>
+  <data name="TTMTrend.Name" xml:space="preserve">
+    <value>TTM Trend Candles with EMA</value>
+  </data>
+  <data name="TTMTrend.Name.en" xml:space="preserve">
+    <value>TTM Trend Candles with EMA</value>
+  </data>
+  <data name="TTMTrend.Name.ru" xml:space="preserve">
+    <value>Свечи TTM Trend по EMA</value>
+  </data>
+  <data name="TTMTrend.Description" xml:space="preserve">
+    <value>The block draws wickless candles from the first bar. The threshold lies one third of the way from the EMA of lows to the EMA of highs. If the bar closes below it, the indicator candle opens at the high and closes at the low. Otherwise it opens at the low and closes at the high. If the high equals the low, the candle has no body. These opens and closes are synthetic. Use the original security for trades.</value>
+  </data>
+  <data name="TTMTrend.Description.en" xml:space="preserve">
+    <value>The block draws wickless candles from the first bar. The threshold lies one third of the way from the EMA of lows to the EMA of highs. If the bar closes below it, the indicator candle opens at the high and closes at the low. Otherwise it opens at the low and closes at the high. If the high equals the low, the candle has no body. These opens and closes are synthetic. Use the original security for trades.</value>
+  </data>
+  <data name="TTMTrend.Description.ru" xml:space="preserve">
+    <value>С первого бара блок строит свечи без теней. Граница проходит на трети расстояния от EMA минимумов до EMA максимумов. Если бар закрылся ниже границы, свеча индикатора открывается на максимуме бара и закрывается на минимуме. При закрытии на границе или выше — наоборот. Если максимум и минимум совпадают, тела нет. Цены открытия и закрытия условные. Для сделок используйте исходный инструмент.</value>
+  </data>
+  <data name="TTMTrend.Formula" xml:space="preserve">
+    <value>The indicator calculates two exponential moving averages (EMAs), one for lows and one for highs. The threshold lies one third of the way from the EMA of lows to the EMA of highs. Through the first full period, the indicator uses the arithmetic mean of the values available so far in each series. If a high, low, or close is missing, the calculation restarts on the next bar with all three values.</value>
+  </data>
+  <data name="TTMTrend.Formula.en" xml:space="preserve">
+    <value>The indicator calculates two exponential moving averages (EMAs), one for lows and one for highs. The threshold lies one third of the way from the EMA of lows to the EMA of highs. Through the first full period, the indicator uses the arithmetic mean of the values available so far in each series. If a high, low, or close is missing, the calculation restarts on the next bar with all three values.</value>
+  </data>
+  <data name="TTMTrend.Formula.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает две экспоненциальные скользящие средние (EMA) по минимумам и максимумам баров. Граница проходит на трети расстояния от EMA минимумов до EMA максимумов. На первых барах, вплоть до конца первого периода, индикатор берёт среднее арифметическое доступных значений каждого ряда. Если на баре отсутствует максимум, минимум или цена закрытия, расчёт начинается заново с первого бара, на котором есть все три значения.</value>
+  </data>
+  <data name="TTMTrend.Meaning" xml:space="preserve">
+    <value>If the original bar closes below the threshold, the indicator candle opens at that bar’s high and closes at its low. If the bar closes at or above the threshold, the candle opens at the low and closes at the high. When the high and low are equal, the candle has no body.</value>
+  </data>
+  <data name="TTMTrend.Meaning.en" xml:space="preserve">
+    <value>If the original bar closes below the threshold, the indicator candle opens at that bar’s high and closes at its low. If the bar closes at or above the threshold, the candle opens at the low and closes at the high. When the high and low are equal, the candle has no body.</value>
+  </data>
+  <data name="TTMTrend.Meaning.ru" xml:space="preserve">
+    <value>Если исходная свеча закрылась ниже границы, свеча индикатора открывается на максимуме исходной свечи и закрывается на её минимуме. Если исходная свеча закрылась на границе или выше, свеча индикатора открывается на минимуме и закрывается на максимуме. Когда максимум и минимум совпадают, у свечи нет тела.</value>
+  </data>
+  <data name="TTMTrend.Plot" xml:space="preserve">
+    <value>Connect a security and plot the resulting candles below the original chart. Their opens and closes are synthetic. Use the original security for trade execution.</value>
+  </data>
+  <data name="TTMTrend.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the resulting candles below the original chart. Their opens and closes are synthetic. Use the original security for trade execution.</value>
+  </data>
+  <data name="TTMTrend.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите полученные свечи под исходным графиком. Цены открытия и закрытия этих свечей условные. Для исполнения сделок используйте исходный инструмент.</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Description" xml:space="preserve">
+    <value>Set the period for both EMAs to 6–100 bars. The default is 10 bars. The optimization step is 1 bar.</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Description.en" xml:space="preserve">
+    <value>Set the period for both EMAs to 6–100 bars. The default is 10 bars. The optimization step is 1 bar.</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Description.ru" xml:space="preserve">
+    <value>Задайте общий период для обеих EMA от 6 до 100 баров. По умолчанию он равен 10 барам. Шаг оптимизации — 1 бар.</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Effect" xml:space="preserve">
+    <value>With a longer period, the threshold responds more slowly to price changes. The color can change earlier or later, depending on where the original bar closes relative to the new threshold.</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Effect.en" xml:space="preserve">
+    <value>With a longer period, the threshold responds more slowly to price changes. The color can change earlier or later, depending on where the original bar closes relative to the new threshold.</value>
+  </data>
+  <data name="TTMTrend.TTMperiod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода граница медленнее следует за ценой. В зависимости от того, где закрывается исходная свеча относительно новой границы, цвет может смениться раньше или позже.</value>
+  </data>
 </root>
