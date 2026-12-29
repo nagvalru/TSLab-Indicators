@@ -18357,4 +18357,157 @@
   <data name="VKWBandsIBS.SmoothPeriod.Effect.ru" xml:space="preserve">
     <value>При значении 1 границы сразу учитывают новый максимум или минимум IBS. Линия не может выйти за них, поэтому сигналов нет. При сглаживании от двух баров границы могут отставать от линии.</value>
   </data>
+  <data name="Vortex.Name" xml:space="preserve">
+    <value>Vortex Indicator</value>
+  </data>
+  <data name="Vortex.Name.en" xml:space="preserve">
+    <value>Vortex Indicator</value>
+  </data>
+  <data name="Vortex.Name.ru" xml:space="preserve">
+    <value>Индикатор Vortex</value>
+  </data>
+  <data name="Vortex.Description" xml:space="preserve">
+    <value>Vortex shows whether upward or downward movement dominates over the selected period. VI+ uses the distance from the previous low to the current high. VI− uses the distance from the previous high to the current low.</value>
+  </data>
+  <data name="Vortex.Description.en" xml:space="preserve">
+    <value>Vortex shows whether upward or downward movement dominates over the selected period. VI+ uses the distance from the previous low to the current high. VI− uses the distance from the previous high to the current low.</value>
+  </data>
+  <data name="Vortex.Description.ru" xml:space="preserve">
+    <value>Vortex показывает, какое движение преобладает за выбранный период — вверх или вниз. Для линии VI+ индикатор измеряет расстояние от минимума предыдущей свечи до максимума текущей. Для VI− он берёт расстояние от максимума предыдущей свечи до минимума текущей.</value>
+  </data>
+  <data name="Vortex.Formula" xml:space="preserve">
+    <value>The indicator sums each set of distances over the selected period and divides each total by the sum of true ranges over the same period. True range spans the current high and low and the previous close. If the sum of true ranges is zero, both lines are zero before line smoothing.</value>
+  </data>
+  <data name="Vortex.Formula.en" xml:space="preserve">
+    <value>The indicator sums each set of distances over the selected period and divides each total by the sum of true ranges over the same period. True range spans the current high and low and the previous close. If the sum of true ranges is zero, both lines are zero before line smoothing.</value>
+  </data>
+  <data name="Vortex.Formula.ru" xml:space="preserve">
+    <value>Индикатор складывает расстояния каждого вида за выбранный период и делит обе суммы на сумму истинных диапазонов за тот же период. Истинный диапазон охватывает максимум и минимум текущей свечи и цену закрытия предыдущей. Если сумма диапазонов равна нулю, обе линии до сглаживания равны нулю.</value>
+  </data>
+  <data name="Vortex.Meaning" xml:space="preserve">
+    <value>When VI+ is above VI−, upward movement dominates. When VI− is higher, downward movement dominates. VI+ can cross above VI− even if price barely moves, simply because a pair of bars that contributed much more to VI− than to VI+ drops out of the calculation. The crossover alone does not confirm the start of an uptrend.</value>
+  </data>
+  <data name="Vortex.Meaning.en" xml:space="preserve">
+    <value>When VI+ is above VI−, upward movement dominates. When VI− is higher, downward movement dominates. VI+ can cross above VI− even if price barely moves, simply because a pair of bars that contributed much more to VI− than to VI+ drops out of the calculation. The crossover alone does not confirm the start of an uptrend.</value>
+  </data>
+  <data name="Vortex.Meaning.ru" xml:space="preserve">
+    <value>Если VI+ выше VI−, преобладает движение вверх. Если VI− выше VI+, преобладает движение вниз. VI+ может подняться выше VI− даже при почти неизменной цене, когда индикатор перестаёт учитывать пару свечей, которая давала VI− большое преимущество. Одного пересечения недостаточно, чтобы судить о начале роста.</value>
+  </data>
+  <data name="Vortex.Plot" xml:space="preserve">
+    <value>Connect the same security to two Vortex blocks. Use the same period and smoothing settings. Set Output to 0 for VI+ and 1 for VI−. Plot both lines in one pane below the price chart. To display the direction in a separate pane, copy either block, use the same input and set Output to 2.</value>
+  </data>
+  <data name="Vortex.Plot.en" xml:space="preserve">
+    <value>Connect the same security to two Vortex blocks. Use the same period and smoothing settings. Set Output to 0 for VI+ and 1 for VI−. Plot both lines in one pane below the price chart. To display the direction in a separate pane, copy either block, use the same input and set Output to 2.</value>
+  </data>
+  <data name="Vortex.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же инструмент к двум блокам Vortex. Задайте одинаковый период и одинаковые настройки сглаживания. Для VI+ выберите Output = 0, для VI− выберите Output = 1. Выведите обе линии на одной панели под графиком цены. Чтобы увидеть направление на отдельной панели, сделайте копию одного из блоков с тем же входом и задайте Output = 2.</value>
+  </data>
+  <data name="Vortex.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Vortex.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Vortex.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="Vortex.Period.Description" xml:space="preserve">
+    <value>Number of consecutive bar pairs in the calculation. The range is 3 to 60. The first reading requires one more bar than the period. For the default of 14 pairs, you need 15 consecutive bars with a high, low and close. The block returns NaN until it has enough data. A missing high, low or close restarts the count.</value>
+  </data>
+  <data name="Vortex.Period.Description.en" xml:space="preserve">
+    <value>Number of consecutive bar pairs in the calculation. The range is 3 to 60. The first reading requires one more bar than the period. For the default of 14 pairs, you need 15 consecutive bars with a high, low and close. The block returns NaN until it has enough data. A missing high, low or close restarts the count.</value>
+  </data>
+  <data name="Vortex.Period.Description.ru" xml:space="preserve">
+    <value>Число пар соседних свечей в расчёте. От 3 до 60, по умолчанию 14. Для первого значения нужна ещё одна свеча сверх выбранного периода. Например, для 14 пар нужны 15 свечей подряд. У каждой должны быть известны максимум, минимум и цена закрытия. Пока данных недостаточно, блок выдаёт NaN. Если одной из этих цен нет, отсчёт начинается заново.</value>
+  </data>
+  <data name="Vortex.Period.Effect" xml:space="preserve">
+    <value>Increasing the period keeps earlier moves in the calculation longer. The lines may respond later to a reversal.</value>
+  </data>
+  <data name="Vortex.Period.Effect.en" xml:space="preserve">
+    <value>Increasing the period keeps earlier moves in the calculation longer. The lines may respond later to a reversal.</value>
+  </data>
+  <data name="Vortex.Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода прежние движения дольше влияют на показания. Линии могут позже отреагировать на разворот.</value>
+  </data>
+  <data name="Vortex.preSmooth.Name" xml:space="preserve">
+    <value>Close smoothing</value>
+  </data>
+  <data name="Vortex.preSmooth.Name.en" xml:space="preserve">
+    <value>Close smoothing</value>
+  </data>
+  <data name="Vortex.preSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание закрытия</value>
+  </data>
+  <data name="Vortex.preSmooth.Description" xml:space="preserve">
+    <value>Period of the JMA adaptive moving average applied to closing prices. The JMA phase is fixed at 100. The period ranges from 0 to 20. The default of 0 turns smoothing off.</value>
+  </data>
+  <data name="Vortex.preSmooth.Description.en" xml:space="preserve">
+    <value>Period of the JMA adaptive moving average applied to closing prices. The JMA phase is fixed at 100. The period ranges from 0 to 20. The default of 0 turns smoothing off.</value>
+  </data>
+  <data name="Vortex.preSmooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной скользящей средней JMA для цены закрытия. Фаза JMA равна 100. Период можно задать от 0 до 20. При значении 0 (по умолчанию) сглаживание выключено.</value>
+  </data>
+  <data name="Vortex.preSmooth.Effect" xml:space="preserve">
+    <value>With smoothing on, the block uses the previous bar’s smoothed close to calculate true range. This can change the denominator shared by both lines. As long as it stays positive and line smoothing (postSmooth) is off, the order of the lines stays the same.</value>
+  </data>
+  <data name="Vortex.preSmooth.Effect.en" xml:space="preserve">
+    <value>With smoothing on, the block uses the previous bar’s smoothed close to calculate true range. This can change the denominator shared by both lines. As long as it stays positive and line smoothing (postSmooth) is off, the order of the lines stays the same.</value>
+  </data>
+  <data name="Vortex.preSmooth.Effect.ru" xml:space="preserve">
+    <value>Если включить сглаживание, для расчёта истинного диапазона блок возьмёт сглаженную цену закрытия предыдущей свечи. Из-за этого может измениться общий знаменатель обеих линий. Пока он положителен и сглаживание линий (postSmooth) выключено, порядок линий сохраняется.</value>
+  </data>
+  <data name="Vortex.postSmooth.Name" xml:space="preserve">
+    <value>Line smoothing</value>
+  </data>
+  <data name="Vortex.postSmooth.Name.en" xml:space="preserve">
+    <value>Line smoothing</value>
+  </data>
+  <data name="Vortex.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание линий</value>
+  </data>
+  <data name="Vortex.postSmooth.Description" xml:space="preserve">
+    <value>Period of the JMA adaptive moving average applied to each Vortex line. The JMA phase is fixed at 100. The period ranges from 0 to 20. The default of 0 turns smoothing off.</value>
+  </data>
+  <data name="Vortex.postSmooth.Description.en" xml:space="preserve">
+    <value>Period of the JMA adaptive moving average applied to each Vortex line. The JMA phase is fixed at 100. The period ranges from 0 to 20. The default of 0 turns smoothing off.</value>
+  </data>
+  <data name="Vortex.postSmooth.Description.ru" xml:space="preserve">
+    <value>Период адаптивной скользящей средней JMA для каждой линии Vortex. Фаза JMA равна 100. Период можно задать от 0 до 20. При значении 0 (по умолчанию) сглаживание выключено.</value>
+  </data>
+  <data name="Vortex.postSmooth.Effect" xml:space="preserve">
+    <value>The block smooths VI+ and VI− separately before comparing them. This can change when the direction switches.</value>
+  </data>
+  <data name="Vortex.postSmooth.Effect.en" xml:space="preserve">
+    <value>The block smooths VI+ and VI− separately before comparing them. This can change when the direction switches.</value>
+  </data>
+  <data name="Vortex.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Блок сглаживает VI+ и VI− по отдельности и затем сравнивает их. Момент смены направления может сместиться.</value>
+  </data>
+  <data name="Vortex.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="Vortex.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="Vortex.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="Vortex.Output.Description" xml:space="preserve">
+    <value>0 returns VI+ (the default), 1 returns VI− and 2 returns the direction.</value>
+  </data>
+  <data name="Vortex.Output.Description.en" xml:space="preserve">
+    <value>0 returns VI+ (the default), 1 returns VI− and 2 returns the direction.</value>
+  </data>
+  <data name="Vortex.Output.Description.ru" xml:space="preserve">
+    <value>0 — линия VI+ (по умолчанию), 1 — линия VI−, 2 — направление движения.</value>
+  </data>
+  <data name="Vortex.Output.Effect" xml:space="preserve">
+    <value>With Output set to 2, the block compares the lines on every bar. It returns +1 while VI+ is higher, −1 while VI− is higher and 0 when the two lines are equal.</value>
+  </data>
+  <data name="Vortex.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 2, the block compares the lines on every bar. It returns +1 while VI+ is higher, −1 while VI− is higher and 0 when the two lines are equal.</value>
+  </data>
+  <data name="Vortex.Output.Effect.ru" xml:space="preserve">
+    <value>При значении 2 блок сравнивает линии на каждой свече. Он выдаёт +1, пока VI+ выше VI−, и −1, пока VI− выше VI+. Если линии равны, блок выдаёт 0.</value>
+  </data>
 </root>
