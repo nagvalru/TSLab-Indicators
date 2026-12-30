@@ -36,7 +36,7 @@ IList<double> Run(IDataBar[] bars, int p = 5, int q = 35)
 // Evaluate each mean from scratch, without a rolling sum.
 void Matrix(IDataBar[] bars)
 {
-    var lengths = Enumerable.Range(1, 20).Select(i => i * 5).ToArray();
+    var lengths = Enumerable.Range(1, 20).Select(i => i * 5).Append(34).ToArray();
     var mid = bars.Select(t => ((decimal)t.High + (decimal)t.Low) / 2m).ToArray();
     var means = lengths.ToDictionary(n => n, n => Enumerable.Range(0, bars.Length)
         .Select(i => mid.Skip(Math.Max(0, i - n + 1)).Take(Math.Min(n, i + 1)).Average()).ToArray());
@@ -66,6 +66,16 @@ Check(Run(trend, 10, 10).All(x => x == 0), "equal periods");
 var differentCloses = trend.Select((b,i) => (IDataBar)new DataBar(b.Date, b.Close, b.Close + 1,
     b.Close - 1, b.Close + (i % 2 == 0 ? 1 : -1), 0, 0)).ToArray();
 Compare(Run(differentCloses), ramp, "midpoints");
+// Awesome Oscillator uses 34 bars for the second mean, one fewer than the default.
+var awesome = Run(differentCloses, 5, 34);
+Check(awesome[33] == 14.5 && awesome[34] == 14.5 && awesome[49] == 14.5, "AO 5/34");
+Check(awesome[33] == ramp[33] && awesome[34] != ramp[34], "AO and EWO first diverge on bar 35");
+var spike = Enumerable.Repeat(Bar(48424.3), 101).ToArray();
+Check(Run(spike, 5, 34).All(v => v == 0), "AO flat prices");
+spike[38] = Bar(Math.BitIncrement(48424.3));
+var response = Run(spike, 5, 34).ToArray();
+Check(response.Take(38).All(v => v == 0) && response[38..43].All(v => v > 0) &&
+      response[43..72].All(v => v < 0) && response.Skip(72).All(v => v == 0), "AO impulse");
 foreach (double price in new[] { 0, .1, 50384.55, -123.456, 1e-21, 1e100 })
 {
     var flat = Enumerable.Repeat(Bar(price), 685).ToArray();

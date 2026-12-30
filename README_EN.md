@@ -128,7 +128,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - The [DeMarker Oscillator](Indicators/DeMarker/DeMarker.cs) compares increases in highs with decreases in lows across consecutive bars.
 - The [Detrended Price Oscillator (DPO)](Indicators/DetrendedPriceOscillator/DetrendedPriceOscillator.cs) helps you estimate how many bars separate successive price lows.
 - The [Ergodic Oscillator (±500 scale)](Indicators/Ergodic/Ergodic.cs) compares smoothed price changes with their smoothed absolute values.
-- The [Elliott Wave Oscillator (EWO)](Indicators/ElliottWaveOscillator/ElliottWaveOscillator.cs) shows the difference between two simple moving averages of bar midpoints.
+- The [Elliott Wave Oscillator (EWO)](Indicators/ElliottWaveOscillator/ElliottWaveOscillator.cs) shows the difference between two simple moving averages of bar midpoints. The default periods are 5 and 35. To calculate Bill Williams’s Awesome Oscillator (AO), leave the first period at 5 and change the second to 34.
 - The [Fractal Dimension Index (FDI)](Indicators/FractalDimensionIndex/FractalDimensionIndex.cs) measures how jagged the price path is over the selected period.
 - The [Fisher Transform m11](Indicators/FisherM11/FisherM11.cs) helps you spot when the bar midpoint moves away from either end of its recent range.
 - [Fisher Transform Yur4ik](Indicators/FisherYur4ik/FisherYur4ik.cs) tracks the position of each bar’s midpoint in its recent range using two fixed smoothing weights.
