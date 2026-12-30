@@ -23883,4 +23883,157 @@
   <data name="EhlersStochRSI.Trigger.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы получить её значение на предыдущей свече. На первой свече ряда и на первой свече после пропуска во входных данных основная линия начинается с 50, а у сигнальной линии ещё нет значения.</value>
   </data>
+  <data name="LagCompensatedStochastic.Name" xml:space="preserve">
+    <value>Lag-Compensated Stochastic</value>
+  </data>
+  <data name="LagCompensatedStochastic.Name.en" xml:space="preserve">
+    <value>Lag-Compensated Stochastic</value>
+  </data>
+  <data name="LagCompensatedStochastic.Name.ru" xml:space="preserve">
+    <value>Стохастик с компенсацией запаздывания</value>
+  </data>
+  <data name="LagCompensatedStochastic.Description" xml:space="preserve">
+    <value>Shows where the bar closed relative to the recent low and high. The indicator smooths the readings and offsets some of the lag introduced by smoothing.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Description.en" xml:space="preserve">
+    <value>Shows where the bar closed relative to the recent low and high. The indicator smooths the readings and offsets some of the lag introduced by smoothing.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Description.ru" xml:space="preserve">
+    <value>Показывает, где закрылась свеча относительно недавнего минимума и максимума. Индикатор сглаживает результат и частично компенсирует задержку, которую вносит сглаживание.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Formula" xml:space="preserve">
+    <value>The indicator measures the close on a scale from 0 at the period low to 100 at the period high. If the high and low are equal, the initial reading is 50. First, the indicator calculates a simple moving average A of the initial readings. The main line equals 2 × A minus the exponential moving average of A. Next, the indicator calculates a simple moving average B of the main line. The signal line equals 2 × B minus the simple moving average of B.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Formula.en" xml:space="preserve">
+    <value>The indicator measures the close on a scale from 0 at the period low to 100 at the period high. If the high and low are equal, the initial reading is 50. First, the indicator calculates a simple moving average A of the initial readings. The main line equals 2 × A minus the exponential moving average of A. Next, the indicator calculates a simple moving average B of the main line. The signal line equals 2 × B minus the simple moving average of B.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Formula.ru" xml:space="preserve">
+    <value>Индикатор оценивает положение цены закрытия по шкале от 0 на минимуме периода до 100 на максимуме. Если минимум и максимум совпадают, исходное значение равно 50. Сначала индикатор вычисляет простую скользящую среднюю A по исходным значениям. Основная линия равна 2 × A минус экспоненциальная скользящая средняя ряда A. Затем индикатор вычисляет простую скользящую среднюю B по значениям основной линии. Сигнальная линия равна 2 × B минус простая скользящая средняя ряда B.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Meaning" xml:space="preserve">
+    <value>After a sharp move, the lag adjustment can push either line below 0 or above 100. After a price surge, the signal line can cross above the main line even as bars keep closing near the high. The crossover alone does not confirm a price reversal.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Meaning.en" xml:space="preserve">
+    <value>After a sharp move, the lag adjustment can push either line below 0 or above 100. After a price surge, the signal line can cross above the main line even as bars keep closing near the high. The crossover alone does not confirm a price reversal.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Meaning.ru" xml:space="preserve">
+    <value>После резкого движения цены из-за поправки на запаздывание каждая из линий может опуститься ниже 0 или подняться выше 100. После скачка цены вверх сигнальная линия может пересечь основную линию снизу вверх, даже если свечи продолжают закрываться у максимума. Само по себе пересечение не подтверждает разворот цены.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Plot" xml:space="preserve">
+    <value>Connect two blocks to the same instrument. Use the same settings for each period in both blocks. Select the SignalLine checkbox only in the second block. Plot both lines in one pane. At each crossover, compare the closing price with the high and low for the selected stochastic period.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Plot.en" xml:space="preserve">
+    <value>Connect two blocks to the same instrument. Use the same settings for each period in both blocks. Select the SignalLine checkbox only in the second block. Plot both lines in one pane. At each crossover, compare the closing price with the high and low for the selected stochastic period.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите два блока к одному инструменту. Для каждого периода задайте одинаковое значение в обоих блоках. Установите флажок SignalLine только во втором блоке. Выведите обе линии на одной панели. В точке пересечения линий посмотрите, где закрылась свеча относительно максимума и минимума за выбранный период стохастика.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Description.ru" xml:space="preserve">
+    <value>По скольким свечам блок ищет максимум и минимум цены.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Effect" xml:space="preserve">
+    <value>The window includes the current bar. A period of 1 compares the close with that bar’s own low and high.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Effect.en" xml:space="preserve">
+    <value>The window includes the current bar. A period of 1 compares the close with that bar’s own low and high.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Kperiod.Effect.ru" xml:space="preserve">
+    <value>Текущая свеча входит в расчёт. При периоде 1 блок сравнивает цену закрытия с минимумом и максимумом самой свечи.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Description" xml:space="preserve">
+    <value>Period of both moving averages used for the main line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Description.en" xml:space="preserve">
+    <value>Period of both moving averages used for the main line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Description.ru" xml:space="preserve">
+    <value>Период простой и экспоненциальной скользящих средних, по которым индикатор рассчитывает основную линию.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Effect" xml:space="preserve">
+    <value>At 1, the main line shows the position of the close in the range without smoothing. Changing this period affects both lines.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Effect.en" xml:space="preserve">
+    <value>At 1, the main line shows the position of the close in the range without smoothing. Changing this period affects both lines.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Slowing.Effect.ru" xml:space="preserve">
+    <value>При значении 1 основная линия показывает положение цены закрытия в диапазоне без сглаживания. Изменение периода влияет на обе линии.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Description" xml:space="preserve">
+    <value>Period of both simple moving averages used for the signal line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Description.en" xml:space="preserve">
+    <value>Period of both simple moving averages used for the signal line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Description.ru" xml:space="preserve">
+    <value>Период двух простых скользящих средних, по которым индикатор рассчитывает сигнальную линию.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Effect" xml:space="preserve">
+    <value>At 1, the signal line matches the main line. This period has no effect on the main line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Effect.en" xml:space="preserve">
+    <value>At 1, the signal line matches the main line. This period has no effect on the main line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.Dperiod.Effect.ru" xml:space="preserve">
+    <value>При значении 1 сигнальная линия совпадает с основной. Этот период не влияет на основную линию.</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Description" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Description.en" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Description.ru" xml:space="preserve">
+    <value>Выбирает линию для вывода.</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Effect" xml:space="preserve">
+    <value>By default, the block returns the main line. Select the checkbox for the signal line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Effect.en" xml:space="preserve">
+    <value>By default, the block returns the main line. Select the checkbox for the signal line.</value>
+  </data>
+  <data name="LagCompensatedStochastic.SignalLine.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы вывести сигнальную линию.</value>
+  </data>
 </root>

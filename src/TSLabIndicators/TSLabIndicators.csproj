@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.233.0.0</FileVersion>
-    <Version>1.233.0</Version>
+    <FileVersion>1.234.0.0</FileVersion>
+    <Version>1.234.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -217,6 +217,7 @@
     <Compile Include="..\..\Indicators\DiNapoliStochastic\DiNapoliStochastic.cs" />
     <Compile Include="..\..\Indicators\NoiseFilteredStochastic\NoiseFilteredStochastic.cs" />
     <Compile Include="..\..\Indicators\EhlersStochRSI\EhlersStochRSI.cs" />
+    <Compile Include="..\..\Indicators\LagCompensatedStochastic\LagCompensatedStochastic.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
