@@ -26403,4 +26403,76 @@
   <data name="TimedStopLossPercent.StopLoss2Bars.Effect.ru" xml:space="preserve">
     <value>При значении 2 блок использует первое расстояние на баре входа и следующих двух барах. С третьего бара после входа он использует второе расстояние.</value>
   </data>
+  <data name="FixedStopLoss.Name" xml:space="preserve">
+    <value>Fixed-Distance Stop</value>
+  </data>
+  <data name="FixedStopLoss.Name.en" xml:space="preserve">
+    <value>Fixed-Distance Stop</value>
+  </data>
+  <data name="FixedStopLoss.Name.ru" xml:space="preserve">
+    <value>Стоп на фиксированном расстоянии</value>
+  </data>
+  <data name="FixedStopLoss.Description" xml:space="preserve">
+    <value>Connect a position to calculate a stop price at a fixed distance from the first entry price. The stop stays in place even if you change the position size.</value>
+  </data>
+  <data name="FixedStopLoss.Description.en" xml:space="preserve">
+    <value>Connect a position to calculate a stop price at a fixed distance from the first entry price. The stop stays in place even if you change the position size.</value>
+  </data>
+  <data name="FixedStopLoss.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Блок рассчитает цену стопа на заданном расстоянии от цены первого входа. Уровень останется на месте, даже если вы измените объём позиции.</value>
+  </data>
+  <data name="FixedStopLoss.Formula" xml:space="preserve">
+    <value>For a long position, the block subtracts the distance from the first entry price. For a short position, it adds the distance. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="FixedStopLoss.Formula.en" xml:space="preserve">
+    <value>For a long position, the block subtracts the distance from the first entry price. For a short position, it adds the distance. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="FixedStopLoss.Formula.ru" xml:space="preserve">
+    <value>Для длинной позиции блок вычитает заданное расстояние из цены первого входа, а для короткой позиции прибавляет его к этой цене. Пока открытой позиции нет, блок возвращает ноль.</value>
+  </data>
+  <data name="FixedStopLoss.Meaning" xml:space="preserve">
+    <value>With an entry price of 50,000 and a distance of 300, the stop is 49,700 for a long position and 50,300 for a short position. The stop does not move when the price moves in your favor.</value>
+  </data>
+  <data name="FixedStopLoss.Meaning.en" xml:space="preserve">
+    <value>With an entry price of 50,000 and a distance of 300, the stop is 49,700 for a long position and 50,300 for a short position. The stop does not move when the price moves in your favor.</value>
+  </data>
+  <data name="FixedStopLoss.Meaning.ru" xml:space="preserve">
+    <value>При цене входа 50 000 и расстоянии 300 стоп для длинной позиции равен 49 700, для короткой — 50 300. Если цена движется в вашу пользу, стоп за ней не следует.</value>
+  </data>
+  <data name="FixedStopLoss.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. To see the level on the chart, plot it on the price scale and hide zero values between trades.</value>
+  </data>
+  <data name="FixedStopLoss.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. To see the level on the chart, plot it on the price scale and hide zero values between trades.</value>
+  </data>
+  <data name="FixedStopLoss.Plot.ru" xml:space="preserve">
+    <value>Подайте результат на вход цены стопа в блоке закрытия позиции. Чтобы видеть уровень на графике, выведите его на шкалу цены и скройте нули между сделками.</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Name" xml:space="preserve">
+    <value>Stop distance</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Name.en" xml:space="preserve">
+    <value>Stop distance</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Name.ru" xml:space="preserve">
+    <value>Расстояние до стопа</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the stop, in price units.</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the stop, in price units.</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до стопа в единицах цены.</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Effect" xml:space="preserve">
+    <value>With a tick size of 0.1, a distance of 10 equals 100 ticks. For a long position, the stop price is zero if the distance equals the first entry price. A larger distance gives a negative stop price.</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Effect.en" xml:space="preserve">
+    <value>With a tick size of 0.1, a distance of 10 equals 100 ticks. For a long position, the stop price is zero if the distance equals the first entry price. A larger distance gives a negative stop price.</value>
+  </data>
+  <data name="FixedStopLoss.StopLoss.Effect.ru" xml:space="preserve">
+    <value>При шаге цены 0,1 расстояние 10 соответствует 100 шагам. Для длинной позиции цена стопа равна нулю, если расстояние совпадает с ценой первого входа. Если расстояние больше, цена стопа будет отрицательной.</value>
+  </data>
 </root>
