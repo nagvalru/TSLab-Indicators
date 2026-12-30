@@ -26475,4 +26475,103 @@
   <data name="FixedStopLoss.StopLoss.Effect.ru" xml:space="preserve">
     <value>При шаге цены 0,1 расстояние 10 соответствует 100 шагам. Для длинной позиции цена стопа равна нулю, если расстояние совпадает с ценой первого входа. Если расстояние больше, цена стопа будет отрицательной.</value>
   </data>
+  <data name="AtrDistanceStop.Name" xml:space="preserve">
+    <value>ATR Stop (SMA)</value>
+  </data>
+  <data name="AtrDistanceStop.Name.en" xml:space="preserve">
+    <value>ATR Stop (SMA)</value>
+  </data>
+  <data name="AtrDistanceStop.Name.ru" xml:space="preserve">
+    <value>Стоп по ATR (SMA)</value>
+  </data>
+  <data name="AtrDistanceStop.Description" xml:space="preserve">
+    <value>Connect a position to calculate the stop price on each bar. The distance from the first entry price increases as the average true range (ATR) rises and decreases as ATR falls.</value>
+  </data>
+  <data name="AtrDistanceStop.Description.en" xml:space="preserve">
+    <value>Connect a position to calculate the stop price on each bar. The distance from the first entry price increases as the average true range (ATR) rises and decreases as ATR falls.</value>
+  </data>
+  <data name="AtrDistanceStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Блок рассчитает цену стопа на каждом баре. Чем больше средний истинный диапазон свечей (ATR), тем дальше стоп от цены первого входа. Когда ATR уменьшается, стоп приближается к цене первого входа.</value>
+  </data>
+  <data name="AtrDistanceStop.Formula" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices (the current high, the current low, and the previous close). Starting on bar 1, the block calculates a simple moving average (SMA) of true range through the current bar. It multiplies this average by the ATR multiplier to get the stop distance. For a long position, it subtracts this distance from the first entry price. For a short position, it adds the distance to that price. On the first bar of the price history (bar 0), there is no previous close, so the block returns zero. It also returns zero when there is no open position.</value>
+  </data>
+  <data name="AtrDistanceStop.Formula.en" xml:space="preserve">
+    <value>True range is the difference between the highest and lowest of three prices (the current high, the current low, and the previous close). Starting on bar 1, the block calculates a simple moving average (SMA) of true range through the current bar. It multiplies this average by the ATR multiplier to get the stop distance. For a long position, it subtracts this distance from the first entry price. For a short position, it adds the distance to that price. On the first bar of the price history (bar 0), there is no previous close, so the block returns zero. It also returns zero when there is no open position.</value>
+  </data>
+  <data name="AtrDistanceStop.Formula.ru" xml:space="preserve">
+    <value>Чтобы найти истинный диапазон, блок сравнивает три цены — максимум и минимум текущей свечи и цену закрытия предыдущей. Из наибольшей цены он вычитает наименьшую. Начиная с бара 1 блок рассчитывает простое скользящее среднее (SMA) истинных диапазонов с учётом текущей свечи. Чтобы получить расстояние до стопа, блок умножает это среднее на множитель ATR. Для длинной позиции он вычитает расстояние из цены первого входа, а для короткой прибавляет его к этой цене. На первом баре истории (баре 0) нет предыдущей цены закрытия, поэтому блок возвращает ноль. Если открытой позиции нет, блок тоже возвращает ноль.</value>
+  </data>
+  <data name="AtrDistanceStop.Meaning" xml:space="preserve">
+    <value>For a long entry at 1,000 with an ATR of 10 and a multiplier of 2, the stop is 980. If ATR rises to 15, the stop drops to 970. The stop can move farther from the entry price even as the market rises.</value>
+  </data>
+  <data name="AtrDistanceStop.Meaning.en" xml:space="preserve">
+    <value>For a long entry at 1,000 with an ATR of 10 and a multiplier of 2, the stop is 980. If ATR rises to 15, the stop drops to 970. The stop can move farther from the entry price even as the market rises.</value>
+  </data>
+  <data name="AtrDistanceStop.Meaning.ru" xml:space="preserve">
+    <value>При покупке по 1 000, ATR 10 и множителе 2 стоп равен 980. Если ATR вырастет до 15, стоп опустится до 970. Уровень может отдалиться от цены входа даже при росте цены.</value>
+  </data>
+  <data name="AtrDistanceStop.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. To see the level on the chart, plot it on the price scale and hide zero values between trades.</value>
+  </data>
+  <data name="AtrDistanceStop.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. To see the level on the chart, plot it on the price scale and hide zero values between trades.</value>
+  </data>
+  <data name="AtrDistanceStop.Plot.ru" xml:space="preserve">
+    <value>Подайте результат на вход цены стопа в блоке закрытия позиции. Чтобы видеть уровень на графике, выведите его на шкалу цены и скройте нули между сделками.</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Description" xml:space="preserve">
+    <value>Number of recent bars used to calculate ATR. Until a full period is available, the block averages all true ranges starting with bar 1.</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Description.en" xml:space="preserve">
+    <value>Number of recent bars used to calculate ATR. Until a full period is available, the block averages all true ranges starting with bar 1.</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних свечей для расчёта ATR. Пока свечей для полного периода не хватает, блок усредняет все доступные истинные диапазоны начиная с бара 1.</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Effect" xml:space="preserve">
+    <value>With a shorter period, a large true range drops out of the average sooner. If the new bar has a smaller true range than the bar it replaces, the stop moves closer to the entry price.</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, a large true range drops out of the average sooner. If the new bar has a smaller true range than the bar it replaces, the stop moves closer to the entry price.</value>
+  </data>
+  <data name="AtrDistanceStop.AtrPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше свеча с большим истинным диапазоном выйдет из расчёта. Если у новой свечи истинный диапазон меньше, чем у выбывшей, стоп приблизится к цене входа.</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the stop, expressed as a multiple of ATR.</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the stop, expressed as a multiple of ATR.</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до стопа в единицах ATR.</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Effect" xml:space="preserve">
+    <value>A multiplier of 1 sets the distance to one ATR. A multiplier of 2 doubles that distance.</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Effect.en" xml:space="preserve">
+    <value>A multiplier of 1 sets the distance to one ATR. A multiplier of 2 doubles that distance.</value>
+  </data>
+  <data name="AtrDistanceStop.StopLossATR.Effect.ru" xml:space="preserve">
+    <value>При множителе 1 расстояние равно ATR. При множителе 2 расстояние вдвое больше.</value>
+  </data>
 </root>
