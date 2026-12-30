@@ -23343,4 +23343,157 @@
   <data name="StochasticCyberCycle.Trigger.Effect.ru" xml:space="preserve">
     <value>Установите флажок, чтобы вывести сигнальную линию. Блок прибавит 0,02 к значению основной линии на предыдущем баре и умножит сумму на 0,96. При периоде 8 первое значение основной линии появится на 13-м баре, а сигнальной — на 14-м. После пропуска во входном ряду отсчёт начинается заново.</value>
   </data>
+  <data name="DiNapoliStochastic.Name" xml:space="preserve">
+    <value>DiNapoli Stochastic</value>
+  </data>
+  <data name="DiNapoliStochastic.Name.en" xml:space="preserve">
+    <value>DiNapoli Stochastic</value>
+  </data>
+  <data name="DiNapoliStochastic.Name.ru" xml:space="preserve">
+    <value>Стохастик ДиНаполи</value>
+  </data>
+  <data name="DiNapoliStochastic.Description" xml:space="preserve">
+    <value>Connect a price data source to the block. The indicator measures where each bar closes within the high–low range for the selected period. It smooths these readings to produce the main line, then smooths the main line to produce the signal line.</value>
+  </data>
+  <data name="DiNapoliStochastic.Description.en" xml:space="preserve">
+    <value>Connect a price data source to the block. The indicator measures where each bar closes within the high–low range for the selected period. It smooths these readings to produce the main line, then smooths the main line to produce the signal line.</value>
+  </data>
+  <data name="DiNapoliStochastic.Description.ru" xml:space="preserve">
+    <value>Подключите к блоку источник котировок. Индикатор определяет, где закрылась свеча относительно минимума и максимума цены за выбранный период. Чтобы получить основную линию, индикатор сглаживает эти значения. Повторное сглаживание даёт сигнальную линию.</value>
+  </data>
+  <data name="DiNapoliStochastic.Formula" xml:space="preserve">
+    <value>The range includes the current bar and as many earlier bars as are available within the selected period. The indicator maps the close to a scale from 0 (the low) to 100 (the high). If the high and low are equal, the raw reading is 50. Both lines start at the first raw reading. On each subsequent bar, the main line moves 1/SlowK of the way toward the new raw reading. The signal line then moves 1/SlowD of the way toward the updated main line.</value>
+  </data>
+  <data name="DiNapoliStochastic.Formula.en" xml:space="preserve">
+    <value>The range includes the current bar and as many earlier bars as are available within the selected period. The indicator maps the close to a scale from 0 (the low) to 100 (the high). If the high and low are equal, the raw reading is 50. Both lines start at the first raw reading. On each subsequent bar, the main line moves 1/SlowK of the way toward the new raw reading. The signal line then moves 1/SlowD of the way toward the updated main line.</value>
+  </data>
+  <data name="DiNapoliStochastic.Formula.ru" xml:space="preserve">
+    <value>Индикатор учитывает текущую свечу и доступные предыдущие свечи за выбранный период. Он переводит цену закрытия на шкалу от 0 (минимум) до 100 (максимум). Если минимум и максимум совпадают, исходное значение равно 50. Обе линии начинаются с первого исходного значения. На каждой следующей свече основная линия проходит 1/SlowK расстояния до нового исходного значения. Затем сигнальная линия проходит 1/SlowD расстояния до обновлённой основной линии.</value>
+  </data>
+  <data name="DiNapoliStochastic.Meaning" xml:space="preserve">
+    <value>The main line can cross above the signal line while both are still below 50. If you also want the main line to rise above the midpoint of the scale, the crossover alone isn’t enough.</value>
+  </data>
+  <data name="DiNapoliStochastic.Meaning.en" xml:space="preserve">
+    <value>The main line can cross above the signal line while both are still below 50. If you also want the main line to rise above the midpoint of the scale, the crossover alone isn’t enough.</value>
+  </data>
+  <data name="DiNapoliStochastic.Meaning.ru" xml:space="preserve">
+    <value>Основная линия может пересечь сигнальную линию снизу вверх, пока обе остаются ниже 50. Если вы ждёте, когда основная линия поднимется выше середины шкалы, одного пересечения линий недостаточно.</value>
+  </data>
+  <data name="DiNapoliStochastic.Plot" xml:space="preserve">
+    <value>Connect two copies of the block to the same source and use the same periods for both. Select the SignalLine checkbox only in the second block. Plot both lines below the candles. Find a bar where the main line crosses above the signal line and check whether the main line is above 50 on that bar.</value>
+  </data>
+  <data name="DiNapoliStochastic.Plot.en" xml:space="preserve">
+    <value>Connect two copies of the block to the same source and use the same periods for both. Select the SignalLine checkbox only in the second block. Plot both lines below the candles. Find a bar where the main line crosses above the signal line and check whether the main line is above 50 on that bar.</value>
+  </data>
+  <data name="DiNapoliStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите два экземпляра блока к одному источнику и задайте одинаковые периоды. Только во втором блоке установите флажок SignalLine. Выведите обе линии под свечами и найдите свечу, на которой основная линия пересекает сигнальную линию снизу вверх. Проверьте, поднялась ли к этому моменту основная линия выше 50.</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Name" xml:space="preserve">
+    <value>Range period</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Name.en" xml:space="preserve">
+    <value>Range period</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Name.ru" xml:space="preserve">
+    <value>Период диапазона</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low, including the current bar.</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low, including the current bar.</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Description.ru" xml:space="preserve">
+    <value>Число свечей, по которым индикатор находит максимум и минимум цены. Текущая свеча входит в расчёт.</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Effect" xml:space="preserve">
+    <value>A shorter period excludes older highs and lows sooner. At 1, the indicator compares the close with the high and low of the current bar alone.</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Effect.en" xml:space="preserve">
+    <value>A shorter period excludes older highs and lows sooner. At 1, the indicator compares the close with the high and low of the current bar alone.</value>
+  </data>
+  <data name="DiNapoliStochastic.FastK.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше прежние максимумы и минимумы выходят из расчёта. При значении 1 индикатор сравнивает цену закрытия с минимумом и максимумом текущей свечи.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Name" xml:space="preserve">
+    <value>Main line smoothing</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Name.en" xml:space="preserve">
+    <value>Main line smoothing</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Name.ru" xml:space="preserve">
+    <value>Сглаживание основной линии</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Description" xml:space="preserve">
+    <value>Controls how quickly the main line responds to changes in the position of the close within the range.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Description.en" xml:space="preserve">
+    <value>Controls how quickly the main line responds to changes in the position of the close within the range.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Description.ru" xml:space="preserve">
+    <value>Задаёт, как быстро основная линия реагирует на изменение положения цены закрытия в диапазоне.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Effect" xml:space="preserve">
+    <value>At 3, the main line moves a third of the way toward each new raw reading. At 1, it follows the raw readings exactly. This setting also affects the signal line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Effect.en" xml:space="preserve">
+    <value>At 3, the main line moves a third of the way toward each new raw reading. At 1, it follows the raw readings exactly. This setting also affects the signal line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowK.Effect.ru" xml:space="preserve">
+    <value>При значении 3 основная линия проходит треть расстояния до нового исходного значения. При значении 1 она повторяет исходные показания без сглаживания. Эта настройка влияет и на сигнальную линию.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Name" xml:space="preserve">
+    <value>Signal line smoothing</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Name.en" xml:space="preserve">
+    <value>Signal line smoothing</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Name.ru" xml:space="preserve">
+    <value>Сглаживание сигнальной линии</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Description" xml:space="preserve">
+    <value>Controls how quickly the signal line follows the main line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Description.en" xml:space="preserve">
+    <value>Controls how quickly the signal line follows the main line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Description.ru" xml:space="preserve">
+    <value>Задаёт, как быстро сигнальная линия реагирует на изменения основной линии.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Effect" xml:space="preserve">
+    <value>At 1, the lines coincide and cannot cross. Higher values slow the response of the signal line. This setting has no effect on the main line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Effect.en" xml:space="preserve">
+    <value>At 1, the lines coincide and cannot cross. Higher values slow the response of the signal line. This setting has no effect on the main line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SlowD.Effect.ru" xml:space="preserve">
+    <value>При значении 1 линии совпадают и пересечений нет. Чем больше значение, тем медленнее реагирует сигнальная линия. На основную линию эта настройка не влияет.</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Description" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Description.en" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Description.ru" xml:space="preserve">
+    <value>Выбирает линию для вывода.</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Effect" xml:space="preserve">
+    <value>The block returns the main line by default. Select the checkbox to get the signal line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Effect.en" xml:space="preserve">
+    <value>The block returns the main line by default. Select the checkbox to get the signal line.</value>
+  </data>
+  <data name="DiNapoliStochastic.SignalLine.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы вывести сигнальную линию.</value>
+  </data>
 </root>
