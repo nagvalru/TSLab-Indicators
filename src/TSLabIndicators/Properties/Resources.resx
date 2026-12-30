@@ -25926,4 +25926,103 @@
   <data name="ProtectedBreakEvenPoints.StopLoss.Effect.ru" xml:space="preserve">
     <value>Чем дальше начальный стоп от цены входа, тем больший откат может выдержать позиция и тем больше возможный убыток до переноса.</value>
   </data>
+  <data name="BreakEvenPercent.Name" xml:space="preserve">
+    <value>Percentage Break-Even Stop</value>
+  </data>
+  <data name="BreakEvenPercent.Name.en" xml:space="preserve">
+    <value>Percentage Break-Even Stop</value>
+  </data>
+  <data name="BreakEvenPercent.Name.ru" xml:space="preserve">
+    <value>Безубыток в процентах</value>
+  </data>
+  <data name="BreakEvenPercent.Description" xml:space="preserve">
+    <value>Connect a position. When the price moves in your favor by more than the specified percentage of the entry price, the block calculates a stop on the profitable side of entry.</value>
+  </data>
+  <data name="BreakEvenPercent.Description.en" xml:space="preserve">
+    <value>Connect a position. When the price moves in your favor by more than the specified percentage of the entry price, the block calculates a stop on the profitable side of entry.</value>
+  </data>
+  <data name="BreakEvenPercent.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Когда движение цены в вашу пользу превысит заданный процент от цены входа, блок рассчитает стоп с отступом в сторону прибыли.</value>
+  </data>
+  <data name="BreakEvenPercent.Formula" xml:space="preserve">
+    <value>If you enter at market and keep the position size fixed, the block measures the rise from the entry price to the highest price since entry for a long position, or the drop to the lowest price since entry for a short position. Both the threshold and the offset are percentages of the entry price. Once the move exceeds the threshold, the block adds the offset to the entry price for a long position or subtracts it for a short position.</value>
+  </data>
+  <data name="BreakEvenPercent.Formula.en" xml:space="preserve">
+    <value>If you enter at market and keep the position size fixed, the block measures the rise from the entry price to the highest price since entry for a long position, or the drop to the lowest price since entry for a short position. Both the threshold and the offset are percentages of the entry price. Once the move exceeds the threshold, the block adds the offset to the entry price for a long position or subtracts it for a short position.</value>
+  </data>
+  <data name="BreakEvenPercent.Formula.ru" xml:space="preserve">
+    <value>Если вы открываете позицию по рынку и сохраняете её объём, блок учитывает самое большое движение цены в вашу пользу с момента входа. Для длинной позиции это рост от цены входа до самой высокой цены, для короткой — снижение до самой низкой. Порог и отступ задаются в процентах от цены входа. Когда движение превысит порог, блок прибавит отступ к цене входа для длинной позиции или вычтет его для короткой.</value>
+  </data>
+  <data name="BreakEvenPercent.Meaning" xml:space="preserve">
+    <value>While the position is open, the block returns NaN whenever the move is at or below the threshold. This means the block provides no stop price for that bar. If you add to the position or use a conditional entry order, check MFE %, the largest move in your favor as calculated by TSLab. This value can fall back to or below the threshold. If it does, the block returns NaN again.</value>
+  </data>
+  <data name="BreakEvenPercent.Meaning.en" xml:space="preserve">
+    <value>While the position is open, the block returns NaN whenever the move is at or below the threshold. This means the block provides no stop price for that bar. If you add to the position or use a conditional entry order, check MFE %, the largest move in your favor as calculated by TSLab. This value can fall back to or below the threshold. If it does, the block returns NaN again.</value>
+  </data>
+  <data name="BreakEvenPercent.Meaning.ru" xml:space="preserve">
+    <value>Если при открытой позиции движение цены в вашу пользу меньше порога или равно ему, блок возвращает NaN. Это значит, что на этом баре блок не выдаёт цену стопа. Если вы увеличиваете позицию или открываете её по условной заявке, следите за показателем MFE %. Это самое большое движение цены в вашу пользу по расчёту TSLab. Показатель может снизиться до порога или ниже. Тогда блок снова вернёт NaN.</value>
+  </data>
+  <data name="BreakEvenPercent.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. Plot the line on the price scale and hide zeros. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="BreakEvenPercent.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. Plot the line on the price scale and hide zeros. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="BreakEvenPercent.Plot.ru" xml:space="preserve">
+    <value>Подключите выход блока «Безубыток в процентах» ко входу для цены стопа в блоке закрытия позиции. Выведите линию на шкалу цены и скройте нули. Без открытой позиции блок возвращает ноль.</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Name" xml:space="preserve">
+    <value>Offset from entry, %</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Name.en" xml:space="preserve">
+    <value>Offset from entry, %</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Name.ru" xml:space="preserve">
+    <value>Отступ от цены входа, %</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Description" xml:space="preserve">
+    <value>How far beyond entry to place the stop, as a percentage of the entry price.</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Description.en" xml:space="preserve">
+    <value>How far beyond entry to place the stop, as a percentage of the entry price.</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Description.ru" xml:space="preserve">
+    <value>На сколько процентов от цены входа сдвинуть стоп в сторону прибыли.</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Effect" xml:space="preserve">
+    <value>With a 0.1% offset and an entry price of 50,000, the stop is 50,050 for a long position and 49,950 for a short position.</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Effect.en" xml:space="preserve">
+    <value>With a 0.1% offset and an entry price of 50,000, the stop is 50,050 for a long position and 49,950 for a short position.</value>
+  </data>
+  <data name="BreakEvenPercent.NoLoss.Effect.ru" xml:space="preserve">
+    <value>При покупке по 50 000 и отступе 0,1 % стоп появится на уровне 50 050. При продаже по той же цене стоп появится на уровне 49 950.</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Name" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Name.en" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Name.ru" xml:space="preserve">
+    <value>Порог переноса, %</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Description" xml:space="preserve">
+    <value>The block calculates a stop price only if the price has moved in your favor by more than this percentage of the entry price.</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Description.en" xml:space="preserve">
+    <value>The block calculates a stop price only if the price has moved in your favor by more than this percentage of the entry price.</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает цену стопа, только если цена прошла в вашу пользу больше указанного процента от цены входа.</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Effect" xml:space="preserve">
+    <value>Reaching the threshold exactly is not enough. A lower threshold can make the stop price available sooner without changing its level.</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Effect.en" xml:space="preserve">
+    <value>Reaching the threshold exactly is not enough. A lower threshold can make the stop price available sooner without changing its level.</value>
+  </data>
+  <data name="BreakEvenPercent.Profit.Effect.ru" xml:space="preserve">
+    <value>Если цена прошла ровно столько, сколько задано в поле, стоп ещё не появится. Чем ниже порог, тем раньше может появиться стоп. Его уровень от порога не зависит.</value>
+  </data>
 </root>
