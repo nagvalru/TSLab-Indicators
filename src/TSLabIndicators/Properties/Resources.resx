@@ -23730,4 +23730,157 @@
   <data name="NoiseFilteredStochastic.UseCloses.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок берёт максимумы и минимумы свечей. Включите флажок, чтобы искать границы только по ценам закрытия.</value>
   </data>
+  <data name="EhlersStochRSI.Name" xml:space="preserve">
+    <value>Ehlers Stochastic RSI</value>
+  </data>
+  <data name="EhlersStochRSI.Name.en" xml:space="preserve">
+    <value>Ehlers Stochastic RSI</value>
+  </data>
+  <data name="EhlersStochRSI.Name.ru" xml:space="preserve">
+    <value>Стохастический RSI Элерса</value>
+  </data>
+  <data name="EhlersStochRSI.Description" xml:space="preserve">
+    <value>The block measures where RSI falls within its recent range on a scale of 0 to 100. The main line is a weighted moving average of these readings. The signal line repeats the main line one bar later.</value>
+  </data>
+  <data name="EhlersStochRSI.Description.en" xml:space="preserve">
+    <value>The block measures where RSI falls within its recent range on a scale of 0 to 100. The main line is a weighted moving average of these readings. The signal line repeats the main line one bar later.</value>
+  </data>
+  <data name="EhlersStochRSI.Description.ru" xml:space="preserve">
+    <value>Блок определяет положение RSI между его недавним минимумом и максимумом по шкале от 0 до 100. Основная линия показывает взвешенную скользящую среднюю этих значений. Сигнальная линия повторяет её с задержкой в одну свечу.</value>
+  </data>
+  <data name="EhlersStochRSI.Formula" xml:space="preserve">
+    <value>The block subtracts the lowest RSI from the current RSI, divides the difference by the RSI range, and multiplies by 100. If the high and low are equal, it uses 50. It then calculates a weighted moving average that gives more weight to recent readings.</value>
+  </data>
+  <data name="EhlersStochRSI.Formula.en" xml:space="preserve">
+    <value>The block subtracts the lowest RSI from the current RSI, divides the difference by the RSI range, and multiplies by 100. If the high and low are equal, it uses 50. It then calculates a weighted moving average that gives more weight to recent readings.</value>
+  </data>
+  <data name="EhlersStochRSI.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает из текущего RSI его минимум, делит результат на ширину диапазона RSI и умножает на 100. Если минимум и максимум совпадают, блок берёт 50. Затем он вычисляет взвешенную скользящую среднюю. Чем новее значение, тем больше его вес.</value>
+  </data>
+  <data name="EhlersStochRSI.Meaning" xml:space="preserve">
+    <value>When the main line is above the signal line, the indicator has risen since the previous bar. The price may still be falling.</value>
+  </data>
+  <data name="EhlersStochRSI.Meaning.en" xml:space="preserve">
+    <value>When the main line is above the signal line, the indicator has risen since the previous bar. The price may still be falling.</value>
+  </data>
+  <data name="EhlersStochRSI.Meaning.ru" xml:space="preserve">
+    <value>Когда основная линия выше сигнальной, значение индикатора выросло по сравнению с предыдущей свечой. Цена при этом может продолжать снижаться.</value>
+  </data>
+  <data name="EhlersStochRSI.Plot" xml:space="preserve">
+    <value>Connect the same series of closing prices to two instances of the block. Match each period in the second block to the corresponding period in the first. Select the Trigger checkbox only in the second block. Plot both lines in the same pane to see when the main line changes direction.</value>
+  </data>
+  <data name="EhlersStochRSI.Plot.en" xml:space="preserve">
+    <value>Connect the same series of closing prices to two instances of the block. Match each period in the second block to the corresponding period in the first. Select the Trigger checkbox only in the second block. Plot both lines in the same pane to see when the main line changes direction.</value>
+  </data>
+  <data name="EhlersStochRSI.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же ряд цен закрытия к двум блокам. Во втором блоке задайте для каждого периода то же значение, что и в первом. Установите флажок «Trigger» только во втором блоке. Выведите обе линии на одной панели и найдите, где основная линия меняет направление.</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Description" xml:space="preserve">
+    <value>Sets the smoothing period for gains and losses in the input series. The block smooths them separately to calculate RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Description.en" xml:space="preserve">
+    <value>Sets the smoothing period for gains and losses in the input series. The block smooths them separately to calculate RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Description.ru" xml:space="preserve">
+    <value>При расчёте RSI блок отдельно сглаживает положительные и отрицательные изменения входного ряда. Этот период задаёт степень сглаживания.</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Effect" xml:space="preserve">
+    <value>The weight of the latest change is 2 / (N + 1), where N is the RSI period. With a period of 1, the block uses only the latest change to calculate RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Effect.en" xml:space="preserve">
+    <value>The weight of the latest change is 2 / (N + 1), where N is the RSI period. With a period of 1, the block uses only the latest change to calculate RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>Вес последнего изменения равен 2 / (N + 1), где N — период RSI. При периоде 1 блок рассчитывает RSI только по последнему изменению.</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest and lowest RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest and lowest RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Description.ru" xml:space="preserve">
+    <value>Число свечей для поиска максимума и минимума RSI.</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Effect" xml:space="preserve">
+    <value>The window includes the current bar. With a period of 1, the high and low are always equal, so the main line stays at 50.</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Effect.en" xml:space="preserve">
+    <value>The window includes the current bar. With a period of 1, the high and low are always equal, so the main line stays at 50.</value>
+  </data>
+  <data name="EhlersStochRSI.Stochperiod.Effect.ru" xml:space="preserve">
+    <value>Текущая свеча входит в расчёт. При периоде 1 обе границы совпадают, поэтому основная линия остаётся на уровне 50.</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Name" xml:space="preserve">
+    <value>WMA period</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Name.en" xml:space="preserve">
+    <value>WMA period</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Name.ru" xml:space="preserve">
+    <value>Период взвешенной средней</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Description" xml:space="preserve">
+    <value>Number of recent Stochastic RSI readings averaged to produce the main line.</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Description.en" xml:space="preserve">
+    <value>Number of recent Stochastic RSI readings averaged to produce the main line.</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Description.ru" xml:space="preserve">
+    <value>Число последних значений стохастического RSI, которые блок усредняет для расчёта основной линии.</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Effect" xml:space="preserve">
+    <value>With a period of 1, the block returns Stochastic RSI without further smoothing. With a period of 3, the weights are 1, 2, and 3 from oldest to newest.</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the block returns Stochastic RSI without further smoothing. With a period of 3, the weights are 1, 2, and 3 from oldest to newest.</value>
+  </data>
+  <data name="EhlersStochRSI.WMAlength.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок выводит стохастический RSI без дополнительного сглаживания. При периоде 3 веса от самой ранней свечи к последней равны 1, 2 и 3.</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Description" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Description.en" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Description.ru" xml:space="preserve">
+    <value>Выбирает, какую линию выводит блок.</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Effect" xml:space="preserve">
+    <value>By default, the block returns the main line. Select the checkbox to get its value from the previous bar. On the first bar of the series and the first bar after a missing input value, the main line starts at 50 and the signal line has no value.</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Effect.en" xml:space="preserve">
+    <value>By default, the block returns the main line. Select the checkbox to get its value from the previous bar. On the first bar of the series and the first bar after a missing input value, the main line starts at 50 and the signal line has no value.</value>
+  </data>
+  <data name="EhlersStochRSI.Trigger.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы получить её значение на предыдущей свече. На первой свече ряда и на первой свече после пропуска во входных данных основная линия начинается с 50, а у сигнальной линии ещё нет значения.</value>
+  </data>
 </root>
