@@ -24243,4 +24243,76 @@
   <data name="UltimateOscillator.SlowK.Effect.ru" xml:space="preserve">
     <value>Если увеличить только этот вес, соответствующая доля будет сильнее влиять на показание осциллятора.</value>
   </data>
+  <data name="WilliamsAccumulationDistribution.Name" xml:space="preserve">
+    <value>Williams Accumulation/Distribution</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Name.en" xml:space="preserve">
+    <value>Williams Accumulation/Distribution</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Name.ru" xml:space="preserve">
+    <value>Накопление и распределение Вильямса</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Description" xml:space="preserve">
+    <value>Shows whether the indicator line makes a new high or low when price does. The indicator adds up price moves without using trading volume.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Description.en" xml:space="preserve">
+    <value>Shows whether the indicator line makes a new high or low when price does. The indicator adds up price moves without using trading volume.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Description.ru" xml:space="preserve">
+    <value>Помогает увидеть, обновляет ли линия индикатора максимум или минимум вслед за ценой. Индикатор суммирует движения цены без учёта объёма торгов.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Formula" xml:space="preserve">
+    <value>The sum starts at zero on the first bar. For each subsequent bar, the indicator uses the range between the low and high of that bar. If the previous close lies outside the range, the indicator extends the range to include it. If the close rises, the indicator adds the distance from the lower bound to the current close. If the close falls, it subtracts the distance from the current close to the upper bound. Equal closes leave the sum unchanged.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Formula.en" xml:space="preserve">
+    <value>The sum starts at zero on the first bar. For each subsequent bar, the indicator uses the range between the low and high of that bar. If the previous close lies outside the range, the indicator extends the range to include it. If the close rises, the indicator adds the distance from the lower bound to the current close. If the close falls, it subtracts the distance from the current close to the upper bound. Equal closes leave the sum unchanged.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Formula.ru" xml:space="preserve">
+    <value>На первой свече сумма равна нулю. Для каждой следующей свечи индикатор берёт диапазон от её минимума до максимума. Если предыдущее закрытие за пределами диапазона, индикатор расширяет его до этой цены. Если цена закрытия выросла, индикатор прибавляет к сумме расстояние от нижней границы до текущего закрытия. Если снизилась, вычитает расстояние от текущего закрытия до верхней границы. При равных закрытиях сумма не меняется.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Meaning" xml:space="preserve">
+    <value>Compare the indicator readings at two successive price lows. If price makes a lower low but the second reading is higher than the first, the indicator does not confirm the decline. This divergence alone does not mean that price will reverse.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Meaning.en" xml:space="preserve">
+    <value>Compare the indicator readings at two successive price lows. If price makes a lower low but the second reading is higher than the first, the indicator does not confirm the decline. This divergence alone does not mean that price will reverse.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Meaning.ru" xml:space="preserve">
+    <value>Сравните показания индикатора на двух последовательных минимумах цены. Если второй минимум цены ниже первого, а значение индикатора выше, линия не подтверждает снижение. Такое расхождение ещё не означает, что цена развернётся.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the line below the candles. Changing the start of the price history can change the sum on the same bars. After a bar with invalid prices, the sum restarts at zero on the next valid bar.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the line below the candles. Changing the start of the price history can change the sum on the same bars. After a bar with invalid prices, the sum restarts at zero on the next valid bar.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию под свечами. Если изменить начало истории, значения суммы на тех же свечах могут измениться. После свечи с некорректными ценами отсчёт начинается с нуля на первой свече с корректными данными.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Description" xml:space="preserve">
+    <value>Smoothing period for the cumulative sum. Zero turns smoothing off.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Description.en" xml:space="preserve">
+    <value>Smoothing period for the cumulative sum. Zero turns smoothing off.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Description.ru" xml:space="preserve">
+    <value>Период сглаживания накопленной суммы. При нуле сглаживание выключено.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Effect" xml:space="preserve">
+    <value>For periods from 1 to 20, the block smooths the sum using the Jurik Moving Average (JMA) with a phase of 100. At the start of the series and after a bar with invalid prices, the line shows the unsmoothed sum for 60 bars plus the selected period. For example, with a period of 7, smoothing starts on bar 68. The smoothed line may turn later and can move even when consecutive closes are equal.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Effect.en" xml:space="preserve">
+    <value>For periods from 1 to 20, the block smooths the sum using the Jurik Moving Average (JMA) with a phase of 100. At the start of the series and after a bar with invalid prices, the line shows the unsmoothed sum for 60 bars plus the selected period. For example, with a period of 7, smoothing starts on bar 68. The smoothed line may turn later and can move even when consecutive closes are equal.</value>
+  </data>
+  <data name="WilliamsAccumulationDistribution.Smooth.Effect.ru" xml:space="preserve">
+    <value>При значениях от 1 до 20 блок применяет к сумме скользящую среднюю JMA с фазой 100. Чтобы узнать, сколько свечей линия показывает исходную сумму без сглаживания, прибавьте к периоду 60. Отсчёт начинается с первой свечи истории и возобновляется с первой корректной свечи после ошибки в ценах. Например, при периоде 7 сглаживание начинается с 68-й свечи. Сглаженная линия может повернуть позже и меняться даже при равных ценах закрытия.</value>
+  </data>
 </root>
