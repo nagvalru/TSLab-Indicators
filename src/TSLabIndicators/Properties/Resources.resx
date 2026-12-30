@@ -22839,4 +22839,103 @@
   <data name="SlowStochastic.D.Effect.ru" xml:space="preserve">
     <value>Выключено — основная линия %K. Включено — сигнальная линия %D, среднее трёх последних значений %K.</value>
   </data>
+  <data name="SeriesSlowStochastic.Name" xml:space="preserve">
+    <value>Slow Stochastic of a Series</value>
+  </data>
+  <data name="SeriesSlowStochastic.Name.en" xml:space="preserve">
+    <value>Slow Stochastic of a Series</value>
+  </data>
+  <data name="SeriesSlowStochastic.Name.ru" xml:space="preserve">
+    <value>Медленный стохастик ряда</value>
+  </data>
+  <data name="SeriesSlowStochastic.Description" xml:space="preserve">
+    <value>The indicator shows where recent values fall within the range of a numeric series over the selected period. Connect closing prices or the output of another indicator. The block returns one line on a scale from 0 to 100, either the main line (%K) or the signal line (%D).</value>
+  </data>
+  <data name="SeriesSlowStochastic.Description.en" xml:space="preserve">
+    <value>The indicator shows where recent values fall within the range of a numeric series over the selected period. Connect closing prices or the output of another indicator. The block returns one line on a scale from 0 to 100, either the main line (%K) or the signal line (%D).</value>
+  </data>
+  <data name="SeriesSlowStochastic.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, насколько близки последние значения ряда к его минимуму или максимуму за выбранный период. Подключите к блоку цены закрытия или показания другого индикатора. Блок выводит одну линию на шкале от 0 до 100 — основную %K или сигнальную %D.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Formula" xml:space="preserve">
+    <value>On each bar, the indicator finds the lowest and highest values in the series over the selected period, including the current bar. It places the current value on a scale from 0 at the low to 100 at the high. If the low and high are equal, it uses 50. The main line (%K) averages the last three readings on this scale. The signal line (%D) averages the last three %K values. The calculation uses the available data until there are enough bars for each step.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator finds the lowest and highest values in the series over the selected period, including the current bar. It places the current value on a scale from 0 at the low to 100 at the high. If the low and high are equal, it uses 50. The main line (%K) averages the last three readings on this scale. The signal line (%D) averages the last three %K values. The calculation uses the available data until there are enough bars for each step.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор находит минимум и максимум ряда за выбранный период, включая текущий бар. Затем он определяет положение текущего значения на шкале от 0 до 100, где 0 соответствует минимуму, а 100 — максимуму. Если минимум и максимум совпадают, индикатор берёт 50. Чтобы получить %K, он усредняет три последних показания на этой шкале. Для %D он усредняет три последних значения %K. В начале истории индикатор использует доступные данные.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Meaning" xml:space="preserve">
+    <value>With the Relative Strength Index (RSI) as the input, %K can cross above 50 while RSI is still below 50. The indicator compares RSI with its own low and high over the selected period. If that range is narrow, even a small rise in RSI from its low can lift %K sharply.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Meaning.en" xml:space="preserve">
+    <value>With the Relative Strength Index (RSI) as the input, %K can cross above 50 while RSI is still below 50. The indicator compares RSI with its own low and high over the selected period. If that range is narrow, even a small rise in RSI from its low can lift %K sharply.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Meaning.ru" xml:space="preserve">
+    <value>Если подать на вход индекс относительной силы (RSI), линия %K может подняться выше 50, пока сам RSI остаётся ниже 50. Индикатор сравнивает RSI с его минимумом и максимумом за выбранный период. Если диапазон узкий, даже небольшой рост RSI от минимума может заметно поднять %K.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Plot" xml:space="preserve">
+    <value>Connect the RSI output to the block’s input. Plot RSI and %K in the same pane below the price chart. Turn on D to display the signal line (%D) instead of %K.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Plot.en" xml:space="preserve">
+    <value>Connect the RSI output to the block’s input. Plot RSI and %K in the same pane below the price chart. Turn on D to display the signal line (%D) instead of %K.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите выход RSI ко входу блока. Выведите RSI и %K на одну панель под графиком цены. Чтобы вместо %K увидеть сигнальную линию %D, включите D.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Description" xml:space="preserve">
+    <value>Number of bars used to find the low and high of the input series, including the current bar.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the low and high of the input series, including the current bar.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Description.ru" xml:space="preserve">
+    <value>Число баров для поиска минимума и максимума входного ряда, включая текущий бар.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Effect" xml:space="preserve">
+    <value>A shorter period removes earlier highs and lows from the calculation sooner. A period of 1 gives 50 for both lines.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Effect.en" xml:space="preserve">
+    <value>A shorter period removes earlier highs and lows from the calculation sooner. A period of 1 gives 50 for both lines.</value>
+  </data>
+  <data name="SeriesSlowStochastic.Kperiod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше прежние границы выходят из расчёта. При периоде 1 обе линии равны 50.</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Name" xml:space="preserve">
+    <value>%D line</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Name.en" xml:space="preserve">
+    <value>%D line</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Name.ru" xml:space="preserve">
+    <value>Линия %D</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Description" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Description.en" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Description.ru" xml:space="preserve">
+    <value>Выбирает линию, которую выводит блок.</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Effect" xml:space="preserve">
+    <value>When off, the block returns the main line (%K). When on, it returns the signal line (%D), the average of the last three %K values.</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Effect.en" xml:space="preserve">
+    <value>When off, the block returns the main line (%K). When on, it returns the signal line (%D), the average of the last three %K values.</value>
+  </data>
+  <data name="SeriesSlowStochastic.D.Effect.ru" xml:space="preserve">
+    <value>Выключено — основная линия %K. Включено — сигнальная линия %D, среднее трёх последних значений %K.</value>
+  </data>
 </root>
