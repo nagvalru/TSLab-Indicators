@@ -24891,4 +24891,481 @@
   <data name="PositionProfitPerContract.Plot.ru" xml:space="preserve">
     <value>Подключите выход блока открытия позиции. Пока позиции нет, результат равен нулю. После полного закрытия позиции блок открытия перестаёт передавать её на вход, и линия возвращается к нулю.</value>
   </data>
+  <data name="SteppedStop.Name" xml:space="preserve">
+    <value>Stepped Stop</value>
+  </data>
+  <data name="SteppedStop.Name.en" xml:space="preserve">
+    <value>Stepped Stop</value>
+  </data>
+  <data name="SteppedStop.Name.ru" xml:space="preserve">
+    <value>Ступенчатый стоп</value>
+  </data>
+  <data name="SteppedStop.Description" xml:space="preserve">
+    <value>Returns a stop price for an open position. When profit reaches a threshold, the block uses the corresponding offset from the first entry price. Connect the output to a stop exit block to close the position.</value>
+  </data>
+  <data name="SteppedStop.Description.en" xml:space="preserve">
+    <value>Returns a stop price for an open position. When profit reaches a threshold, the block uses the corresponding offset from the first entry price. Connect the output to a stop exit block to close the position.</value>
+  </data>
+  <data name="SteppedStop.Description.ru" xml:space="preserve">
+    <value>Показывает цену стопа для открытой позиции. Когда прибыль достигает заданного порога, блок выбирает соответствующий отступ от первой цены входа. Для выхода подключите результат к блоку закрытия по стопу.</value>
+  </data>
+  <data name="SteppedStop.Formula" xml:space="preserve">
+    <value>The block adds the offset to the first entry price for a long position and subtracts it for a short position. In percentage mode, the offset is a percentage of that price. If there is no open position, the block returns zero.</value>
+  </data>
+  <data name="SteppedStop.Formula.en" xml:space="preserve">
+    <value>The block adds the offset to the first entry price for a long position and subtracts it for a short position. In percentage mode, the offset is a percentage of that price. If there is no open position, the block returns zero.</value>
+  </data>
+  <data name="SteppedStop.Formula.ru" xml:space="preserve">
+    <value>Для длинной позиции блок прибавляет отступ к цене первого входа, для короткой — вычитает. В процентном режиме блок рассчитывает отступ в процентах от этой цены. Если открытой позиции нет, блок возвращает ноль.</value>
+  </data>
+  <data name="SteppedStop.Meaning" xml:space="preserve">
+    <value>If the position already has a stop, the block never lowers it for a long position or raises it for a short position. If you only plot the output, the line can move back one or more steps when profit falls.</value>
+  </data>
+  <data name="SteppedStop.Meaning.en" xml:space="preserve">
+    <value>If the position already has a stop, the block never lowers it for a long position or raises it for a short position. If you only plot the output, the line can move back one or more steps when profit falls.</value>
+  </data>
+  <data name="SteppedStop.Meaning.ru" xml:space="preserve">
+    <value>Если у позиции уже есть стоп, блок не опускает его для длинной позиции и не поднимает для короткой. Если вы только вывели цену стопа на график, при снижении прибыли линия может вернуться на одну или несколько ступеней назад.</value>
+  </data>
+  <data name="SteppedStop.Plot" xml:space="preserve">
+    <value>If you connect only the position, set the initial offset and up to seven steps in the block properties. To vary the levels on each bar, connect the initial offset after the position, followed by up to five pairs of inputs, each with a threshold and an offset. The block then reads all thresholds and offsets from the inputs.</value>
+  </data>
+  <data name="SteppedStop.Plot.en" xml:space="preserve">
+    <value>If you connect only the position, set the initial offset and up to seven steps in the block properties. To vary the levels on each bar, connect the initial offset after the position, followed by up to five pairs of inputs, each with a threshold and an offset. The block then reads all thresholds and offsets from the inputs.</value>
+  </data>
+  <data name="SteppedStop.Plot.ru" xml:space="preserve">
+    <value>Если вы подключили только позицию, задайте начальный отступ и до семи ступеней в свойствах блока. Чтобы менять уровни на каждом баре, подключите после позиции начальный отступ и до пяти пар чисел «порог, отступ». Тогда блок берёт все пороги и отступы со входов.</value>
+  </data>
+  <data name="SteppedStop.UsePct.Name" xml:space="preserve">
+    <value>Use percentages</value>
+  </data>
+  <data name="SteppedStop.UsePct.Name.en" xml:space="preserve">
+    <value>Use percentages</value>
+  </data>
+  <data name="SteppedStop.UsePct.Name.ru" xml:space="preserve">
+    <value>В процентах</value>
+  </data>
+  <data name="SteppedStop.UsePct.Description" xml:space="preserve">
+    <value>Use percentages for profit thresholds and stop offsets. A value of 1 means 1%.</value>
+  </data>
+  <data name="SteppedStop.UsePct.Description.en" xml:space="preserve">
+    <value>Use percentages for profit thresholds and stop offsets. A value of 1 means 1%.</value>
+  </data>
+  <data name="SteppedStop.UsePct.Description.ru" xml:space="preserve">
+    <value>В этом режиме вы задаёте пороги прибыли и отступы в процентах. Значение 1 означает 1 %.</value>
+  </data>
+  <data name="SteppedStop.UsePct.Effect" xml:space="preserve">
+    <value>With this option off, the block compares profit before fees on the entire remaining position with each threshold. Enter offsets in price units.</value>
+  </data>
+  <data name="SteppedStop.UsePct.Effect.en" xml:space="preserve">
+    <value>With this option off, the block compares profit before fees on the entire remaining position with each threshold. Enter offsets in price units.</value>
+  </data>
+  <data name="SteppedStop.UsePct.Effect.ru" xml:space="preserve">
+    <value>Если режим выключен, блок сравнивает с порогами прибыль по всей оставшейся части позиции до вычета комиссий. Отступы задавайте в единицах цены.</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Name" xml:space="preserve">
+    <value>Initial offset</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Name.en" xml:space="preserve">
+    <value>Initial offset</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Name.ru" xml:space="preserve">
+    <value>Начальный отступ</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Description" xml:space="preserve">
+    <value>The block uses this offset from the first entry price until profit reaches the first threshold.</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Description.en" xml:space="preserve">
+    <value>The block uses this offset from the first entry price until profit reaches the first threshold.</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Description.ru" xml:space="preserve">
+    <value>Блок использует этот отступ от первой цены входа, пока прибыль не достигнет первого порога.</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Effect" xml:space="preserve">
+    <value>A negative offset gives a stop price below the entry price for a long position or above it for a short position.</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Effect.en" xml:space="preserve">
+    <value>A negative offset gives a stop price below the entry price for a long position or above it for a short position.</value>
+  </data>
+  <data name="SteppedStop.BaseStop.Effect.ru" xml:space="preserve">
+    <value>При отрицательном отступе расчётная цена стопа ниже цены входа для длинной позиции и выше для короткой.</value>
+  </data>
+  <data name="SteppedStop.Profit1.Name" xml:space="preserve">
+    <value>Threshold 1</value>
+  </data>
+  <data name="SteppedStop.Profit1.Name.en" xml:space="preserve">
+    <value>Threshold 1</value>
+  </data>
+  <data name="SteppedStop.Profit1.Name.ru" xml:space="preserve">
+    <value>Порог 1</value>
+  </data>
+  <data name="SteppedStop.Profit1.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 1. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit1.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 1. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit1.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 1 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit1.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit1.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit1.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop1.Name" xml:space="preserve">
+    <value>Offset 1</value>
+  </data>
+  <data name="SteppedStop.Stop1.Name.en" xml:space="preserve">
+    <value>Offset 1</value>
+  </data>
+  <data name="SteppedStop.Stop1.Name.ru" xml:space="preserve">
+    <value>Отступ 1</value>
+  </data>
+  <data name="SteppedStop.Stop1.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 1.</value>
+  </data>
+  <data name="SteppedStop.Stop1.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 1.</value>
+  </data>
+  <data name="SteppedStop.Stop1.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 1.</value>
+  </data>
+  <data name="SteppedStop.Stop1.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop1.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop1.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
+  <data name="SteppedStop.Profit2.Name" xml:space="preserve">
+    <value>Threshold 2</value>
+  </data>
+  <data name="SteppedStop.Profit2.Name.en" xml:space="preserve">
+    <value>Threshold 2</value>
+  </data>
+  <data name="SteppedStop.Profit2.Name.ru" xml:space="preserve">
+    <value>Порог 2</value>
+  </data>
+  <data name="SteppedStop.Profit2.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 2. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit2.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 2. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit2.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 2 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit2.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit2.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit2.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop2.Name" xml:space="preserve">
+    <value>Offset 2</value>
+  </data>
+  <data name="SteppedStop.Stop2.Name.en" xml:space="preserve">
+    <value>Offset 2</value>
+  </data>
+  <data name="SteppedStop.Stop2.Name.ru" xml:space="preserve">
+    <value>Отступ 2</value>
+  </data>
+  <data name="SteppedStop.Stop2.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 2.</value>
+  </data>
+  <data name="SteppedStop.Stop2.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 2.</value>
+  </data>
+  <data name="SteppedStop.Stop2.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 2.</value>
+  </data>
+  <data name="SteppedStop.Stop2.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop2.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop2.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
+  <data name="SteppedStop.Profit3.Name" xml:space="preserve">
+    <value>Threshold 3</value>
+  </data>
+  <data name="SteppedStop.Profit3.Name.en" xml:space="preserve">
+    <value>Threshold 3</value>
+  </data>
+  <data name="SteppedStop.Profit3.Name.ru" xml:space="preserve">
+    <value>Порог 3</value>
+  </data>
+  <data name="SteppedStop.Profit3.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 3. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit3.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 3. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit3.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 3 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit3.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit3.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit3.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop3.Name" xml:space="preserve">
+    <value>Offset 3</value>
+  </data>
+  <data name="SteppedStop.Stop3.Name.en" xml:space="preserve">
+    <value>Offset 3</value>
+  </data>
+  <data name="SteppedStop.Stop3.Name.ru" xml:space="preserve">
+    <value>Отступ 3</value>
+  </data>
+  <data name="SteppedStop.Stop3.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 3.</value>
+  </data>
+  <data name="SteppedStop.Stop3.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 3.</value>
+  </data>
+  <data name="SteppedStop.Stop3.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 3.</value>
+  </data>
+  <data name="SteppedStop.Stop3.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop3.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop3.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
+  <data name="SteppedStop.Profit4.Name" xml:space="preserve">
+    <value>Threshold 4</value>
+  </data>
+  <data name="SteppedStop.Profit4.Name.en" xml:space="preserve">
+    <value>Threshold 4</value>
+  </data>
+  <data name="SteppedStop.Profit4.Name.ru" xml:space="preserve">
+    <value>Порог 4</value>
+  </data>
+  <data name="SteppedStop.Profit4.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 4. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit4.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 4. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit4.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 4 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit4.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit4.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit4.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop4.Name" xml:space="preserve">
+    <value>Offset 4</value>
+  </data>
+  <data name="SteppedStop.Stop4.Name.en" xml:space="preserve">
+    <value>Offset 4</value>
+  </data>
+  <data name="SteppedStop.Stop4.Name.ru" xml:space="preserve">
+    <value>Отступ 4</value>
+  </data>
+  <data name="SteppedStop.Stop4.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 4.</value>
+  </data>
+  <data name="SteppedStop.Stop4.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 4.</value>
+  </data>
+  <data name="SteppedStop.Stop4.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 4.</value>
+  </data>
+  <data name="SteppedStop.Stop4.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop4.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop4.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
+  <data name="SteppedStop.Profit5.Name" xml:space="preserve">
+    <value>Threshold 5</value>
+  </data>
+  <data name="SteppedStop.Profit5.Name.en" xml:space="preserve">
+    <value>Threshold 5</value>
+  </data>
+  <data name="SteppedStop.Profit5.Name.ru" xml:space="preserve">
+    <value>Порог 5</value>
+  </data>
+  <data name="SteppedStop.Profit5.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 5. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit5.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 5. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit5.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 5 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit5.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit5.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit5.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop5.Name" xml:space="preserve">
+    <value>Offset 5</value>
+  </data>
+  <data name="SteppedStop.Stop5.Name.en" xml:space="preserve">
+    <value>Offset 5</value>
+  </data>
+  <data name="SteppedStop.Stop5.Name.ru" xml:space="preserve">
+    <value>Отступ 5</value>
+  </data>
+  <data name="SteppedStop.Stop5.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 5.</value>
+  </data>
+  <data name="SteppedStop.Stop5.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 5.</value>
+  </data>
+  <data name="SteppedStop.Stop5.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 5.</value>
+  </data>
+  <data name="SteppedStop.Stop5.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop5.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop5.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
+  <data name="SteppedStop.Profit6.Name" xml:space="preserve">
+    <value>Threshold 6</value>
+  </data>
+  <data name="SteppedStop.Profit6.Name.en" xml:space="preserve">
+    <value>Threshold 6</value>
+  </data>
+  <data name="SteppedStop.Profit6.Name.ru" xml:space="preserve">
+    <value>Порог 6</value>
+  </data>
+  <data name="SteppedStop.Profit6.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 6. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit6.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 6. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit6.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 6 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit6.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit6.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit6.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop6.Name" xml:space="preserve">
+    <value>Offset 6</value>
+  </data>
+  <data name="SteppedStop.Stop6.Name.en" xml:space="preserve">
+    <value>Offset 6</value>
+  </data>
+  <data name="SteppedStop.Stop6.Name.ru" xml:space="preserve">
+    <value>Отступ 6</value>
+  </data>
+  <data name="SteppedStop.Stop6.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 6.</value>
+  </data>
+  <data name="SteppedStop.Stop6.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 6.</value>
+  </data>
+  <data name="SteppedStop.Stop6.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 6.</value>
+  </data>
+  <data name="SteppedStop.Stop6.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop6.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop6.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
+  <data name="SteppedStop.Profit7.Name" xml:space="preserve">
+    <value>Threshold 7</value>
+  </data>
+  <data name="SteppedStop.Profit7.Name.en" xml:space="preserve">
+    <value>Threshold 7</value>
+  </data>
+  <data name="SteppedStop.Profit7.Name.ru" xml:space="preserve">
+    <value>Порог 7</value>
+  </data>
+  <data name="SteppedStop.Profit7.Description" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 7. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit7.Description.en" xml:space="preserve">
+    <value>Profit must reach or exceed the threshold for step 7. If thresholds are equal, the block uses the last qualifying step.</value>
+  </data>
+  <data name="SteppedStop.Profit7.Description.ru" xml:space="preserve">
+    <value>Прибыль должна достичь порога ступени 7 или превысить его. При равных порогах блок выбирает последнюю из достигнутых ступеней.</value>
+  </data>
+  <data name="SteppedStop.Profit7.Effect" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit7.Effect.en" xml:space="preserve">
+    <value>Each threshold must be at least as high as the previous one. A zero threshold disables this step and all subsequent steps.</value>
+  </data>
+  <data name="SteppedStop.Profit7.Effect.ru" xml:space="preserve">
+    <value>Каждый следующий порог должен быть не ниже предыдущего. Нулевой порог отключает эту и все последующие ступени.</value>
+  </data>
+  <data name="SteppedStop.Stop7.Name" xml:space="preserve">
+    <value>Offset 7</value>
+  </data>
+  <data name="SteppedStop.Stop7.Name.en" xml:space="preserve">
+    <value>Offset 7</value>
+  </data>
+  <data name="SteppedStop.Stop7.Name.ru" xml:space="preserve">
+    <value>Отступ 7</value>
+  </data>
+  <data name="SteppedStop.Stop7.Description" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 7.</value>
+  </data>
+  <data name="SteppedStop.Stop7.Description.en" xml:space="preserve">
+    <value>Sets the stop offset from the first entry price at step 7.</value>
+  </data>
+  <data name="SteppedStop.Stop7.Description.ru" xml:space="preserve">
+    <value>Задаёт отступ стопа от первой цены входа на ступени 7.</value>
+  </data>
+  <data name="SteppedStop.Stop7.Effect" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop7.Effect.en" xml:space="preserve">
+    <value>A zero offset gives a stop price equal to the entry price. A positive offset puts it above that price for a long position or below it for a short position. Offsets must not decrease from the initial offset through the last step.</value>
+  </data>
+  <data name="SteppedStop.Stop7.Effect.ru" xml:space="preserve">
+    <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
+  </data>
 </root>
