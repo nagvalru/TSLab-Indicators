@@ -41,8 +41,8 @@ public sealed class SlowStochastic : IStreamHandler
         return Calculate(source.HighPrices, source.LowPrices, source.ClosePrices, Kperiod, D);
     }
 
-    internal static IList<double> Calculate(IList<double> highs, IList<double> lows,
-        IList<double> closes, int period, bool signal)
+    internal static double[] Calculate(IList<double> highs, IList<double> lows,
+        IList<double> closes, int period, bool signal, bool fastK = false)
     {
         ArgumentOutOfRangeException.ThrowIfLessThan(period, 1);
         ArgumentOutOfRangeException.ThrowIfGreaterThan(period, 20);
@@ -83,6 +83,12 @@ public sealed class SlowStochastic : IStreamHandler
             double raw = width == 0 ? 50 : double.IsInfinity(width)
                 ? 100 * ((close * 0.5 - low * 0.5) / (high * 0.5 - low * 0.5))
                 : 100 * ((close - low) / width);
+            // The fast oscillator uses this same scale before either three-bar average.
+            if (fastK)
+            {
+                output[i] = raw;
+                continue;
+            }
             double slowK = first.Add(raw);
             output[i] = signal ? second.Add(slowK) : slowK;
         }
