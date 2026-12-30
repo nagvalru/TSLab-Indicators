@@ -226,6 +226,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Lag-Compensated Stochastic](Indicators/LagCompensatedStochastic/LagCompensatedStochastic.cs) tracks where the price closes within its recent range. The lag adjustment can push either line outside the 0–100 range.
 - [Ultimate Oscillator](Indicators/UltimateOscillator/UltimateOscillator.cs) measures where bars close within their ranges over three periods. To account for gaps, it includes the previous close in each bar’s range.
 - [Williams Accumulation/Distribution](Indicators/WilliamsAccumulationDistribution/WilliamsAccumulationDistribution.cs) helps you spot new price highs or lows that the indicator does not confirm. It accounts for price gaps and uses no volume data.
+- [Accelerator Oscillator](Indicators/WilliamsAC/WilliamsAC.cs) (AC) shows how far the Awesome Oscillator (AO) is above or below its simple moving average. If AC rises while the price falls, the decline may be slowing.
 - [Exponential Smoothing](Indicators/ExponentialAlphaSmoother/ExponentialAlphaSmoother.cs) lets you set the weight of the current input with Alpha. At the default of 0.30, each result after the first combines 30% of the current input with 70% of the previous result. A lower Alpha produces a smoother line.
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 

@@ -24315,4 +24315,130 @@
   <data name="WilliamsAccumulationDistribution.Smooth.Effect.ru" xml:space="preserve">
     <value>При значениях от 1 до 20 блок применяет к сумме скользящую среднюю JMA с фазой 100. Чтобы узнать, сколько свечей линия показывает исходную сумму без сглаживания, прибавьте к периоду 60. Отсчёт начинается с первой свечи истории и возобновляется с первой корректной свечи после ошибки в ценах. Например, при периоде 7 сглаживание начинается с 68-й свечи. Сглаженная линия может повернуть позже и меняться даже при равных ценах закрытия.</value>
   </data>
+  <data name="WilliamsAC.Name" xml:space="preserve">
+    <value>Accelerator Oscillator</value>
+  </data>
+  <data name="WilliamsAC.Name.en" xml:space="preserve">
+    <value>Accelerator Oscillator</value>
+  </data>
+  <data name="WilliamsAC.Name.ru" xml:space="preserve">
+    <value>Осциллятор ускорения Вильямса</value>
+  </data>
+  <data name="WilliamsAC.Description" xml:space="preserve">
+    <value>AC shows how far the Awesome Oscillator (AO) is above or below its simple moving average. If AC rises while the price falls, the decline may be slowing.</value>
+  </data>
+  <data name="WilliamsAC.Description.en" xml:space="preserve">
+    <value>AC shows how far the Awesome Oscillator (AO) is above or below its simple moving average. If AC rises while the price falls, the decline may be slowing.</value>
+  </data>
+  <data name="WilliamsAC.Description.ru" xml:space="preserve">
+    <value>Индикатор AC показывает, насколько осциллятор AO выше или ниже своей простой скользящей средней. Если цена снижается, а AC растёт, это может указывать на замедление падения.</value>
+  </data>
+  <data name="WilliamsAC.Formula" xml:space="preserve">
+    <value>For each bar, the block averages the high and low. It subtracts the slow simple moving average of these midpoints from the fast one to get AO. It then subtracts the simple moving average of AO from AO itself.</value>
+  </data>
+  <data name="WilliamsAC.Formula.en" xml:space="preserve">
+    <value>For each bar, the block averages the high and low. It subtracts the slow simple moving average of these midpoints from the fast one to get AO. It then subtracts the simple moving average of AO from AO itself.</value>
+  </data>
+  <data name="WilliamsAC.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи блок берёт полусумму максимума и минимума. Из быстрой простой скользящей средней этих цен вычитает медленную и получает AO. Затем из AO вычитает его простую скользящую среднюю.</value>
+  </data>
+  <data name="WilliamsAC.Meaning" xml:space="preserve">
+    <value>When AC is positive, AO is above its moving average. AO can still be negative, and the price may still be falling.</value>
+  </data>
+  <data name="WilliamsAC.Meaning.en" xml:space="preserve">
+    <value>When AC is positive, AO is above its moving average. AO can still be negative, and the price may still be falling.</value>
+  </data>
+  <data name="WilliamsAC.Meaning.ru" xml:space="preserve">
+    <value>Когда AC выше нуля, AO находится выше своей скользящей средней. При этом сам AO может оставаться ниже нуля, а цена может продолжать снижаться.</value>
+  </data>
+  <data name="WilliamsAC.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot AC below the candles. Compare two consecutive AC readings. For example, a rise from −3 to −1 leaves AC below zero. At the start of the series, the block uses the available bars. After a bar with an invalid high or low, the calculation restarts on the next valid bar.</value>
+  </data>
+  <data name="WilliamsAC.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot AC below the candles. Compare two consecutive AC readings. For example, a rise from −3 to −1 leaves AC below zero. At the start of the series, the block uses the available bars. After a bar with an invalid high or low, the calculation restarts on the next valid bar.</value>
+  </data>
+  <data name="WilliamsAC.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите AC под свечами. Сравните два соседних значения AC. Например, если AC вырос с −3 до −1, линия поднялась, но осталась ниже нуля. В начале истории блок использует доступные свечи. После свечи с некорректным максимумом или минимумом расчёт начинается заново со следующей корректной свечи.</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Description" xml:space="preserve">
+    <value>Number of bars in the fast moving average. The block uses the midpoint between the high and low of each bar. The default is 5 bars.</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Description.en" xml:space="preserve">
+    <value>Number of bars in the fast moving average. The block uses the midpoint between the high and low of each bar. The default is 5 bars.</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта быстрой скользящей средней. Для каждой свечи блок берёт полусумму максимума и минимума. По умолчанию период равен 5.</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Effect" xml:space="preserve">
+    <value>A shorter period makes this average respond faster to price changes.</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Effect.en" xml:space="preserve">
+    <value>A shorter period makes this average respond faster to price changes.</value>
+  </data>
+  <data name="WilliamsAC.PeriodFast.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем быстрее эта средняя реагирует на изменение цены.</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Description" xml:space="preserve">
+    <value>Number of bars in the slow moving average. The block uses the midpoint between the high and low of each bar. The default is 34 bars.</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Description.en" xml:space="preserve">
+    <value>Number of bars in the slow moving average. The block uses the midpoint between the high and low of each bar. The default is 34 bars.</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта медленной скользящей средней. Для каждой свечи блок берёт полусумму максимума и минимума. По умолчанию период равен 34.</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Effect" xml:space="preserve">
+    <value>When the fast and slow periods are equal, the moving averages coincide and both AO and AC are zero.</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Effect.en" xml:space="preserve">
+    <value>When the fast and slow periods are equal, the moving averages coincide and both AO and AC are zero.</value>
+  </data>
+  <data name="WilliamsAC.PeriodSlow.Effect.ru" xml:space="preserve">
+    <value>Если быстрый и медленный периоды равны, обе скользящие средние совпадают, поэтому AO и AC равны нулю.</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Name" xml:space="preserve">
+    <value>AO averaging period</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Name.en" xml:space="preserve">
+    <value>AO averaging period</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период средней AO</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Description" xml:space="preserve">
+    <value>Number of AO readings used to calculate the simple moving average of AO. The default is 5 readings.</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Description.en" xml:space="preserve">
+    <value>Number of AO readings used to calculate the simple moving average of AO. The default is 5 readings.</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Description.ru" xml:space="preserve">
+    <value>Число значений AO, по которым блок рассчитывает простую скользящую среднюю. По умолчанию блок берёт 5 значений.</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Effect" xml:space="preserve">
+    <value>With a period of 1, the moving average equals the current AO reading, so AC is zero.</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the moving average equals the current AO reading, so AC is zero.</value>
+  </data>
+  <data name="WilliamsAC.SmaPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 скользящая средняя равна текущему значению AO, поэтому AC равен нулю.</value>
+  </data>
 </root>
