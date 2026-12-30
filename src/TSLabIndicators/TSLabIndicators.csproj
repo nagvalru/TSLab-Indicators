@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.253.0.0</FileVersion>
-    <Version>1.253.0</Version>
+    <FileVersion>1.254.0.0</FileVersion>
+    <Version>1.254.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -237,6 +237,7 @@
     <Compile Include="..\..\Indicators\FixedStopLoss\FixedStopLoss.cs" />
     <Compile Include="..\..\Indicators\AtrDistanceStop\AtrDistanceStop.cs" />
     <Compile Include="..\..\Indicators\FixedPercentStop\FixedPercentStop.cs" />
+    <Compile Include="..\..\Indicators\AdaptiveAtrTrail\AdaptiveAtrTrail.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

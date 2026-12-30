@@ -26646,4 +26646,292 @@
   <data name="FixedPercentStop.StopLoss.Effect.ru" xml:space="preserve">
     <value>Укажите 0,2 для отступа 0,2 %. Если увеличить отступ до 0,4 %, расстояние до стопа при той же цене входа удвоится.</value>
   </data>
+  <data name="AdaptiveAtrTrail.Name" xml:space="preserve">
+    <value>Adaptive ATR Trailing Stop</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Name.en" xml:space="preserve">
+    <value>Adaptive ATR Trailing Stop</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Name.ru" xml:space="preserve">
+    <value>Следящий стоп по ATR</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Description" xml:space="preserve">
+    <value>Connect a position. The block calculates the initial stop as a percentage offset from the first entry price. Once the maximum unrealized profit since entry exceeds the threshold, the block uses the average true range (ATR) to calculate the offset from the selected reference price.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Description.en" xml:space="preserve">
+    <value>Connect a position. The block calculates the initial stop as a percentage offset from the first entry price. Once the maximum unrealized profit since entry exceeds the threshold, the block uses the average true range (ATR) to calculate the offset from the selected reference price.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Сначала блок рассчитывает цену стопа с отступом в процентах от цены первого входа. Когда наибольшая открытая прибыль с момента входа превысит порог, блок начнёт рассчитывать отступ от выбранной опорной цены по среднему истинному диапазону свечей (ATR).</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Formula" xml:space="preserve">
+    <value>For each bar, take the high, low and previous close. The largest of these prices minus the smallest gives the true range. The block multiplies the simple average of the ranges by the multiplier and subtracts it from the reference price for a long position or adds it for a short one.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Formula.en" xml:space="preserve">
+    <value>For each bar, take the high, low and previous close. The largest of these prices minus the smallest gives the true range. The block multiplies the simple average of the ranges by the multiplier and subtracts it from the reference price for a long position or adds it for a short one.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи блок берёт её максимум, минимум и предыдущее закрытие. Разность наибольшей и наименьшей из трёх цен даёт истинный диапазон. Блок умножает простое среднее этих диапазонов на множитель. Для длинной позиции он вычитает результат из опорной цены, для короткой прибавляет.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Meaning" xml:space="preserve">
+    <value>If the position has an active stop, the calculated level cannot fall below that stop for a long position or rise above it for a short position. Without an active stop, the line can move in either direction.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Meaning.en" xml:space="preserve">
+    <value>If the position has an active stop, the calculated level cannot fall below that stop for a long position or rise above it for a short position. Without an active stop, the line can move in either direction.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Meaning.ru" xml:space="preserve">
+    <value>Если у позиции есть действующий стоп, расчётный уровень не опустится ниже него для длинной позиции и не поднимется выше него для короткой. Без действующего стопа линия может двигаться в обе стороны.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Plot" xml:space="preserve">
+    <value>Connect the position to this block and to the stop exit block. Feed the result to the stop price input. Plot it on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Plot.en" xml:space="preserve">
+    <value>Connect the position to this block and to the stop exit block. Feed the result to the stop price input. Plot it on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.Plot.ru" xml:space="preserve">
+    <value>Соедините позицию с этим блоком и с блоком закрытия по стопу. Подайте рассчитанную цену на вход цены стопа. На графике выведите её на шкалу цены и скройте нули между сделками.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Name" xml:space="preserve">
+    <value>Initial stop, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Name.en" xml:space="preserve">
+    <value>Initial stop, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Name.ru" xml:space="preserve">
+    <value>Начальный стоп, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Description" xml:space="preserve">
+    <value>Distance from the first entry price before trailing starts.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price before trailing starts.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Description.ru" xml:space="preserve">
+    <value>Отступ от цены первого входа до включения следящего стопа.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Effect" xml:space="preserve">
+    <value>A setting of 0.5 puts the initial stop 0.5% away from entry.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Effect.en" xml:space="preserve">
+    <value>A setting of 0.5 puts the initial stop 0.5% away from entry.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopLoss.Effect.ru" xml:space="preserve">
+    <value>При значении 0,5 начальный стоп отстоит от цены входа на 0,5 %.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Name" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Name.en" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Name.ru" xml:space="preserve">
+    <value>Порог включения, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Description" xml:space="preserve">
+    <value>The block compares the largest unrealized profit since entry, expressed as a percentage, with this threshold.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Description.en" xml:space="preserve">
+    <value>The block compares the largest unrealized profit since entry, expressed as a percentage, with this threshold.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Description.ru" xml:space="preserve">
+    <value>Блок сравнивает с этим порогом наибольшую открытую прибыль с момента входа в процентах.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Effect" xml:space="preserve">
+    <value>The block switches to ATR only when the maximum profit exceeds the threshold. If the two are equal, it still uses the initial offset.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Effect.en" xml:space="preserve">
+    <value>The block switches to ATR only when the maximum profit exceeds the threshold. If the two are equal, it still uses the initial offset.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.TrailEnable.Effect.ru" xml:space="preserve">
+    <value>Блок переходит к расчёту по ATR, только когда наибольшая открытая прибыль превышает порог. При равенстве блок по-прежнему рассчитывает стоп от цены первого входа.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Description" xml:space="preserve">
+    <value>Number of bars used to average the true range.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to average the true range.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта среднего истинного диапазона.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Effect" xml:space="preserve">
+    <value>A longer period gives each bar less weight in the average. Until enough bars are available, the block averages only the true ranges it can calculate using a previous close.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Effect.en" xml:space="preserve">
+    <value>A longer period gives each bar less weight in the average. Until enough bars are available, the block averages only the true ranges it can calculate using a previous close.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес каждой свечи в среднем значении. В начале истории блок усредняет только те диапазоны, для которых уже известна цена закрытия предыдущей свечи.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Description" xml:space="preserve">
+    <value>Distance from the reference price to the stop in multiples of ATR.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Description.en" xml:space="preserve">
+    <value>Distance from the reference price to the stop in multiples of ATR.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Description.ru" xml:space="preserve">
+    <value>Расстояние от опорной цены до стопа в единицах ATR.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Effect" xml:space="preserve">
+    <value>A value of 2 places the calculated level two ATRs from the reference price. An existing stop limits how far the level can move back.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Effect.en" xml:space="preserve">
+    <value>A value of 2 places the calculated level two ATRs from the reference price. An existing stop limits how far the level can move back.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.ATRcoef.Effect.ru" xml:space="preserve">
+    <value>При значении 2 блок отступает от опорной цены на два ATR. Действующий стоп ограничивает обратное движение уровня.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Name" xml:space="preserve">
+    <value>Reference price</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Name.en" xml:space="preserve">
+    <value>Reference price</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Name.ru" xml:space="preserve">
+    <value>Опорная цена</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Description" xml:space="preserve">
+    <value>Price from which the block measures the trailing distance.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Description.en" xml:space="preserve">
+    <value>Price from which the block measures the trailing distance.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Description.ru" xml:space="preserve">
+    <value>Выбор цены, от которой блок отсчитывает расстояние после включения сопровождения.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Effect" xml:space="preserve">
+    <value>0 uses the high for a long position and the low for a short one. 1 uses the current close, 2 the high, 3 the low, and 4 the midpoint. The high and low are measured from entry.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Effect.en" xml:space="preserve">
+    <value>0 uses the high for a long position and the low for a short one. 1 uses the current close, 2 the high, 3 the low, and 4 the midpoint. The high and low are measured from entry.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.PriceType.Effect.ru" xml:space="preserve">
+    <value>0 — максимум для покупки и минимум для продажи, 1 — закрытие текущей свечи, 2 — максимум, 3 — минимум, 4 — середина между ними. Максимум и минимум берутся с момента входа.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Name" xml:space="preserve">
+    <value>Wide bar threshold, ATR</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Name.en" xml:space="preserve">
+    <value>Wide bar threshold, ATR</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Name.ru" xml:space="preserve">
+    <value>Порог широкой свечи, ATR</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Description" xml:space="preserve">
+    <value>A bar qualifies as wide only if its high minus its low exceeds this multiple of ATR. A threshold of zero disables the wide bar multiplier.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Description.en" xml:space="preserve">
+    <value>A bar qualifies as wide only if its high minus its low exceeds this multiple of ATR. A threshold of zero disables the wide bar multiplier.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Description.ru" xml:space="preserve">
+    <value>Блок считает свечу широкой, только если разность её максимума и минимума превышает заданное число ATR. При нулевом пороге блок всегда применяет обычный множитель.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Effect" xml:space="preserve">
+    <value>Set both the wide bar threshold and the wide bar multiplier above zero. For a long position, the wide bar must close above its open. For a short position, it must close below its open.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Effect.en" xml:space="preserve">
+    <value>Set both the wide bar threshold and the wide bar multiplier above zero. For a long position, the wide bar must close above its open. For a short position, it must close below its open.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.CoefBigBarToATR.Effect.ru" xml:space="preserve">
+    <value>Чтобы включить отдельный множитель, задайте для широкой свечи порог и множитель больше нуля. Для длинной позиции широкая свеча должна закрыться выше цены открытия, для короткой — ниже.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Name" xml:space="preserve">
+    <value>Wide bar multiplier</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Name.en" xml:space="preserve">
+    <value>Wide bar multiplier</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Name.ru" xml:space="preserve">
+    <value>Множитель для широкой свечи</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Description" xml:space="preserve">
+    <value>Replaces the regular ATR multiplier on a wide up bar for a long position or a wide down bar for a short one.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Description.en" xml:space="preserve">
+    <value>Replaces the regular ATR multiplier on a wide up bar for a long position or a wide down bar for a short one.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Description.ru" xml:space="preserve">
+    <value>Заменяет обычный множитель ATR на широкой растущей свече для покупки и на широкой падающей свече для продажи.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Effect" xml:space="preserve">
+    <value>Set both the wide bar threshold and the wide bar multiplier above zero. A smaller multiplier narrows the offset. If either setting is zero, the regular multiplier applies.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Effect.en" xml:space="preserve">
+    <value>Set both the wide bar threshold and the wide bar multiplier above zero. A smaller multiplier narrows the offset. If either setting is zero, the regular multiplier applies.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.FastModeATRcoef.Effect.ru" xml:space="preserve">
+    <value>Задайте положительные значения порога и множителя для широкой свечи. Чем меньше множитель, тем меньше отступ. Если хотя бы одна из этих настроек равна нулю, действует обычный множитель.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Name" xml:space="preserve">
+    <value>Bars with an unchanged stop</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Name.en" xml:space="preserve">
+    <value>Bars with an unchanged stop</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Name.ru" xml:space="preserve">
+    <value>Свечей без изменения стопа</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Description" xml:space="preserve">
+    <value>Number of consecutive bars with the same active stop required for an extra adjustment.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Description.en" xml:space="preserve">
+    <value>Number of consecutive bars with the same active stop required for an extra adjustment.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Description.ru" xml:space="preserve">
+    <value>Сколько свечей подряд один и тот же стоп должен действовать для дополнительного переноса.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Effect" xml:space="preserve">
+    <value>With a setting of 3, the block compares the active stops on the current bar and the two preceding bars after entry. Zero disables the extra adjustment.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Effect.en" xml:space="preserve">
+    <value>With a setting of 3, the block compares the active stops on the current bar and the two preceding bars after entry. Zero disables the extra adjustment.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.BarsForStopStep.Effect.ru" xml:space="preserve">
+    <value>При значении 3 блок сравнивает стопы, которые действовали на текущей и двух предыдущих свечах. Все три свечи должны идти после свечи входа. Ноль отключает дополнительный перенос.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Name" xml:space="preserve">
+    <value>Stop adjustment, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Name.en" xml:space="preserve">
+    <value>Stop adjustment, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Name.ru" xml:space="preserve">
+    <value>Шаг переноса, %</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Description" xml:space="preserve">
+    <value>The block calculates the adjustment as a percentage of the level it obtains after accounting for the active stop.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Description.en" xml:space="preserve">
+    <value>The block calculates the adjustment as a percentage of the level it obtains after accounting for the active stop.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает шаг в процентах от уровня, который получил после сравнения с действующим стопом.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Effect" xml:space="preserve">
+    <value>If the active stop stays the same for the specified number of bars, the block raises the calculated level for a long position or lowers it for a short position. Zero disables the adjustment.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Effect.en" xml:space="preserve">
+    <value>If the active stop stays the same for the specified number of bars, the block raises the calculated level for a long position or lowers it for a short position. Zero disables the adjustment.</value>
+  </data>
+  <data name="AdaptiveAtrTrail.StopStep.Effect.ru" xml:space="preserve">
+    <value>Если действующий стоп не менялся заданное число свечей подряд, блок повышает расчётный уровень для длинной позиции и понижает для короткой. Ноль отключает дополнительный перенос.</value>
+  </data>
 </root>
