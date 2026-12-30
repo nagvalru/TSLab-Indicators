@@ -24441,4 +24441,157 @@
   <data name="WilliamsAC.SmaPeriod.Effect.ru" xml:space="preserve">
     <value>При периоде 1 скользящая средняя равна текущему значению AO, поэтому AC равен нулю.</value>
   </data>
+  <data name="WilliamsPercentR.Name" xml:space="preserve">
+    <value>Williams Percent Range (%R)</value>
+  </data>
+  <data name="WilliamsPercentR.Name.en" xml:space="preserve">
+    <value>Williams Percent Range (%R)</value>
+  </data>
+  <data name="WilliamsPercentR.Name.ru" xml:space="preserve">
+    <value>Процентный диапазон Вильямса (%R)</value>
+  </data>
+  <data name="WilliamsPercentR.Description" xml:space="preserve">
+    <value>Shows where the candle closed relative to the highest high and lowest low over the selected period. Without smoothing, zero marks the high and −100 marks the low.</value>
+  </data>
+  <data name="WilliamsPercentR.Description.en" xml:space="preserve">
+    <value>Shows where the candle closed relative to the highest high and lowest low over the selected period. Without smoothing, zero marks the high and −100 marks the low.</value>
+  </data>
+  <data name="WilliamsPercentR.Description.ru" xml:space="preserve">
+    <value>Показывает, где закрылась свеча относительно максимума и минимума за выбранный период. Без сглаживания ноль соответствует максимуму, −100 — минимуму.</value>
+  </data>
+  <data name="WilliamsPercentR.Formula" xml:space="preserve">
+    <value>The block subtracts the highest high from the close, divides by the high–low range, then multiplies by 100. Until the full period is available, it uses all available candles. If the range is zero, the block sets %R to −50 before smoothing the result.</value>
+  </data>
+  <data name="WilliamsPercentR.Formula.en" xml:space="preserve">
+    <value>The block subtracts the highest high from the close, divides by the high–low range, then multiplies by 100. Until the full period is available, it uses all available candles. If the range is zero, the block sets %R to −50 before smoothing the result.</value>
+  </data>
+  <data name="WilliamsPercentR.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает из цены закрытия максимум за период, делит результат на разность между максимумом и минимумом и умножает на 100. Пока для полного периода не хватает свечей, блок учитывает все доступные свечи. Если максимум и минимум совпадают, блок берёт −50 до сглаживания %R.</value>
+  </data>
+  <data name="WilliamsPercentR.Meaning" xml:space="preserve">
+    <value>Without smoothing, a reading above −50 places the close in the upper half of the range. When a previous high drops out of the calculation, the top of the range can fall enough for %R to rise even on a lower close.</value>
+  </data>
+  <data name="WilliamsPercentR.Meaning.en" xml:space="preserve">
+    <value>Without smoothing, a reading above −50 places the close in the upper half of the range. When a previous high drops out of the calculation, the top of the range can fall enough for %R to rise even on a lower close.</value>
+  </data>
+  <data name="WilliamsPercentR.Meaning.ru" xml:space="preserve">
+    <value>Без сглаживания значение выше −50 означает, что свеча закрылась в верхней половине диапазона. Когда свеча с прежним максимумом выходит из расчёта, верхняя граница может опуститься настолько, что %R вырастет даже при снижении цены закрытия.</value>
+  </data>
+  <data name="WilliamsPercentR.Plot" xml:space="preserve">
+    <value>Connect a security and plot %R below the candles. You can apply the Jurik Moving Average (JMA) to the close, to %R, or to both. Either filter can push %R above 0 or below −100.</value>
+  </data>
+  <data name="WilliamsPercentR.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot %R below the candles. You can apply the Jurik Moving Average (JMA) to the close, to %R, or to both. Either filter can push %R above 0 or below −100.</value>
+  </data>
+  <data name="WilliamsPercentR.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите %R под свечами. С помощью скользящей средней Юрика (JMA) можно сгладить цену закрытия, значения %R или оба ряда. При любом из этих вариантов %R может подняться выше 0 или опуститься ниже −100.</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Name" xml:space="preserve">
+    <value>%R period</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Name.en" xml:space="preserve">
+    <value>%R period</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Name.ru" xml:space="preserve">
+    <value>Период %R</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Description" xml:space="preserve">
+    <value>Number of candles used to find the highest high and lowest low. The default is 14, including the current candle.</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Description.en" xml:space="preserve">
+    <value>Number of candles used to find the highest high and lowest low. The default is 14, including the current candle.</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей, по которым блок определяет максимум и минимум. По умолчанию блок учитывает последние 14 свечей, включая текущую.</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Effect" xml:space="preserve">
+    <value>A shorter period makes earlier highs and lows drop out of the calculation sooner.</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period makes earlier highs and lows drop out of the calculation sooner.</value>
+  </data>
+  <data name="WilliamsPercentR.WPRPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше блок перестаёт учитывать прежние максимумы и минимумы.</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Name" xml:space="preserve">
+    <value>Close smoothing</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Name.en" xml:space="preserve">
+    <value>Close smoothing</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание цены</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Description" xml:space="preserve">
+    <value>JMA period for closing prices. A period of 0 turns off price smoothing. The phase is fixed at +100.</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Description.en" xml:space="preserve">
+    <value>JMA period for closing prices. A period of 0 turns off price smoothing. The phase is fixed at +100.</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Description.ru" xml:space="preserve">
+    <value>Период JMA для цен закрытия. При периоде 0 блок берёт цены закрытия без сглаживания. Фаза всегда равна +100.</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Effect" xml:space="preserve">
+    <value>This filter smooths only closing prices. The highs and lows stay the same. For a period of N, JMA leaves the first N + 60 closing prices unchanged.</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Effect.en" xml:space="preserve">
+    <value>This filter smooths only closing prices. The highs and lows stay the same. For a period of N, JMA leaves the first N + 60 closing prices unchanged.</value>
+  </data>
+  <data name="WilliamsPercentR.preSmooth.Effect.ru" xml:space="preserve">
+    <value>Этот фильтр сглаживает цены закрытия и сохраняет исходные максимумы и минимумы свечей. При периоде сглаживания N фильтр JMA оставляет первые N + 60 цен закрытия без изменений.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Name" xml:space="preserve">
+    <value>%R smoothing</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Name.en" xml:space="preserve">
+    <value>%R smoothing</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание %R</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Description" xml:space="preserve">
+    <value>JMA period for the calculated %R readings. Zero disables this smoothing.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Description.en" xml:space="preserve">
+    <value>JMA period for the calculated %R readings. Zero disables this smoothing.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Description.ru" xml:space="preserve">
+    <value>Период JMA для рассчитанных значений %R. Ноль отключает это сглаживание.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Effect" xml:space="preserve">
+    <value>For a smoothing period of N, JMA leaves the first N + 60 values of %R unchanged. After that, the smoothed line may cross a level on a different candle.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Effect.en" xml:space="preserve">
+    <value>For a smoothing period of N, JMA leaves the first N + 60 values of %R unchanged. After that, the smoothed line may cross a level on a different candle.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmooth.Effect.ru" xml:space="preserve">
+    <value>При периоде сглаживания N фильтр JMA оставляет первые N + 60 значений %R без изменений. Дальше исходная и сглаженная линии могут пересечь один и тот же уровень на разных свечах.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Name" xml:space="preserve">
+    <value>%R smoothing phase</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Name.en" xml:space="preserve">
+    <value>%R smoothing phase</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Name.ru" xml:space="preserve">
+    <value>Фаза сглаживания %R</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Description" xml:space="preserve">
+    <value>JMA phase for the %R line, from −100 to +100. The default is 0. This setting applies only when %R smoothing is on.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Description.en" xml:space="preserve">
+    <value>JMA phase for the %R line, from −100 to +100. The default is 0. This setting applies only when %R smoothing is on.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Description.ru" xml:space="preserve">
+    <value>Фаза JMA для линии %R от −100 до +100. По умолчанию равна 0. Влияет на результат, только если включено сглаживание %R.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Effect" xml:space="preserve">
+    <value>A higher phase makes the smoothed line respond more strongly to recent moves in %R.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Effect.en" xml:space="preserve">
+    <value>A higher phase makes the smoothed line respond more strongly to recent moves in %R.</value>
+  </data>
+  <data name="WilliamsPercentR.postSmoothPhase.Effect.ru" xml:space="preserve">
+    <value>Чем выше фаза, тем сильнее сглаженная линия реагирует на недавнее движение %R.</value>
+  </data>
 </root>
