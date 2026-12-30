@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.239.0.0</FileVersion>
-    <Version>1.239.0</Version>
+    <FileVersion>1.240.0.0</FileVersion>
+    <Version>1.240.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -223,6 +223,7 @@
     <Compile Include="..\..\Indicators\WilliamsAC\WilliamsAC.cs" />
     <Compile Include="..\..\Indicators\WilliamsPercentR\WilliamsPercentR.cs" />
     <Compile Include="..\..\Indicators\WilliamsPercentRZones\WilliamsPercentRZones.cs" />
+    <Compile Include="..\..\Indicators\WilliamsZoneTrade\WilliamsZoneTrade.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

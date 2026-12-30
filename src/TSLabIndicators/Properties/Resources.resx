@@ -24720,4 +24720,130 @@
   <data name="WilliamsPercentRZones.n2.Effect.ru" xml:space="preserve">
     <value>Чем меньше n2, тем шире нижняя зона. Если округлённое число больше n2 и одновременно меньше n1, блок выдаёт −1.</value>
   </data>
+  <data name="WilliamsZoneTrade.Name" xml:space="preserve">
+    <value>Williams AO and AC Zones</value>
+  </data>
+  <data name="WilliamsZoneTrade.Name.en" xml:space="preserve">
+    <value>Williams AO and AC Zones</value>
+  </data>
+  <data name="WilliamsZoneTrade.Name.ru" xml:space="preserve">
+    <value>Зоны Вильямса по AO и AC</value>
+  </data>
+  <data name="WilliamsZoneTrade.Description" xml:space="preserve">
+    <value>Shows whether the last changes in the two Williams oscillators were in the same direction. AO measures price momentum, and AC tracks changes in momentum. If an oscillator is unchanged from the previous candle, the block keeps its last direction.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Description.en" xml:space="preserve">
+    <value>Shows whether the last changes in the two Williams oscillators were in the same direction. AO measures price momentum, and AC tracks changes in momentum. If an oscillator is unchanged from the previous candle, the block keeps its last direction.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Description.ru" xml:space="preserve">
+    <value>Показывает, совпадают ли направления последних изменений двух осцилляторов Вильямса. AO отражает ценовой импульс, а AC показывает, как меняется этот импульс. Если значение осциллятора осталось таким же, как на предыдущей свече, блок сохраняет его последнее направление.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Formula" xml:space="preserve">
+    <value>For each candle, the block averages the high and low. AO is the difference between the simple moving averages of these midpoints over Period1 and Period2 candles. AC equals AO minus its five-candle average.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Formula.en" xml:space="preserve">
+    <value>For each candle, the block averages the high and low. AO is the difference between the simple moving averages of these midpoints over Period1 and Period2 candles. AC equals AO minus its five-candle average.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Formula.ru" xml:space="preserve">
+    <value>Для каждой свечи блок берёт полусумму максимума и минимума. AO равен разности простых скользящих средних этих цен за Period1 и Period2 свечей. Чтобы получить AC, блок вычитает из AO его среднее за пять свечей.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Meaning" xml:space="preserve">
+    <value>The block returns +1 if both oscillators last moved up and −1 if both last moved down. It returns 0 on the first candle, when the directions differ, or when either oscillator has yet to change.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Meaning.en" xml:space="preserve">
+    <value>The block returns +1 if both oscillators last moved up and −1 if both last moved down. It returns 0 on the first candle, when the directions differ, or when either oscillator has yet to change.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Meaning.ru" xml:space="preserve">
+    <value>Если оба осциллятора направлены вверх, блок выдаёт +1. Если оба направлены вниз, блок выдаёт −1. На первой свече результат равен 0. Блок также выдаёт 0, если направления различаются или хотя бы один осциллятор ещё ни разу не изменился.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Plot" xml:space="preserve">
+    <value>Connect a security. With Chart = 1, the block adds a separate pane and colors the candles green for +1, red for −1, and gray for 0. Even a green candle can close below the previous close. With Chart = 0, the block returns the same values without adding a pane.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Plot.en" xml:space="preserve">
+    <value>Connect a security. With Chart = 1, the block adds a separate pane and colors the candles green for +1, red for −1, and gray for 0. Even a green candle can close below the previous close. With Chart = 0, the block returns the same values without adding a pane.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент. При Chart = 1 блок добавляет отдельную панель и окрашивает свечи в зелёный цвет при +1, в красный при −1 и в серый при 0. Даже зелёная свеча может закрыться ниже цены закрытия предыдущей свечи. При Chart = 0 блок выдаёт те же значения без отдельной панели.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Name" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Name.en" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Name.ru" xml:space="preserve">
+    <value>Первый период</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Description" xml:space="preserve">
+    <value>Number of candles in the first moving average used to calculate AO.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Description.en" xml:space="preserve">
+    <value>Number of candles in the first moving average used to calculate AO.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Description.ru" xml:space="preserve">
+    <value>Число свечей для первой скользящей средней в расчёте AO.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Effect" xml:space="preserve">
+    <value>With equal periods, the averages coincide and the result is 0.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Effect.en" xml:space="preserve">
+    <value>With equal periods, the averages coincide and the result is 0.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period1.Effect.ru" xml:space="preserve">
+    <value>При одинаковых периодах обе средние совпадают, поэтому результат равен 0.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Name" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Name.en" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Name.ru" xml:space="preserve">
+    <value>Второй период</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Description" xml:space="preserve">
+    <value>Number of candles in the second moving average. To calculate AO, the block subtracts the second moving average from the first.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Description.en" xml:space="preserve">
+    <value>Number of candles in the second moving average. To calculate AO, the block subtracts the second moving average from the first.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Description.ru" xml:space="preserve">
+    <value>Число свечей для второй скользящей средней. Чтобы получить AO, блок вычитает значение второй скользящей средней из значения первой.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Effect" xml:space="preserve">
+    <value>Swapping the periods swaps +1 and −1 and leaves 0 unchanged.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Effect.en" xml:space="preserve">
+    <value>Swapping the periods swaps +1 and −1 and leaves 0 unchanged.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Period2.Effect.ru" xml:space="preserve">
+    <value>Если поменять периоды местами, +1 и −1 поменяются местами, а 0 сохранится.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Name" xml:space="preserve">
+    <value>Show zones</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Name.en" xml:space="preserve">
+    <value>Show zones</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Name.ru" xml:space="preserve">
+    <value>Показывать зоны</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Description" xml:space="preserve">
+    <value>Set to 1 to add a pane with candles colored by zone. Set to 0 to omit the pane.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Description.en" xml:space="preserve">
+    <value>Set to 1 to add a pane with candles colored by zone. Set to 0 to omit the pane.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Description.ru" xml:space="preserve">
+    <value>При 1 блок добавляет панель с окрашенными свечами. При 0 отдельной панели нет.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Effect" xml:space="preserve">
+    <value>This setting does not affect the numeric output.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Effect.en" xml:space="preserve">
+    <value>This setting does not affect the numeric output.</value>
+  </data>
+  <data name="WilliamsZoneTrade.Chart.Effect.ru" xml:space="preserve">
+    <value>Настройка не влияет на числовой результат.</value>
+  </data>
 </root>
