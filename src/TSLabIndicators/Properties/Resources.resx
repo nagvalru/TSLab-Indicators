@@ -22740,4 +22740,103 @@
   <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше вес нового значения в обеих скользящих средних. При этом могут измениться минимум и максимум первой средней, от которых зависит второй расчёт стохастика.</value>
   </data>
+  <data name="SlowStochastic.Name" xml:space="preserve">
+    <value>Slow Stochastic</value>
+  </data>
+  <data name="SlowStochastic.Name.en" xml:space="preserve">
+    <value>Slow Stochastic</value>
+  </data>
+  <data name="SlowStochastic.Name.ru" xml:space="preserve">
+    <value>Медленный стохастик</value>
+  </data>
+  <data name="SlowStochastic.Description" xml:space="preserve">
+    <value>Shows where candles close within the high–low range of the selected period. The block plots one of two lines on a scale from 0 to 100. The main line (%K) responds faster to price changes, while the signal line (%D) is smoother.</value>
+  </data>
+  <data name="SlowStochastic.Description.en" xml:space="preserve">
+    <value>Shows where candles close within the high–low range of the selected period. The block plots one of two lines on a scale from 0 to 100. The main line (%K) responds faster to price changes, while the signal line (%D) is smoother.</value>
+  </data>
+  <data name="SlowStochastic.Description.ru" xml:space="preserve">
+    <value>Показывает, где закрываются свечи относительно минимума и максимума за выбранный период. Блок выводит одну из двух линий по шкале от 0 до 100. Основная линия %K быстрее реагирует на цену, сигнальная линия %D меняется плавнее.</value>
+  </data>
+  <data name="SlowStochastic.Formula" xml:space="preserve">
+    <value>For each candle, the block places the close on a scale from 0 at the period low to 100 at the period high. If the high and low are equal, it uses 50. The main line (%K) averages the last three readings on this scale. The signal line (%D) averages the last three %K values. At the start of the chart, the block uses only the available candles.</value>
+  </data>
+  <data name="SlowStochastic.Formula.en" xml:space="preserve">
+    <value>For each candle, the block places the close on a scale from 0 at the period low to 100 at the period high. If the high and low are equal, it uses 50. The main line (%K) averages the last three readings on this scale. The signal line (%D) averages the last three %K values. At the start of the chart, the block uses only the available candles.</value>
+  </data>
+  <data name="SlowStochastic.Formula.ru" xml:space="preserve">
+    <value>На каждой свече блок определяет положение цены закрытия на шкале от 0 до 100. Ноль соответствует минимуму за выбранный период, 100 — максимуму. Если они совпадают, блок использует 50. Для %K блок усредняет три последних значения на этой шкале, а для %D — три последних значения %K. В начале истории в расчёт входят только доступные свечи.</value>
+  </data>
+  <data name="SlowStochastic.Meaning" xml:space="preserve">
+    <value>A crossover from below puts %K above its three-bar average (%D). This can happen near the bottom of the range even while the price continues to fall.</value>
+  </data>
+  <data name="SlowStochastic.Meaning.en" xml:space="preserve">
+    <value>A crossover from below puts %K above its three-bar average (%D). This can happen near the bottom of the range even while the price continues to fall.</value>
+  </data>
+  <data name="SlowStochastic.Meaning.ru" xml:space="preserve">
+    <value>Когда %K пересекает %D снизу вверх, текущее значение %K становится выше своего среднего за три свечи. Такое пересечение возможно и у нижней границы диапазона, пока цена продолжает снижаться.</value>
+  </data>
+  <data name="SlowStochastic.Plot" xml:space="preserve">
+    <value>Connect the same instrument to two copies of the block. Set the same period for both and turn on “%D line” only for the second copy. Plot both lines in the same pane below the price chart.</value>
+  </data>
+  <data name="SlowStochastic.Plot.en" xml:space="preserve">
+    <value>Connect the same instrument to two copies of the block. Set the same period for both and turn on “%D line” only for the second copy. Plot both lines in the same pane below the price chart.</value>
+  </data>
+  <data name="SlowStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите один и тот же инструмент к двум экземплярам блока. Задайте одинаковый период и включите параметр «Линия %D» только у второго блока. Выведите обе линии на общую панель под графиком цены.</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Description" xml:space="preserve">
+    <value>Number of candles used to find the high and low, including the current candle.</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Description.en" xml:space="preserve">
+    <value>Number of candles used to find the high and low, including the current candle.</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Description.ru" xml:space="preserve">
+    <value>Число свечей для поиска максимума и минимума цены, включая текущую свечу.</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can affect both lines for longer. A period of 1 uses each candle’s own range.</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can affect both lines for longer. A period of 1 uses each candle’s own range.</value>
+  </data>
+  <data name="SlowStochastic.Kperiod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние максимумы и минимумы могут влиять на обе линии. При периоде 1 блок берёт диапазон каждой свечи отдельно.</value>
+  </data>
+  <data name="SlowStochastic.D.Name" xml:space="preserve">
+    <value>%D line</value>
+  </data>
+  <data name="SlowStochastic.D.Name.en" xml:space="preserve">
+    <value>%D line</value>
+  </data>
+  <data name="SlowStochastic.D.Name.ru" xml:space="preserve">
+    <value>Линия %D</value>
+  </data>
+  <data name="SlowStochastic.D.Description" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="SlowStochastic.D.Description.en" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="SlowStochastic.D.Description.ru" xml:space="preserve">
+    <value>Выбирает линию, которую выводит блок.</value>
+  </data>
+  <data name="SlowStochastic.D.Effect" xml:space="preserve">
+    <value>When off, the block returns the main line (%K). When on, it returns the signal line (%D), the average of the last three %K values.</value>
+  </data>
+  <data name="SlowStochastic.D.Effect.en" xml:space="preserve">
+    <value>When off, the block returns the main line (%K). When on, it returns the signal line (%D), the average of the last three %K values.</value>
+  </data>
+  <data name="SlowStochastic.D.Effect.ru" xml:space="preserve">
+    <value>Выключено — основная линия %K. Включено — сигнальная линия %D, среднее трёх последних значений %K.</value>
+  </data>
 </root>
