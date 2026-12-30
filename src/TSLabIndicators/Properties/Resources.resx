@@ -22416,4 +22416,130 @@
   <data name="EMAInverseFisherRSI.MA_Period.Effect.ru" xml:space="preserve">
     <value>При увеличении периода линия обычно позже пересекает ноль после разворота цены.</value>
   </data>
+  <data name="DoubleSmoothedStochastic.Name" xml:space="preserve">
+    <value>Double Smoothed Stochastic</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Name.en" xml:space="preserve">
+    <value>Double Smoothed Stochastic</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Name.ru" xml:space="preserve">
+    <value>Стохастик с двойным сглаживанием</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Description" xml:space="preserve">
+    <value>Shows whether prices tend to close near the top or bottom of the recent trading range. Readings near 100 indicate closes near the top, and readings near zero indicate closes near the bottom.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Description.en" xml:space="preserve">
+    <value>Shows whether prices tend to close near the top or bottom of the recent trading range. Readings near 100 indicate closes near the top, and readings near zero indicate closes near the bottom.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Description.ru" xml:space="preserve">
+    <value>Показывает, к какой границе недавнего диапазона тяготеют цены закрытия. Значения ближе к 100 соответствуют закрытиям у верхней границы, ближе к нулю — у нижней.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Formula" xml:space="preserve">
+    <value>On each bar, the indicator finds the highest high and lowest low over the selected period, including the current bar. It applies two successive exponential moving averages (EMAs) separately to the distance from the lowest low to the close and to the width of the range. It then divides the smoothed distance by the smoothed range width and multiplies by 100. The output is 50 until the first nonzero range.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator finds the highest high and lowest low over the selected period, including the current bar. It applies two successive exponential moving averages (EMAs) separately to the distance from the lowest low to the close and to the width of the range. It then divides the smoothed distance by the smoothed range width and multiplies by 100. The output is 50 until the first nonzero range.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор находит максимум и минимум за заданное число баров, включая текущий. Он отдельно сглаживает расстояние от минимума до цены закрытия и ширину диапазона между максимумом и минимумом. Для каждой величины он дважды подряд вычисляет экспоненциальную скользящую среднюю (EMA). Затем делит сглаженное расстояние на сглаженную ширину диапазона и умножает результат на 100. До первого бара, на котором ширина диапазона больше нуля, индикатор показывает 50.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Meaning" xml:space="preserve">
+    <value>All else being equal, a close within a wider range carries more weight. If a sharp drop widens the range and the bar closes near the low of that range, the line can stay below 50 even as the price rebounds.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Meaning.en" xml:space="preserve">
+    <value>All else being equal, a close within a wider range carries more weight. If a sharp drop widens the range and the bar closes near the low of that range, the line can stay below 50 even as the price rebounds.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Meaning.ru" xml:space="preserve">
+    <value>При прочих равных закрытие в широком диапазоне влияет на результат сильнее, чем в узком. Если при резком падении диапазон расширился и цена закрылась у минимума, линия может оставаться ниже 50 даже после отскока цены.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Plot" xml:space="preserve">
+    <value>Connect an instrument and plot the line in a separate chart pane. To compare it with StochK, use the same lookback period for both indicators.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Plot.en" xml:space="preserve">
+    <value>Connect an instrument and plot the line in a separate chart pane. To compare it with StochK, use the same lookback period for both indicators.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите линию на отдельную панель графика. Для сравнения добавьте StochK с тем же периодом поиска максимума и минимума.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Description" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low, including the current bar.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the highest high and lowest low, including the current bar.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для поиска максимума и минимума, включая текущий бар.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can define the range for longer.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can define the range for longer.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прошлые максимумы и минимумы могут влиять на границы диапазона.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Name" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Name.en" xml:space="preserve">
+    <value>First EMA period</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Name.ru" xml:space="preserve">
+    <value>Период первой EMA</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Description" xml:space="preserve">
+    <value>Period of the first EMA applied separately to the distance from the lowest low to the close and to the width of the range.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Description.en" xml:space="preserve">
+    <value>Period of the first EMA applied separately to the distance from the lowest low to the close and to the width of the range.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Description.ru" xml:space="preserve">
+    <value>Период первой EMA для двух величин — расстояния от минимума до цены закрытия и ширины диапазона.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Effect" xml:space="preserve">
+    <value>A longer period gives the latest bar less weight in the first EMA.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest bar less weight in the first EMA.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period2.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес нового бара в первой EMA.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Name" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Name.en" xml:space="preserve">
+    <value>Second EMA period</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Name.ru" xml:space="preserve">
+    <value>Период второй EMA</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Description" xml:space="preserve">
+    <value>Period of the second EMA applied to both series before division.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Description.en" xml:space="preserve">
+    <value>Period of the second EMA applied to both series before division.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Description.ru" xml:space="preserve">
+    <value>Период повторного сглаживания обеих величин перед делением.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Effect" xml:space="preserve">
+    <value>A longer period usually delays the response to a price reversal.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Effect.en" xml:space="preserve">
+    <value>A longer period usually delays the response to a price reversal.</value>
+  </data>
+  <data name="DoubleSmoothedStochastic.Period1.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода линия обычно позже реагирует на разворот цены.</value>
+  </data>
 </root>
