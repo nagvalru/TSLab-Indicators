@@ -26151,4 +26151,130 @@
   <data name="ProtectedBreakEvenPercent.StopLoss.Effect.ru" xml:space="preserve">
     <value>При цене входа 50 000 и расстоянии 0,20 % начальный стоп для покупки равен 49 900, для продажи — 50 100. После переноса этот параметр не определяет цену стопа.</value>
   </data>
+  <data name="TimedStopLoss.Name" xml:space="preserve">
+    <value>Two-Stage Stop by Bar Count</value>
+  </data>
+  <data name="TimedStopLoss.Name.en" xml:space="preserve">
+    <value>Two-Stage Stop by Bar Count</value>
+  </data>
+  <data name="TimedStopLoss.Name.ru" xml:space="preserve">
+    <value>Стоп по числу баров</value>
+  </data>
+  <data name="TimedStopLoss.Description" xml:space="preserve">
+    <value>Connect a position and specify two stop distances in price units. The block measures both from the first entry price. After the specified number of bars, it switches to the second distance. The new stop level can be closer to or farther from the entry price.</value>
+  </data>
+  <data name="TimedStopLoss.Description.en" xml:space="preserve">
+    <value>Connect a position and specify two stop distances in price units. The block measures both from the first entry price. After the specified number of bars, it switches to the second distance. The new stop level can be closer to or farther from the entry price.</value>
+  </data>
+  <data name="TimedStopLoss.Description.ru" xml:space="preserve">
+    <value>Подключите позицию и задайте два расстояния до стопа в единицах цены. Оба расстояния блок отсчитывает от цены первого входа. Когда пройдёт заданное число баров, блок перейдёт ко второму расстоянию. Новый уровень стопа может быть ближе к цене входа или дальше от неё.</value>
+  </data>
+  <data name="TimedStopLoss.Formula" xml:space="preserve">
+    <value>For a long position, the block subtracts the distance from the first entry price. For a short position, it adds the distance to that price. The entry bar is bar 0. With a waiting period of 5 bars, the block uses the first distance on bars 0 through 5 and the second distance starting on bar 6.</value>
+  </data>
+  <data name="TimedStopLoss.Formula.en" xml:space="preserve">
+    <value>For a long position, the block subtracts the distance from the first entry price. For a short position, it adds the distance to that price. The entry bar is bar 0. With a waiting period of 5 bars, the block uses the first distance on bars 0 through 5 and the second distance starting on bar 6.</value>
+  </data>
+  <data name="TimedStopLoss.Formula.ru" xml:space="preserve">
+    <value>Для длинной позиции блок вычитает расстояние из цены первого входа, а для короткой прибавляет его к этой цене. Бар входа считается нулевым. Если задать срок в 5 баров, блок использует первое расстояние на барах с 0 по 5 включительно. С шестого бара после входа он рассчитывает уровень стопа по второму расстоянию.</value>
+  </data>
+  <data name="TimedStopLoss.Meaning" xml:space="preserve">
+    <value>Suppose you open a long position at 50,000 and set the first distance to 200 and the second to 400. The calculated stop price drops from 49,800 to 49,600. To bring the stop closer to the entry price, set the second distance below the first.</value>
+  </data>
+  <data name="TimedStopLoss.Meaning.en" xml:space="preserve">
+    <value>Suppose you open a long position at 50,000 and set the first distance to 200 and the second to 400. The calculated stop price drops from 49,800 to 49,600. To bring the stop closer to the entry price, set the second distance below the first.</value>
+  </data>
+  <data name="TimedStopLoss.Meaning.ru" xml:space="preserve">
+    <value>Допустим, вы открыли длинную позицию по цене 50 000 и задали первое расстояние 200, а второе — 400. Расчётная цена стопа снизится с 49 800 до 49 600. Чтобы приблизить стоп к цене входа, задайте второе расстояние меньше первого.</value>
+  </data>
+  <data name="TimedStopLoss.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. Plot the stop level on the same scale as the price bars. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="TimedStopLoss.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. Plot the stop level on the same scale as the price bars. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="TimedStopLoss.Plot.ru" xml:space="preserve">
+    <value>Подключите выход блока ко входу цены стопа в блоке закрытия позиции. Выведите линию стопа на ту же шкалу, что и график цены. Если открытой позиции нет, блок возвращает ноль.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Name" xml:space="preserve">
+    <value>First distance</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Name.en" xml:space="preserve">
+    <value>First distance</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Name.ru" xml:space="preserve">
+    <value>Первое расстояние</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the initial stop level, in price units.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the initial stop level, in price units.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до начального уровня стопа в единицах цены.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Effect" xml:space="preserve">
+    <value>With an entry at 50,000 and a distance of 200, the initial stop is 49,800 for a long position or 50,200 for a short position.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Effect.en" xml:space="preserve">
+    <value>With an entry at 50,000 and a distance of 200, the initial stop is 49,800 for a long position or 50,200 for a short position.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss.Effect.ru" xml:space="preserve">
+    <value>При цене входа 50 000 и расстоянии 200 начальный уровень стопа для длинной позиции равен 49 800, а для короткой — 50 200.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Name" xml:space="preserve">
+    <value>Second distance</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Name.en" xml:space="preserve">
+    <value>Second distance</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Name.ru" xml:space="preserve">
+    <value>Второе расстояние</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the new stop level, in price units.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the new stop level, in price units.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до нового уровня стопа в единицах цены.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Effect" xml:space="preserve">
+    <value>For a long entry at 50,000, reducing the second distance from 400 to 100 raises the new stop from 49,600 to 49,900.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Effect.en" xml:space="preserve">
+    <value>For a long entry at 50,000, reducing the second distance from 400 to 100 raises the new stop from 49,600 to 49,900.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2.Effect.ru" xml:space="preserve">
+    <value>Если уменьшить второе расстояние с 400 до 100 при покупке по 50 000, новый стоп будет равен 49 900 вместо 49 600.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Name" xml:space="preserve">
+    <value>Bars after entry</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Name.en" xml:space="preserve">
+    <value>Bars after entry</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Name.ru" xml:space="preserve">
+    <value>Баров после входа</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Description" xml:space="preserve">
+    <value>The number of bars after the entry bar for which the block continues to use the first distance.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Description.en" xml:space="preserve">
+    <value>The number of bars after the entry bar for which the block continues to use the first distance.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Description.ru" xml:space="preserve">
+    <value>Сколько баров после бара входа блок ещё использует первое расстояние.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Effect" xml:space="preserve">
+    <value>If you enter 2, the block starts using the second distance on the third bar after entry. On a five-minute chart, each five-minute candle counts as one bar.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Effect.en" xml:space="preserve">
+    <value>If you enter 2, the block starts using the second distance on the third bar after entry. On a five-minute chart, each five-minute candle counts as one bar.</value>
+  </data>
+  <data name="TimedStopLoss.StopLoss2Bars.Effect.ru" xml:space="preserve">
+    <value>При значении 2 блок начинает использовать второе расстояние на третьем баре после входа. На пятиминутном графике один бар соответствует одной пятиминутной свече.</value>
+  </data>
 </root>
