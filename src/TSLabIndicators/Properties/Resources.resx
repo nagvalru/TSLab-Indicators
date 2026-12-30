@@ -21876,4 +21876,292 @@
   <data name="SyntheticRSI.rsiSignalLength.Effect.ru" xml:space="preserve">
     <value>При увеличении периода сигнальная линия обычно позже меняет направление. Основная линия остаётся прежней.</value>
   </data>
+  <data name="SyntheticSmoothedRSI.Name" xml:space="preserve">
+    <value>Synthetic Smoothed RSI</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Name.en" xml:space="preserve">
+    <value>Synthetic Smoothed RSI</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Name.ru" xml:space="preserve">
+    <value>Сглаженный синтетический RSI</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Description" xml:space="preserve">
+    <value>The indicator calculates the relative strength index (RSI) for each of three exponential moving averages (EMAs) of price. It combines the three RSI readings into a single main line. You can plot the main line, the signal line, or crossover signals.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Description.en" xml:space="preserve">
+    <value>The indicator calculates the relative strength index (RSI) for each of three exponential moving averages (EMAs) of price. It combines the three RSI readings into a single main line. You can plot the main line, the signal line, or crossover signals.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает индекс относительной силы (RSI) для каждой из трёх экспоненциальных скользящих средних (EMA) цены. Он объединяет три значения RSI в одну основную линию. Вы можете вывести основную линию, сигнальную линию или сигналы их пересечения.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Formula" xml:space="preserve">
+    <value>For each EMA, the indicator divides the sum of gains over the selected period by the sum of absolute changes over that period and multiplies the result by 100. If the EMA stays flat throughout the period, RSI is 50. The indicator multiplies RSI 1 by 3 and RSI 2 by 2, adds RSI 3, and divides the sum by 6. With smoothing on, the main line shows the weighted average of the last three results with weights of 1, 2, and 1. With smoothing off, the main line shows the result of the division by 6. The signal line is an EMA of the main line.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Formula.en" xml:space="preserve">
+    <value>For each EMA, the indicator divides the sum of gains over the selected period by the sum of absolute changes over that period and multiplies the result by 100. If the EMA stays flat throughout the period, RSI is 50. The indicator multiplies RSI 1 by 3 and RSI 2 by 2, adds RSI 3, and divides the sum by 6. With smoothing on, the main line shows the weighted average of the last three results with weights of 1, 2, and 1. With smoothing off, the main line shows the result of the division by 6. The signal line is an EMA of the main line.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Formula.ru" xml:space="preserve">
+    <value>Для каждой EMA индикатор делит сумму приростов за выбранный период на сумму абсолютных изменений за тот же период и умножает результат на 100. Если EMA за это время ни разу не изменилась, RSI равен 50. Индикатор умножает RSI 1 на 3, RSI 2 на 2, прибавляет RSI 3 и делит сумму на 6. Если сглаживание включено, основная линия показывает среднее взвешенное трёх последних результатов с весами 1, 2 и 1. Если сглаживание отключено, основная линия показывает результат деления на 6. Сигнальная линия — это EMA основной линии.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Meaning" xml:space="preserve">
+    <value>With Output set to 2, the block returns 1 if the main line was below the signal line on the previous bar and is above it on the current bar. A move from above to below gives −1. The result is 0 in all other cases, including when the two lines have equal values on either bar.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Meaning.en" xml:space="preserve">
+    <value>With Output set to 2, the block returns 1 if the main line was below the signal line on the previous bar and is above it on the current bar. A move from above to below gives −1. The result is 0 in all other cases, including when the two lines have equal values on either bar.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Meaning.ru" xml:space="preserve">
+    <value>Если в поле Output выбрано 2, блок сравнивает линии на двух соседних барах. Если на предыдущем баре основная линия была ниже сигнальной, а на текущем оказалась выше, блок выдаёт 1. Если основная линия была выше и оказалась ниже, блок выдаёт −1. Во всех остальных случаях результат равен 0, в том числе когда значения линий совпадают хотя бы на одном из этих баров.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Plot" xml:space="preserve">
+    <value>Connect the closing price to three copies of the block. Set Output to 0 for the main line in the first block, 1 for the signal line in the second, and 2 for crossover signals in the third. Keep all other settings identical. Plot both lines in the same pane and the signals in a separate pane below it.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Plot.en" xml:space="preserve">
+    <value>Connect the closing price to three copies of the block. Set Output to 0 for the main line in the first block, 1 for the signal line in the second, and 2 for crossover signals in the third. Keep all other settings identical. Plot both lines in the same pane and the signals in a separate pane below it.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Plot.ru" xml:space="preserve">
+    <value>Подключите цену закрытия к трём экземплярам блока. В поле Output первого блока выберите 0 для основной линии, второго — 1 для сигнальной линии, третьего — 2 для сигналов пересечения. Остальные настройки оставьте одинаковыми. Выведите обе линии на одну панель, а сигналы — на отдельную панель под ней.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Name" xml:space="preserve">
+    <value>EMA 1 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Name.en" xml:space="preserve">
+    <value>EMA 1 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Name.ru" xml:space="preserve">
+    <value>Период EMA 1</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Description" xml:space="preserve">
+    <value>Period of the exponential moving average used to calculate RSI 1.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average used to calculate RSI 1.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней, по которой блок рассчитывает RSI 1.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Effect" xml:space="preserve">
+    <value>A longer period makes EMA 1 respond more slowly to price changes.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Effect.en" xml:space="preserve">
+    <value>A longer period makes EMA 1 respond more slowly to price changes.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength1.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее EMA 1 реагирует на изменение цены.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Name" xml:space="preserve">
+    <value>RSI 1 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Name.en" xml:space="preserve">
+    <value>RSI 1 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Name.ru" xml:space="preserve">
+    <value>Период RSI 1</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Description" xml:space="preserve">
+    <value>Number of recent changes in EMA 1 used to calculate RSI 1. This RSI has a weight of 3/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Description.en" xml:space="preserve">
+    <value>Number of recent changes in EMA 1 used to calculate RSI 1. This RSI has a weight of 3/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Description.ru" xml:space="preserve">
+    <value>Число последних баров, за которые индикатор учитывает изменения EMA 1 при расчёте RSI 1. Вес RSI 1 равен 3/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Effect" xml:space="preserve">
+    <value>A longer period keeps each gain or loss in the calculation of RSI 1 for more bars.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Effect.en" xml:space="preserve">
+    <value>A longer period keeps each gain or loss in the calculation of RSI 1 for more bars.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength1.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода отдельный прирост или снижение дольше влияет на RSI 1.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Name" xml:space="preserve">
+    <value>EMA 2 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Name.en" xml:space="preserve">
+    <value>EMA 2 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Name.ru" xml:space="preserve">
+    <value>Период EMA 2</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Description" xml:space="preserve">
+    <value>Period of the exponential moving average used to calculate RSI 2.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average used to calculate RSI 2.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней, по которой блок рассчитывает RSI 2.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Effect" xml:space="preserve">
+    <value>A longer period makes EMA 2 respond more slowly to price changes.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Effect.en" xml:space="preserve">
+    <value>A longer period makes EMA 2 respond more slowly to price changes.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength2.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее EMA 2 реагирует на изменение цены.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Name" xml:space="preserve">
+    <value>RSI 2 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Name.en" xml:space="preserve">
+    <value>RSI 2 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Name.ru" xml:space="preserve">
+    <value>Период RSI 2</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Description" xml:space="preserve">
+    <value>Number of recent changes in EMA 2 used to calculate RSI 2. This RSI has a weight of 2/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Description.en" xml:space="preserve">
+    <value>Number of recent changes in EMA 2 used to calculate RSI 2. This RSI has a weight of 2/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Description.ru" xml:space="preserve">
+    <value>Число последних баров, за которые индикатор учитывает изменения EMA 2 при расчёте RSI 2. Вес RSI 2 равен 2/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Effect" xml:space="preserve">
+    <value>A longer period keeps each gain or loss in the calculation of RSI 2 for more bars.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Effect.en" xml:space="preserve">
+    <value>A longer period keeps each gain or loss in the calculation of RSI 2 for more bars.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength2.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода отдельный прирост или снижение дольше влияет на RSI 2.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Name" xml:space="preserve">
+    <value>EMA 3 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Name.en" xml:space="preserve">
+    <value>EMA 3 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Name.ru" xml:space="preserve">
+    <value>Период EMA 3</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Description" xml:space="preserve">
+    <value>Period of the exponential moving average used to calculate RSI 3.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average used to calculate RSI 3.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней, по которой блок рассчитывает RSI 3.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Effect" xml:space="preserve">
+    <value>A longer period makes EMA 3 respond more slowly to price changes.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Effect.en" xml:space="preserve">
+    <value>A longer period makes EMA 3 respond more slowly to price changes.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.emaLength3.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее EMA 3 реагирует на изменение цены.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Name" xml:space="preserve">
+    <value>RSI 3 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Name.en" xml:space="preserve">
+    <value>RSI 3 period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Name.ru" xml:space="preserve">
+    <value>Период RSI 3</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Description" xml:space="preserve">
+    <value>Number of recent changes in EMA 3 used to calculate RSI 3. This RSI has a weight of 1/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Description.en" xml:space="preserve">
+    <value>Number of recent changes in EMA 3 used to calculate RSI 3. This RSI has a weight of 1/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Description.ru" xml:space="preserve">
+    <value>Число последних баров, за которые индикатор учитывает изменения EMA 3 при расчёте RSI 3. Вес RSI 3 равен 1/6.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Effect" xml:space="preserve">
+    <value>A longer period keeps each gain or loss in the calculation of RSI 3 for more bars.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Effect.en" xml:space="preserve">
+    <value>A longer period keeps each gain or loss in the calculation of RSI 3 for more bars.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiLength3.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода отдельный прирост или снижение дольше влияет на RSI 3.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Name.ru" xml:space="preserve">
+    <value>Выход</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Description" xml:space="preserve">
+    <value>0 selects the main line, 1 the signal line and 2 crossover signals.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Description.en" xml:space="preserve">
+    <value>0 selects the main line, 1 the signal line and 2 crossover signals.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Description.ru" xml:space="preserve">
+    <value>0 — основная линия, 1 — сигнальная линия, 2 — сигналы пересечения.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Effect" xml:space="preserve">
+    <value>With Output set to 2, the block returns 1 when the main line crosses above the signal line and −1 when it crosses below. If the lines have equal values on the current or previous bar, the result is 0.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 2, the block returns 1 when the main line crosses above the signal line and −1 when it crosses below. If the lines have equal values on the current or previous bar, the result is 0.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.Output.Effect.ru" xml:space="preserve">
+    <value>При значении 2 блок выдаёт 1 при пересечении снизу вверх и −1 при пересечении сверху вниз. Если на текущем или предыдущем баре значения линий совпадают, результат равен 0.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Name" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Name.en" xml:space="preserve">
+    <value>Smoothing</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Description" xml:space="preserve">
+    <value>1 turns three-bar smoothing on and 0 turns it off.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Description.en" xml:space="preserve">
+    <value>1 turns three-bar smoothing on and 0 turns it off.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Description.ru" xml:space="preserve">
+    <value>1 включает сглаживание по трём барам, 0 отключает его.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Effect" xml:space="preserve">
+    <value>This setting changes both lines. Smoothing may delay a crossover or eliminate it.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Effect.en" xml:space="preserve">
+    <value>This setting changes both lines. Smoothing may delay a crossover or eliminate it.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Меняются обе линии. При включённом сглаживании пересечение может произойти позже или исчезнуть.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Description" xml:space="preserve">
+    <value>Period of the exponential moving average of the main line.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Description.en" xml:space="preserve">
+    <value>Period of the exponential moving average of the main line.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Description.ru" xml:space="preserve">
+    <value>Период экспоненциальной средней основной линии.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Effect" xml:space="preserve">
+    <value>A longer period makes the signal line respond more slowly to changes in the main line.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Effect.en" xml:space="preserve">
+    <value>A longer period makes the signal line respond more slowly to changes in the main line.</value>
+  </data>
+  <data name="SyntheticSmoothedRSI.rsiSignalLength.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее сигнальная линия реагирует на изменения основной линии.</value>
+  </data>
 </root>

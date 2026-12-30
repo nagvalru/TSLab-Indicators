@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.219.0.0</FileVersion>
-    <Version>1.219.0</Version>
+    <FileVersion>1.220.0.0</FileVersion>
+    <Version>1.220.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -203,6 +203,7 @@
     <Compile Include="..\..\Indicators\StepRSICross\StepRSICross.cs" />
     <Compile Include="..\..\Indicators\SVEIFT\SVEIFT.cs" />
     <Compile Include="..\..\Indicators\SyntheticRSI\SyntheticRSI.cs" />
+    <Compile Include="..\..\Indicators\SyntheticSmoothedRSI\SyntheticSmoothedRSI.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
