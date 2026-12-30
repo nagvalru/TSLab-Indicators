@@ -25701,4 +25701,103 @@
   <data name="BarExtremesTrailingStop.TrailEnable.Effect.ru" xml:space="preserve">
     <value>Равенства недостаточно. После превышения порога блок продолжает учитывать экстремумы и на откате.</value>
   </data>
+  <data name="BreakEvenPoints.Name" xml:space="preserve">
+    <value>Break-Even Stop with Offset</value>
+  </data>
+  <data name="BreakEvenPoints.Name.en" xml:space="preserve">
+    <value>Break-Even Stop with Offset</value>
+  </data>
+  <data name="BreakEvenPoints.Name.ru" xml:space="preserve">
+    <value>Безубыток с отступом</value>
+  </data>
+  <data name="BreakEvenPoints.Description" xml:space="preserve">
+    <value>Connect a position. Once the price moves in your favor by more than the specified threshold, the block calculates a stop price at a fixed offset from the entry price.</value>
+  </data>
+  <data name="BreakEvenPoints.Description.en" xml:space="preserve">
+    <value>Connect a position. Once the price moves in your favor by more than the specified threshold, the block calculates a stop price at a fixed offset from the entry price.</value>
+  </data>
+  <data name="BreakEvenPoints.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Как только движение цены в вашу пользу превысит заданный порог, блок рассчитает цену стопа с фиксированным отступом от цены входа.</value>
+  </data>
+  <data name="BreakEvenPoints.Formula" xml:space="preserve">
+    <value>For a long position, the block measures the rise from the entry price to the highest price since entry. For a short position, it measures the drop to the lowest price since entry. Both calculations include candle wicks. Once the move exceeds the threshold, the block adds the offset to the entry price for a long position or subtracts it for a short position.</value>
+  </data>
+  <data name="BreakEvenPoints.Formula.en" xml:space="preserve">
+    <value>For a long position, the block measures the rise from the entry price to the highest price since entry. For a short position, it measures the drop to the lowest price since entry. Both calculations include candle wicks. Once the move exceeds the threshold, the block adds the offset to the entry price for a long position or subtracts it for a short position.</value>
+  </data>
+  <data name="BreakEvenPoints.Formula.ru" xml:space="preserve">
+    <value>Для длинной позиции блок измеряет рост от цены входа до самой высокой цены с момента открытия позиции. Для короткой позиции он измеряет снижение от цены входа до самой низкой цены за это время. В обоих случаях блок учитывает тени свечей. Когда движение цены превышает порог, блок прибавляет отступ к цене входа для длинной позиции или вычитает его для короткой.</value>
+  </data>
+  <data name="BreakEvenPoints.Meaning" xml:space="preserve">
+    <value>While the position is open, the block returns NaN until the move exceeds the threshold. This means there is no stop price yet. Once the stop price appears, it stays fixed even during a pullback. You can still lose money on the trade because of fees or the actual fill price.</value>
+  </data>
+  <data name="BreakEvenPoints.Meaning.en" xml:space="preserve">
+    <value>While the position is open, the block returns NaN until the move exceeds the threshold. This means there is no stop price yet. Once the stop price appears, it stays fixed even during a pullback. You can still lose money on the trade because of fees or the actual fill price.</value>
+  </data>
+  <data name="BreakEvenPoints.Meaning.ru" xml:space="preserve">
+    <value>Пока позиция открыта и движение цены не превысило порог, блок возвращает NaN. Это означает, что цены стопа пока нет. Когда цена стопа появится, она останется прежней даже при откате. Из-за комиссии или фактической цены исполнения сделка может оказаться убыточной.</value>
+  </data>
+  <data name="BreakEvenPoints.Plot" xml:space="preserve">
+    <value>The block only calculates the stop price. To exit the position, connect the output to the stop price input of a stop exit block. Plot the line on the price scale and hide zeros. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="BreakEvenPoints.Plot.en" xml:space="preserve">
+    <value>The block only calculates the stop price. To exit the position, connect the output to the stop price input of a stop exit block. Plot the line on the price scale and hide zeros. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="BreakEvenPoints.Plot.ru" xml:space="preserve">
+    <value>Блок только рассчитывает цену стопа. Чтобы закрыть позицию по стопу, передайте эту цену на соответствующий вход блока закрытия позиции. Выведите линию на шкалу цены и скройте нули. Без открытой позиции блок возвращает ноль.</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Name" xml:space="preserve">
+    <value>Offset from entry</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Name.en" xml:space="preserve">
+    <value>Offset from entry</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Name.ru" xml:space="preserve">
+    <value>Отступ от цены входа</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Description" xml:space="preserve">
+    <value>The distance from the entry price to the stop, in price units. The stop is above entry for a long position and below entry for a short position.</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Description.en" xml:space="preserve">
+    <value>The distance from the entry price to the stop, in price units. The stop is above entry for a long position and below entry for a short position.</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Description.ru" xml:space="preserve">
+    <value>Задайте отступ в единицах цены. Для длинной позиции стоп будет выше цены входа, для короткой — ниже.</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Effect" xml:space="preserve">
+    <value>A larger offset moves the stop farther from the entry price. It does not change when the stop price first appears. If the offset exceeds the threshold, the market price may not have reached the stop level by then.</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Effect.en" xml:space="preserve">
+    <value>A larger offset moves the stop farther from the entry price. It does not change when the stop price first appears. If the offset exceeds the threshold, the market price may not have reached the stop level by then.</value>
+  </data>
+  <data name="BreakEvenPoints.NoLoss.Effect.ru" xml:space="preserve">
+    <value>Чем больше отступ, тем дальше стоп от цены входа. Момент появления стопа от отступа не зависит. Если отступ больше порога, цена к этому моменту может ещё не дойти до уровня стопа.</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Name" xml:space="preserve">
+    <value>Activation threshold</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Name.en" xml:space="preserve">
+    <value>Activation threshold</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Name.ru" xml:space="preserve">
+    <value>Порог переноса</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Description" xml:space="preserve">
+    <value>Set the threshold in price units. The block measures how far the price has moved in your favor since entry.</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Description.en" xml:space="preserve">
+    <value>Set the threshold in price units. The block measures how far the price has moved in your favor since entry.</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Description.ru" xml:space="preserve">
+    <value>Задайте порог в единицах цены. Блок измеряет, как далеко цена ушла в вашу пользу с момента входа.</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Effect" xml:space="preserve">
+    <value>The move must exceed the threshold. A lower threshold can make the stop price appear sooner without changing its level.</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Effect.en" xml:space="preserve">
+    <value>The move must exceed the threshold. A lower threshold can make the stop price appear sooner without changing its level.</value>
+  </data>
+  <data name="BreakEvenPoints.Profit.Effect.ru" xml:space="preserve">
+    <value>Равенства недостаточно. Чем ниже порог, тем раньше может появиться стоп. Сам уровень стопа от порога не зависит.</value>
+  </data>
 </root>
