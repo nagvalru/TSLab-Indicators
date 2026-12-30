@@ -24846,4 +24846,49 @@
   <data name="WilliamsZoneTrade.Chart.Effect.ru" xml:space="preserve">
     <value>Настройка не влияет на числовой результат.</value>
   </data>
+  <data name="PositionProfitPerContract.Name" xml:space="preserve">
+    <value>Profit per Contract</value>
+  </data>
+  <data name="PositionProfitPerContract.Name.en" xml:space="preserve">
+    <value>Profit per Contract</value>
+  </data>
+  <data name="PositionProfitPerContract.Name.ru" xml:space="preserve">
+    <value>Прибыль на контракт</value>
+  </data>
+  <data name="PositionProfitPerContract.Description" xml:space="preserve">
+    <value>Shows the profit or loss per open contract before fees. The block divides the unrealized profit or loss on the position by the number of contracts still open.</value>
+  </data>
+  <data name="PositionProfitPerContract.Description.en" xml:space="preserve">
+    <value>Shows the profit or loss per open contract before fees. The block divides the unrealized profit or loss on the position by the number of contracts still open.</value>
+  </data>
+  <data name="PositionProfitPerContract.Description.ru" xml:space="preserve">
+    <value>Показывает прибыль или убыток на один открытый контракт без учёта комиссий. Блок делит прибыль или убыток по открытой части позиции на число оставшихся контрактов.</value>
+  </data>
+  <data name="PositionProfitPerContract.Formula" xml:space="preserve">
+    <value>For an open position, the block multiplies the absolute value of the current lot count by the lot size. If your code explicitly passes a closed position to the block, it divides the final profit or loss after fees by the total number of contracts opened at entry and each time you added to the position.</value>
+  </data>
+  <data name="PositionProfitPerContract.Formula.en" xml:space="preserve">
+    <value>For an open position, the block multiplies the absolute value of the current lot count by the lot size. If your code explicitly passes a closed position to the block, it divides the final profit or loss after fees by the total number of contracts opened at entry and each time you added to the position.</value>
+  </data>
+  <data name="PositionProfitPerContract.Formula.ru" xml:space="preserve">
+    <value>Чтобы определить число открытых контрактов, блок умножает модуль текущего числа лотов на размер лота. Если в коде вы явно передаёте блоку уже закрытую позицию, он делит итоговую прибыль или убыток с учётом комиссий на общее число контрактов, открытых при входе и при каждом увеличении позиции.</value>
+  </data>
+  <data name="PositionProfitPerContract.Meaning" xml:space="preserve">
+    <value>After a partial exit, the reading covers only the remaining contracts. It excludes any profit or loss already realized.</value>
+  </data>
+  <data name="PositionProfitPerContract.Meaning.en" xml:space="preserve">
+    <value>After a partial exit, the reading covers only the remaining contracts. It excludes any profit or loss already realized.</value>
+  </data>
+  <data name="PositionProfitPerContract.Meaning.ru" xml:space="preserve">
+    <value>После частичного выхода блок по-прежнему показывает результат на один открытый контракт. Прибыль или убыток по закрытой части позиции в расчёт не входит.</value>
+  </data>
+  <data name="PositionProfitPerContract.Plot" xml:space="preserve">
+    <value>Connect the output of a position entry block. The reading is zero when there is no position. On a full exit, the entry block stops supplying the position and the line returns to zero.</value>
+  </data>
+  <data name="PositionProfitPerContract.Plot.en" xml:space="preserve">
+    <value>Connect the output of a position entry block. The reading is zero when there is no position. On a full exit, the entry block stops supplying the position and the line returns to zero.</value>
+  </data>
+  <data name="PositionProfitPerContract.Plot.ru" xml:space="preserve">
+    <value>Подключите выход блока открытия позиции. Пока позиции нет, результат равен нулю. После полного закрытия позиции блок открытия перестаёт передавать её на вход, и линия возвращается к нулю.</value>
+  </data>
 </root>
