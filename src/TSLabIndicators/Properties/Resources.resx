@@ -23496,4 +23496,238 @@
   <data name="DiNapoliStochastic.SignalLine.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы вывести сигнальную линию.</value>
   </data>
+  <data name="NoiseFilteredStochastic.Name" xml:space="preserve">
+    <value>Noise-Filtered Stochastic</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Name.en" xml:space="preserve">
+    <value>Noise-Filtered Stochastic</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Name.ru" xml:space="preserve">
+    <value>Стохастик с фильтром шума</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Description" xml:space="preserve">
+    <value>Shows where bars closed within their recent price ranges. Set a minimum range width in ticks to reduce the oscillator’s sensitivity to small price moves. The filter is off by default.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Description.en" xml:space="preserve">
+    <value>Shows where bars closed within their recent price ranges. Set a minimum range width in ticks to reduce the oscillator’s sensitivity to small price moves. The filter is off by default.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Description.ru" xml:space="preserve">
+    <value>Показывает, где закрывались свечи относительно границ ценового диапазона. Вы можете задать минимальную ширину диапазона в шагах цены, чтобы ослабить реакцию стохастика на небольшие движения цены. По умолчанию фильтр выключен.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Formula" xml:space="preserve">
+    <value>Over the Slowing period, the indicator averages the closes, upper bounds and lower bounds separately. If the resulting range is narrower than the threshold, the indicator extends both ends equally to reach the threshold. It divides the distance from the lower bound to the average close by the range width and multiplies by 100. A zero range gives a main line reading of 50 before smoothing.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Formula.en" xml:space="preserve">
+    <value>Over the Slowing period, the indicator averages the closes, upper bounds and lower bounds separately. If the resulting range is narrower than the threshold, the indicator extends both ends equally to reach the threshold. It divides the distance from the lower bound to the average close by the range width and multiplies by 100. A zero range gives a main line reading of 50 before smoothing.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Formula.ru" xml:space="preserve">
+    <value>За период «Замедление» индикатор усредняет цены закрытия, верхние и нижние границы диапазонов по отдельности. Если расстояние между средними границами меньше порога, индикатор сдвигает их поровну в обе стороны до заданной ширины. Затем он делит расстояние от нижней границы до средней цены закрытия на ширину диапазона и умножает результат на 100. При нулевой ширине основная линия до сглаживания равна 50.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Meaning" xml:space="preserve">
+    <value>With Slowing set to 1 and a tick size of 1, a 10-tick threshold widens a range of 100–102 to 96–106. A close of 102 gives a main line reading of 60 instead of 100 before smoothing.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Meaning.en" xml:space="preserve">
+    <value>With Slowing set to 1 and a tick size of 1, a 10-tick threshold widens a range of 100–102 to 96–106. A close of 102 gives a main line reading of 60 instead of 100 before smoothing.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Meaning.ru" xml:space="preserve">
+    <value>При замедлении 1 и шаге цены 1 фильтр с порогом 10 шагов расширяет диапазон 100–102 до 96–106. Если свеча закрылась по цене 102, до сглаживания основная линия покажет 60 вместо 100.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Plot" xml:space="preserve">
+    <value>Connect two blocks to the same source. Raise the threshold on the second block only. Find a bar where the first line rose from 20 or below to above 20. Check whether the second line had reached 20 or lower before the rise.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Plot.en" xml:space="preserve">
+    <value>Connect two blocks to the same source. Raise the threshold on the second block only. Find a bar where the first line rose from 20 or below to above 20. Check whether the second line had reached 20 or lower before the rise.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите два блока к одному источнику. Увеличьте порог только у второго блока. Найдите на графике свечу, на которой первая линия поднялась с 20 или ниже до значения выше 20. Проверьте, опускалась ли вторая линия до 20 или ниже перед этим подъёмом.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Name" xml:space="preserve">
+    <value>Range period</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Name.en" xml:space="preserve">
+    <value>Range period</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Name.ru" xml:space="preserve">
+    <value>Период диапазона</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Description" xml:space="preserve">
+    <value>Number of bars used to find the upper and lower bounds.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the upper and lower bounds.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Description.ru" xml:space="preserve">
+    <value>За сколько свечей блок ищет верхнюю и нижнюю границы диапазона.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Effect" xml:space="preserve">
+    <value>The range includes the current bar. A longer period keeps earlier highs and lows in the window longer.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Effect.en" xml:space="preserve">
+    <value>The range includes the current bar. A longer period keeps earlier highs and lows in the window longer.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Kperiod.Effect.ru" xml:space="preserve">
+    <value>В расчёт входит текущая свеча. Чем больше период, тем дольше прежние экстремумы могут влиять на границы.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Name" xml:space="preserve">
+    <value>Slowing</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Name.en" xml:space="preserve">
+    <value>Slowing</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Name.ru" xml:space="preserve">
+    <value>Замедление</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Description" xml:space="preserve">
+    <value>Number of bars over which the block sums the distances from the lower bound to the close and the widths of the ranges.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Description.en" xml:space="preserve">
+    <value>Number of bars over which the block sums the distances from the lower bound to the close and the widths of the ranges.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Description.ru" xml:space="preserve">
+    <value>Число свечей, по которым блок суммирует расстояния от нижней границы до закрытия и ширину диапазона.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Effect" xml:space="preserve">
+    <value>At 1, the indicator uses the position of the current close within its range. When ranges are equally wide, a longer period reduces the weight of each bar.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Effect.en" xml:space="preserve">
+    <value>At 1, the indicator uses the position of the current close within its range. When ranges are equally wide, a longer period reduces the weight of each bar.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Slowing.Effect.ru" xml:space="preserve">
+    <value>При значении 1 индикатор учитывает положение цены закрытия текущей свечи в её диапазоне. Если ширина диапазонов одинакова, увеличение периода уменьшает влияние каждой свечи.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Name" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Name.en" xml:space="preserve">
+    <value>Signal period</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Name.ru" xml:space="preserve">
+    <value>Период сигнальной линии</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Description" xml:space="preserve">
+    <value>Number of main line values used in the simple moving average.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Description.en" xml:space="preserve">
+    <value>Number of main line values used in the simple moving average.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Description.ru" xml:space="preserve">
+    <value>Число значений основной линии для расчёта простой скользящей средней.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Effect" xml:space="preserve">
+    <value>Affects only the signal line. At 1, the lines coincide if all other settings match.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Effect.en" xml:space="preserve">
+    <value>Affects only the signal line. At 1, the lines coincide if all other settings match.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.Dperiod.Effect.ru" xml:space="preserve">
+    <value>Влияет только на сигнальную линию. При периоде 1 обе линии совпадают, если остальные настройки одинаковы.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Name" xml:space="preserve">
+    <value>Noise filter</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Name.en" xml:space="preserve">
+    <value>Noise filter</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Name.ru" xml:space="preserve">
+    <value>Фильтр шума</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Description" xml:space="preserve">
+    <value>Minimum average range width over the Slowing period, in ticks. A tick is the smallest price increment for the instrument.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Description.en" xml:space="preserve">
+    <value>Minimum average range width over the Slowing period, in ticks. A tick is the smallest price increment for the instrument.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Description.ru" xml:space="preserve">
+    <value>Минимальная средняя ширина диапазона за период «Замедление» в шагах цены. Шаг цены — наименьшее допустимое изменение цены инструмента.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Effect" xml:space="preserve">
+    <value>Zero disables the filter. A positive threshold pulls readings in narrow ranges toward 50 before smoothing.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Effect.en" xml:space="preserve">
+    <value>Zero disables the filter. A positive threshold pulls readings in narrow ranges toward 50 before smoothing.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.NoiseFilter.Effect.ru" xml:space="preserve">
+    <value>При нуле фильтр выключен. При положительном пороге показания на узком диапазоне смещаются к 50 ещё до сглаживания.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Name" xml:space="preserve">
+    <value>JMA period</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Name.en" xml:space="preserve">
+    <value>JMA period</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Name.ru" xml:space="preserve">
+    <value>Период JMA</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Description" xml:space="preserve">
+    <value>Period for additional JMA smoothing of the selected line.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Description.en" xml:space="preserve">
+    <value>Period for additional JMA smoothing of the selected line.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Description.ru" xml:space="preserve">
+    <value>Период дополнительного сглаживания выбранной линии методом JMA.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Effect" xml:space="preserve">
+    <value>JMA passes the first 60 bars plus the specified period through unchanged. The count restarts after a gap.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Effect.en" xml:space="preserve">
+    <value>JMA passes the first 60 bars plus the specified period through unchanged. The count restarts after a gap.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Первые 60 свечей плюс заданный период проходят без дополнительного сглаживания. После пропуска отсчёт начинается заново.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Description" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Description.en" xml:space="preserve">
+    <value>Selects the output line.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Description.ru" xml:space="preserve">
+    <value>Выбирает линию для вывода.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Effect" xml:space="preserve">
+    <value>The block returns the main line by default. Select the checkbox for the signal line. The block applies JMA smoothing to the selected line.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Effect.en" xml:space="preserve">
+    <value>The block returns the main line by default. Select the checkbox for the signal line. The block applies JMA smoothing to the selected line.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.SignalLine.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы увидеть сигнальную линию. Блок сглаживает выбранную линию методом JMA.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Name" xml:space="preserve">
+    <value>Use closes only</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Name.en" xml:space="preserve">
+    <value>Use closes only</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Name.ru" xml:space="preserve">
+    <value>Только цены закрытия</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Description" xml:space="preserve">
+    <value>Determines which prices define the range.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Description.en" xml:space="preserve">
+    <value>Determines which prices define the range.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Description.ru" xml:space="preserve">
+    <value>Определяет, по каким ценам блок ищет границы диапазона.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Effect" xml:space="preserve">
+    <value>By default, the block uses bar highs and lows. Select the checkbox to use the highest and lowest closes instead.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Effect.en" xml:space="preserve">
+    <value>By default, the block uses bar highs and lows. Select the checkbox to use the highest and lowest closes instead.</value>
+  </data>
+  <data name="NoiseFilteredStochastic.UseCloses.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок берёт максимумы и минимумы свечей. Включите флажок, чтобы искать границы только по ценам закрытия.</value>
+  </data>
 </root>
