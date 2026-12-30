@@ -22641,4 +22641,103 @@
   <data name="DoubleStochastic.EmaSmoothPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем меньше вес нового значения в обеих скользящих средних. Границы диапазона первой EMA тоже могут измениться.</value>
   </data>
+  <data name="SeriesDoubleStochastic.Name" xml:space="preserve">
+    <value>Double Stochastic of a Series</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Name.en" xml:space="preserve">
+    <value>Double Stochastic of a Series</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Name.ru" xml:space="preserve">
+    <value>Двойной стохастик ряда</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Description" xml:space="preserve">
+    <value>Shows where the smoothed stochastic stands between its own low and high. The input can be any numeric series, such as closing prices or another indicator. The output ranges from 0 to 100.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Description.en" xml:space="preserve">
+    <value>Shows where the smoothed stochastic stands between its own low and high. The input can be any numeric series, such as closing prices or another indicator. The output ranges from 0 to 100.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Description.ru" xml:space="preserve">
+    <value>Показывает, где сглаженный стохастик находится между собственным минимумом и максимумом. На вход можно подать любой числовой ряд, например цены закрытия или показания другого индикатора. Результат меняется от 0 до 100.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Formula" xml:space="preserve">
+    <value>The indicator places the current input value on a scale from 0 to 100, where 0 is the lowest value over the selected period and 100 is the highest. It smooths the result with an exponential moving average (EMA). It then measures where that EMA falls between its own low and high over the same period and applies a second EMA. If the low and high are equal at either stage, the indicator uses 50 before smoothing.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Formula.en" xml:space="preserve">
+    <value>The indicator places the current input value on a scale from 0 to 100, where 0 is the lowest value over the selected period and 100 is the highest. It smooths the result with an exponential moving average (EMA). It then measures where that EMA falls between its own low and high over the same period and applies a second EMA. If the low and high are equal at either stage, the indicator uses 50 before smoothing.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Formula.ru" xml:space="preserve">
+    <value>Индикатор определяет положение текущего значения ряда на шкале от 0 до 100. Ноль соответствует минимуму за выбранный период, 100 — максимуму. Индикатор сглаживает результат экспоненциальной скользящей средней (EMA). Затем он определяет положение этой средней между её минимумом и максимумом за тот же период и снова сглаживает результат с помощью EMA. Если на любом из двух этапов минимум и максимум совпадают, индикатор перед сглаживанием подставляет 50.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Meaning" xml:space="preserve">
+    <value>If you connect closing prices, the first range extends from the lowest close to the highest close over the selected period. Candle wicks have no effect on that range. The Double Stochastic block uses bar lows and highs, so the two indicators can give different readings.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Meaning.en" xml:space="preserve">
+    <value>If you connect closing prices, the first range extends from the lowest close to the highest close over the selected period. Candle wicks have no effect on that range. The Double Stochastic block uses bar lows and highs, so the two indicators can give different readings.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Meaning.ru" xml:space="preserve">
+    <value>Если вы подключите цены закрытия, границами первого диапазона будут самая низкая и самая высокая цены закрытия за выбранный период. Тени свечей на эти границы не влияют. Блок «Двойной стохастик» по инструменту использует минимумы и максимумы свечей, поэтому показания двух индикаторов могут различаться.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Plot" xml:space="preserve">
+    <value>Connect a numeric series and plot the output in a separate chart pane. To compare the two calculations, use closing prices as the input and add Double Stochastic for the same instrument to that pane. Use the same periods for both blocks.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series and plot the output in a separate chart pane. To compare the two calculations, use closing prices as the input and add Double Stochastic for the same instrument to that pane. Use the same periods for both blocks.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.Plot.ru" xml:space="preserve">
+    <value>Подключите числовой ряд и выведите результат на отдельную панель графика. Чтобы сравнить два способа расчёта, подайте на вход цены закрытия и добавьте на ту же панель линию блока «Двойной стохастик» по тому же инструменту. Задайте обоим блокам одинаковые периоды.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to find the range of input values and then the range of the smoothed stochastic.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the range of input values and then the range of the smoothed stochastic.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров, за которое индикатор находит минимум и максимум входного ряда, а затем и сглаженного стохастика.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Effect" xml:space="preserve">
+    <value>A shorter period removes earlier highs and lows from the calculation sooner. A period of 1 always gives 50.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period removes earlier highs and lows from the calculation sooner. A period of 1 always gives 50.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.StochPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем меньше период, тем раньше прежние экстремумы выходят из расчёта. При периоде 1 результат всегда равен 50.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Name" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Name.en" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Name.ru" xml:space="preserve">
+    <value>Период EMA</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Description" xml:space="preserve">
+    <value>Period used by both exponential moving averages.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Description.en" xml:space="preserve">
+    <value>Period used by both exponential moving averages.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Description.ru" xml:space="preserve">
+    <value>Один и тот же период для первого и второго сглаживания.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives the latest value less weight in both moving averages. It can also change the low and high of the first EMA, which determine the range for the second stochastic calculation.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the latest value less weight in both moving averages. It can also change the low and high of the first EMA, which determine the range for the second stochastic calculation.</value>
+  </data>
+  <data name="SeriesDoubleStochastic.EmaSmoothPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем меньше вес нового значения в обеих скользящих средних. При этом могут измениться минимум и максимум первой средней, от которых зависит второй расчёт стохастика.</value>
+  </data>
 </root>

@@ -38,23 +38,27 @@ public sealed class DoubleStochastic : IStreamHandler
     public IList<double> Execute(ISecurity source)
     {
         ArgumentNullException.ThrowIfNull(source);
-        ArgumentOutOfRangeException.ThrowIfLessThan(StochPeriod, 1);
-        ArgumentOutOfRangeException.ThrowIfGreaterThan(StochPeriod, 80);
-        ArgumentOutOfRangeException.ThrowIfLessThan(EmaSmoothPeriod, 5);
-        ArgumentOutOfRangeException.ThrowIfGreaterThan(EmaSmoothPeriod, 25);
+        return Calculate(source.HighPrices, source.LowPrices, source.ClosePrices,
+            StochPeriod, EmaSmoothPeriod);
+    }
 
-        var highs = source.HighPrices;
-        var lows = source.LowPrices;
-        var closes = source.ClosePrices;
+    internal static IList<double> Calculate(IList<double> highs, IList<double> lows,
+        IList<double> closes, int stochPeriod, int emaSmoothPeriod)
+    {
+        ArgumentOutOfRangeException.ThrowIfLessThan(stochPeriod, 1);
+        ArgumentOutOfRangeException.ThrowIfGreaterThan(stochPeriod, 80);
+        ArgumentOutOfRangeException.ThrowIfLessThan(emaSmoothPeriod, 5);
+        ArgumentOutOfRangeException.ThrowIfGreaterThan(emaSmoothPeriod, 25);
+
         if (highs.Count != closes.Count || lows.Count != closes.Count)
-            throw new ArgumentException("Price series must have the same length.", nameof(source));
+            throw new ArgumentException("Price series must have the same length.", "source");
 
         var result = new double[closes.Count];
-        int period = StochPeriod;
+        int period = stochPeriod;
         Span<double> windowHighs = stackalloc double[period];
         Span<double> windowLows = stackalloc double[period];
         Span<double> changes = stackalloc double[period];
-        double weight = 2.0 / (EmaSmoothPeriod + 1);
+        double weight = 2.0 / (emaSmoothPeriod + 1);
         double previousK = 0, change = 0, value = 50;
         int length = 0, slot = 0;
         for (int i = 0; i < result.Length; i++)
@@ -90,8 +94,8 @@ public sealed class DoubleStochastic : IStreamHandler
             {
                 // A = EMA(K). Track A[t] - A[t-1] directly: subtracting two
                 // rounded EMA levels can erase a real move in a narrow range.
-                change = ((EmaSmoothPeriod - 1) * change + 2 * (k - previousK))
-                    / (EmaSmoothPeriod + 1);
+                change = ((emaSmoothPeriod - 1) * change + 2 * (k - previousK))
+                    / (emaSmoothPeriod + 1);
                 changes[slot] = change;
                 // The partial sums are A[t] - A[j] for each j in the second
                 // window. Its highest sum is the distance above the lowest A.
