@@ -25521,4 +25521,184 @@
   <data name="BollingerBandStop.Output.Effect.ru" xml:space="preserve">
     <value>При значении 1 блок возвращает ноль во время снижения, при значении 2 — во время роста.</value>
   </data>
+  <data name="BarExtremesTrailingStop.Name" xml:space="preserve">
+    <value>Bar Extremes Trailing Stop</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Name.en" xml:space="preserve">
+    <value>Bar Extremes Trailing Stop</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Name.ru" xml:space="preserve">
+    <value>Стоп по экстремумам с шагом</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Description" xml:space="preserve">
+    <value>Connect a position to the input. The block calculates the initial stop from the entry price. Once the price moves in your favor by more than the specified percentage, the block starts using bar lows for a long position or bar highs for a short position.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Description.en" xml:space="preserve">
+    <value>Connect a position to the input. The block calculates the initial stop from the entry price. Once the price moves in your favor by more than the specified percentage, the block starts using bar lows for a long position or bar highs for a short position.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Блок рассчитывает начальный стоп от цены входа. Когда цена пройдёт в вашу пользу больше заданного процента, блок начнёт учитывать минимумы свечей для длинной позиции и максимумы для короткой.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Formula" xml:space="preserve">
+    <value>The block compares the initial stop with the active stop, if any. It takes the higher level for a long position or the lower level for a short position. Once the threshold is exceeded, the block also considers the lowest low for a long position or the highest high for a short position, using it only if it tightens the stop.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Formula.en" xml:space="preserve">
+    <value>The block compares the initial stop with the active stop, if any. It takes the higher level for a long position or the lower level for a short position. Once the threshold is exceeded, the block also considers the lowest low for a long position or the highest high for a short position, using it only if it tightens the stop.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Formula.ru" xml:space="preserve">
+    <value>Блок сравнивает начальный стоп с действующим, если он установлен. Для длинной позиции блок выбирает более высокий уровень, для короткой — более низкий. После превышения порога блок также учитывает минимум за выбранный период, если он выше стопа длинной позиции, или максимум, если он ниже стопа короткой позиции.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Meaning" xml:space="preserve">
+    <value>The exit block sets the stop. If you only plot the line, the block ignores the previous plotted value. If the active stop stays unchanged for the specified number of consecutive bars, the block can tighten the calculated stop by a set percentage.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Meaning.en" xml:space="preserve">
+    <value>The exit block sets the stop. If you only plot the line, the block ignores the previous plotted value. If the active stop stays unchanged for the specified number of consecutive bars, the block can tighten the calculated stop by a set percentage.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Meaning.ru" xml:space="preserve">
+    <value>Стоп устанавливает блок выхода. Если вы только выведете линию на график, блок расчёта не будет учитывать её предыдущее значение. Если установленный стоп не меняется заданное число свечей подряд, блок может дополнительно сдвинуть рассчитанный уровень на заданный процент.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. Plot the line on the price scale and hide zeros.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. Plot the line on the price scale and hide zeros.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.Plot.ru" xml:space="preserve">
+    <value>Подключите выход к входу цены стопа в блоке выхода по стопу. Выведите линию на шкалу цены и скройте нулевые значения.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Name" xml:space="preserve">
+    <value>Previous bars</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Name.en" xml:space="preserve">
+    <value>Previous bars</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Name.ru" xml:space="preserve">
+    <value>Предыдущие свечи</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Description" xml:space="preserve">
+    <value>Number of previous bars to include along with the current bar.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Description.en" xml:space="preserve">
+    <value>Number of previous bars to include along with the current bar.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Description.ru" xml:space="preserve">
+    <value>Сколько предыдущих свечей учитывать вместе с текущей.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Effect" xml:space="preserve">
+    <value>A setting of 4 includes the current bar and up to four previous bars. Some of these bars may precede the entry.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Effect.en" xml:space="preserve">
+    <value>A setting of 4 includes the current bar and up to four previous bars. Some of these bars may precede the entry.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsCount.Effect.ru" xml:space="preserve">
+    <value>При значении 4 блок учитывает текущую свечу и до четырёх предыдущих. Среди них могут быть свечи до входа в позицию.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Name" xml:space="preserve">
+    <value>Bars with unchanged stop</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Name.en" xml:space="preserve">
+    <value>Bars with unchanged stop</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Name.ru" xml:space="preserve">
+    <value>Свечей без изменения стопа</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Description" xml:space="preserve">
+    <value>Number of consecutive bars the active stop must stay at the same level before the block tightens the calculated stop by one step.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Description.en" xml:space="preserve">
+    <value>Number of consecutive bars the active stop must stay at the same level before the block tightens the calculated stop by one step.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Description.ru" xml:space="preserve">
+    <value>Сколько свечей подряд установленный стоп должен оставаться на одном уровне, чтобы блок сдвинул рассчитанный стоп на один шаг.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Effect" xml:space="preserve">
+    <value>At 1, a single bar with an active stop is enough. To enable the timed adjustment, set both the bar count and the step size above zero.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Effect.en" xml:space="preserve">
+    <value>At 1, a single bar with an active stop is enough. To enable the timed adjustment, set both the bar count and the step size above zero.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.BarsForStopStep.Effect.ru" xml:space="preserve">
+    <value>При значении 1 достаточно одной свечи с действующим стопом. Чтобы включить перенос по времени, задайте число свечей и шаг переноса больше нуля.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Name" xml:space="preserve">
+    <value>Initial stop, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Name.en" xml:space="preserve">
+    <value>Initial stop, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Name.ru" xml:space="preserve">
+    <value>Начальный стоп, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Description" xml:space="preserve">
+    <value>Initial stop distance as a percentage of the entry price.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Description.en" xml:space="preserve">
+    <value>Initial stop distance as a percentage of the entry price.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены входа до начального стопа в процентах от цены входа.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Effect" xml:space="preserve">
+    <value>For an entry at 100 and a setting of 0.5, the initial stop is 99.5 for a long position and 100.5 for a short position.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Effect.en" xml:space="preserve">
+    <value>For an entry at 100 and a setting of 0.5, the initial stop is 99.5 for a long position and 100.5 for a short position.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopLoss.Effect.ru" xml:space="preserve">
+    <value>При цене входа 100 и значении 0,5 начальный стоп равен 99,5 для длинной позиции и 100,5 для короткой.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Name" xml:space="preserve">
+    <value>Step size, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Name.en" xml:space="preserve">
+    <value>Step size, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Name.ru" xml:space="preserve">
+    <value>Шаг переноса, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Description" xml:space="preserve">
+    <value>Percentage by which to raise the calculated stop for a long position or lower it for a short position.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Description.en" xml:space="preserve">
+    <value>Percentage by which to raise the calculated stop for a long position or lower it for a short position.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Description.ru" xml:space="preserve">
+    <value>На сколько процентов повысить рассчитанный стоп для длинной позиции или понизить для короткой.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Effect" xml:space="preserve">
+    <value>A step size of zero disables the timed adjustment. The block can apply a step even before the price move exceeds the trailing threshold. If a bar high or low tightens the stop on the same bar, the block applies the step to the new level.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Effect.en" xml:space="preserve">
+    <value>A step size of zero disables the timed adjustment. The block can apply a step even before the price move exceeds the trailing threshold. If a bar high or low tightens the stop on the same bar, the block applies the step to the new level.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.StopStep.Effect.ru" xml:space="preserve">
+    <value>Нулевой шаг отключает перенос по времени. Блок может применить шаг и до превышения порога сопровождения. Если на той же свече экстремум уже сдвинул стоп, блок отсчитывает шаг от нового уровня.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Name" xml:space="preserve">
+    <value>Trailing threshold, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Name.en" xml:space="preserve">
+    <value>Trailing threshold, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Name.ru" xml:space="preserve">
+    <value>Порог сопровождения, %</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Description" xml:space="preserve">
+    <value>The largest favorable price move since entry must exceed this percentage.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Description.en" xml:space="preserve">
+    <value>The largest favorable price move since entry must exceed this percentage.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Description.ru" xml:space="preserve">
+    <value>Наибольшее движение цены в пользу позиции с момента входа должно превысить этот процент.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Effect" xml:space="preserve">
+    <value>An exact touch does not qualify. After the move exceeds the threshold, the block continues to use bar extremes during pullbacks.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Effect.en" xml:space="preserve">
+    <value>An exact touch does not qualify. After the move exceeds the threshold, the block continues to use bar extremes during pullbacks.</value>
+  </data>
+  <data name="BarExtremesTrailingStop.TrailEnable.Effect.ru" xml:space="preserve">
+    <value>Равенства недостаточно. После превышения порога блок продолжает учитывать экстремумы и на откате.</value>
+  </data>
 </root>

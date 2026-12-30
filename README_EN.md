@@ -235,6 +235,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Profit per Contract](Indicators/PositionProfitPerContract/PositionProfitPerContract.cs) shows the profit or loss per open contract before fees. After a partial exit, the reading covers only the remaining position.
 - [Stepped Stop](Indicators/SteppedStop/SteppedStop.cs) calculates a stop price based on the position's unrealized profit. Set up to seven steps in the block properties or connect the initial offset and up to five profit threshold and offset pairs on the diagram.
 - [Bollinger Band Stop](Indicators/BollingerBandStop/BollingerBandStop.cs) calculates a trailing stop based on Bollinger Bands. You can adjust the stop offset without changing when the indicator switches direction.
+- [Bar Extremes Trailing Stop](Indicators/BarExtremesTrailingStop/BarExtremesTrailingStop.cs) uses bar lows to trail the stop for a long position and bar highs for a short position. You can specify how much to tighten the stop, in percent, if it stays unchanged for a set number of consecutive bars.
 
 ## How to load the DLL into TSLab
 
