@@ -234,6 +234,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Daily consecutive losses](Indicators/DailyLossStreak/DailyLossStreak.md) counts consecutive positions the script closes at a loss or at break-even on the selected instrument. The count resets after a profitable close or when the date changes on the chart.
 - [Profit per Contract](Indicators/PositionProfitPerContract/PositionProfitPerContract.cs) shows the profit or loss per open contract before fees. After a partial exit, the reading covers only the remaining position.
 - [Stepped Stop](Indicators/SteppedStop/SteppedStop.cs) calculates a stop price based on the position's unrealized profit. Set up to seven steps in the block properties or connect the initial offset and up to five profit threshold and offset pairs on the diagram.
+- [Bollinger Band Stop](Indicators/BollingerBandStop/BollingerBandStop.cs) calculates a trailing stop based on Bollinger Bands. You can adjust the stop offset without changing when the indicator switches direction.
 
 ## How to load the DLL into TSLab
 

@@ -25368,4 +25368,157 @@
   <data name="SteppedStop.Stop7.Effect.ru" xml:space="preserve">
     <value>При нулевом отступе расчётная цена стопа совпадает с ценой входа. При положительном отступе она выше для длинной позиции и ниже для короткой. Отступ на первой ступени должен быть не меньше начального, на каждой следующей — не меньше предыдущего.</value>
   </data>
+  <data name="BollingerBandStop.Name" xml:space="preserve">
+    <value>Bollinger Band Stop</value>
+  </data>
+  <data name="BollingerBandStop.Name.en" xml:space="preserve">
+    <value>Bollinger Band Stop</value>
+  </data>
+  <data name="BollingerBandStop.Name.ru" xml:space="preserve">
+    <value>Стоп по полосам Боллинджера</value>
+  </data>
+  <data name="BollingerBandStop.Description" xml:space="preserve">
+    <value>Calculates a trailing stop level. Connect the closing price series. A close above the previous bar’s upper boundary signals an uptrend. A close below its lower boundary signals a downtrend. The block does not close positions.</value>
+  </data>
+  <data name="BollingerBandStop.Description.en" xml:space="preserve">
+    <value>Calculates a trailing stop level. Connect the closing price series. A close above the previous bar’s upper boundary signals an uptrend. A close below its lower boundary signals a downtrend. The block does not close positions.</value>
+  </data>
+  <data name="BollingerBandStop.Description.ru" xml:space="preserve">
+    <value>Рассчитывает уровень скользящего стопа. Подключите цену закрытия. Если она выше верхней границы предыдущего бара, индикатор указывает на рост. Если ниже нижней границы предыдущего бара, он указывает на снижение. Сам блок позицию не закрывает.</value>
+  </data>
+  <data name="BollingerBandStop.Formula" xml:space="preserve">
+    <value>The indicator builds bands around a simple moving average. It keeps the lower boundary from falling in an uptrend and the upper boundary from rising in a downtrend. It compares the next close with these adjusted boundaries. With MoneyRisk set to 1, the stop follows the lower boundary in an uptrend and the upper boundary in a downtrend.</value>
+  </data>
+  <data name="BollingerBandStop.Formula.en" xml:space="preserve">
+    <value>The indicator builds bands around a simple moving average. It keeps the lower boundary from falling in an uptrend and the upper boundary from rising in a downtrend. It compares the next close with these adjusted boundaries. With MoneyRisk set to 1, the stop follows the lower boundary in an uptrend and the upper boundary in a downtrend.</value>
+  </data>
+  <data name="BollingerBandStop.Formula.ru" xml:space="preserve">
+    <value>Индикатор строит полосы вокруг простой скользящей средней. При росте он не даёт нижней границе опускаться, а при снижении — верхней границе подниматься. Именно с этими границами он сравнивает цену на следующем баре. При значении 1 в поле MoneyRisk стоп совпадает с нижней границей при росте и с верхней при снижении.</value>
+  </data>
+  <data name="BollingerBandStop.Meaning" xml:space="preserve">
+    <value>A touch leaves the direction unchanged. The block returns zero until the first breakout. The stop offset does not affect how the indicator determines direction, so the price can cross the adjusted stop without a change in direction.</value>
+  </data>
+  <data name="BollingerBandStop.Meaning.en" xml:space="preserve">
+    <value>A touch leaves the direction unchanged. The block returns zero until the first breakout. The stop offset does not affect how the indicator determines direction, so the price can cross the adjusted stop without a change in direction.</value>
+  </data>
+  <data name="BollingerBandStop.Meaning.ru" xml:space="preserve">
+    <value>При касании границы направление сохраняется. До первого выхода цены за одну из границ блок возвращает ноль. Смещение стопа не влияет на смену направления. Поэтому цена может пересечь линию смещённого стопа, а направление останется прежним.</value>
+  </data>
+  <data name="BollingerBandStop.Plot" xml:space="preserve">
+    <value>Plot the line on the price scale and hide zeros. To show each direction separately, connect two copies of the block to the same price series. Set Output to 1 for uptrends and 2 for downtrends.</value>
+  </data>
+  <data name="BollingerBandStop.Plot.en" xml:space="preserve">
+    <value>Plot the line on the price scale and hide zeros. To show each direction separately, connect two copies of the block to the same price series. Set Output to 1 for uptrends and 2 for downtrends.</value>
+  </data>
+  <data name="BollingerBandStop.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на шкалу цены и скройте нули. Чтобы показать направления отдельно, подключите два экземпляра блока к одному ряду цен. В поле Output задайте 1 для роста и 2 для снижения.</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Name" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Name.en" xml:space="preserve">
+    <value>Band period</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Name.ru" xml:space="preserve">
+    <value>Период полос</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the mean and standard deviation.</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the mean and standard deviation.</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта средней цены и стандартного отклонения.</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Effect" xml:space="preserve">
+    <value>With a period of 20, the indicator first compares the price with the boundaries on bar 21.</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 20, the indicator first compares the price with the boundaries on bar 21.</value>
+  </data>
+  <data name="BollingerBandStop.BBPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 20 индикатор впервые сравнивает цену с границами на 21-м баре.</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Name" xml:space="preserve">
+    <value>Deviation multiplier</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Name.en" xml:space="preserve">
+    <value>Deviation multiplier</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Name.ru" xml:space="preserve">
+    <value>Множитель отклонения</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Description" xml:space="preserve">
+    <value>Sets the distance from the mean to each original band in standard deviations.</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Description.en" xml:space="preserve">
+    <value>Sets the distance from the mean to each original band in standard deviations.</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Description.ru" xml:space="preserve">
+    <value>Задаёт расстояние от средней цены до каждой исходной границы в стандартных отклонениях.</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Effect" xml:space="preserve">
+    <value>A higher multiplier moves the initial boundaries farther from the mean.</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Effect.en" xml:space="preserve">
+    <value>A higher multiplier moves the initial boundaries farther from the mean.</value>
+  </data>
+  <data name="BollingerBandStop.StdDeviation.Effect.ru" xml:space="preserve">
+    <value>Чем больше множитель, тем дальше исходные границы от средней цены.</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Name" xml:space="preserve">
+    <value>Stop offset factor</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Name.en" xml:space="preserve">
+    <value>Stop offset factor</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Name.ru" xml:space="preserve">
+    <value>Смещение стопа</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Description" xml:space="preserve">
+    <value>At 1, the stop follows the channel boundary. Values above 1 shift the calculated level outside the channel. Values below 1 shift it inside.</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Description.en" xml:space="preserve">
+    <value>At 1, the stop follows the channel boundary. Values above 1 shift the calculated level outside the channel. Values below 1 shift it inside.</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Description.ru" xml:space="preserve">
+    <value>При коэффициенте 1 стоп совпадает с границей канала. Если коэффициент больше 1, блок смещает расчётный уровень за пределы канала, если меньше 1 — внутрь.</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Effect" xml:space="preserve">
+    <value>To calculate the offset, the block subtracts 1 from the factor and multiplies the result by half the channel width. The stop cannot fall during an uptrend or rise during a downtrend.</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Effect.en" xml:space="preserve">
+    <value>To calculate the offset, the block subtracts 1 from the factor and multiplies the result by half the channel width. The stop cannot fall during an uptrend or rise during a downtrend.</value>
+  </data>
+  <data name="BollingerBandStop.MoneyRisk.Effect.ru" xml:space="preserve">
+    <value>Чтобы рассчитать смещение, блок вычитает из коэффициента единицу и умножает результат на половину ширины канала. Пока индикатор указывает на рост, стоп не опускается. Пока он указывает на снижение, стоп не поднимается.</value>
+  </data>
+  <data name="BollingerBandStop.Output.Name" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="BollingerBandStop.Output.Name.en" xml:space="preserve">
+    <value>Output</value>
+  </data>
+  <data name="BollingerBandStop.Output.Name.ru" xml:space="preserve">
+    <value>Вывод</value>
+  </data>
+  <data name="BollingerBandStop.Output.Description" xml:space="preserve">
+    <value>0 shows both directions, 1 only uptrends and 2 only downtrends.</value>
+  </data>
+  <data name="BollingerBandStop.Output.Description.en" xml:space="preserve">
+    <value>0 shows both directions, 1 only uptrends and 2 only downtrends.</value>
+  </data>
+  <data name="BollingerBandStop.Output.Description.ru" xml:space="preserve">
+    <value>0 — оба направления, 1 — только рост, 2 — только снижение.</value>
+  </data>
+  <data name="BollingerBandStop.Output.Effect" xml:space="preserve">
+    <value>With Output set to 1, the block returns zero in downtrends. With Output set to 2, it returns zero in uptrends.</value>
+  </data>
+  <data name="BollingerBandStop.Output.Effect.en" xml:space="preserve">
+    <value>With Output set to 1, the block returns zero in downtrends. With Output set to 2, it returns zero in uptrends.</value>
+  </data>
+  <data name="BollingerBandStop.Output.Effect.ru" xml:space="preserve">
+    <value>При значении 1 блок возвращает ноль во время снижения, при значении 2 — во время роста.</value>
+  </data>
 </root>
