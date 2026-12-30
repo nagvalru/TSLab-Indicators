@@ -24036,4 +24036,211 @@
   <data name="LagCompensatedStochastic.SignalLine.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок выводит основную линию. Установите флажок, чтобы вывести сигнальную линию.</value>
   </data>
+  <data name="UltimateOscillator.Name" xml:space="preserve">
+    <value>Ultimate Oscillator</value>
+  </data>
+  <data name="UltimateOscillator.Name.en" xml:space="preserve">
+    <value>Ultimate Oscillator</value>
+  </data>
+  <data name="UltimateOscillator.Name.ru" xml:space="preserve">
+    <value>Осциллятор Вильямса за три периода</value>
+  </data>
+  <data name="UltimateOscillator.Description" xml:space="preserve">
+    <value>Shows where bars close within their ranges over three periods, accounting for price gaps. Higher readings mean closes are closer to the tops of those ranges.</value>
+  </data>
+  <data name="UltimateOscillator.Description.en" xml:space="preserve">
+    <value>Shows where bars close within their ranges over three periods, accounting for price gaps. Higher readings mean closes are closer to the tops of those ranges.</value>
+  </data>
+  <data name="UltimateOscillator.Description.ru" xml:space="preserve">
+    <value>Показывает, где внутри своих диапазонов закрывались свечи за три периода. Чем ближе цены закрытия к верхним границам диапазонов, тем выше показание. Индикатор учитывает разрывы между свечами.</value>
+  </data>
+  <data name="UltimateOscillator.Formula" xml:space="preserve">
+    <value>If the previous close falls outside a bar’s range, the indicator extends the range to include it. For each period, it adds up the distances from the bottom of each range to the close and divides by the sum of the range widths. If that sum is zero, it uses a ratio of 0.5. It then multiplies the weighted average of the three ratios by 100.</value>
+  </data>
+  <data name="UltimateOscillator.Formula.en" xml:space="preserve">
+    <value>If the previous close falls outside a bar’s range, the indicator extends the range to include it. For each period, it adds up the distances from the bottom of each range to the close and divides by the sum of the range widths. If that sum is zero, it uses a ratio of 0.5. It then multiplies the weighted average of the three ratios by 100.</value>
+  </data>
+  <data name="UltimateOscillator.Formula.ru" xml:space="preserve">
+    <value>Если предыдущая цена закрытия выходит за диапазон свечи, индикатор расширяет диапазон до этой цены. За каждый период он складывает расстояния от нижней границы каждого диапазона до цены закрытия соответствующей свечи и делит результат на суммарную ширину диапазонов. Если она равна нулю, индикатор принимает долю за 0,5. Затем он вычисляет средневзвешенное значение трёх долей и умножает его на 100.</value>
+  </data>
+  <data name="UltimateOscillator.Meaning" xml:space="preserve">
+    <value>If the price makes a lower low while the oscillator makes a higher low, selling pressure may be easing. The price can still fall further.</value>
+  </data>
+  <data name="UltimateOscillator.Meaning.en" xml:space="preserve">
+    <value>If the price makes a lower low while the oscillator makes a higher low, selling pressure may be easing. The price can still fall further.</value>
+  </data>
+  <data name="UltimateOscillator.Meaning.ru" xml:space="preserve">
+    <value>Если цена опустилась ниже предыдущего минимума, а вторая впадина на линии осциллятора выше первой, давление продавцов могло ослабнуть. Цена при этом может продолжить снижение.</value>
+  </data>
+  <data name="UltimateOscillator.Plot" xml:space="preserve">
+    <value>Connect an instrument to the block and plot the oscillator below the price chart. The calculation uses the close of the bar just before the longest period. With the default longest period of 28 bars, the first reading appears on bar 29.</value>
+  </data>
+  <data name="UltimateOscillator.Plot.en" xml:space="preserve">
+    <value>Connect an instrument to the block and plot the oscillator below the price chart. The calculation uses the close of the bar just before the longest period. With the default longest period of 28 bars, the first reading appears on bar 29.</value>
+  </data>
+  <data name="UltimateOscillator.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент к блоку и выведите линию осциллятора под графиком цены. Для расчёта нужна цена закрытия свечи перед самым длинным периодом. По умолчанию этот период составляет 28 свечей, поэтому первое значение появится на 29-й свече.</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Name" xml:space="preserve">
+    <value>Short period</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Name.en" xml:space="preserve">
+    <value>Short period</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Name.ru" xml:space="preserve">
+    <value>Короткий период</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the first ratio. The default is 7.</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the first ratio. The default is 7.</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта первой доли. По умолчанию 7.</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Effect" xml:space="preserve">
+    <value>The longer the period, the longer each bar affects the result.</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Effect.en" xml:space="preserve">
+    <value>The longer the period, the longer each bar affects the result.</value>
+  </data>
+  <data name="UltimateOscillator.FastPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше каждая свеча влияет на результат.</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Name" xml:space="preserve">
+    <value>Short period weight</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Name.en" xml:space="preserve">
+    <value>Short period weight</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Name.ru" xml:space="preserve">
+    <value>Вес первой доли</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Description" xml:space="preserve">
+    <value>Weight assigned to the first ratio. The default is 4.</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Description.en" xml:space="preserve">
+    <value>Weight assigned to the first ratio. The default is 4.</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Description.ru" xml:space="preserve">
+    <value>Вес первой доли в расчёте осциллятора. По умолчанию 4.</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Effect" xml:space="preserve">
+    <value>Increase this weight while keeping the other two fixed to give this ratio more influence on the oscillator.</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Effect.en" xml:space="preserve">
+    <value>Increase this weight while keeping the other two fixed to give this ratio more influence on the oscillator.</value>
+  </data>
+  <data name="UltimateOscillator.FastK.Effect.ru" xml:space="preserve">
+    <value>Если увеличить только этот вес, соответствующая доля будет сильнее влиять на показание осциллятора.</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Name" xml:space="preserve">
+    <value>Medium period</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Name.en" xml:space="preserve">
+    <value>Medium period</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Name.ru" xml:space="preserve">
+    <value>Средний период</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the second ratio. The default is 14.</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the second ratio. The default is 14.</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта второй доли. По умолчанию 14.</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Effect" xml:space="preserve">
+    <value>The longer the period, the longer each bar affects the result.</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Effect.en" xml:space="preserve">
+    <value>The longer the period, the longer each bar affects the result.</value>
+  </data>
+  <data name="UltimateOscillator.MiddlePeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше каждая свеча влияет на результат.</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Name" xml:space="preserve">
+    <value>Medium period weight</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Name.en" xml:space="preserve">
+    <value>Medium period weight</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Name.ru" xml:space="preserve">
+    <value>Вес второй доли</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Description" xml:space="preserve">
+    <value>Weight assigned to the second ratio. The default is 2.</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Description.en" xml:space="preserve">
+    <value>Weight assigned to the second ratio. The default is 2.</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Description.ru" xml:space="preserve">
+    <value>Вес второй доли в расчёте осциллятора. По умолчанию 2.</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Effect" xml:space="preserve">
+    <value>Increase this weight while keeping the other two fixed to give this ratio more influence on the oscillator.</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Effect.en" xml:space="preserve">
+    <value>Increase this weight while keeping the other two fixed to give this ratio more influence on the oscillator.</value>
+  </data>
+  <data name="UltimateOscillator.MiddleK.Effect.ru" xml:space="preserve">
+    <value>Если увеличить только этот вес, соответствующая доля будет сильнее влиять на показание осциллятора.</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Name" xml:space="preserve">
+    <value>Long period</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Name.en" xml:space="preserve">
+    <value>Long period</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Name.ru" xml:space="preserve">
+    <value>Длинный период</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the third ratio. The default is 28.</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the third ratio. The default is 28.</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Description.ru" xml:space="preserve">
+    <value>Число свечей для расчёта третьей доли. По умолчанию 28.</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Effect" xml:space="preserve">
+    <value>The longer the period, the longer each bar affects the result.</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Effect.en" xml:space="preserve">
+    <value>The longer the period, the longer each bar affects the result.</value>
+  </data>
+  <data name="UltimateOscillator.SlowPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее период, тем дольше каждая свеча влияет на результат.</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Name" xml:space="preserve">
+    <value>Long period weight</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Name.en" xml:space="preserve">
+    <value>Long period weight</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Name.ru" xml:space="preserve">
+    <value>Вес третьей доли</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Description" xml:space="preserve">
+    <value>Weight assigned to the third ratio. The default is 1.</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Description.en" xml:space="preserve">
+    <value>Weight assigned to the third ratio. The default is 1.</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Description.ru" xml:space="preserve">
+    <value>Вес третьей доли в расчёте осциллятора. По умолчанию 1.</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Effect" xml:space="preserve">
+    <value>Increase this weight while keeping the other two fixed to give this ratio more influence on the oscillator.</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Effect.en" xml:space="preserve">
+    <value>Increase this weight while keeping the other two fixed to give this ratio more influence on the oscillator.</value>
+  </data>
+  <data name="UltimateOscillator.SlowK.Effect.ru" xml:space="preserve">
+    <value>Если увеличить только этот вес, соответствующая доля будет сильнее влиять на показание осциллятора.</value>
+  </data>
 </root>
