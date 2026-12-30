@@ -24594,4 +24594,130 @@
   <data name="WilliamsPercentR.postSmoothPhase.Effect.ru" xml:space="preserve">
     <value>Чем выше фаза, тем сильнее сглаженная линия реагирует на недавнее движение %R.</value>
   </data>
+  <data name="WilliamsPercentRZones.Name" xml:space="preserve">
+    <value>Williams %R Zones</value>
+  </data>
+  <data name="WilliamsPercentRZones.Name.en" xml:space="preserve">
+    <value>Williams %R Zones</value>
+  </data>
+  <data name="WilliamsPercentRZones.Name.ru" xml:space="preserve">
+    <value>Зоны %R Вильямса</value>
+  </data>
+  <data name="WilliamsPercentRZones.Description" xml:space="preserve">
+    <value>Shows where the candle closed within the price range for the selected period. The block returns +1 in the upper zone, −1 in the lower zone, and 0 between them.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Description.en" xml:space="preserve">
+    <value>Shows where the candle closed within the price range for the selected period. The block returns +1 in the upper zone, −1 in the lower zone, and 0 between them.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Description.ru" xml:space="preserve">
+    <value>Показывает, в какой части диапазона цен за выбранный период закрылась свеча. Блок выдаёт +1 в верхней зоне, −1 в нижней и 0 между ними.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Formula" xml:space="preserve">
+    <value>Period sets the number of candles the block uses to find the highest high and lowest low, including the current candle. If the high and low are equal, the block returns 0. Otherwise, it squares Williams %R, divides the result by 100, and rounds up to an integer. If that integer exceeds n2, the block returns −1. If it is at or below n2 and below n1, the block returns +1. In all other cases, the block returns 0.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Formula.en" xml:space="preserve">
+    <value>Period sets the number of candles the block uses to find the highest high and lowest low, including the current candle. If the high and low are equal, the block returns 0. Otherwise, it squares Williams %R, divides the result by 100, and rounds up to an integer. If that integer exceeds n2, the block returns −1. If it is at or below n2 and below n1, the block returns +1. In all other cases, the block returns 0.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Formula.ru" xml:space="preserve">
+    <value>Параметр Period задаёт число свечей, по которым блок находит максимум и минимум цен. В расчёт входит и текущая свеча. Если максимум и минимум совпадают, блок выдаёт 0. Если максимум выше минимума, блок возводит %R Вильямса в квадрат, делит результат на 100 и округляет вверх до целого числа. Если это число больше n2, блок выдаёт −1. Если оно не превышает n2 и меньше n1, блок выдаёт +1. В остальных случаях результат равен 0.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Meaning" xml:space="preserve">
+    <value>With n1 = 9 and n2 = 49, the block returns −1 only when %R is below −70. At %R = −70, it returns 0.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Meaning.en" xml:space="preserve">
+    <value>With n1 = 9 and n2 = 49, the block returns −1 only when %R is below −70. At %R = −70, it returns 0.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Meaning.ru" xml:space="preserve">
+    <value>При n1 = 9 и n2 = 49 блок выдаёт −1, только если %R ниже −70. При %R = −70 результат равен 0.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Plot" xml:space="preserve">
+    <value>Connect a security and plot the result below the price chart. Consecutive readings of +1 mean each of those candles closed in the upper zone. The block recalculates the range for each candle.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Plot.en" xml:space="preserve">
+    <value>Connect a security and plot the result below the price chart. Consecutive readings of +1 mean each of those candles closed in the upper zone. The block recalculates the range for each candle.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат под графиком цены. Если вы видите несколько значений +1 подряд, все эти свечи закрылись в верхней зоне. Для каждой свечи блок определяет границы диапазона заново.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Description" xml:space="preserve">
+    <value>Number of candles used to find the high and low, including the current candle.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Description.en" xml:space="preserve">
+    <value>Number of candles used to find the high and low, including the current candle.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Description.ru" xml:space="preserve">
+    <value>Число свечей для поиска максимума и минимума, включая текущую.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Effect" xml:space="preserve">
+    <value>At the start of the series, the block uses all available candles until it has a full period. After a candle with invalid data, the count starts over.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Effect.en" xml:space="preserve">
+    <value>At the start of the series, the block uses all available candles until it has a full period. After a candle with invalid data, the count starts over.</value>
+  </data>
+  <data name="WilliamsPercentRZones.Period.Effect.ru" xml:space="preserve">
+    <value>В начале истории блок использует все доступные свечи, пока их число не достигнет значения Period. После свечи с некорректными данными отсчёт начинается заново.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Name" xml:space="preserve">
+    <value>Upper zone threshold</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Name.en" xml:space="preserve">
+    <value>Upper zone threshold</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Name.ru" xml:space="preserve">
+    <value>Порог верхней зоны</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Description" xml:space="preserve">
+    <value>The block rounds %R² / 100 up to an integer. If that integer is below n1 and does not exceed n2, the block returns +1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Description.en" xml:space="preserve">
+    <value>The block rounds %R² / 100 up to an integer. If that integer is below n1 and does not exceed n2, the block returns +1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Description.ru" xml:space="preserve">
+    <value>Блок округляет %R² / 100 вверх до целого числа. Если это число меньше n1 и не превышает n2, блок выдаёт +1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Effect" xml:space="preserve">
+    <value>Increasing n1 widens the upper zone until it reaches the lower zone.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Effect.en" xml:space="preserve">
+    <value>Increasing n1 widens the upper zone until it reaches the lower zone.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n1.Effect.ru" xml:space="preserve">
+    <value>Увеличение n1 расширяет верхнюю зону, пока она не достигнет нижней.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Name" xml:space="preserve">
+    <value>Lower zone threshold</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Name.en" xml:space="preserve">
+    <value>Lower zone threshold</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Name.ru" xml:space="preserve">
+    <value>Порог нижней зоны</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Description" xml:space="preserve">
+    <value>The block rounds %R² / 100 up to an integer. If that integer exceeds n2, the block returns −1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Description.en" xml:space="preserve">
+    <value>The block rounds %R² / 100 up to an integer. If that integer exceeds n2, the block returns −1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Description.ru" xml:space="preserve">
+    <value>Блок округляет %R² / 100 вверх до целого числа. Если это число больше n2, блок выдаёт −1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Effect" xml:space="preserve">
+    <value>Lowering n2 widens the lower zone. If the rounded number is above n2 and below n1, the block returns −1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Effect.en" xml:space="preserve">
+    <value>Lowering n2 widens the lower zone. If the rounded number is above n2 and below n1, the block returns −1.</value>
+  </data>
+  <data name="WilliamsPercentRZones.n2.Effect.ru" xml:space="preserve">
+    <value>Чем меньше n2, тем шире нижняя зона. Если округлённое число больше n2 и одновременно меньше n1, блок выдаёт −1.</value>
+  </data>
 </root>
