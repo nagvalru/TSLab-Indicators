@@ -26934,4 +26934,130 @@
   <data name="AdaptiveAtrTrail.StopStep.Effect.ru" xml:space="preserve">
     <value>Если действующий стоп не менялся заданное число свечей подряд, блок повышает расчётный уровень для длинной позиции и понижает для короткой. Ноль отключает дополнительный перенос.</value>
   </data>
+  <data name="AdaptiveShadowStop.Name" xml:space="preserve">
+    <value>Adaptive High-Low Stop</value>
+  </data>
+  <data name="AdaptiveShadowStop.Name.en" xml:space="preserve">
+    <value>Adaptive High-Low Stop</value>
+  </data>
+  <data name="AdaptiveShadowStop.Name.ru" xml:space="preserve">
+    <value>Адаптивный стоп по экстремумам</value>
+  </data>
+  <data name="AdaptiveShadowStop.Description" xml:space="preserve">
+    <value>Connect a position. The block calculates a stop price from recent bars, including the current bar. It finds the lowest low for a long position or the highest high for a short position. By default, it uses 15 bars. If you enable adaptation and keep the default bar counts, the block uses just 3 bars when the price moves without reversing. This can bring the calculated stop closer to the price sooner.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Description.en" xml:space="preserve">
+    <value>Connect a position. The block calculates a stop price from recent bars, including the current bar. It finds the lowest low for a long position or the highest high for a short position. By default, it uses 15 bars. If you enable adaptation and keep the default bar counts, the block uses just 3 bars when the price moves without reversing. This can bring the calculated stop closer to the price sooner.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Блок рассчитывает цену стопа по последним свечам, включая текущую. Для длинной позиции он ищет самую низкую цену, для короткой — самую высокую. По умолчанию блок учитывает 15 свечей. Если вы включите адаптацию и оставите исходные настройки числа свечей, при движении цены без откатов блок сократит их число до 3. Тогда расчётный уровень может раньше приблизиться к цене.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Formula" xml:space="preserve">
+    <value>Kaufman’s efficiency ratio (ER) measures how consistently closing prices move in one direction. To enable adaptation, set the ER period above zero. The block divides the absolute difference between the first and last closes over the period by the sum of the absolute changes between consecutive closes. ER is 0 if the close returns to its starting value or stays flat. ER is 1 if the close rises or falls without reversing. The bar count varies linearly between the two settings. For example, with 15 bars at ER = 0 and 3 bars at ER = 1, the block uses 9 bars at ER = 0.5. It rounds to the nearest whole number, choosing the even number in a tie.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Formula.en" xml:space="preserve">
+    <value>Kaufman’s efficiency ratio (ER) measures how consistently closing prices move in one direction. To enable adaptation, set the ER period above zero. The block divides the absolute difference between the first and last closes over the period by the sum of the absolute changes between consecutive closes. ER is 0 if the close returns to its starting value or stays flat. ER is 1 if the close rises or falls without reversing. The bar count varies linearly between the two settings. For example, with 15 bars at ER = 0 and 3 bars at ER = 1, the block uses 9 bars at ER = 0.5. It rounds to the nearest whole number, choosing the even number in a tie.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Formula.ru" xml:space="preserve">
+    <value>Коэффициент эффективности Кауфмана (ER) показывает, насколько последовательно цена закрытия движется в одну сторону. Чтобы включить адаптацию, задайте период ER больше нуля. Блок делит модуль разности последней и первой цен закрытия за период на сумму модулей изменений между соседними закрытиями. Если цена вернулась к исходной или не менялась, ER равен 0. Если цена только росла или только снижалась, ER равен 1. Между этими значениями число свечей меняется линейно. Например, если при ER = 0 задано 15 свечей, а при ER = 1 задано 3, то при ER = 0,5 блок возьмёт 9 свечей. Блок округляет результат до ближайшего целого, а если он ровно посередине между двумя числами, выбирает чётное.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Meaning" xml:space="preserve">
+    <value>A longer lookback can bring an earlier low or high back into the calculation. If the position already has a stop, the block compares that stop with the new price. It returns the higher price for a long position or the lower price for a short position. Without an active stop, the calculated price can move in either direction. The block returns 0 when there is no open position.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Meaning.en" xml:space="preserve">
+    <value>A longer lookback can bring an earlier low or high back into the calculation. If the position already has a stop, the block compares that stop with the new price. It returns the higher price for a long position or the lower price for a short position. Without an active stop, the calculated price can move in either direction. The block returns 0 when there is no open position.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Meaning.ru" xml:space="preserve">
+    <value>Когда число свечей растёт, в расчёт может вернуться прежний минимум или максимум. Если у позиции уже есть стоп, блок сравнивает его с найденной ценой и возвращает более высокую из двух цен для длинной позиции и более низкую для короткой. Без действующего стопа расчётная цена может двигаться в обе стороны. Если позиция не открыта, блок возвращает 0.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Plot" xml:space="preserve">
+    <value>This block does not place orders. To exit on a stop, connect the same position to the stop exit block and feed the calculated price to its stop price input. Plot the level on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Plot.en" xml:space="preserve">
+    <value>This block does not place orders. To exit on a stop, connect the same position to the stop exit block and feed the calculated price to its stop price input. Plot the level on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="AdaptiveShadowStop.Plot.ru" xml:space="preserve">
+    <value>Сам блок не выставляет заявку. Подключите ту же позицию к блоку закрытия по стопу. Соедините выход адаптивного стопа со входом цены стопа на блоке закрытия. Чтобы увидеть уровень на графике, выведите его на шкалу цены и скройте нули между сделками.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Name" xml:space="preserve">
+    <value>Bars at ER = 0</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Name.en" xml:space="preserve">
+    <value>Bars at ER = 0</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Name.ru" xml:space="preserve">
+    <value>Свечей при ER = 0</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Description" xml:space="preserve">
+    <value>Number of bars to check when the close returns to its starting price or stays unchanged.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Description.en" xml:space="preserve">
+    <value>Number of bars to check when the close returns to its starting price or stays unchanged.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Description.ru" xml:space="preserve">
+    <value>Число свечей для поиска экстремума, когда цена закрытия вернулась к исходной или не менялась.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Effect" xml:space="preserve">
+    <value>The block uses this lookback when adaptation is off or there is not enough history to calculate ER. If fewer bars are available, it uses them all.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Effect.en" xml:space="preserve">
+    <value>The block uses this lookback when adaptation is off or there is not enough history to calculate ER. If fewer bars are available, it uses them all.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMax.Effect.ru" xml:space="preserve">
+    <value>При отключённой адаптации и в начале истории, пока для расчёта ER не хватает данных, блок использует это значение. Если свечей меньше, он берёт все доступные.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Name" xml:space="preserve">
+    <value>Bars at ER = 1</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Name.en" xml:space="preserve">
+    <value>Bars at ER = 1</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Name.ru" xml:space="preserve">
+    <value>Свечей при ER = 1</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Description" xml:space="preserve">
+    <value>Number of bars to check when closes move in one direction without a reversal.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Description.en" xml:space="preserve">
+    <value>Number of bars to check when closes move in one direction without a reversal.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Description.ru" xml:space="preserve">
+    <value>Число свечей для поиска экстремума, когда цены закрытия двигались в одну сторону без откатов.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Effect" xml:space="preserve">
+    <value>A setting of 3 includes the current bar and the two preceding bars. With a shorter lookback, an old high or low drops out of the calculation sooner.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Effect.en" xml:space="preserve">
+    <value>A setting of 3 includes the current bar and the two preceding bars. With a shorter lookback, an old high or low drops out of the calculation sooner.</value>
+  </data>
+  <data name="AdaptiveShadowStop.BarsMin.Effect.ru" xml:space="preserve">
+    <value>При значении 3 блок учитывает текущую свечу и две предыдущие. Чем меньше свечей, тем раньше старый экстремум перестаёт влиять на расчёт.</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Name" xml:space="preserve">
+    <value>ER period</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Name.en" xml:space="preserve">
+    <value>ER period</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Name.ru" xml:space="preserve">
+    <value>Период ER</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Description" xml:space="preserve">
+    <value>Number of changes between consecutive closes used to calculate Kaufman’s efficiency ratio.</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Description.en" xml:space="preserve">
+    <value>Number of changes between consecutive closes used to calculate Kaufman’s efficiency ratio.</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Description.ru" xml:space="preserve">
+    <value>Число изменений цены закрытия для расчёта коэффициента эффективности Кауфмана.</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Effect" xml:space="preserve">
+    <value>With a period of 0, the block always uses the bar count set for ER = 0. A period of 4 requires five consecutive closes.</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 0, the block always uses the bar count set for ER = 0. A period of 4 requires five consecutive closes.</value>
+  </data>
+  <data name="AdaptiveShadowStop.ERPeriod.Effect.ru" xml:space="preserve">
+    <value>При нулевом периоде блок всегда использует число свечей, заданное для ER = 0. При периоде 4 для расчёта нужны пять последовательных закрытий.</value>
+  </data>
 </root>

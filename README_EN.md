@@ -246,6 +246,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [ATR Stop (SMA)](Indicators/AtrDistanceStop/AtrDistanceStop.cs) calculates the stop price on each bar. The distance from the first entry price is the simple moving average of true range times the ATR multiplier. As ATR rises, the stop moves farther from the entry price. As ATR falls, the stop moves closer.
 - [Fixed Percentage Stop](Indicators/FixedPercentStop/FixedPercentStop.cs) calculates the stop price using a percentage of the first entry price. The stop price stays the same throughout the trade, even if you change the position size.
 - [Adaptive ATR Trailing Stop](Indicators/AdaptiveAtrTrail/AdaptiveAtrTrail.cs) initially calculates the stop as a percentage offset from the first entry price. Once the maximum unrealized profit exceeds the threshold, the block uses the average true range (ATR) to calculate the offset from the reference price.
+- [Adaptive High-Low Stop](Indicators/AdaptiveShadowStop/AdaptiveShadowStop.cs) calculates a stop price from recent lows for a long position or highs for a short position. You can use a fixed number of bars or let the block adjust the count using Kaufman’s efficiency ratio.
 
 ## How to load the DLL into TSLab
 
