@@ -23217,4 +23217,130 @@
   <data name="SeriesStochasticJMA.postSmooth.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем слабее линия обычно реагирует на короткие колебания. Чтобы узнать, сколько первых баров JMA оставит без изменений, прибавьте 60 к периоду JMA. Например, при периоде 7 сглаживание начнётся с 68-го бара.</value>
   </data>
+  <data name="StochasticCyberCycle.Name" xml:space="preserve">
+    <value>Stochastic Cyber Cycle</value>
+  </data>
+  <data name="StochasticCyberCycle.Name.en" xml:space="preserve">
+    <value>Stochastic Cyber Cycle</value>
+  </data>
+  <data name="StochasticCyberCycle.Name.ru" xml:space="preserve">
+    <value>Стохастик киберцикла</value>
+  </data>
+  <data name="StochasticCyberCycle.Description" xml:space="preserve">
+    <value>The Cyber Cycle isolates swings around the underlying trend in the input series. The indicator tracks where the Cyber Cycle falls between its lowest and highest values over the selected period. You can use closing prices as the input.</value>
+  </data>
+  <data name="StochasticCyberCycle.Description.en" xml:space="preserve">
+    <value>The Cyber Cycle isolates swings around the underlying trend in the input series. The indicator tracks where the Cyber Cycle falls between its lowest and highest values over the selected period. You can use closing prices as the input.</value>
+  </data>
+  <data name="StochasticCyberCycle.Description.ru" xml:space="preserve">
+    <value>Киберцикл выделяет колебания входного ряда вокруг общего тренда. Индикатор показывает, как меняется положение киберцикла между его минимумом и максимумом за выбранный период. На вход блока можно подать, например, цены закрытия.</value>
+  </data>
+  <data name="StochasticCyberCycle.Formula" xml:space="preserve">
+    <value>Once it has enough readings for the selected period, the block scales the current Cyber Cycle reading to a range of 0 to 1. The lowest reading over the selected period maps to 0 and the highest to 1. If the two are equal, the block uses 0.5. To calculate the main line, it averages the last four scaled readings with weights of 4, 3, 2, and 1 from newest to oldest, then rescales the average to a range of −1 to +1.</value>
+  </data>
+  <data name="StochasticCyberCycle.Formula.en" xml:space="preserve">
+    <value>Once it has enough readings for the selected period, the block scales the current Cyber Cycle reading to a range of 0 to 1. The lowest reading over the selected period maps to 0 and the highest to 1. If the two are equal, the block uses 0.5. To calculate the main line, it averages the last four scaled readings with weights of 4, 3, 2, and 1 from newest to oldest, then rescales the average to a range of −1 to +1.</value>
+  </data>
+  <data name="StochasticCyberCycle.Formula.ru" xml:space="preserve">
+    <value>Когда накопятся данные за выбранный период, блок переведёт текущее значение киберцикла на шкалу от 0 до 1. Минимуму за выбранный период соответствует 0, максимуму — 1. Если они равны, блок берёт 0,5. Чтобы получить основную линию, он усредняет четыре последних значения на этой шкале с весами 4, 3, 2 и 1 от текущего к самому старому и переводит среднее на шкалу от −1 до +1.</value>
+  </data>
+  <data name="StochasticCyberCycle.Meaning" xml:space="preserve">
+    <value>The main line can rise while the price is still falling, for instance when the decline slows. A crossover of the signal line alone does not confirm a price reversal.</value>
+  </data>
+  <data name="StochasticCyberCycle.Meaning.en" xml:space="preserve">
+    <value>The main line can rise while the price is still falling, for instance when the decline slows. A crossover of the signal line alone does not confirm a price reversal.</value>
+  </data>
+  <data name="StochasticCyberCycle.Meaning.ru" xml:space="preserve">
+    <value>Основная линия может расти, пока цена падает. Так бывает, когда падение замедляется. Само пересечение сигнальной линии ещё не подтверждает разворот цены.</value>
+  </data>
+  <data name="StochasticCyberCycle.Plot" xml:space="preserve">
+    <value>Connect two copies of the block to the same series. Use the same filter coefficient and period for both. Select the Signal line checkbox only on the second copy. Plot both lines below the candles and compare price action at the crossovers.</value>
+  </data>
+  <data name="StochasticCyberCycle.Plot.en" xml:space="preserve">
+    <value>Connect two copies of the block to the same series. Use the same filter coefficient and period for both. Select the Signal line checkbox only on the second copy. Plot both lines below the candles and compare price action at the crossovers.</value>
+  </data>
+  <data name="StochasticCyberCycle.Plot.ru" xml:space="preserve">
+    <value>Подключите два экземпляра блока к одному ряду. Задайте одинаковые коэффициенты фильтра и периоды. Только у второго блока установите флажок «Сигнальная линия». Выведите обе линии под свечами и сравните, как ведёт себя цена при пересечениях.</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Name" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Name.en" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Name.ru" xml:space="preserve">
+    <value>Коэффициент фильтра</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Description" xml:space="preserve">
+    <value>Controls how long earlier Cyber Cycle values influence new readings. The coefficient ranges from 0 to 1 and defaults to 0.07.</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Description.en" xml:space="preserve">
+    <value>Controls how long earlier Cyber Cycle values influence new readings. The coefficient ranges from 0 to 1 and defaults to 0.07.</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Description.ru" xml:space="preserve">
+    <value>Задаёт, как долго прежние значения киберцикла влияют на новые. Диапазон от 0 до 1, по умолчанию 0,07.</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Effect" xml:space="preserve">
+    <value>The closer the coefficient is to 1, the faster the influence of earlier values fades. At 0, the first few Cyber Cycle values can still affect readings many bars later.</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Effect.en" xml:space="preserve">
+    <value>The closer the coefficient is to 1, the faster the influence of earlier values fades. At 0, the first few Cyber Cycle values can still affect readings many bars later.</value>
+  </data>
+  <data name="StochasticCyberCycle.Alpha.Effect.ru" xml:space="preserve">
+    <value>Чем ближе коэффициент к единице, тем быстрее ослабевает влияние прошлых значений. При нуле первые значения киберцикла могут влиять на показания даже спустя много баров.</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Description" xml:space="preserve">
+    <value>The number of bars used to find the lowest and highest Cyber Cycle values, including the current bar. The period ranges from 1 to 20 bars and defaults to 8.</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Description.en" xml:space="preserve">
+    <value>The number of bars used to find the lowest and highest Cyber Cycle values, including the current bar. The period ranges from 1 to 20 bars and defaults to 8.</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Description.ru" xml:space="preserve">
+    <value>Число баров для поиска минимума и максимума киберцикла, включая текущий бар. Диапазон от 1 до 20, по умолчанию 8.</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Effect" xml:space="preserve">
+    <value>With a shorter period, earlier highs and lows drop out of the calculation sooner. With a period of 1, the high and low are always equal, so the main line stays at 0 from bar 6 onward and the signal line stays at 0.0192 from bar 7 onward.</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Effect.en" xml:space="preserve">
+    <value>With a shorter period, earlier highs and lows drop out of the calculation sooner. With a period of 1, the high and low are always equal, so the main line stays at 0 from bar 6 onward and the signal line stays at 0.0192 from bar 7 onward.</value>
+  </data>
+  <data name="StochasticCyberCycle.Length.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше блок перестаёт учитывать прежние минимумы и максимумы. При периоде 1 минимум и максимум всегда совпадают, поэтому с шестого бара основная линия равна 0, а с седьмого бара сигнальная линия равна 0,0192.</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Description" xml:space="preserve">
+    <value>Determines which line the block returns. The default is the main line.</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Description.en" xml:space="preserve">
+    <value>Determines which line the block returns. The default is the main line.</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Description.ru" xml:space="preserve">
+    <value>Определяет, какую линию выводит блок. По умолчанию он выводит основную линию.</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Effect" xml:space="preserve">
+    <value>Select the checkbox to display the signal line. The block adds 0.02 to the value of the main line on the previous bar and multiplies the sum by 0.96. With a period of 8, the main line starts on bar 13 and the signal line starts on bar 14. The bar count restarts after each missing value in the input series.</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Effect.en" xml:space="preserve">
+    <value>Select the checkbox to display the signal line. The block adds 0.02 to the value of the main line on the previous bar and multiplies the sum by 0.96. With a period of 8, the main line starts on bar 13 and the signal line starts on bar 14. The bar count restarts after each missing value in the input series.</value>
+  </data>
+  <data name="StochasticCyberCycle.Trigger.Effect.ru" xml:space="preserve">
+    <value>Установите флажок, чтобы вывести сигнальную линию. Блок прибавит 0,02 к значению основной линии на предыдущем баре и умножит сумму на 0,96. При периоде 8 первое значение основной линии появится на 13-м баре, а сигнальной — на 14-м. После пропуска во входном ряду отсчёт начинается заново.</value>
+  </data>
 </root>
