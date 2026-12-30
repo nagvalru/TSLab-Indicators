@@ -54,14 +54,20 @@ public sealed class StochasticJMA : IStreamHandler
     public IList<double> Execute(ISecurity source)
     {
         ArgumentNullException.ThrowIfNull(source);
+        return Calculate(source.HighPrices, source.LowPrices, source.ClosePrices,
+            Kperiod, D, postSmooth, SmoothPhase);
+    }
+
+    internal static IList<double> Calculate(IList<double> highs, IList<double> lows,
+        IList<double> closes, int period, bool signal, int postSmooth, int phase)
+    {
         ArgumentOutOfRangeException.ThrowIfLessThan(postSmooth, 0);
         ArgumentOutOfRangeException.ThrowIfGreaterThan(postSmooth, 20);
-        ArgumentOutOfRangeException.ThrowIfLessThan(SmoothPhase, -100);
-        ArgumentOutOfRangeException.ThrowIfGreaterThan(SmoothPhase, 100);
+        ArgumentOutOfRangeException.ThrowIfLessThan(phase, -100);
+        ArgumentOutOfRangeException.ThrowIfGreaterThan(phase, 100);
 
         // Fast %D is slow %K. Choose the line first, then smooth only that line.
-        var output = SlowStochastic.Calculate(source.HighPrices, source.LowPrices,
-            source.ClosePrices, Kperiod, signal: false, fastK: !D);
+        var output = SlowStochastic.Calculate(highs, lows, closes, period, signal: false, fastK: !signal);
         if (postSmooth == 0) return output;
 
         // Restart JMA after a gap. It passes through its first length + 60 samples.
@@ -70,7 +76,18 @@ public sealed class StochasticJMA : IStreamHandler
         {
             if (i < output.Length && double.IsFinite(output[i])) continue;
             if (i - start > postSmooth + 60)
-                PhaseSmoother.Apply(output.AsSpan(start, i - start), postSmooth, SmoothPhase, seedBars: 0);
+            {
+                // A constant prefix must stay exactly constant. With length 6,
+                // rounding alone could otherwise move 50 just above the midline.
+                var span = output.AsSpan(start, i - start);
+                int flat = 1;
+                while (flat < span.Length && span[flat] == span[0]) flat++;
+                if (flat < span.Length)
+                {
+                    PhaseSmoother.Apply(span, postSmooth, phase, seedBars: 0);
+                    if (flat > postSmooth + 60) span[..flat].Fill(span[0]);
+                }
+            }
             start = i + 1;
         }
         return output;

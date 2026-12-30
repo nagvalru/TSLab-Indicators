@@ -104,6 +104,11 @@ foreach (int p in new[] { -1, 0, 21, int.MaxValue })
 long smoothChecks = 0;
 foreach (bool signal in new[] { false, true })
 {
+    var stable = new StochasticJMA { D = signal, postSmooth = 6, SmoothPhase = 0 };
+    var flatStart = Enumerable.Repeat(new Bar(4, 4, 4), 120).ToArray();
+    if (stable.Execute(Feed(flatStart)).Any(x => x != 50) ||
+        stable.Execute(Feed([..flatStart, new Bar(5, 4, 5)])).Take(120).Any(x => x != 50))
+        throw new Exception("Rounding produced a false midline crossing");
     var instrument = Feed(history);
     var raw = new StochasticJMA { D = signal }.Execute(instrument);
     foreach (int length in Enumerable.Range(1, 20))

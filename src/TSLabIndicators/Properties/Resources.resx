@@ -23091,4 +23091,130 @@
   <data name="StochasticJMA.SmoothPhase.Effect.ru" xml:space="preserve">
     <value>Чем выше фаза, тем сильнее JMA реагирует на отклонение. При резком росте сглаженная линия может оказаться выше исходной, а при резком падении — ниже.</value>
   </data>
+  <data name="SeriesStochasticJMA.Name" xml:space="preserve">
+    <value>Stochastic of a Series with JMA Smoothing</value>
+  </data>
+  <data name="SeriesStochasticJMA.Name.en" xml:space="preserve">
+    <value>Stochastic of a Series with JMA Smoothing</value>
+  </data>
+  <data name="SeriesStochasticJMA.Name.ru" xml:space="preserve">
+    <value>Стохастик ряда со сглаживанием JMA</value>
+  </data>
+  <data name="SeriesStochasticJMA.Description" xml:space="preserve">
+    <value>By default, the main line (%K) shows where the current value falls between the lowest and highest values of a series over the selected period. You can use closing prices or the output of another indicator.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Description.en" xml:space="preserve">
+    <value>By default, the main line (%K) shows where the current value falls between the lowest and highest values of a series over the selected period. You can use closing prices or the output of another indicator.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию %K. Она показывает, где находится текущее значение ряда между его минимумом и максимумом за выбранный период. На вход можно подать цены закрытия или показания другого индикатора.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Formula" xml:space="preserve">
+    <value>To calculate %K, the block subtracts the lowest value in the period from the current value, divides the result by the difference between the highest and lowest values, and multiplies by 100. If the high and low are equal, %K is 50. The signal line (%D) averages the last three %K readings. On the first few bars, the block uses only the values available.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Formula.en" xml:space="preserve">
+    <value>To calculate %K, the block subtracts the lowest value in the period from the current value, divides the result by the difference between the highest and lowest values, and multiplies by 100. If the high and low are equal, %K is 50. The signal line (%D) averages the last three %K readings. On the first few bars, the block uses only the values available.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Formula.ru" xml:space="preserve">
+    <value>Чтобы рассчитать %K, блок вычитает из текущего значения минимум ряда за период. Затем делит результат на разность между максимумом и минимумом и умножает на 100. Если максимум и минимум совпадают, %K равна 50. Сигнальная линия %D показывает среднее арифметическое трёх последних значений %K. На первых барах блок использует только доступные значения.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Meaning" xml:space="preserve">
+    <value>If you use closing prices, an unsmoothed %K of 100 means the current close matches or exceeds every other close in the period. It can still be below an earlier candle’s high because the calculation ignores wicks. JMA smoothing can take either line outside the 0–100 range.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Meaning.en" xml:space="preserve">
+    <value>If you use closing prices, an unsmoothed %K of 100 means the current close matches or exceeds every other close in the period. It can still be below an earlier candle’s high because the calculation ignores wicks. JMA smoothing can take either line outside the 0–100 range.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Meaning.ru" xml:space="preserve">
+    <value>Допустим, вы подключили цены закрытия и оставили сглаживание JMA выключенным. При %K = 100 текущая цена закрытия самая высокая за период. Ранее свечи могли закрываться по той же цене. Тени свечей в расчёт не входят, поэтому эта цена может быть ниже максимума одной из предыдущих свечей. После сглаживания JMA любая из двух линий может выйти за пределы диапазона от 0 до 100.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Plot" xml:space="preserve">
+    <value>Connect the Close block. With the default settings, plot %K below the candles. Starting with the 14th bar, find a bar where %K reached 100. Compare its close with the closes and highs of the previous 13 bars in the 14-bar period. Only the closing prices determine the range.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Plot.en" xml:space="preserve">
+    <value>Connect the Close block. With the default settings, plot %K below the candles. Starting with the 14th bar, find a bar where %K reached 100. Compare its close with the closes and highs of the previous 13 bars in the 14-bar period. Only the closing prices determine the range.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Plot.ru" xml:space="preserve">
+    <value>Подключите блок «Закрытие». Оставьте настройки по умолчанию и выведите %K под свечами. Начиная с 14-й свечи найдите ту, на которой %K достигла 100. В период из 14 баров входят эта свеча и 13 предыдущих. Сравните цену её закрытия с ценами закрытия и максимумами остальных свечей за этот период. Границы диапазона определяют только цены закрытия.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Description" xml:space="preserve">
+    <value>Number of bars used to find the lowest and highest values in the series, including the current bar.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the lowest and highest values in the series, including the current bar.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Description.ru" xml:space="preserve">
+    <value>Число баров для поиска минимального и максимального значений ряда. Текущий бар входит в расчёт.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Effect" xml:space="preserve">
+    <value>With a shorter period, earlier highs and lows drop out of the calculation sooner. With a period of 1, the lowest and highest values are equal, so %K is 50.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, earlier highs and lows drop out of the calculation sooner. With a period of 1, the lowest and highest values are equal, so %K is 50.</value>
+  </data>
+  <data name="SeriesStochasticJMA.Kperiod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше прежние минимумы и максимумы перестают влиять на расчёт. При периоде 1 минимум и максимум совпадают, поэтому %K равна 50.</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Name" xml:space="preserve">
+    <value>%D line</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Name.en" xml:space="preserve">
+    <value>%D line</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Name.ru" xml:space="preserve">
+    <value>Линия %D</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Description" xml:space="preserve">
+    <value>Choose the main line (%K) or the signal line (%D). If you enable JMA smoothing, the block applies it to the selected line.</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Description.en" xml:space="preserve">
+    <value>Choose the main line (%K) or the signal line (%D). If you enable JMA smoothing, the block applies it to the selected line.</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Description.ru" xml:space="preserve">
+    <value>Выберите основную линию %K или сигнальную линию %D. Если вы включите сглаживание JMA, блок применит его к выбранной линии.</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Effect" xml:space="preserve">
+    <value>Leave the box unchecked for %K. Select it for %D, the average of the last three %K readings.</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Effect.en" xml:space="preserve">
+    <value>Leave the box unchecked for %K. Select it for %D, the average of the last three %K readings.</value>
+  </data>
+  <data name="SeriesStochasticJMA.D.Effect.ru" xml:space="preserve">
+    <value>Если флажок снят, блок выводит %K. Установите флажок, чтобы получить %D — среднее арифметическое трёх последних значений %K.</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Name" xml:space="preserve">
+    <value>JMA period</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Name.en" xml:space="preserve">
+    <value>JMA period</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Name.ru" xml:space="preserve">
+    <value>Период JMA</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Description" xml:space="preserve">
+    <value>Set a period of 1 to 20 bars to smooth the selected line with JMA, an adaptive moving average. The phase is fixed at 0. The default period of 0 turns off JMA smoothing.</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Description.en" xml:space="preserve">
+    <value>Set a period of 1 to 20 bars to smooth the selected line with JMA, an adaptive moving average. The phase is fixed at 0. The default period of 0 turns off JMA smoothing.</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Description.ru" xml:space="preserve">
+    <value>Задайте период от 1 до 20 баров, чтобы сгладить выбранную линию адаптивной скользящей средней JMA. Фаза JMA всегда равна нулю. По умолчанию период равен нулю, и блок не применяет JMA.</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Effect" xml:space="preserve">
+    <value>A longer period generally makes the line less sensitive to brief fluctuations. To find how many bars JMA leaves unchanged, add 60 to the JMA period. For example, with a period of 7, smoothing starts on bar 68.</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Effect.en" xml:space="preserve">
+    <value>A longer period generally makes the line less sensitive to brief fluctuations. To find how many bars JMA leaves unchanged, add 60 to the JMA period. For example, with a period of 7, smoothing starts on bar 68.</value>
+  </data>
+  <data name="SeriesStochasticJMA.postSmooth.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее линия обычно реагирует на короткие колебания. Чтобы узнать, сколько первых баров JMA оставит без изменений, прибавьте 60 к периоду JMA. Например, при периоде 7 сглаживание начнётся с 68-го бара.</value>
+  </data>
 </root>
