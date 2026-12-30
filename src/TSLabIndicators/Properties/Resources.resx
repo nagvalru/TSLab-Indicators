@@ -26025,4 +26025,130 @@
   <data name="BreakEvenPercent.Profit.Effect.ru" xml:space="preserve">
     <value>Если цена прошла ровно столько, сколько задано в поле, стоп ещё не появится. Чем ниже порог, тем раньше может появиться стоп. Его уровень от порога не зависит.</value>
   </data>
+  <data name="ProtectedBreakEvenPercent.Name" xml:space="preserve">
+    <value>Percentage Stop with Break-Even Trigger</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Name.en" xml:space="preserve">
+    <value>Percentage Stop with Break-Even Trigger</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Name.ru" xml:space="preserve">
+    <value>Процентный стоп с переносом в безубыток</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Description" xml:space="preserve">
+    <value>Connect a position to calculate its stop price. The block returns the initial stop price until the maximum favorable price move (MFE %) exceeds the threshold. It then returns a stop price above entry for a long position or below entry for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Description.en" xml:space="preserve">
+    <value>Connect a position to calculate its stop price. The block returns the initial stop price until the maximum favorable price move (MFE %) exceeds the threshold. It then returns a stop price above entry for a long position or below entry for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Description.ru" xml:space="preserve">
+    <value>Подключите позицию, чтобы рассчитать цену стопа. Пока наибольшее движение цены в пользу позиции (MFE %) не превышает порог, блок выдаёт начальную цену стопа. При превышении порога блок выдаёт цену стопа выше цены входа для длинной позиции и ниже для короткой.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Formula" xml:space="preserve">
+    <value>The block measures both stop distances as percentages of the first entry price, even if you add to the position. For a long position, it subtracts the initial distance from that price. When MFE % exceeds the threshold, it adds the offset instead. For a short position, it adds the initial distance and subtracts the offset after the trigger.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Formula.en" xml:space="preserve">
+    <value>The block measures both stop distances as percentages of the first entry price, even if you add to the position. For a long position, it subtracts the initial distance from that price. When MFE % exceeds the threshold, it adds the offset instead. For a short position, it adds the initial distance and subtracts the offset after the trigger.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Formula.ru" xml:space="preserve">
+    <value>Оба расстояния блок рассчитывает в процентах от цены первого входа, даже если вы увеличили позицию. Для длинной позиции блок вычитает из этой цены расстояние до начального стопа, а при превышении порога прибавляет к цене входа заданный отступ. Для короткой позиции блок сначала прибавляет расстояние, а после превышения порога вычитает отступ.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Meaning" xml:space="preserve">
+    <value>The block checks the MFE % that TSLab reports on each bar. If MFE % equals the threshold, the block returns the initial stop price. After a conditional entry or a scale-in, MFE % can fall back to or below the threshold. In that case, the block returns the initial stop price again. The actual trade result depends on the fill price and fees.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Meaning.en" xml:space="preserve">
+    <value>The block checks the MFE % that TSLab reports on each bar. If MFE % equals the threshold, the block returns the initial stop price. After a conditional entry or a scale-in, MFE % can fall back to or below the threshold. In that case, the block returns the initial stop price again. The actual trade result depends on the fill price and fees.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Meaning.ru" xml:space="preserve">
+    <value>На каждом баре блок проверяет значение MFE %, которое рассчитывает TSLab. Если оно равно порогу, блок выдаёт начальную цену стопа. После условного входа или увеличения позиции MFE % может снизиться до порога или ниже. Тогда блок снова выдаёт начальную цену стопа. Итог сделки зависит от цены исполнения и комиссии.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. The output is zero when there is no open position. Plot the line on the price scale and hide zero values.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. The output is zero when there is no open position. Plot the line on the price scale and hide zero values.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Plot.ru" xml:space="preserve">
+    <value>Подключите выход к входу цены стопа в блоке закрытия позиции по стопу. Когда открытой позиции нет, блок возвращает ноль. Выведите линию на шкалу цены и скройте нулевые значения.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Name" xml:space="preserve">
+    <value>Offset from entry, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Name.en" xml:space="preserve">
+    <value>Offset from entry, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Name.ru" xml:space="preserve">
+    <value>Отступ от цены входа, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the stop when MFE % exceeds the threshold.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the stop when MFE % exceeds the threshold.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до стопа при превышении порога переноса.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Effect" xml:space="preserve">
+    <value>With an entry price of 50,000 and a 0.10% offset, the new stop is 50,050 for a long position or 49,950 for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Effect.en" xml:space="preserve">
+    <value>With an entry price of 50,000 and a 0.10% offset, the new stop is 50,050 for a long position or 49,950 for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.NoLoss.Effect.ru" xml:space="preserve">
+    <value>При цене входа 50 000 и отступе 0,10 % новый стоп для покупки равен 50 050, для продажи — 49 950.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Name" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Name.en" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Name.ru" xml:space="preserve">
+    <value>Порог переноса, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Description" xml:space="preserve">
+    <value>The block calculates a new stop price only if the maximum favorable price move (MFE %) exceeds this percentage.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Description.en" xml:space="preserve">
+    <value>The block calculates a new stop price only if the maximum favorable price move (MFE %) exceeds this percentage.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает новую цену стопа, только если наибольшее движение цены в пользу позиции (MFE %) превышает указанный процент.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Effect" xml:space="preserve">
+    <value>If you set the threshold to 0.30% and MFE % is exactly 0.30%, the block returns the initial stop price. A lower threshold can trigger the change sooner.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Effect.en" xml:space="preserve">
+    <value>If you set the threshold to 0.30% and MFE % is exactly 0.30%, the block returns the initial stop price. A lower threshold can trigger the change sooner.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.Profit.Effect.ru" xml:space="preserve">
+    <value>Если вы задали порог 0,30 %, а MFE % составляет ровно 0,30 %, блок выдаёт начальную цену стопа. Чем ниже порог, тем раньше блок может изменить цену стопа.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Name" xml:space="preserve">
+    <value>Initial stop distance, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Name.en" xml:space="preserve">
+    <value>Initial stop distance, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Name.ru" xml:space="preserve">
+    <value>Расстояние до начального стопа, %</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the initial stop.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the initial stop.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до начального стопа.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Effect" xml:space="preserve">
+    <value>With an entry price of 50,000 and a 0.20% distance, the initial stop is 49,900 for a long position or 50,100 for a short position. This setting does not affect the new level.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Effect.en" xml:space="preserve">
+    <value>With an entry price of 50,000 and a 0.20% distance, the initial stop is 49,900 for a long position or 50,100 for a short position. This setting does not affect the new level.</value>
+  </data>
+  <data name="ProtectedBreakEvenPercent.StopLoss.Effect.ru" xml:space="preserve">
+    <value>При цене входа 50 000 и расстоянии 0,20 % начальный стоп для покупки равен 49 900, для продажи — 50 100. После переноса этот параметр не определяет цену стопа.</value>
+  </data>
 </root>

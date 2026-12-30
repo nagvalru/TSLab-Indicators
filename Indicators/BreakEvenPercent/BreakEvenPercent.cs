@@ -37,36 +37,53 @@ public sealed class BreakEvenPercent : IValuesHandler, IOneSourceHandler, IPosit
     [HandlerParameter(true, "0.3", Min = "0.2", Max = "1", Step = "0.05", Name = "Profit")]
     public double Profit { get; set; } = 0.3;
 
-    public double Execute(IPosition? position, int barNum)
+    public double Execute(IPosition? position, int barNum) =>
+        PercentageStop.Calculate(position, barNum, NoLoss, Profit, null);
+}
+
+internal static class PercentageStop
+{
+    // Both handlers use the same strict threshold. A null initial distance
+    // means there is no stop until the favorable excursion exceeds it.
+    internal static double Calculate(IPosition? position, int barNum,
+        double noLoss, double profit, double? stopLoss)
     {
         if (position == null || barNum < 0 || barNum < position.EntryBarNum ||
             !position.IsActiveForBar(barNum))
             return 0;
 
-        double offset = Setting(NoLoss, 0.05, 0.20, nameof(NoLoss));
-        double threshold = Setting(Profit, 0.20, 1, nameof(Profit));
+        double offset = Setting(noLoss, 0.05, 0.20, nameof(BreakEvenPercent.NoLoss));
+        double threshold = Setting(profit, 0.20, 1, nameof(BreakEvenPercent.Profit));
+        double initial = stopLoss.HasValue
+            ? Setting(stopLoss.Value, 0.05, 0.60, nameof(ProtectedBreakEvenPercent.StopLoss))
+            : double.NaN;
         double entry = position.EntryPrice;
         double move = position.OpenMFEPct(barNum);
-        if (!double.IsFinite(move) || !double.IsFinite(entry) || move <= threshold)
+        if (!double.IsFinite(move) || !double.IsFinite(entry))
             return double.NaN;
 
         // A decimal price exactly on the trigger can produce an MFE just
         // above it (47,660 to 47,421.7 gives 0.5000000000000061%).
         // Only reject a reproducible touch. Never round the MFE series.
         bool buy = position.IsLong;
-        if (move - threshold < 5e-14)
+        bool moved = move > threshold;
+        if (moved && move - threshold < 5e-14)
         {
             // MFE % can restart from the new cost basis after a scale-in.
             // Use this bar's basis, never the final average for the trade.
             double delta = position.OpenMFE(barNum);
-            if (IsTouch(entry, buy, threshold, move, delta))
-                return double.NaN;
-            double basis = position.GetBalancePrice(barNum);
-            if (basis != entry && IsTouch(basis, buy, threshold, move, delta))
-                return double.NaN;
+            moved = !IsTouch(entry, buy, threshold, move, delta);
+            if (moved)
+            {
+                double basis = position.GetBalancePrice(barNum);
+                if (basis != entry && IsTouch(basis, buy, threshold, move, delta))
+                    moved = false;
+            }
         }
 
-        double distance = entry * (offset / 100);
+        // Re-evaluate the current bar's MFE after a position resize.
+        // Neither stop level is based on a later average entry price.
+        double distance = entry * ((moved ? offset : -initial) / 100);
         double stop = buy ? entry + distance : entry - distance;
         return double.IsFinite(stop) ? stop : double.NaN;
     }

@@ -239,6 +239,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Break-Even Stop with Offset](Indicators/BreakEvenPoints/BreakEvenPoints.cs) calculates a stop price at a fixed offset from the entry price once the price moves in your favor by more than the specified threshold.
 - [Stop Loss with Break-Even Trigger](Indicators/ProtectedBreakEvenPoints/ProtectedBreakEvenPoints.cs) calculates the initial stop price and moves the stop beyond entry once the price moves in your favor by more than the specified threshold.
 - [Percentage Break-Even Stop](Indicators/BreakEvenPercent/BreakEvenPercent.cs) calculates a stop price once the price moves in your favor by more than the specified threshold. Both the threshold and the offset are percentages of the entry price.
+- [Percentage Stop with Break-Even Trigger](Indicators/ProtectedBreakEvenPercent/ProtectedBreakEvenPercent.cs) calculates a stop price as soon as the position opens. If the maximum favorable price move exceeds the specified percentage, the block returns a stop price above entry for a long position or below entry for a short position. The initial stop distance and the new offset are percentages of the first entry price.
 
 ## How to load the DLL into TSLab
 
