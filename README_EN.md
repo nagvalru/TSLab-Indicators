@@ -237,6 +237,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Bollinger Band Stop](Indicators/BollingerBandStop/BollingerBandStop.cs) calculates a trailing stop based on Bollinger Bands. You can adjust the stop offset without changing when the indicator switches direction.
 - [Bar Extremes Trailing Stop](Indicators/BarExtremesTrailingStop/BarExtremesTrailingStop.cs) uses bar lows to trail the stop for a long position and bar highs for a short position. You can specify how much to tighten the stop, in percent, if it stays unchanged for a set number of consecutive bars.
 - [Break-Even Stop with Offset](Indicators/BreakEvenPoints/BreakEvenPoints.cs) calculates a stop price at a fixed offset from the entry price once the price moves in your favor by more than the specified threshold.
+- [Stop Loss with Break-Even Trigger](Indicators/ProtectedBreakEvenPoints/ProtectedBreakEvenPoints.cs) calculates the initial stop price and moves the stop beyond entry once the price moves in your favor by more than the specified threshold.
 
 ## How to load the DLL into TSLab
 

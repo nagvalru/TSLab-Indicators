@@ -25800,4 +25800,130 @@
   <data name="BreakEvenPoints.Profit.Effect.ru" xml:space="preserve">
     <value>Равенства недостаточно. Чем ниже порог, тем раньше может появиться стоп. Сам уровень стопа от порога не зависит.</value>
   </data>
+  <data name="ProtectedBreakEvenPoints.Name" xml:space="preserve">
+    <value>Stop Loss with Break-Even Trigger</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Name.en" xml:space="preserve">
+    <value>Stop Loss with Break-Even Trigger</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Name.ru" xml:space="preserve">
+    <value>Стоп с переносом в безубыток</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Description" xml:space="preserve">
+    <value>Connect a position to calculate its stop price. Once the price moves in your favor by more than the activation threshold, the block moves the stop beyond the entry price.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Description.en" xml:space="preserve">
+    <value>Connect a position to calculate its stop price. Once the price moves in your favor by more than the activation threshold, the block moves the stop beyond the entry price.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Description.ru" xml:space="preserve">
+    <value>Подключите позицию, чтобы рассчитать цену стопа. Когда движение цены в вашу пользу превысит порог переноса, блок перенесёт стоп за цену входа в сторону прибыли.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Formula" xml:space="preserve">
+    <value>The initial stop is the specified distance below entry for a long position or above entry for a short position. The block tracks the largest rise from entry for a long position or the largest drop for a short position. Once the move exceeds the threshold, the block adds the offset to the entry price for a long position or subtracts it for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Formula.en" xml:space="preserve">
+    <value>The initial stop is the specified distance below entry for a long position or above entry for a short position. The block tracks the largest rise from entry for a long position or the largest drop for a short position. Once the move exceeds the threshold, the block adds the offset to the entry price for a long position or subtracts it for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Formula.ru" xml:space="preserve">
+    <value>Блок отсчитывает заданное расстояние от цены входа вниз для длинной позиции и вверх для короткой. С момента входа он отслеживает максимальный рост цены для длинной позиции и максимальное снижение для короткой. Если движение превысит порог, блок прибавит отступ к цене входа для длинной позиции или вычтет его для короткой.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Meaning" xml:space="preserve">
+    <value>The stop stays at its new level during a pullback. The initial stop may close the position before the price moves far enough to trigger the change. The actual result depends on the fill price and fees.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Meaning.en" xml:space="preserve">
+    <value>The stop stays at its new level during a pullback. The initial stop may close the position before the price moves far enough to trigger the change. The actual result depends on the fill price and fees.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Meaning.ru" xml:space="preserve">
+    <value>При откате стоп остаётся на новом уровне. Начальный стоп может закрыть позицию ещё до переноса. Итог сделки зависит от цены исполнения и комиссий.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. The block returns zero when there is no open position. Plot the stop on the same scale as the price and hide zero values.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of a stop exit block. The block returns zero when there is no open position. Plot the stop on the same scale as the price and hide zero values.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Plot.ru" xml:space="preserve">
+    <value>Соедините выход блока со входом для цены стопа на блоке закрытия позиции. Когда открытой позиции нет, блок возвращает ноль. Выведите линию стопа на ту же шкалу, что и цену, и скройте нулевые значения.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Name" xml:space="preserve">
+    <value>Offset from entry</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Name.en" xml:space="preserve">
+    <value>Offset from entry</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Name.ru" xml:space="preserve">
+    <value>Отступ от цены входа</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Description" xml:space="preserve">
+    <value>How far to move the stop beyond entry in price units.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Description.en" xml:space="preserve">
+    <value>How far to move the stop beyond entry in price units.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Description.ru" xml:space="preserve">
+    <value>На сколько единиц цены сдвинуть стоп от цены входа в сторону прибыли.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Effect" xml:space="preserve">
+    <value>A larger offset raises the new stop for a long position and lowers it for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Effect.en" xml:space="preserve">
+    <value>A larger offset raises the new stop for a long position and lowers it for a short position.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.NoLoss.Effect.ru" xml:space="preserve">
+    <value>Чем больше отступ, тем выше новый стоп для длинной позиции и тем ниже для короткой.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Name" xml:space="preserve">
+    <value>Activation threshold</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Name.en" xml:space="preserve">
+    <value>Activation threshold</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Name.ru" xml:space="preserve">
+    <value>Порог переноса</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Description" xml:space="preserve">
+    <value>The block moves the stop only when the price moves in your favor by more than this number of price units.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Description.en" xml:space="preserve">
+    <value>The block moves the stop only when the price moves in your favor by more than this number of price units.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Description.ru" xml:space="preserve">
+    <value>Задайте порог в единицах цены. Блок перенесёт стоп, только если движение цены в вашу пользу превысит этот порог.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Effect" xml:space="preserve">
+    <value>If the favorable move exactly equals the threshold, the initial stop stays in place. A lower threshold can trigger an earlier move.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Effect.en" xml:space="preserve">
+    <value>If the favorable move exactly equals the threshold, the initial stop stays in place. A lower threshold can trigger an earlier move.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.Profit.Effect.ru" xml:space="preserve">
+    <value>Если цена прошла в вашу пользу ровно столько, сколько вы задали, стоп остаётся на начальном уровне. Чем ниже порог, тем раньше возможен перенос.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Name" xml:space="preserve">
+    <value>Initial stop distance</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Name.en" xml:space="preserve">
+    <value>Initial stop distance</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Name.ru" xml:space="preserve">
+    <value>Расстояние до начального стопа</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Description" xml:space="preserve">
+    <value>Distance from entry to the initial stop, in price units.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from entry to the initial stop, in price units.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены входа до начального стопа в единицах цены.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Effect" xml:space="preserve">
+    <value>A wider initial stop allows a deeper pullback and increases the potential loss before the stop moves.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Effect.en" xml:space="preserve">
+    <value>A wider initial stop allows a deeper pullback and increases the potential loss before the stop moves.</value>
+  </data>
+  <data name="ProtectedBreakEvenPoints.StopLoss.Effect.ru" xml:space="preserve">
+    <value>Чем дальше начальный стоп от цены входа, тем больший откат может выдержать позиция и тем больше возможный убыток до переноса.</value>
+  </data>
 </root>
