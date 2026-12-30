@@ -244,6 +244,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Two-Stage Percentage Stop](Indicators/TimedStopLossPercent/TimedStopLossPercent.cs) calculates a stop price below the first entry price for a long position and above it for a short position. You set both stop distances as percentages of the first entry price. By default, the block uses 0.1% on the entry bar and the next five bars. Starting on the sixth bar after entry, it uses 0.3%, moving the stop farther from the entry price.
 - [Fixed-Distance Stop](Indicators/FixedStopLoss/FixedStopLoss.cs) calculates a stop price at a fixed distance from the first entry price. You specify the distance in price units.
 - [ATR Stop (SMA)](Indicators/AtrDistanceStop/AtrDistanceStop.cs) calculates the stop price on each bar. The distance from the first entry price is the simple moving average of true range times the ATR multiplier. As ATR rises, the stop moves farther from the entry price. As ATR falls, the stop moves closer.
+- [Fixed Percentage Stop](Indicators/FixedPercentStop/FixedPercentStop.cs) calculates the stop price using a percentage of the first entry price. The stop price stays the same throughout the trade, even if you change the position size.
 
 ## How to load the DLL into TSLab
 

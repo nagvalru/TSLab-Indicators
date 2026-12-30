@@ -26574,4 +26574,76 @@
   <data name="AtrDistanceStop.StopLossATR.Effect.ru" xml:space="preserve">
     <value>При множителе 1 расстояние равно ATR. При множителе 2 расстояние вдвое больше.</value>
   </data>
+  <data name="FixedPercentStop.Name" xml:space="preserve">
+    <value>Fixed Percentage Stop</value>
+  </data>
+  <data name="FixedPercentStop.Name.en" xml:space="preserve">
+    <value>Fixed Percentage Stop</value>
+  </data>
+  <data name="FixedPercentStop.Name.ru" xml:space="preserve">
+    <value>Стоп с фиксированным процентом</value>
+  </data>
+  <data name="FixedPercentStop.Description" xml:space="preserve">
+    <value>Connect a position to the block and set the stop distance as a percentage of the first entry price. The block calculates a stop price that stays the same throughout the trade, even if you change the position size.</value>
+  </data>
+  <data name="FixedPercentStop.Description.en" xml:space="preserve">
+    <value>Connect a position to the block and set the stop distance as a percentage of the first entry price. The block calculates a stop price that stays the same throughout the trade, even if you change the position size.</value>
+  </data>
+  <data name="FixedPercentStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию к блоку и задайте отступ до стопа в процентах от цены первого входа. Блок рассчитает цену стопа. Она останется прежней до закрытия позиции, даже если вы измените её объём.</value>
+  </data>
+  <data name="FixedPercentStop.Formula" xml:space="preserve">
+    <value>To calculate the distance to the stop, the block multiplies the absolute value of the first entry price by the percentage and divides the result by 100. It subtracts this distance from the first entry price for a long position and adds it for a short position. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="FixedPercentStop.Formula.en" xml:space="preserve">
+    <value>To calculate the distance to the stop, the block multiplies the absolute value of the first entry price by the percentage and divides the result by 100. It subtracts this distance from the first entry price for a long position and adds it for a short position. The block returns zero when there is no open position.</value>
+  </data>
+  <data name="FixedPercentStop.Formula.ru" xml:space="preserve">
+    <value>Чтобы рассчитать расстояние до стопа, блок умножает модуль цены первого входа на заданный процент и делит результат на 100. Для длинной позиции блок вычитает это расстояние из цены первого входа, а для короткой прибавляет его к этой цене. Если открытой позиции нет, блок возвращает ноль.</value>
+  </data>
+  <data name="FixedPercentStop.Meaning" xml:space="preserve">
+    <value>At an entry price of 50,000, the default stop distance of 0.2% equals 100 price units. The stop price is 49,900 for a long position and 50,100 for a short position.</value>
+  </data>
+  <data name="FixedPercentStop.Meaning.en" xml:space="preserve">
+    <value>At an entry price of 50,000, the default stop distance of 0.2% equals 100 price units. The stop price is 49,900 for a long position and 50,100 for a short position.</value>
+  </data>
+  <data name="FixedPercentStop.Meaning.ru" xml:space="preserve">
+    <value>По умолчанию отступ до стопа составляет 0,2 %. При цене входа 50 000 это 100 единиц цены. Для длинной позиции цена стопа равна 49 900, для короткой — 50 100.</value>
+  </data>
+  <data name="FixedPercentStop.Plot" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. Plot the stop on the same scale as the price bars and hide zero values between trades.</value>
+  </data>
+  <data name="FixedPercentStop.Plot.en" xml:space="preserve">
+    <value>Connect the output to the stop price input of the exit block. Plot the stop on the same scale as the price bars and hide zero values between trades.</value>
+  </data>
+  <data name="FixedPercentStop.Plot.ru" xml:space="preserve">
+    <value>Соедините выход блока со входом цены стопа в блоке закрытия позиции. Выведите линию стопа на ту же шкалу, что и свечи, и скройте нулевые значения между сделками.</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Name" xml:space="preserve">
+    <value>Stop distance, %</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Name.en" xml:space="preserve">
+    <value>Stop distance, %</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Name.ru" xml:space="preserve">
+    <value>Отступ до стопа, %</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Description" xml:space="preserve">
+    <value>Distance from the first entry price to the stop as a percentage of that price.</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from the first entry price to the stop as a percentage of that price.</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены первого входа до стопа в процентах от этой цены.</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Effect" xml:space="preserve">
+    <value>Enter 0.2 for a 0.2% stop. Increasing the setting to 0.4% doubles the distance to the stop for the same entry price.</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Effect.en" xml:space="preserve">
+    <value>Enter 0.2 for a 0.2% stop. Increasing the setting to 0.4% doubles the distance to the stop for the same entry price.</value>
+  </data>
+  <data name="FixedPercentStop.StopLoss.Effect.ru" xml:space="preserve">
+    <value>Укажите 0,2 для отступа 0,2 %. Если увеличить отступ до 0,4 %, расстояние до стопа при той же цене входа удвоится.</value>
+  </data>
 </root>
