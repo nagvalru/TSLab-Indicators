@@ -155,7 +155,7 @@ public sealed class DynamicZoneRSI : IStreamHandler
         return result;
     }
 
-    private static void CalculateRsi(IList<double> source, double[] result, int period)
+    internal static void CalculateRsi(IList<double> source, double[] result, int period)
     {
         // Net and total are proportional to the difference and sum of the
         // gain/loss EMAs. Their common input weight cancels in the ratio.

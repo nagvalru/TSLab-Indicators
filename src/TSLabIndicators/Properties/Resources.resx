@@ -22164,4 +22164,157 @@
   <data name="SyntheticSmoothedRSI.rsiSignalLength.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем медленнее сигнальная линия реагирует на изменения основной линии.</value>
   </data>
+  <data name="T3RSI.Name" xml:space="preserve">
+    <value>T3 RSI</value>
+  </data>
+  <data name="T3RSI.Name.en" xml:space="preserve">
+    <value>T3 RSI</value>
+  </data>
+  <data name="T3RSI.Name.ru" xml:space="preserve">
+    <value>RSI со сглаживанием T3</value>
+  </data>
+  <data name="T3RSI.Description" xml:space="preserve">
+    <value>The indicator calculates the Relative Strength Index (RSI) and smooths it with the Tillson T3 filter. You can choose the standard TSLab RSI or Cutler’s RSI.</value>
+  </data>
+  <data name="T3RSI.Description.en" xml:space="preserve">
+    <value>The indicator calculates the Relative Strength Index (RSI) and smooths it with the Tillson T3 filter. You can choose the standard TSLab RSI or Cutler’s RSI.</value>
+  </data>
+  <data name="T3RSI.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает индекс относительной силы (RSI) и сглаживает его фильтром Тиллсона T3. Вы можете выбрать обычный RSI TSLab или RSI Каттлера.</value>
+  </data>
+  <data name="T3RSI.Formula" xml:space="preserve">
+    <value>In the standard RSI, the weight of each change decreases exponentially over time. Cutler’s RSI divides the sum of gains by the sum of absolute changes over the same period and multiplies the result by 100. It returns 50 on the first bar and when all changes in the period are zero. If the T3 period exceeds 1, the indicator smooths the series three times. Each step computes an exponential moving average (EMA) and then an EMA of that average. The result is the first EMA plus the T3 factor times the difference between the first and second EMAs.</value>
+  </data>
+  <data name="T3RSI.Formula.en" xml:space="preserve">
+    <value>In the standard RSI, the weight of each change decreases exponentially over time. Cutler’s RSI divides the sum of gains by the sum of absolute changes over the same period and multiplies the result by 100. It returns 50 on the first bar and when all changes in the period are zero. If the T3 period exceeds 1, the indicator smooths the series three times. Each step computes an exponential moving average (EMA) and then an EMA of that average. The result is the first EMA plus the T3 factor times the difference between the first and second EMAs.</value>
+  </data>
+  <data name="T3RSI.Formula.ru" xml:space="preserve">
+    <value>В обычном RSI вес каждого изменения со временем убывает по экспоненте. В RSI Каттлера сумма приростов за период делится на сумму модулей всех изменений за тот же период. Результат умножается на 100. На первом баре и при отсутствии изменений за период RSI Каттлера равен 50. Если период T3 больше 1, индикатор трижды сглаживает ряд. На каждом шаге он вычисляет экспоненциальную скользящую среднюю (EMA), затем EMA от неё. К первой EMA он прибавляет разность первой и второй EMA, умноженную на коэффициент T3.</value>
+  </data>
+  <data name="T3RSI.Meaning" xml:space="preserve">
+    <value>With Cutler’s RSI, the line may rise as an earlier decline drops out of the calculation. Check whether the price itself is rising. T3 smoothing can push the line below 0 or above 100.</value>
+  </data>
+  <data name="T3RSI.Meaning.en" xml:space="preserve">
+    <value>With Cutler’s RSI, the line may rise as an earlier decline drops out of the calculation. Check whether the price itself is rising. T3 smoothing can push the line below 0 or above 100.</value>
+  </data>
+  <data name="T3RSI.Meaning.ru" xml:space="preserve">
+    <value>Когда давнее снижение цены перестаёт влиять на RSI Каттлера, линия может подняться. Проверьте, растёт ли сама цена. После сглаживания T3 линия может опуститься ниже 0 или подняться выше 100.</value>
+  </data>
+  <data name="T3RSI.Plot" xml:space="preserve">
+    <value>Connect the closing price and plot the result in a separate chart pane. To compare the two RSI methods, use two blocks with the same periods and T3 factor. Select CutlersRSI on only one of them.</value>
+  </data>
+  <data name="T3RSI.Plot.en" xml:space="preserve">
+    <value>Connect the closing price and plot the result in a separate chart pane. To compare the two RSI methods, use two blocks with the same periods and T3 factor. Select CutlersRSI on only one of them.</value>
+  </data>
+  <data name="T3RSI.Plot.ru" xml:space="preserve">
+    <value>Подключите цену закрытия и выведите результат на отдельную панель графика. Для сравнения двух способов расчёта используйте два блока с одинаковыми периодами и коэффициентом T3. Установите флажок CutlersRSI только у одного из них.</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Description" xml:space="preserve">
+    <value>RSI calculation period in bars.</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Description.en" xml:space="preserve">
+    <value>RSI calculation period in bars.</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Description.ru" xml:space="preserve">
+    <value>Период расчёта RSI в барах.</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Effect" xml:space="preserve">
+    <value>A longer period makes past changes lose weight more slowly in the standard RSI. In Cutler’s RSI each change stays in the window longer.</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Effect.en" xml:space="preserve">
+    <value>A longer period makes past changes lose weight more slowly in the standard RSI. In Cutler’s RSI each change stays in the window longer.</value>
+  </data>
+  <data name="T3RSI.RSI_Period.Effect.ru" xml:space="preserve">
+    <value>В обычном RSI при большем периоде вес прежних изменений убывает медленнее. В RSI Каттлера каждое изменение дольше остаётся в расчёте.</value>
+  </data>
+  <data name="T3RSI.T3_Period.Name" xml:space="preserve">
+    <value>T3 period</value>
+  </data>
+  <data name="T3RSI.T3_Period.Name.en" xml:space="preserve">
+    <value>T3 period</value>
+  </data>
+  <data name="T3RSI.T3_Period.Name.ru" xml:space="preserve">
+    <value>Период T3</value>
+  </data>
+  <data name="T3RSI.T3_Period.Description" xml:space="preserve">
+    <value>A setting of 0 or 1 returns the unsmoothed RSI. For higher settings each average uses a period of (T3_Period + 1) / 2.</value>
+  </data>
+  <data name="T3RSI.T3_Period.Description.en" xml:space="preserve">
+    <value>A setting of 0 or 1 returns the unsmoothed RSI. For higher settings each average uses a period of (T3_Period + 1) / 2.</value>
+  </data>
+  <data name="T3RSI.T3_Period.Description.ru" xml:space="preserve">
+    <value>При значении 0 или 1 блок выводит RSI без сглаживания. При большем значении период каждой средней равен (T3_Period + 1) / 2.</value>
+  </data>
+  <data name="T3RSI.T3_Period.Effect" xml:space="preserve">
+    <value>Increasing the period usually makes the line smoother and slower to respond to a reversal.</value>
+  </data>
+  <data name="T3RSI.T3_Period.Effect.en" xml:space="preserve">
+    <value>Increasing the period usually makes the line smoother and slower to respond to a reversal.</value>
+  </data>
+  <data name="T3RSI.T3_Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода линия обычно становится плавнее и позже реагирует на разворот.</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Name" xml:space="preserve">
+    <value>T3 factor</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Name.en" xml:space="preserve">
+    <value>T3 factor</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Name.ru" xml:space="preserve">
+    <value>Коэффициент T3</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Description" xml:space="preserve">
+    <value>A value from 0 to 1 controls how much the T3 filter compensates for lag.</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Description.en" xml:space="preserve">
+    <value>A value from 0 to 1 controls how much the T3 filter compensates for lag.</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Description.ru" xml:space="preserve">
+    <value>Коэффициент от 0 до 1 задаёт, насколько фильтр T3 компенсирует запаздывание.</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Effect" xml:space="preserve">
+    <value>A higher factor can make the line respond faster to changes in RSI but can also lead to greater overshoot after a sharp move.</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Effect.en" xml:space="preserve">
+    <value>A higher factor can make the line respond faster to changes in RSI but can also lead to greater overshoot after a sharp move.</value>
+  </data>
+  <data name="T3RSI.T3_Hot.Effect.ru" xml:space="preserve">
+    <value>При большем коэффициенте линия может быстрее реагировать на изменения RSI, но после резкого движения она может сильнее отклониться от RSI.</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Name" xml:space="preserve">
+    <value>Cutler’s RSI</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Name.en" xml:space="preserve">
+    <value>Cutler’s RSI</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Name.ru" xml:space="preserve">
+    <value>RSI Каттлера</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Description" xml:space="preserve">
+    <value>Select this option to use Cutler’s RSI. The default is the standard TSLab RSI.</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Description.en" xml:space="preserve">
+    <value>Select this option to use Cutler’s RSI. The default is the standard TSLab RSI.</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Description.ru" xml:space="preserve">
+    <value>Если флажок установлен, блок использует RSI Каттлера. По умолчанию выбран обычный RSI TSLab.</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Effect" xml:space="preserve">
+    <value>Cutler’s RSI gives equal weight to all changes in the period. When the oldest one drops out, RSI can change abruptly.</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Effect.en" xml:space="preserve">
+    <value>Cutler’s RSI gives equal weight to all changes in the period. When the oldest one drops out, RSI can change abruptly.</value>
+  </data>
+  <data name="T3RSI.CutlersRSI.Effect.ru" xml:space="preserve">
+    <value>В варианте Каттлера все изменения за период имеют одинаковый вес. Когда самое старое изменение выходит из расчёта, RSI может резко измениться.</value>
+  </data>
 </root>
