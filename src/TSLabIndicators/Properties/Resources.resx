@@ -22317,4 +22317,103 @@
   <data name="T3RSI.CutlersRSI.Effect.ru" xml:space="preserve">
     <value>В варианте Каттлера все изменения за период имеют одинаковый вес. Когда самое старое изменение выходит из расчёта, RSI может резко измениться.</value>
   </data>
+  <data name="EMAInverseFisherRSI.Name" xml:space="preserve">
+    <value>EMA Inverse Fisher RSI</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Name.en" xml:space="preserve">
+    <value>EMA Inverse Fisher RSI</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Name.ru" xml:space="preserve">
+    <value>Обратное преобразование Фишера для RSI с EMA</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Description" xml:space="preserve">
+    <value>The indicator uses an exponential moving average (EMA) to smooth the Relative Strength Index (RSI). It maps the smoothed RSI to a scale from −1 to 1.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Description.en" xml:space="preserve">
+    <value>The indicator uses an exponential moving average (EMA) to smooth the Relative Strength Index (RSI). It maps the smoothed RSI to a scale from −1 to 1.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Description.ru" xml:space="preserve">
+    <value>Индикатор сглаживает индекс относительной силы (RSI) с помощью экспоненциальной скользящей средней (EMA) и переводит результат на шкалу от −1 до 1.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Formula" xml:space="preserve">
+    <value>The indicator subtracts 50 from the RSI, divides the difference by 10 and smooths the result with an EMA. It then applies the hyperbolic tangent to the smoothed value. The first two bars count toward the average, but the output on both bars is zero.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts 50 from the RSI, divides the difference by 10 and smooths the result with an EMA. It then applies the hyperbolic tangent to the smoothed value. The first two bars count toward the average, but the output on both bars is zero.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Formula.ru" xml:space="preserve">
+    <value>Индикатор вычитает из RSI 50, делит разность на 10 и сглаживает результат с помощью EMA. Затем он вычисляет гиперболический тангенс полученного значения. Первые два бара участвуют в расчёте средней, но на обоих барах индикатор показывает ноль.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Meaning" xml:space="preserve">
+    <value>After the first two bars, a reading above zero means the smoothed RSI is above 50. A reading below zero means it is below 50. Near 1 or −1, the line can look almost flat even as the price continues to rise or fall.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Meaning.en" xml:space="preserve">
+    <value>After the first two bars, a reading above zero means the smoothed RSI is above 50. A reading below zero means it is below 50. Near 1 or −1, the line can look almost flat even as the price continues to rise or fall.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Meaning.ru" xml:space="preserve">
+    <value>Начиная с третьего бара линия выше нуля, если сглаженный RSI выше 50, и ниже нуля, если он ниже 50. Вблизи 1 и −1 линия может почти не двигаться, хотя цена продолжает расти или падать.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Plot" xml:space="preserve">
+    <value>Connect the closing price and plot the result in a separate chart pane. Add a horizontal line at zero.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Plot.en" xml:space="preserve">
+    <value>Connect the closing price and plot the result in a separate chart pane. Add a horizontal line at zero.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.Plot.ru" xml:space="preserve">
+    <value>Подключите цену закрытия и выведите результат на отдельную панель графика. Проведите горизонтальную линию на уровне нуля.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Description" xml:space="preserve">
+    <value>RSI calculation period in bars.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Description.en" xml:space="preserve">
+    <value>RSI calculation period in bars.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Description.ru" xml:space="preserve">
+    <value>Период расчёта RSI в барах.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Effect" xml:space="preserve">
+    <value>With a longer period, earlier price changes lose weight more slowly.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier price changes lose weight more slowly.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.RSI_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее убывает вес прошлых изменений цены.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Name" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Name.en" xml:space="preserve">
+    <value>EMA period</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Name.ru" xml:space="preserve">
+    <value>Период EMA</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Description" xml:space="preserve">
+    <value>Period in bars for the EMA that smooths the RSI.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Description.en" xml:space="preserve">
+    <value>Period in bars for the EMA that smooths the RSI.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Description.ru" xml:space="preserve">
+    <value>Период сглаживания RSI в барах.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Effect" xml:space="preserve">
+    <value>With a longer period, the line usually crosses zero later after a price reversal.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Effect.en" xml:space="preserve">
+    <value>With a longer period, the line usually crosses zero later after a price reversal.</value>
+  </data>
+  <data name="EMAInverseFisherRSI.MA_Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода линия обычно позже пересекает ноль после разворота цены.</value>
+  </data>
 </root>
