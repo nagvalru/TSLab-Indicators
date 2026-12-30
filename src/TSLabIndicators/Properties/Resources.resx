@@ -21462,4 +21462,103 @@
   <data name="StepRSICross.GetSignals.Effect.ru" xml:space="preserve">
     <value>Сигналы заменяют выбранную линию. Если значения линий совпадают на предыдущем или текущем баре, сигнал равен 0.</value>
   </data>
+  <data name="SVEIFT.Name" xml:space="preserve">
+    <value>Smoothed Inverse Fisher RSI</value>
+  </data>
+  <data name="SVEIFT.Name.en" xml:space="preserve">
+    <value>Smoothed Inverse Fisher RSI</value>
+  </data>
+  <data name="SVEIFT.Name.ru" xml:space="preserve">
+    <value>Сглаженный RSI с обратным преобразованием Фишера</value>
+  </data>
+  <data name="SVEIFT.Description" xml:space="preserve">
+    <value>The indicator shows whether gains or losses predominate in the smoothed price series. The line can stay near 100 during a sustained rise or near 0 during a sustained decline.</value>
+  </data>
+  <data name="SVEIFT.Description.en" xml:space="preserve">
+    <value>The indicator shows whether gains or losses predominate in the smoothed price series. The line can stay near 100 during a sustained rise or near 0 during a sustained decline.</value>
+  </data>
+  <data name="SVEIFT.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, что преобладает после сглаживания цены — рост или снижение. При устойчивом росте линия может долго держаться вблизи 100, а при устойчивом снижении — вблизи нуля.</value>
+  </data>
+  <data name="SVEIFT.Formula" xml:space="preserve">
+    <value>The indicator applies a two-bar weighted moving average ten times in succession. It assigns weights of 5, 4, 3 and 2 to the first four results and 1 to each of the other six. It then calculates the Relative Strength Index (RSI) of the weighted average of all ten results. It smooths (RSI − 50) / 10 with a double exponential moving average (DEMA), applies the inverse Fisher transform and scales the result to a range of 0 to 100.</value>
+  </data>
+  <data name="SVEIFT.Formula.en" xml:space="preserve">
+    <value>The indicator applies a two-bar weighted moving average ten times in succession. It assigns weights of 5, 4, 3 and 2 to the first four results and 1 to each of the other six. It then calculates the Relative Strength Index (RSI) of the weighted average of all ten results. It smooths (RSI − 50) / 10 with a double exponential moving average (DEMA), applies the inverse Fisher transform and scales the result to a range of 0 to 100.</value>
+  </data>
+  <data name="SVEIFT.Formula.ru" xml:space="preserve">
+    <value>Индикатор десять раз подряд сглаживает цену взвешенной скользящей средней за два бара. Первым четырём результатам он присваивает веса 5, 4, 3 и 2, остальным шести — по 1. По взвешенной средней этих десяти значений он рассчитывает индекс относительной силы (RSI). Затем сглаживает величину (RSI − 50) / 10 с помощью двойной экспоненциальной скользящей средней (DEMA), применяет обратное преобразование Фишера и переводит результат на шкалу от 0 до 100.</value>
+  </data>
+  <data name="SVEIFT.Meaning" xml:space="preserve">
+    <value>The line starts at 50 and stays there until the price changes. A missing input value resets the calculation. A high reading alone does not signal a reversal. Even a drop back below 88 may simply mean the rally is slowing. If you close a long position at that point, you may miss further gains.</value>
+  </data>
+  <data name="SVEIFT.Meaning.en" xml:space="preserve">
+    <value>The line starts at 50 and stays there until the price changes. A missing input value resets the calculation. A high reading alone does not signal a reversal. Even a drop back below 88 may simply mean the rally is slowing. If you close a long position at that point, you may miss further gains.</value>
+  </data>
+  <data name="SVEIFT.Meaning.ru" xml:space="preserve">
+    <value>До первого изменения цены линия остаётся на уровне 50. Если во входном ряду пропущено значение, расчёт начинается заново. Само по себе высокое показание не означает, что цена развернулась. Даже если линия опустилась обратно ниже 88, рост цены мог лишь замедлиться. Закрыв в этот момент длинную позицию, вы можете пропустить продолжение роста.</value>
+  </data>
+  <data name="SVEIFT.Plot" xml:space="preserve">
+    <value>Connect the closing price to the block and plot the indicator in a pane below the candles. For example, add horizontal lines at 12 and 88 to that pane to see when the indicator moves back between the two levels.</value>
+  </data>
+  <data name="SVEIFT.Plot.en" xml:space="preserve">
+    <value>Connect the closing price to the block and plot the indicator in a pane below the candles. For example, add horizontal lines at 12 and 88 to that pane to see when the indicator moves back between the two levels.</value>
+  </data>
+  <data name="SVEIFT.Plot.ru" xml:space="preserve">
+    <value>Подключите к блоку цену закрытия и выведите линию индикатора на панель под свечами. Добавьте на эту панель две горизонтальные линии, например на уровнях 12 и 88. Так вы увидите, когда индикатор возвращается в диапазон между ними.</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Description" xml:space="preserve">
+    <value>The period used to smooth gains and losses for RSI. For a period of n bars, the smoothing factor is 2 / (n + 1).</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Description.en" xml:space="preserve">
+    <value>The period used to smooth gains and losses for RSI. For a period of n bars, the smoothing factor is 2 / (n + 1).</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Description.ru" xml:space="preserve">
+    <value>Период сглаживания приростов и снижений цены при расчёте RSI. Для периода в n баров коэффициент сглаживания равен 2 / (n + 1).</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Effect" xml:space="preserve">
+    <value>A longer period gives past price changes more influence on RSI.</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Effect.en" xml:space="preserve">
+    <value>A longer period gives past price changes more influence on RSI.</value>
+  </data>
+  <data name="SVEIFT.RSI_Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прошлые изменения цены влияют на RSI.</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Description" xml:space="preserve">
+    <value>The period of both exponential moving averages used to calculate DEMA.</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Description.en" xml:space="preserve">
+    <value>The period of both exponential moving averages used to calculate DEMA.</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Description.ru" xml:space="preserve">
+    <value>Период обеих экспоненциальных средних, из которых блок рассчитывает DEMA.</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Effect" xml:space="preserve">
+    <value>Increase the period to reduce sensitivity to brief swings in RSI. The line may then cross a level later.</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Effect.en" xml:space="preserve">
+    <value>Increase the period to reduce sensitivity to brief swings in RSI. The line may then cross a level later.</value>
+  </data>
+  <data name="SVEIFT.MA_Period.Effect.ru" xml:space="preserve">
+    <value>Увеличьте период, чтобы ослабить реакцию на короткие колебания RSI. При этом линия может позже пересечь выбранный уровень.</value>
+  </data>
 </root>
