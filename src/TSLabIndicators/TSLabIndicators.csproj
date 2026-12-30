@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.216.0.0</FileVersion>
-    <Version>1.216.0</Version>
+    <FileVersion>1.217.0.0</FileVersion>
+    <Version>1.217.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -200,6 +200,7 @@
     <Compile Include="..\..\Indicators\RSX\RSX.cs" />
     <Compile Include="..\..\Indicators\InverseFisherRSI\InverseFisherRSI.cs" />
     <Compile Include="..\..\Indicators\StepRSI\StepRSI.cs" />
+    <Compile Include="..\..\Indicators\StepRSICross\StepRSICross.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />

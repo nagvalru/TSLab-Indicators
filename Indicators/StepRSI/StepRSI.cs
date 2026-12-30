@@ -75,6 +75,12 @@ public sealed class StepRSI : IStreamHandler, IOneSourceHandler, IDoubleReturns
         // Keep the original priority when both flags are selected.
         int step = StepRSIfast ? Math.Clamp(StepSizeFast, 5, 20)
             : StepRSIslow ? Math.Clamp(StepSizeSlow, 10, 30) : 0;
+        return Calculate(source, period, step, length);
+    }
+
+    // A zero step with zero smoothing returns raw RSI for StepRSICross.
+    internal static double[] Calculate(IList<double> source, int period, int step, int length)
+    {
         var output = new double[source.Count];
         double decay = 1 - 2.0 / (period + 1);
         int start = 0, unit = 0;
@@ -149,10 +155,10 @@ public sealed class StepRSI : IStreamHandler, IOneSourceHandler, IDoubleReturns
         return output;
     }
 
-    private static void SmoothRun(Span<double> run, int length)
+    internal static void SmoothRun(Span<double> run, int length)
     {
         // The JMA warm-up passes raw RSI through. Neither step line uses JMA.
-        if (run.Length > length + 60)
+        if (length > 0 && run.Length > length + 60)
             PhaseSmoother.Apply(run, length, phase: 100, seedBars: 0);
     }
 }

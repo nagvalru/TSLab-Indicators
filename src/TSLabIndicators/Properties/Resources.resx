@@ -21255,4 +21255,211 @@
   <data name="StepRSI.StepSizeSlow.Effect.ru" xml:space="preserve">
     <value>Если расстояние превысит шаг, линия сдвинется вслед за RSI на величину превышения. При одинаковых шагах и периодах RSI обе ступенчатые линии совпадут.</value>
   </data>
+  <data name="StepRSICross.Name" xml:space="preserve">
+    <value>Step RSI Crossovers</value>
+  </data>
+  <data name="StepRSICross.Name.en" xml:space="preserve">
+    <value>Step RSI Crossovers</value>
+  </data>
+  <data name="StepRSICross.Name.ru" xml:space="preserve">
+    <value>Пересечения ступенчатого RSI</value>
+  </data>
+  <data name="StepRSICross.Description" xml:space="preserve">
+    <value>The block compares the smoothed Relative Strength Index (RSI) with a step line. It returns the step line by default. You can select smoothed RSI or crossover signals instead.</value>
+  </data>
+  <data name="StepRSICross.Description.en" xml:space="preserve">
+    <value>The block compares the smoothed Relative Strength Index (RSI) with a step line. It returns the step line by default. You can select smoothed RSI or crossover signals instead.</value>
+  </data>
+  <data name="StepRSICross.Description.ru" xml:space="preserve">
+    <value>Блок сравнивает сглаженный индекс относительной силы (RSI) со ступенчатой линией. По умолчанию он выдаёт ступенчатую линию. Вы можете выбрать сглаженный RSI или сигналы пересечения.</value>
+  </data>
+  <data name="StepRSICross.Formula" xml:space="preserve">
+    <value>By default, the block smooths gains and losses with a factor of 2/(RSI period + 1). RSI stays at 50 until the first price change. With Windowed RSI selected, the block sums gains and losses over the selected period. RSI is 50 until the window fills or if the total is zero. In both modes, RSI expresses gains as a percentage of total gains and losses. The block uses raw RSI for the step line. To smooth RSI, it applies a JMA filter with phase 100.</value>
+  </data>
+  <data name="StepRSICross.Formula.en" xml:space="preserve">
+    <value>By default, the block smooths gains and losses with a factor of 2/(RSI period + 1). RSI stays at 50 until the first price change. With Windowed RSI selected, the block sums gains and losses over the selected period. RSI is 50 until the window fills or if the total is zero. In both modes, RSI expresses gains as a percentage of total gains and losses. The block uses raw RSI for the step line. To smooth RSI, it applies a JMA filter with phase 100.</value>
+  </data>
+  <data name="StepRSICross.Formula.ru" xml:space="preserve">
+    <value>По умолчанию блок сглаживает приросты и потери с коэффициентом 2/(период RSI + 1). До первого изменения цены RSI равен 50. В режиме «RSI по окну» блок суммирует приросты и потери за выбранный период. Пока окно не заполнено или сумма равна нулю, RSI равен 50. В обоих режимах RSI показывает, какой процент от суммы приростов и потерь приходится на приросты. Блок строит ступенчатую линию по исходному RSI, а для сглаженной линии применяет к нему фильтр JMA с фазой 100.</value>
+  </data>
+  <data name="StepRSICross.Meaning" xml:space="preserve">
+    <value>With a step of 5, the step line stays flat until raw RSI moves more than 5 points away from it. A signal occurs only if smoothed RSI is on opposite sides of the step line on two consecutive bars. A touch does not count. If an input value is missing, the block returns NaN on that bar and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="StepRSICross.Meaning.en" xml:space="preserve">
+    <value>With a step of 5, the step line stays flat until raw RSI moves more than 5 points away from it. A signal occurs only if smoothed RSI is on opposite sides of the step line on two consecutive bars. A touch does not count. If an input value is missing, the block returns NaN on that bar and restarts the calculation at the next valid value.</value>
+  </data>
+  <data name="StepRSICross.Meaning.ru" xml:space="preserve">
+    <value>При шаге 5 ступенчатая линия остаётся на месте, пока исходный RSI не отойдёт от неё больше чем на 5 пунктов. Сигнал появляется, если на предыдущем баре сглаженный RSI был ниже ступенчатой линии, а на текущем оказался выше, или наоборот. Касание не даёт сигнала. Если на входе пропущено значение, блок возвращает NaN на этом баре и начинает расчёт заново со следующего доступного значения.</value>
+  </data>
+  <data name="StepRSICross.Plot" xml:space="preserve">
+    <value>Connect the same closing prices to two blocks with identical settings. Keep the step line in the first block and select Smoothed RSI in the second. Plot both lines in one pane below the price chart. To see the signals as well, add a third block with the same input and settings, select Crossover signals, and plot its output in a separate pane.</value>
+  </data>
+  <data name="StepRSICross.Plot.en" xml:space="preserve">
+    <value>Connect the same closing prices to two blocks with identical settings. Keep the step line in the first block and select Smoothed RSI in the second. Plot both lines in one pane below the price chart. To see the signals as well, add a third block with the same input and settings, select Crossover signals, and plot its output in a separate pane.</value>
+  </data>
+  <data name="StepRSICross.Plot.ru" xml:space="preserve">
+    <value>Подайте цены закрытия на два блока с одинаковыми настройками. В первом оставьте ступенчатую линию, во втором включите «Сглаженный RSI». Выведите обе линии на одну панель под графиком цены. Чтобы видеть и сигналы, добавьте третий блок с теми же ценами и настройками, включите «Сигналы пересечения» и выведите результат на отдельную панель.</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Description" xml:space="preserve">
+    <value>The RSI calculation period in bars.</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Description.en" xml:space="preserve">
+    <value>The RSI calculation period in bars.</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Description.ru" xml:space="preserve">
+    <value>Период расчёта RSI в барах.</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Effect" xml:space="preserve">
+    <value>In window mode, the block uses this many recent price changes.</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Effect.en" xml:space="preserve">
+    <value>In window mode, the block uses this many recent price changes.</value>
+  </data>
+  <data name="StepRSICross.RSIperiod.Effect.ru" xml:space="preserve">
+    <value>В режиме расчёта по окну блок учитывает ровно столько последних изменений цены.</value>
+  </data>
+  <data name="StepRSICross.StepSize.Name" xml:space="preserve">
+    <value>Step</value>
+  </data>
+  <data name="StepRSICross.StepSize.Name.en" xml:space="preserve">
+    <value>Step</value>
+  </data>
+  <data name="StepRSICross.StepSize.Name.ru" xml:space="preserve">
+    <value>Шаг</value>
+  </data>
+  <data name="StepRSICross.StepSize.Description" xml:space="preserve">
+    <value>Maximum distance between raw RSI and the step line, in RSI points.</value>
+  </data>
+  <data name="StepRSICross.StepSize.Description.en" xml:space="preserve">
+    <value>Maximum distance between raw RSI and the step line, in RSI points.</value>
+  </data>
+  <data name="StepRSICross.StepSize.Description.ru" xml:space="preserve">
+    <value>Максимальное расстояние от исходного RSI до ступенчатой линии в пунктах RSI.</value>
+  </data>
+  <data name="StepRSICross.StepSize.Effect" xml:space="preserve">
+    <value>If the distance exceeds one step, the step line moves toward raw RSI until it is exactly one step away.</value>
+  </data>
+  <data name="StepRSICross.StepSize.Effect.en" xml:space="preserve">
+    <value>If the distance exceeds one step, the step line moves toward raw RSI until it is exactly one step away.</value>
+  </data>
+  <data name="StepRSICross.StepSize.Effect.ru" xml:space="preserve">
+    <value>Если расстояние превышает шаг, ступенчатая линия сдвигается к исходному RSI так, чтобы между ними остался ровно один шаг.</value>
+  </data>
+  <data name="StepRSICross.Smooth.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="StepRSICross.Smooth.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="StepRSICross.Smooth.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="StepRSICross.Smooth.Description" xml:space="preserve">
+    <value>The JMA smoothing period in bars.</value>
+  </data>
+  <data name="StepRSICross.Smooth.Description.en" xml:space="preserve">
+    <value>The JMA smoothing period in bars.</value>
+  </data>
+  <data name="StepRSICross.Smooth.Description.ru" xml:space="preserve">
+    <value>Период фильтра JMA в барах.</value>
+  </data>
+  <data name="StepRSICross.Smooth.Effect" xml:space="preserve">
+    <value>The block passes raw RSI through for the first 60 bars plus the smoothing period. For example, with a period of 1, the smoothed line matches raw RSI for the first 61 bars. After that, smoothing can change when the lines cross. It leaves the step line unchanged.</value>
+  </data>
+  <data name="StepRSICross.Smooth.Effect.en" xml:space="preserve">
+    <value>The block passes raw RSI through for the first 60 bars plus the smoothing period. For example, with a period of 1, the smoothed line matches raw RSI for the first 61 bars. After that, smoothing can change when the lines cross. It leaves the step line unchanged.</value>
+  </data>
+  <data name="StepRSICross.Smooth.Effect.ru" xml:space="preserve">
+    <value>Сначала сглаженная линия повторяет исходный RSI. Чтобы узнать, сколько баров это длится, прибавьте к 60 период сглаживания. Например, при периоде 1 это 61 бар. Затем фильтр может изменить момент пересечения. Ступенчатая линия от сглаживания не зависит.</value>
+  </data>
+  <data name="StepRSICross.Mode1.Name" xml:space="preserve">
+    <value>Windowed RSI</value>
+  </data>
+  <data name="StepRSICross.Mode1.Name.en" xml:space="preserve">
+    <value>Windowed RSI</value>
+  </data>
+  <data name="StepRSICross.Mode1.Name.ru" xml:space="preserve">
+    <value>RSI по окну</value>
+  </data>
+  <data name="StepRSICross.Mode1.Description" xml:space="preserve">
+    <value>Use only the most recent price changes. The RSI period sets the number of changes.</value>
+  </data>
+  <data name="StepRSICross.Mode1.Description.en" xml:space="preserve">
+    <value>Use only the most recent price changes. The RSI period sets the number of changes.</value>
+  </data>
+  <data name="StepRSICross.Mode1.Description.ru" xml:space="preserve">
+    <value>Учитывать только изменения цены за последние несколько баров. Их число задаёт период RSI.</value>
+  </data>
+  <data name="StepRSICross.Mode1.Effect" xml:space="preserve">
+    <value>Raw RSI is 50 until the window fills or if all changes in it are zero. When a large move leaves the window, RSI can jump even if the price barely moves.</value>
+  </data>
+  <data name="StepRSICross.Mode1.Effect.en" xml:space="preserve">
+    <value>Raw RSI is 50 until the window fills or if all changes in it are zero. When a large move leaves the window, RSI can jump even if the price barely moves.</value>
+  </data>
+  <data name="StepRSICross.Mode1.Effect.ru" xml:space="preserve">
+    <value>Пока окно не заполнено или все изменения в нём нулевые, исходный RSI равен 50. Когда блок перестаёт учитывать крупное движение, RSI может резко измениться, даже если цена почти не сдвинулась.</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Name" xml:space="preserve">
+    <value>Smoothed RSI</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Name.en" xml:space="preserve">
+    <value>Smoothed RSI</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Name.ru" xml:space="preserve">
+    <value>Сглаженный RSI</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Description" xml:space="preserve">
+    <value>Return smoothed RSI instead of the step line.</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Description.en" xml:space="preserve">
+    <value>Return smoothed RSI instead of the step line.</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Description.ru" xml:space="preserve">
+    <value>Выдать сглаженный RSI вместо ступенчатой линии.</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Effect" xml:space="preserve">
+    <value>Clear Crossover signals to see this line.</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Effect.en" xml:space="preserve">
+    <value>Clear Crossover signals to see this line.</value>
+  </data>
+  <data name="StepRSICross.StepRSIfast.Effect.ru" xml:space="preserve">
+    <value>Чтобы увидеть эту линию, отключите сигналы пересечения.</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Name" xml:space="preserve">
+    <value>Crossover signals</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Name.en" xml:space="preserve">
+    <value>Crossover signals</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Name.ru" xml:space="preserve">
+    <value>Сигналы пересечения</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Description" xml:space="preserve">
+    <value>The block returns +1 when smoothed RSI crosses above the step line, −1 when it crosses below, and 0 when there is no crossover. A missing input value produces NaN.</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Description.en" xml:space="preserve">
+    <value>The block returns +1 when smoothed RSI crosses above the step line, −1 when it crosses below, and 0 when there is no crossover. A missing input value produces NaN.</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Description.ru" xml:space="preserve">
+    <value>Блок выдаёт +1, когда сглаженный RSI пересекает ступенчатую линию снизу вверх, и −1 при пересечении сверху вниз. Без пересечения блок выдаёт 0. При пропуске во входных данных результат равен NaN.</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Effect" xml:space="preserve">
+    <value>Signals override the selected line. If the lines are equal on the previous or current bar, the signal is 0.</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Effect.en" xml:space="preserve">
+    <value>Signals override the selected line. If the lines are equal on the previous or current bar, the signal is 0.</value>
+  </data>
+  <data name="StepRSICross.GetSignals.Effect.ru" xml:space="preserve">
+    <value>Сигналы заменяют выбранную линию. Если значения линий совпадают на предыдущем или текущем баре, сигнал равен 0.</value>
+  </data>
 </root>
