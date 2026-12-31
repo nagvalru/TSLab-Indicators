@@ -21,34 +21,8 @@ public sealed class Last2LossedLongs : IBar2BoolHandler
 {
     public bool Execute(ISecurity source, int barNum)
     {
-        if (barNum < 0 || source?.Positions is not { } positions)
-            return false;
-
-        // Entries may overlap. Select by full exit before checking direction or profit.
-        IPosition? latest = null;
-        IPosition? previous = null;
-        foreach (var position in positions.GetClosedForBar(barNum))
-        {
-            if (position.ExitBarNum < 0 || position.ExitBarNum > barNum)
-                continue;
-
-            if (IsLater(position, latest))
-            {
-                previous = latest;
-                latest = position;
-            }
-            else if (IsLater(position, previous))
-            {
-                previous = position;
-            }
-        }
-
+        var (previous, latest) = LastTwoClosedPositions.Find(source, barNum);
         return previous is { IsLong: true } && latest is { IsLong: true }
             && previous.Profit() < 0 && latest.Profit() < 0;
     }
-
-    // Break ties by entry bar, then by order in the closed positions list.
-    private static bool IsLater(IPosition candidate, IPosition? other) =>
-        other is null || candidate.ExitBarNum > other.ExitBarNum ||
-        (candidate.ExitBarNum == other.ExitBarNum && candidate.EntryBarNum >= other.EntryBarNum);
 }
