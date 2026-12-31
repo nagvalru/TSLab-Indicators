@@ -115,6 +115,39 @@ foreach (bool buy in new[] { true, false })
     }
     state.Mfe = 0;
 }
+// With no timed adjustment, a new stop can result solely from the
+// oldest bar leaving the window. Mirror one OHLC series for both sides.
+foreach (bool buy in new[] { true, false })
+{
+    double[] lows = [99.2, 99.3, 99.8, 100.1, 100.4, 100.5, 100.6, 100.7];
+    double[] highs = [99.8, 100.1, 100.5, 100.8, 100.8, 100.8, 100.8, 100.8];
+    bars.Low = buy ? lows : highs.Select(p => 200 - p).ToArray();
+    bars.High = buy ? highs : lows.Select(p => 200 - p).ToArray();
+    state.Long = buy;
+    state.Stops = new double[8];
+    int side = buy ? 1 : -1;
+    foreach (var (delay, step) in new[] { (0, 0d), (0, .5), (1, 0d) })
+    {
+        block = new() { BarsCount = 4, BarsForStopStep = delay, StopStep = step };
+        state.Mfe = .5;
+        Check(block.Execute(pos, 2), 100 - side * .5);
+        state.Mfe = .8;
+        state.Stops[6] = 100 - side * .1;
+        Check(block.Execute(pos, 5), 100 - side * .5);
+        Check(block.Execute(pos, 6), state.Stops[6]);
+        Check(block.Execute(pos, 7), 100 + side * .1);
+        // Re-evaluate the same window without a working stop.
+        state.Stops[6] = 0;
+        Check(block.Execute(pos, 6), 100 - side * .2);
+        // A corrected bar outside the window must not move this stop.
+        var prices = buy ? bars.Low : bars.High;
+        double original = prices[2];
+        prices[2] = 100 - side * .6;
+        Check(block.Execute(pos, 6), 100 - side * .5);
+        Check(block.Execute(pos, 7), 100 + side * .1);
+        prices[2] = original;
+    }
+}
 foreach (var invalid in new BarExtremesTrailingStop[] {
     new() { StopLoss = .099999 }, new() { StopStep = .500001 }, new() { StopStep = -.00001 },
     new() { TrailEnable = double.NaN }, new() { TrailEnable = .601 },
