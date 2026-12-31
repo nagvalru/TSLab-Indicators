@@ -29229,4 +29229,49 @@
   <data name="PosLowPrice.Plot.ru" xml:space="preserve">
     <value>Пока позиция открыта, значение снижается только при новом минимуме. При увеличении позиции или частичном выходе расчёт продолжается с первоначального бара входа. До входа и с бара полного выхода до следующего входа индикатор возвращает ноль.</value>
   </data>
+  <data name="ProfitDealsCount.Name" xml:space="preserve">
+    <value>Total Winning Trades</value>
+  </data>
+  <data name="ProfitDealsCount.Name.en" xml:space="preserve">
+    <value>Total Winning Trades</value>
+  </data>
+  <data name="ProfitDealsCount.Name.ru" xml:space="preserve">
+    <value>Всего прибыльных сделок</value>
+  </data>
+  <data name="ProfitDealsCount.Description" xml:space="preserve">
+    <value>Counts positions in the selected instrument that closed with a profit from the start of the calculation through the current bar.</value>
+  </data>
+  <data name="ProfitDealsCount.Description.en" xml:space="preserve">
+    <value>Counts positions in the selected instrument that closed with a profit from the start of the calculation through the current bar.</value>
+  </data>
+  <data name="ProfitDealsCount.Description.ru" xml:space="preserve">
+    <value>Считает все позиции по выбранному инструменту, закрытые с прибылью за период с начала расчёта по текущий бар включительно.</value>
+  </data>
+  <data name="ProfitDealsCount.Formula" xml:space="preserve">
+    <value>Each fully closed position counts once if its profit after commissions is greater than zero.</value>
+  </data>
+  <data name="ProfitDealsCount.Formula.en" xml:space="preserve">
+    <value>Each fully closed position counts once if its profit after commissions is greater than zero.</value>
+  </data>
+  <data name="ProfitDealsCount.Formula.ru" xml:space="preserve">
+    <value>Индикатор учитывает каждую полностью закрытую позицию один раз, если её прибыль после вычета комиссий больше нуля.</value>
+  </data>
+  <data name="ProfitDealsCount.Meaning" xml:space="preserve">
+    <value>Long and short positions count together. A partial exit leaves the count unchanged.</value>
+  </data>
+  <data name="ProfitDealsCount.Meaning.en" xml:space="preserve">
+    <value>Long and short positions count together. A partial exit leaves the count unchanged.</value>
+  </data>
+  <data name="ProfitDealsCount.Meaning.ru" xml:space="preserve">
+    <value>Индикатор считает длинные и короткие позиции вместе. Частичное закрытие не меняет счётчик.</value>
+  </data>
+  <data name="ProfitDealsCount.Plot" xml:space="preserve">
+    <value>The count increases on the bar where a profitable position closes in full. A loss or a break-even result leaves it unchanged.</value>
+  </data>
+  <data name="ProfitDealsCount.Plot.en" xml:space="preserve">
+    <value>The count increases on the bar where a profitable position closes in full. A loss or a break-even result leaves it unchanged.</value>
+  </data>
+  <data name="ProfitDealsCount.Plot.ru" xml:space="preserve">
+    <value>Счётчик увеличивается на баре полного закрытия прибыльной позиции. При убытке или нулевом результате значение сохраняется.</value>
+  </data>
 </root>
