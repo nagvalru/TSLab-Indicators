@@ -29274,4 +29274,76 @@
   <data name="ProfitDealsCount.Plot.ru" xml:space="preserve">
     <value>Счётчик увеличивается на баре полного закрытия прибыльной позиции. При убытке или нулевом результате значение сохраняется.</value>
   </data>
+  <data name="Renko.Name" xml:space="preserve">
+    <value>Renko Brick Midpoint</value>
+  </data>
+  <data name="Renko.Name.en" xml:space="preserve">
+    <value>Renko Brick Midpoint</value>
+  </data>
+  <data name="Renko.Name.ru" xml:space="preserve">
+    <value>Середина блока Ренко</value>
+  </data>
+  <data name="Renko.Description" xml:space="preserve">
+    <value>Shows the midpoint of the latest Renko brick on each bar.</value>
+  </data>
+  <data name="Renko.Description.en" xml:space="preserve">
+    <value>Shows the midpoint of the latest Renko brick on each bar.</value>
+  </data>
+  <data name="Renko.Description.ru" xml:space="preserve">
+    <value>Показывает середину последнего блока Ренко на каждой свече.</value>
+  </data>
+  <data name="Renko.Formula" xml:space="preserve">
+    <value>The first level is the first closing price. When a close is at least 1.5 brick sizes from the level, the level moves one brick size toward the close. This repeats until the distance falls below the threshold.</value>
+  </data>
+  <data name="Renko.Formula.en" xml:space="preserve">
+    <value>The first level is the first closing price. When a close is at least 1.5 brick sizes from the level, the level moves one brick size toward the close. This repeats until the distance falls below the threshold.</value>
+  </data>
+  <data name="Renko.Formula.ru" xml:space="preserve">
+    <value>Первый уровень совпадает с ценой закрытия первой свечи. Если следующая цена закрытия отстоит от уровня хотя бы на полтора размера блока, уровень сдвигается на размер блока в сторону цены. Сдвиг повторяется, пока расстояние не станет меньше порога.</value>
+  </data>
+  <data name="Renko.Meaning" xml:space="preserve">
+    <value>The first close determines the grid of levels. Changing the start of the price history can shift the grid.</value>
+  </data>
+  <data name="Renko.Meaning.en" xml:space="preserve">
+    <value>The first close determines the grid of levels. Changing the start of the price history can shift the grid.</value>
+  </data>
+  <data name="Renko.Meaning.ru" xml:space="preserve">
+    <value>Цена закрытия первой свечи задаёт положение всех уровней. Если начать расчёт с другой свечи, уровни могут измениться.</value>
+  </data>
+  <data name="Renko.Plot" xml:space="preserve">
+    <value>A stepped line over the candlesticks shows the final level for each bar.</value>
+  </data>
+  <data name="Renko.Plot.en" xml:space="preserve">
+    <value>A stepped line over the candlesticks shows the final level for each bar.</value>
+  </data>
+  <data name="Renko.Plot.ru" xml:space="preserve">
+    <value>Ступенчатая линия поверх свечей показывает итоговый уровень на каждой свече.</value>
+  </data>
+  <data name="Renko.Range.Name" xml:space="preserve">
+    <value>Brick size</value>
+  </data>
+  <data name="Renko.Range.Name.en" xml:space="preserve">
+    <value>Brick size</value>
+  </data>
+  <data name="Renko.Range.Name.ru" xml:space="preserve">
+    <value>Размер блока</value>
+  </data>
+  <data name="Renko.Range.Description" xml:space="preserve">
+    <value>The height of a Renko brick in price units.</value>
+  </data>
+  <data name="Renko.Range.Description.en" xml:space="preserve">
+    <value>The height of a Renko brick in price units.</value>
+  </data>
+  <data name="Renko.Range.Description.ru" xml:space="preserve">
+    <value>Высота блока Ренко в единицах цены.</value>
+  </data>
+  <data name="Renko.Range.Effect" xml:space="preserve">
+    <value>With a larger brick size, the bar must close farther from the line for the line to move.</value>
+  </data>
+  <data name="Renko.Range.Effect.en" xml:space="preserve">
+    <value>With a larger brick size, the bar must close farther from the line for the line to move.</value>
+  </data>
+  <data name="Renko.Range.Effect.ru" xml:space="preserve">
+    <value>Чем больше размер блока, тем дальше от линии должна закрыться свеча, чтобы линия сдвинулась.</value>
+  </data>
 </root>
