@@ -40,6 +40,19 @@ Check(Run(1), 98); // H 102 - two ranges of size 2.
 prices.Set(100, 101, 101, 101, 101, 101);
 prices.H[5] = 122;
 Check(Run(1), 98);
+// Re-evaluate the same bar after a quote change, with the same period.
+prices.L[1] = 96;
+Check(Run(1), 90);
+block.ATRcoef = 10;
+Check(Run(1), 42);
+state.Long = false;
+Check(Run(1), 156);
+prices.H[1] = 103;
+Check(Run(1), 166);
+state.Long = true;
+prices.H[1] = 102;
+prices.L[1] = 100;
+block.ATRcoef = 2;
 block.PriceType = 1;
 Check(Run(1), 97);
 prices.Set(100, 90);
@@ -102,7 +115,7 @@ int comparisons = 0;
 foreach (bool buy in new[] { true, false })
 foreach (int period in Enumerable.Range(1, 10))
 foreach (int source in Enumerable.Range(0, 5))
-foreach (double factor in new[] { 1, 2, 3.75, 5 })
+foreach (double factor in new[] { 1, 2, 3.75, 5, 6, 7, 8, 9, 9.95, 10 })
 foreach (int mode in new[] { 0, 1, 2 })
 {
     block = new AdaptiveAtrTrail
@@ -159,13 +172,14 @@ foreach (var bad in new AdaptiveAtrTrail[]
 {
     new() { StopLoss = .09 }, new() { TrailEnable = .71 }, new() { PriceType = -1 },
     new() { PriceType = 5 }, new() { ATRperiod = 0 }, new() { ATRperiod = 11 },
+    new() { ATRcoef = .999 }, new() { ATRcoef = 10.001 },
     new() { ATRcoef = double.NaN }, new() { FastModeATRcoef = -1 }, new() { StopStep = .51 },
     new() { CoefBigBarToATR = 4.1 }, new() { BarsForStopStep = 11 }
 })
     Invalid(() => bad.Execute(position, 10));
 foreach (var (name, initial, min, max, step) in new (string, double, int, int, double)[]
 {
-    ("ATRcoef", 2, 10, 50, .1), ("StopLoss", .5, 1, 7, .1), ("TrailEnable", .5, 1, 7, .1),
+    ("ATRcoef", 2, 10, 100, .1), ("StopLoss", .5, 1, 7, .1), ("TrailEnable", .5, 1, 7, .1),
     ("CoefBigBarToATR", 0, 0, 40, .1), ("StopStep", 0, 0, 10, .05), ("FastModeATRcoef", 0, 0, 10, 1)
 })
 {

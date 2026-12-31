@@ -52,7 +52,7 @@ public sealed class AdaptiveAtrTrail : IValuesHandler, IOneSourceHandler, IPosit
     [BlockDescription(nameof(AdaptiveAtrTrail) + "." + nameof(ATRcoef))]
     [BlockHelperDescription(nameof(AdaptiveAtrTrail) + "." + nameof(ATRcoef), Constants.Ru)]
     [BlockHelperDescription(nameof(AdaptiveAtrTrail) + "." + nameof(ATRcoef), Constants.En)]
-    [HandlerParameter(true, "2", Min = "1", Max = "5", Step = "0.1", Name = "ATRcoef")]
+    [HandlerParameter(true, "2", Min = "1", Max = "10", Step = "0.1", Name = "ATRcoef")]
     public double ATRcoef { get; set; } = 2;
 
     [BlockParameterName(nameof(AdaptiveAtrTrail) + "." + nameof(PriceType))]
@@ -158,7 +158,7 @@ public sealed class AdaptiveAtrTrail : IValuesHandler, IOneSourceHandler, IPosit
 
         double loss = Setting(StopLoss, 10, 0.1, 0.7, nameof(StopLoss));
         double threshold = Setting(TrailEnable, 10, 0.1, 0.7, nameof(TrailEnable));
-        double multiplier = Setting(ATRcoef, 10, 1, 5, nameof(ATRcoef));
+        double multiplier = Setting(ATRcoef, 10, 1, 10, nameof(ATRcoef));
         double wide = Setting(CoefBigBarToATR, 10, 0, 4, nameof(CoefBigBarToATR));
         double special = Setting(FastModeATRcoef, 1, 0, 10, nameof(FastModeATRcoef));
         double step = Setting(StopStep, 20, 0, 0.5, nameof(StopStep));
