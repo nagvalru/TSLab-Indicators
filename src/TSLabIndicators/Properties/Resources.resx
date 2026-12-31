@@ -30075,4 +30075,76 @@
   <data name="AtrRenkoCandles.atrPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем медленнее ATR реагирует на изменение размаха свечей.</value>
   </data>
+  <data name="CandleBodyComparison.Name" xml:space="preserve">
+    <value>Candle Body Comparison</value>
+  </data>
+  <data name="CandleBodyComparison.Name.en" xml:space="preserve">
+    <value>Candle Body Comparison</value>
+  </data>
+  <data name="CandleBodyComparison.Name.ru" xml:space="preserve">
+    <value>Сравнение тел свечей</value>
+  </data>
+  <data name="CandleBodyComparison.Description" xml:space="preserve">
+    <value>Checks whether the current candle’s body exceeds a specified multiple of the previous candle’s body size.</value>
+  </data>
+  <data name="CandleBodyComparison.Description.en" xml:space="preserve">
+    <value>Checks whether the current candle’s body exceeds a specified multiple of the previous candle’s body size.</value>
+  </data>
+  <data name="CandleBodyComparison.Description.ru" xml:space="preserve">
+    <value>Показывает, превышает ли размер тела текущей свечи размер тела предыдущей свечи, умноженный на заданный коэффициент.</value>
+  </data>
+  <data name="CandleBodyComparison.Formula" xml:space="preserve">
+    <value>Body size is the absolute difference between the closing and opening prices. The threshold is the previous candle’s body size times the multiplier. The block returns 1 if the current body size exceeds the threshold and 0 if it is at or below the threshold. On the first bar, the result is 0.</value>
+  </data>
+  <data name="CandleBodyComparison.Formula.en" xml:space="preserve">
+    <value>Body size is the absolute difference between the closing and opening prices. The threshold is the previous candle’s body size times the multiplier. The block returns 1 if the current body size exceeds the threshold and 0 if it is at or below the threshold. On the first bar, the result is 0.</value>
+  </data>
+  <data name="CandleBodyComparison.Formula.ru" xml:space="preserve">
+    <value>Размер тела свечи равен модулю разности цен закрытия и открытия. Чтобы получить порог, блок умножает размер тела предыдущей свечи на коэффициент. Если размер тела текущей свечи превышает порог, блок возвращает 1. Если он равен порогу или меньше него, блок возвращает 0. На первом баре результат равен 0.</value>
+  </data>
+  <data name="CandleBodyComparison.Meaning" xml:space="preserve">
+    <value>With a multiplier of 2, the result is 1 only when the current body is more than twice the size of the previous body. Candle direction and wick length do not affect the result.</value>
+  </data>
+  <data name="CandleBodyComparison.Meaning.en" xml:space="preserve">
+    <value>With a multiplier of 2, the result is 1 only when the current body is more than twice the size of the previous body. Candle direction and wick length do not affect the result.</value>
+  </data>
+  <data name="CandleBodyComparison.Meaning.ru" xml:space="preserve">
+    <value>При коэффициенте 2 индикатор возвращает 1, только если размер тела текущей свечи превышает удвоенный размер тела предыдущей свечи. Направление движения цены и длина теней на результат не влияют.</value>
+  </data>
+  <data name="CandleBodyComparison.Plot" xml:space="preserve">
+    <value>Plot the result as a histogram below the price chart. A bar with a height of 1 marks each candle whose body exceeds the threshold.</value>
+  </data>
+  <data name="CandleBodyComparison.Plot.en" xml:space="preserve">
+    <value>Plot the result as a histogram below the price chart. A bar with a height of 1 marks each candle whose body exceeds the threshold.</value>
+  </data>
+  <data name="CandleBodyComparison.Plot.ru" xml:space="preserve">
+    <value>Выведите результат в виде гистограммы под графиком цены. Столбец высотой 1 отмечает свечу, размер тела которой превышает порог.</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Name.ru" xml:space="preserve">
+    <value>Коэффициент</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Description" xml:space="preserve">
+    <value>The block multiplies the previous candle’s body size by this value.</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Description.en" xml:space="preserve">
+    <value>The block multiplies the previous candle’s body size by this value.</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Description.ru" xml:space="preserve">
+    <value>Блок умножает размер тела предыдущей свечи на это число.</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Effect" xml:space="preserve">
+    <value>Increasing the multiplier raises the threshold for the same previous candle. If that candle opened and closed at the same price, the threshold stays at zero.</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Effect.en" xml:space="preserve">
+    <value>Increasing the multiplier raises the threshold for the same previous candle. If that candle opened and closed at the same price, the threshold stays at zero.</value>
+  </data>
+  <data name="CandleBodyComparison.Coef.Effect.ru" xml:space="preserve">
+    <value>Чем больше коэффициент, тем выше порог для одной и той же предыдущей свечи. Если она открылась и закрылась по одной цене, порог всегда равен нулю.</value>
+  </data>
 </root>
