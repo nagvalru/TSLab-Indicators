@@ -28320,4 +28320,49 @@
   <data name="ExitPrice.Plot.ru" xml:space="preserve">
     <value>При подключении к блоку входа индикатор показывает цену только на баре полного выхода. На остальных барах он показывает 0.</value>
   </data>
+  <data name="Last2LossedLongs.Name" xml:space="preserve">
+    <value>Two Consecutive Losing Long Positions</value>
+  </data>
+  <data name="Last2LossedLongs.Name.en" xml:space="preserve">
+    <value>Two Consecutive Losing Long Positions</value>
+  </data>
+  <data name="Last2LossedLongs.Name.ru" xml:space="preserve">
+    <value>Две убыточные длинные позиции подряд</value>
+  </data>
+  <data name="Last2LossedLongs.Description" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both losing long positions.</value>
+  </data>
+  <data name="Last2LossedLongs.Description.en" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both losing long positions.</value>
+  </data>
+  <data name="Last2LossedLongs.Description.ru" xml:space="preserve">
+    <value>Проверяет, были ли две последние закрытые позиции по инструменту длинными и убыточными.</value>
+  </data>
+  <data name="Last2LossedLongs.Formula" xml:space="preserve">
+    <value>The indicator returns true if both positions were long and each had a net loss after commissions.</value>
+  </data>
+  <data name="Last2LossedLongs.Formula.en" xml:space="preserve">
+    <value>The indicator returns true if both positions were long and each had a net loss after commissions.</value>
+  </data>
+  <data name="Last2LossedLongs.Formula.ru" xml:space="preserve">
+    <value>Индикатор возвращает истину, если обе позиции длинные и результат каждой с учётом комиссий меньше нуля.</value>
+  </data>
+  <data name="Last2LossedLongs.Meaning" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2LossedLongs.Meaning.en" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2LossedLongs.Meaning.ru" xml:space="preserve">
+    <value>Индикатор учитывает позиции в порядке полного закрытия. Открытые и частично закрытые позиции он пропускает.</value>
+  </data>
+  <data name="Last2LossedLongs.Plot" xml:space="preserve">
+    <value>The result is false if fewer than two positions have closed or if either of the last two was short, made a profit or broke even.</value>
+  </data>
+  <data name="Last2LossedLongs.Plot.en" xml:space="preserve">
+    <value>The result is false if fewer than two positions have closed or if either of the last two was short, made a profit or broke even.</value>
+  </data>
+  <data name="Last2LossedLongs.Plot.ru" xml:space="preserve">
+    <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была короткой, прибыльной или безубыточной, результат — ложь.</value>
+  </data>
 </root>

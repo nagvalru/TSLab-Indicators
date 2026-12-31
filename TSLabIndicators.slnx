@@ -17,6 +17,7 @@
     <Project Path="tests/EntryBarNumFromSrc.Tests/EntryBarNumFromSrc.Tests.csproj" />
     <Project Path="tests/ExitBarNum.Tests/ExitBarNum.Tests.csproj" />
     <Project Path="tests/ExitPrice.Tests/ExitPrice.Tests.csproj" />
+    <Project Path="tests/Last2LossedLongs.Tests/Last2LossedLongs.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
