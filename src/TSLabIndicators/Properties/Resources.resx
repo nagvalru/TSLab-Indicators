@@ -29184,4 +29184,49 @@
   <data name="PosIsActive.Plot.ru" xml:space="preserve">
     <value>На баре входа значение меняется на 1. После частичного выхода единица сохраняется. На баре полного выхода значение возвращается к нулю.</value>
   </data>
+  <data name="PosLowPrice.Name" xml:space="preserve">
+    <value>Position Low</value>
+  </data>
+  <data name="PosLowPrice.Name.en" xml:space="preserve">
+    <value>Position Low</value>
+  </data>
+  <data name="PosLowPrice.Name.ru" xml:space="preserve">
+    <value>Минимум позиции</value>
+  </data>
+  <data name="PosLowPrice.Description" xml:space="preserve">
+    <value>Shows the lowest price from the entry bar through the current bar while the position is open.</value>
+  </data>
+  <data name="PosLowPrice.Description.en" xml:space="preserve">
+    <value>Shows the lowest price from the entry bar through the current bar while the position is open.</value>
+  </data>
+  <data name="PosLowPrice.Description.ru" xml:space="preserve">
+    <value>Показывает самую низкую цену с бара входа по текущий бар, пока позиция открыта.</value>
+  </data>
+  <data name="PosLowPrice.Formula" xml:space="preserve">
+    <value>The indicator compares the lows of all bars from the entry bar through the current bar and returns the lowest price.</value>
+  </data>
+  <data name="PosLowPrice.Formula.en" xml:space="preserve">
+    <value>The indicator compares the lows of all bars from the entry bar through the current bar and returns the lowest price.</value>
+  </data>
+  <data name="PosLowPrice.Formula.ru" xml:space="preserve">
+    <value>Индикатор выбирает наименьший из минимумов свечей с бара входа по текущий бар включительно.</value>
+  </data>
+  <data name="PosLowPrice.Meaning" xml:space="preserve">
+    <value>The calculation is the same for long and short positions. It includes the entire entry bar, even if the low occurred before entry.</value>
+  </data>
+  <data name="PosLowPrice.Meaning.en" xml:space="preserve">
+    <value>The calculation is the same for long and short positions. It includes the entire entry bar, even if the low occurred before entry.</value>
+  </data>
+  <data name="PosLowPrice.Meaning.ru" xml:space="preserve">
+    <value>Расчёт одинаков для длинных и коротких позиций. Индикатор учитывает всю свечу входа, даже если минимум сформировался до сделки.</value>
+  </data>
+  <data name="PosLowPrice.Plot" xml:space="preserve">
+    <value>While the position is open, the value falls only when the price reaches a new low. Adding to the position or closing part of it does not reset the calculation. The indicator returns zero before entry and from the full exit bar until the next entry.</value>
+  </data>
+  <data name="PosLowPrice.Plot.en" xml:space="preserve">
+    <value>While the position is open, the value falls only when the price reaches a new low. Adding to the position or closing part of it does not reset the calculation. The indicator returns zero before entry and from the full exit bar until the next entry.</value>
+  </data>
+  <data name="PosLowPrice.Plot.ru" xml:space="preserve">
+    <value>Пока позиция открыта, значение снижается только при новом минимуме. При увеличении позиции или частичном выходе расчёт продолжается с первоначального бара входа. До входа и с бара полного выхода до следующего входа индикатор возвращает ноль.</value>
+  </data>
 </root>
