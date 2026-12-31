@@ -30192,4 +30192,76 @@
   <data name="GetTimeframe.Plot.ru" xml:space="preserve">
     <value>Выведите результат в виде столбцов под графиком цены. Если первые четыре бара открываются каждые пять минут, с четвёртого бара высота столбцов равна 5.</value>
   </data>
+  <data name="NBarsDown.Name" xml:space="preserve">
+    <value>Consecutive Declines</value>
+  </data>
+  <data name="NBarsDown.Name.en" xml:space="preserve">
+    <value>Consecutive Declines</value>
+  </data>
+  <data name="NBarsDown.Name.ru" xml:space="preserve">
+    <value>Снижения подряд</value>
+  </data>
+  <data name="NBarsDown.Description" xml:space="preserve">
+    <value>Checks whether the input value was lower than on the previous bar for each of the last N bars.</value>
+  </data>
+  <data name="NBarsDown.Description.en" xml:space="preserve">
+    <value>Checks whether the input value was lower than on the previous bar for each of the last N bars.</value>
+  </data>
+  <data name="NBarsDown.Description.ru" xml:space="preserve">
+    <value>Проверяет, было ли на каждом из последних N баров значение ряда ниже, чем на предыдущем баре.</value>
+  </data>
+  <data name="NBarsDown.Formula" xml:space="preserve">
+    <value>The block compares adjacent values across the last N + 1 bars. It returns true if each value after the first is strictly lower than the one before it. Otherwise, it returns false.</value>
+  </data>
+  <data name="NBarsDown.Formula.en" xml:space="preserve">
+    <value>The block compares adjacent values across the last N + 1 bars. It returns true if each value after the first is strictly lower than the one before it. Otherwise, it returns false.</value>
+  </data>
+  <data name="NBarsDown.Formula.ru" xml:space="preserve">
+    <value>Блок сравнивает последние N + 1 значений попарно. Если каждое следующее значение строго меньше предыдущего, блок возвращает true, иначе — false.</value>
+  </data>
+  <data name="NBarsDown.Meaning" xml:space="preserve">
+    <value>With Declines set to 3, the block can first return true on the fourth bar. The result stays true as long as the series keeps falling. An increase, an unchanged value, or a missing value breaks the streak.</value>
+  </data>
+  <data name="NBarsDown.Meaning.en" xml:space="preserve">
+    <value>With Declines set to 3, the block can first return true on the fourth bar. The result stays true as long as the series keeps falling. An increase, an unchanged value, or a missing value breaks the streak.</value>
+  </data>
+  <data name="NBarsDown.Meaning.ru" xml:space="preserve">
+    <value>При настройке 3 блок может впервые вернуть true на четвёртом баре. Каждое дальнейшее снижение сохраняет результат true. Рост, равенство или отсутствие числового значения прерывают серию.</value>
+  </data>
+  <data name="NBarsDown.Plot" xml:space="preserve">
+    <value>In the example, a formula converts true to 1 and false to 0. A column reaching 1 marks each bar where the condition holds.</value>
+  </data>
+  <data name="NBarsDown.Plot.en" xml:space="preserve">
+    <value>In the example, a formula converts true to 1 and false to 0. A column reaching 1 marks each bar where the condition holds.</value>
+  </data>
+  <data name="NBarsDown.Plot.ru" xml:space="preserve">
+    <value>В примере формула преобразует true в 1, а false в 0. Столбец высотой 1 отмечает бар, на котором условие выполнено.</value>
+  </data>
+  <data name="NBarsDown.NBars.Name" xml:space="preserve">
+    <value>Declines</value>
+  </data>
+  <data name="NBarsDown.NBars.Name.en" xml:space="preserve">
+    <value>Declines</value>
+  </data>
+  <data name="NBarsDown.NBars.Name.ru" xml:space="preserve">
+    <value>Число снижений</value>
+  </data>
+  <data name="NBarsDown.NBars.Description" xml:space="preserve">
+    <value>The minimum number of consecutive decreases between adjacent bars.</value>
+  </data>
+  <data name="NBarsDown.NBars.Description.en" xml:space="preserve">
+    <value>The minimum number of consecutive decreases between adjacent bars.</value>
+  </data>
+  <data name="NBarsDown.NBars.Description.ru" xml:space="preserve">
+    <value>Сколько раз подряд значение должно уменьшиться по сравнению с предыдущим баром.</value>
+  </data>
+  <data name="NBarsDown.NBars.Effect" xml:space="preserve">
+    <value>Raising this setting from 3 to 4 requires one more decline before the condition is met.</value>
+  </data>
+  <data name="NBarsDown.NBars.Effect.en" xml:space="preserve">
+    <value>Raising this setting from 3 to 4 requires one more decline before the condition is met.</value>
+  </data>
+  <data name="NBarsDown.NBars.Effect.ru" xml:space="preserve">
+    <value>Если увеличить число снижений с 3 до 4, условие впервые выполнится на четвёртом снижении подряд.</value>
+  </data>
 </root>
