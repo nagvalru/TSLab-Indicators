@@ -28140,4 +28140,49 @@
   <data name="BarsFromLastShortClosed12.Plot.ru" xml:space="preserve">
     <value>Частичное закрытие короткой позиции и закрытие длинной позиции не сбрасывают счётчик.</value>
   </data>
+  <data name="CumulatedLoss.Name" xml:space="preserve">
+    <value>Cumulative Loss</value>
+  </data>
+  <data name="CumulatedLoss.Name.en" xml:space="preserve">
+    <value>Cumulative Loss</value>
+  </data>
+  <data name="CumulatedLoss.Name.ru" xml:space="preserve">
+    <value>Накопленный убыток</value>
+  </data>
+  <data name="CumulatedLoss.Description" xml:space="preserve">
+    <value>Shows the sum of losses on all positions fully closed in the selected instrument since the calculation began.</value>
+  </data>
+  <data name="CumulatedLoss.Description.en" xml:space="preserve">
+    <value>Shows the sum of losses on all positions fully closed in the selected instrument since the calculation began.</value>
+  </data>
+  <data name="CumulatedLoss.Description.ru" xml:space="preserve">
+    <value>Показывает сумму убытков по всем полностью закрытым позициям на выбранном инструменте с начала расчёта.</value>
+  </data>
+  <data name="CumulatedLoss.Formula" xml:space="preserve">
+    <value>When a position closes in full, the block adds its result to the running total only if the result is negative.</value>
+  </data>
+  <data name="CumulatedLoss.Formula.en" xml:space="preserve">
+    <value>When a position closes in full, the block adds its result to the running total only if the result is negative.</value>
+  </data>
+  <data name="CumulatedLoss.Formula.ru" xml:space="preserve">
+    <value>На баре полного закрытия позиции блок прибавляет её результат к сумме, только если он отрицательный.</value>
+  </data>
+  <data name="CumulatedLoss.Meaning" xml:space="preserve">
+    <value>The total starts at 0. Losses are negative. Profits and the start of a new day leave the total unchanged.</value>
+  </data>
+  <data name="CumulatedLoss.Meaning.en" xml:space="preserve">
+    <value>The total starts at 0. Losses are negative. Profits and the start of a new day leave the total unchanged.</value>
+  </data>
+  <data name="CumulatedLoss.Meaning.ru" xml:space="preserve">
+    <value>До первого убытка блок показывает 0. Убытки учитываются со знаком минус. Прибыль и смена дня сумму не меняют.</value>
+  </data>
+  <data name="CumulatedLoss.Plot" xml:space="preserve">
+    <value>The line steps down with each new loss. A partial exit leaves the value unchanged.</value>
+  </data>
+  <data name="CumulatedLoss.Plot.en" xml:space="preserve">
+    <value>The line steps down with each new loss. A partial exit leaves the value unchanged.</value>
+  </data>
+  <data name="CumulatedLoss.Plot.ru" xml:space="preserve">
+    <value>Линия опускается при каждом новом убытке. Частичное закрытие позиции не меняет показание.</value>
+  </data>
 </root>

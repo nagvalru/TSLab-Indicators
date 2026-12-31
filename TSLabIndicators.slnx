@@ -13,6 +13,7 @@
     <Project Path="tests/BarsFromLastPositionClosed12.Tests/BarsFromLastPositionClosed12.Tests.csproj" />
     <Project Path="tests/BarsFromLastPositionOpen.Tests/BarsFromLastPositionOpen.Tests.csproj" />
     <Project Path="tests/BarsFromLastShortClosed12.Tests/BarsFromLastShortClosed12.Tests.csproj" />
+    <Project Path="tests/CumulatedLoss.Tests/CumulatedLoss.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
