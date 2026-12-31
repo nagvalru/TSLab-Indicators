@@ -27636,4 +27636,103 @@
   <data name="PriceBasedTrailingStop.UseHighOrLow.Effect.ru" xml:space="preserve">
     <value>Блок использует одну и ту же цену для длинной и короткой позиции. Например, если вы выберете 1, в обоих случаях блок возьмёт максимум свечи.</value>
   </data>
+  <data name="ExtremeAtrTrailingStop.Name" xml:space="preserve">
+    <value>ATR Stop from the Position High or Low</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Name.en" xml:space="preserve">
+    <value>ATR Stop from the Position High or Low</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Name.ru" xml:space="preserve">
+    <value>Стоп по ATR от экстремума позиции</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Description" xml:space="preserve">
+    <value>Connect a position. For a long position, the block subtracts the offset from the highest high since entry. For a short position, it adds the offset to the lowest low since entry. When you add to a position, TSLab uses that bar as the new starting point for tracking the high or low. Reducing the position leaves the starting bar unchanged. The offset equals the average true range (ATR) times the ATR multiplier.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Description.en" xml:space="preserve">
+    <value>Connect a position. For a long position, the block subtracts the offset from the highest high since entry. For a short position, it adds the offset to the lowest low since entry. When you add to a position, TSLab uses that bar as the new starting point for tracking the high or low. Reducing the position leaves the starting bar unchanged. The offset equals the average true range (ATR) times the ATR multiplier.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Для длинной позиции блок вычитает отступ из самой высокой цены с момента входа, для короткой позиции — прибавляет его к самой низкой цене с момента входа. Когда вы увеличиваете позицию, TSLab начинает искать максимум или минимум с этой свечи. При частичном закрытии позиции точка отсчёта остаётся прежней. Отступ равен среднему истинному диапазону (ATR), умноженному на заданный коэффициент.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Formula" xml:space="preserve">
+    <value>The true range is the difference between the largest and smallest of three prices — the high, the low, and the previous close. ATR is the simple average of the most recent true ranges. The first bar in the history has no previous close, so the block returns the working stop price or zero if there is no stop. Until a full period is available, the block averages the available ranges.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Formula.en" xml:space="preserve">
+    <value>The true range is the difference between the largest and smallest of three prices — the high, the low, and the previous close. ATR is the simple average of the most recent true ranges. The first bar in the history has no previous close, so the block returns the working stop price or zero if there is no stop. Until a full period is available, the block averages the available ranges.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Formula.ru" xml:space="preserve">
+    <value>Из трёх цен (максимума и минимума свечи и цены закрытия предыдущей свечи) блок выбирает наибольшую и наименьшую. Их разность даёт истинный диапазон. ATR — простое среднее этих диапазонов за последние несколько свечей. На первой свече истории нет предыдущей цены закрытия, поэтому блок возвращает цену действующего стопа или 0, если стопа нет. Пока не набрался полный период, блок усредняет доступные диапазоны.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Meaning" xml:space="preserve">
+    <value>A drop in ATR narrows the offset. The stop can rise without a new high for a long position or fall without a new low for a short position. If the position has a working stop, the block compares it with the calculated level and returns the higher price for a long position or the lower price for a short position.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Meaning.en" xml:space="preserve">
+    <value>A drop in ATR narrows the offset. The stop can rise without a new high for a long position or fall without a new low for a short position. If the position has a working stop, the block compares it with the calculated level and returns the higher price for a long position or the lower price for a short position.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Meaning.ru" xml:space="preserve">
+    <value>При снижении ATR отступ сокращается. Даже без нового максимума стоп для длинной позиции может подняться, а без нового минимума стоп для короткой позиции может опуститься. Блок сравнивает расчётный уровень с действующим стопом, если он есть. Для длинной позиции блок выбирает более высокий уровень, для короткой позиции — более низкий.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Plot" xml:space="preserve">
+    <value>Connect the position to the stop exit block and the calculated level to its stop price input. The indicator does not place orders. Without a working stop, the line can move in either direction. Plot it on the price scale and hide zero values.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Plot.en" xml:space="preserve">
+    <value>Connect the position to the stop exit block and the calculated level to its stop price input. The indicator does not place orders. Without a working stop, the line can move in either direction. Plot it on the price scale and hide zero values.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.Plot.ru" xml:space="preserve">
+    <value>Подайте позицию на блок закрытия по стопу, а результат расчёта — на вход цены стопа. Сам индикатор не выставляет заявку. Без действующего стопа линия может двигаться в обе стороны. Выведите её на шкалу цены и скройте нули.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Name" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Name.en" xml:space="preserve">
+    <value>ATR multiplier</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Name.ru" xml:space="preserve">
+    <value>Множитель ATR</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Description" xml:space="preserve">
+    <value>Set the offset in multiples of ATR. On the control panel, the multiplier ranges from 1 to 7 in steps of 0.1. The default is 2.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Description.en" xml:space="preserve">
+    <value>Set the offset in multiples of ATR. On the control panel, the multiplier ranges from 1 to 7 in steps of 0.1. The default is 2.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Description.ru" xml:space="preserve">
+    <value>Задайте отступ в единицах ATR. На панели множитель меняется от 1 до 7 с шагом 0,1. По умолчанию он равен 2.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Effect" xml:space="preserve">
+    <value>Suppose you opened a long position and have not added to it. The highest high since entry is 100. With an ATR of 3 and a multiplier of 2, the calculated level is 100 − 3 × 2 = 94. If the working stop is at 96, the block keeps it at 96.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Effect.en" xml:space="preserve">
+    <value>Suppose you opened a long position and have not added to it. The highest high since entry is 100. With an ATR of 3 and a multiplier of 2, the calculated level is 100 − 3 × 2 = 94. If the working stop is at 96, the block keeps it at 96.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRcoef.Effect.ru" xml:space="preserve">
+    <value>Допустим, вы открыли длинную позицию и не увеличивали её. С момента входа самая высокая цена составила 100. При ATR 3 и множителе 2 расчётный уровень равен 100 − 3 × 2 = 94. Если стоп уже стоит на 96, блок сохранит 96.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Description" xml:space="preserve">
+    <value>Choose how many recent bars to include in the average true range. On the control panel, the period ranges from 5 to 50 bars in steps of 5. The default is 5 bars.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Description.en" xml:space="preserve">
+    <value>Choose how many recent bars to include in the average true range. On the control panel, the period ranges from 5 to 50 bars in steps of 5. The default is 5 bars.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Description.ru" xml:space="preserve">
+    <value>Укажите, по скольким последним свечам усреднять истинный диапазон. На панели период меняется от 5 до 50 свечей с шагом 5. По умолчанию он равен 5.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Effect" xml:space="preserve">
+    <value>With a shorter period, a wide bar drops out of the average sooner. The ATR period does not limit the search for the high or low. The block considers every bar since you opened the position or last added to it.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Effect.en" xml:space="preserve">
+    <value>With a shorter period, a wide bar drops out of the average sooner. The ATR period does not limit the search for the high or low. The block considers every bar since you opened the position or last added to it.</value>
+  </data>
+  <data name="ExtremeAtrTrailingStop.ATRperiod.Effect.ru" xml:space="preserve">
+    <value>Чем короче период, тем раньше широкая свеча перестанет влиять на ATR. Период ATR не ограничивает поиск максимума или минимума. Блок учитывает все свечи с момента входа или последнего увеличения позиции.</value>
+  </data>
 </root>
