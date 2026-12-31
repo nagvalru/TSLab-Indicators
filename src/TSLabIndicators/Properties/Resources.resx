@@ -29508,4 +29508,130 @@
   <data name="HeikenAshi.Plot.ru" xml:space="preserve">
     <value>Выведите результат и исходные свечи на отдельные графики, чтобы сравнить их.</value>
   </data>
+  <data name="HeikenAshiSmoothed.Name" xml:space="preserve">
+    <value>Smoothed Heikin-Ashi Candles</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Name.en" xml:space="preserve">
+    <value>Smoothed Heikin-Ashi Candles</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Name.ru" xml:space="preserve">
+    <value>Сглаженные свечи Хейкен Аши</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Description" xml:space="preserve">
+    <value>Smooths prices before and after building Heikin-Ashi candles. Preserves each bar’s timestamp, volume, and open interest.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Description.en" xml:space="preserve">
+    <value>Smooths prices before and after building Heikin-Ashi candles. Preserves each bar’s timestamp, volume, and open interest.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Description.ru" xml:space="preserve">
+    <value>Сглаживает цены до и после построения свечей Хейкен Аши. Сохраняет время, объём и открытый интерес каждого бара.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Formula" xml:space="preserve">
+    <value>The block calculates a linearly weighted moving average (LWMA) for each of the four prices. The intermediate close is the mean of the four smoothed prices. The open is the midpoint of the previous intermediate candle’s body or, for the first bar, the midpoint of the smoothed open and close. The block extends the range to include the body, smooths all four series using the selected method, and checks the range again.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Formula.en" xml:space="preserve">
+    <value>The block calculates a linearly weighted moving average (LWMA) for each of the four prices. The intermediate close is the mean of the four smoothed prices. The open is the midpoint of the previous intermediate candle’s body or, for the first bar, the midpoint of the smoothed open and close. The block extends the range to include the body, smooths all four series using the selected method, and checks the range again.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Formula.ru" xml:space="preserve">
+    <value>Для каждой из четырёх цен блок вычисляет линейно взвешенную скользящую среднюю (LWMA). Цена закрытия промежуточной свечи равна среднему арифметическому четырёх сглаженных цен. Открытие находится на середине тела предыдущей промежуточной свечи, а у первой — посередине между сглаженными открытием и закрытием. Блок расширяет диапазон до границ тела, сглаживает все четыре ряда выбранным методом и вновь проверяет границы.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Meaning" xml:space="preserve">
+    <value>Each candle has four calculated prices. Check the original chart for actual prices.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Meaning.en" xml:space="preserve">
+    <value>Each candle has four calculated prices. Check the original chart for actual prices.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Meaning.ru" xml:space="preserve">
+    <value>У каждой свечи четыре расчётные цены. Фактические цены смотрите на исходном графике.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Plot" xml:space="preserve">
+    <value>Plot the original and output instruments on separate charts over the same period.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Plot.en" xml:space="preserve">
+    <value>Plot the original and output instruments on separate charts over the same period.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.Plot.ru" xml:space="preserve">
+    <value>Выведите исходный и полученный инструменты на два графика за один и тот же период.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Name" xml:space="preserve">
+    <value>Smoothing method</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Name.en" xml:space="preserve">
+    <value>Smoothing method</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Name.ru" xml:space="preserve">
+    <value>Метод сглаживания</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Description" xml:space="preserve">
+    <value>Selects the second smoothing method. 0 = SMA, 1 = EMA, 2 = SMMA, 3 = LWMA, 4 = LRMA.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Description.en" xml:space="preserve">
+    <value>Selects the second smoothing method. 0 = SMA, 1 = EMA, 2 = SMMA, 3 = LWMA, 4 = LRMA.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Description.ru" xml:space="preserve">
+    <value>Задаёт метод второго сглаживания. 0 — SMA, 1 — EMA, 2 — SMMA, 3 — LWMA, 4 — LRMA.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Effect" xml:space="preserve">
+    <value>The method applies to all four Heikin-Ashi prices. The first stage always uses LWMA.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Effect.en" xml:space="preserve">
+    <value>The method applies to all four Heikin-Ashi prices. The first stage always uses LWMA.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaMethod.Effect.ru" xml:space="preserve">
+    <value>Блок применяет выбранный метод ко всем четырём ценам свечей Хейкен Аши. На первом этапе блок всегда использует LWMA.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Name" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Name.en" xml:space="preserve">
+    <value>First period</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Name.ru" xml:space="preserve">
+    <value>Первый период</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Description" xml:space="preserve">
+    <value>Number of original candles in the linearly weighted moving average.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Description.en" xml:space="preserve">
+    <value>Number of original candles in the linearly weighted moving average.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Description.ru" xml:space="preserve">
+    <value>Число исходных свечей для расчёта линейно взвешенной скользящей средней.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Effect" xml:space="preserve">
+    <value>With a longer period, the block uses more original candles to calculate each smoothed price.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Effect.en" xml:space="preserve">
+    <value>With a longer period, the block uses more original candles to calculate each smoothed price.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем больше исходных свечей влияет на каждую сглаженную цену.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Name" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Name.en" xml:space="preserve">
+    <value>Second period</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Name.ru" xml:space="preserve">
+    <value>Второй период</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Description" xml:space="preserve">
+    <value>Smoothing period for the Heikin-Ashi prices.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Description.en" xml:space="preserve">
+    <value>Smoothing period for the Heikin-Ashi prices.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Description.ru" xml:space="preserve">
+    <value>Период сглаживания цен свечей Хейкен Аши.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Effect" xml:space="preserve">
+    <value>A longer period widens the window for SMA, LWMA, and LRMA. For EMA and SMMA, it reduces the weight of the current price after initialization.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Effect.en" xml:space="preserve">
+    <value>A longer period widens the window for SMA, LWMA, and LRMA. For EMA and SMMA, it reduces the weight of the current price after initialization.</value>
+  </data>
+  <data name="HeikenAshiSmoothed.MaPeriod2.Effect.ru" xml:space="preserve">
+    <value>Увеличение периода расширяет окно для SMA, LWMA и LRMA. Для EMA и SMMA оно уменьшает вес текущей цены после начального расчёта.</value>
+  </data>
 </root>
