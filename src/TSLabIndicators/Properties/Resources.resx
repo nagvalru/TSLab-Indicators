@@ -31299,4 +31299,49 @@
   <data name="TickCount.Direction.Effect.ru" xml:space="preserve">
     <value>По умолчанию выбрано Unknown. Если у всех сделок указано направление, в этом режиме блок показывает ноль.</value>
   </data>
+  <data name="TradesCount.Name" xml:space="preserve">
+    <value>Trades per Bar</value>
+  </data>
+  <data name="TradesCount.Name.en" xml:space="preserve">
+    <value>Trades per Bar</value>
+  </data>
+  <data name="TradesCount.Name.ru" xml:space="preserve">
+    <value>Число сделок за бар</value>
+  </data>
+  <data name="TradesCount.Description" xml:space="preserve">
+    <value>The indicator counts all trades on each bar, regardless of trade size or whether the data provider reported a direction.</value>
+  </data>
+  <data name="TradesCount.Description.en" xml:space="preserve">
+    <value>The indicator counts all trades on each bar, regardless of trade size or whether the data provider reported a direction.</value>
+  </data>
+  <data name="TradesCount.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько сделок прошло за каждый бар. Он учитывает сделки любого объёма, даже если поставщик не указал их направление.</value>
+  </data>
+  <data name="TradesCount.Formula" xml:space="preserve">
+    <value>For each bar, the block counts the trade records for the connected instrument. Each record adds one to the count.</value>
+  </data>
+  <data name="TradesCount.Formula.en" xml:space="preserve">
+    <value>For each bar, the block counts the trade records for the connected instrument. Each record adds one to the count.</value>
+  </data>
+  <data name="TradesCount.Formula.ru" xml:space="preserve">
+    <value>Для каждого бара блок подсчитывает записи в истории сделок по подключённому инструменту. Каждая запись прибавляет единицу.</value>
+  </data>
+  <data name="TradesCount.Meaning" xml:space="preserve">
+    <value>Zero means there are no trade records for this bar. There may have been no trades, or the provider may have supplied only candles.</value>
+  </data>
+  <data name="TradesCount.Meaning.en" xml:space="preserve">
+    <value>Zero means there are no trade records for this bar. There may have been no trades, or the provider may have supplied only candles.</value>
+  </data>
+  <data name="TradesCount.Meaning.ru" xml:space="preserve">
+    <value>Ноль означает, что в истории нет записей за этот бар. Возможно, сделок не было или поставщик передал только свечи.</value>
+  </data>
+  <data name="TradesCount.Plot" xml:space="preserve">
+    <value>In the example, each histogram column below the price chart shows the number of trades in one minute.</value>
+  </data>
+  <data name="TradesCount.Plot.en" xml:space="preserve">
+    <value>In the example, each histogram column below the price chart shows the number of trades in one minute.</value>
+  </data>
+  <data name="TradesCount.Plot.ru" xml:space="preserve">
+    <value>В примере каждый столбец гистограммы под графиком цены показывает число сделок за минуту.</value>
+  </data>
 </root>
