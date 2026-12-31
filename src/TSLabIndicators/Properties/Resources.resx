@@ -28500,4 +28500,49 @@
   <data name="Last2ProfitShorts.Plot.ru" xml:space="preserve">
     <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была длинной, принесла убыток или закрылась с нулевым результатом, индикатор возвращает ложь.</value>
   </data>
+  <data name="Last2TradesWereLong.Name" xml:space="preserve">
+    <value>Two Consecutive Long Positions</value>
+  </data>
+  <data name="Last2TradesWereLong.Name.en" xml:space="preserve">
+    <value>Two Consecutive Long Positions</value>
+  </data>
+  <data name="Last2TradesWereLong.Name.ru" xml:space="preserve">
+    <value>Две длинные позиции подряд</value>
+  </data>
+  <data name="Last2TradesWereLong.Description" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both long.</value>
+  </data>
+  <data name="Last2TradesWereLong.Description.en" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both long.</value>
+  </data>
+  <data name="Last2TradesWereLong.Description.ru" xml:space="preserve">
+    <value>Проверяет, были ли две последние закрытые позиции по инструменту длинными.</value>
+  </data>
+  <data name="Last2TradesWereLong.Formula" xml:space="preserve">
+    <value>The indicator returns true if both positions were long, regardless of the profit or loss on either position.</value>
+  </data>
+  <data name="Last2TradesWereLong.Formula.en" xml:space="preserve">
+    <value>The indicator returns true if both positions were long, regardless of the profit or loss on either position.</value>
+  </data>
+  <data name="Last2TradesWereLong.Formula.ru" xml:space="preserve">
+    <value>Индикатор возвращает истину, если обе позиции были длинными. При этом он не проверяет, принесли ли они прибыль.</value>
+  </data>
+  <data name="Last2TradesWereLong.Meaning" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2TradesWereLong.Meaning.en" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2TradesWereLong.Meaning.ru" xml:space="preserve">
+    <value>Индикатор учитывает позиции в порядке полного закрытия. Открытые и частично закрытые позиции он пропускает.</value>
+  </data>
+  <data name="Last2TradesWereLong.Plot" xml:space="preserve">
+    <value>The indicator returns false if fewer than two positions have closed or if either of the last two was short.</value>
+  </data>
+  <data name="Last2TradesWereLong.Plot.en" xml:space="preserve">
+    <value>The indicator returns false if fewer than two positions have closed or if either of the last two was short.</value>
+  </data>
+  <data name="Last2TradesWereLong.Plot.ru" xml:space="preserve">
+    <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была короткой, индикатор возвращает ложь.</value>
+  </data>
 </root>
