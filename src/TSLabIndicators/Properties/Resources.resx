@@ -27870,4 +27870,49 @@
   <data name="ActiveShortsCount.Plot.ru" xml:space="preserve">
     <value>Размер позиции на результат не влияет. Если открытых коротких позиций нет, блок возвращает 0.</value>
   </data>
+  <data name="AllPositionsCount.Name" xml:space="preserve">
+    <value>Total Position Count</value>
+  </data>
+  <data name="AllPositionsCount.Name.en" xml:space="preserve">
+    <value>Total Position Count</value>
+  </data>
+  <data name="AllPositionsCount.Name.ru" xml:space="preserve">
+    <value>Количество всех позиций</value>
+  </data>
+  <data name="AllPositionsCount.Description" xml:space="preserve">
+    <value>Shows how many positions the script has opened in the selected instrument from the start of the calculation through the current bar.</value>
+  </data>
+  <data name="AllPositionsCount.Description.en" xml:space="preserve">
+    <value>Shows how many positions the script has opened in the selected instrument from the start of the calculation through the current bar.</value>
+  </data>
+  <data name="AllPositionsCount.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько позиций скрипт открыл по выбранному инструменту с начала расчёта по текущий бар включительно.</value>
+  </data>
+  <data name="AllPositionsCount.Formula" xml:space="preserve">
+    <value>The block adds the number of open positions to the number of closed positions. Each long or short position counts once.</value>
+  </data>
+  <data name="AllPositionsCount.Formula.en" xml:space="preserve">
+    <value>The block adds the number of open positions to the number of closed positions. Each long or short position counts once.</value>
+  </data>
+  <data name="AllPositionsCount.Formula.ru" xml:space="preserve">
+    <value>Блок прибавляет к числу открытых позиций число уже закрытых позиций. Каждую длинную или короткую позицию он учитывает один раз.</value>
+  </data>
+  <data name="AllPositionsCount.Meaning" xml:space="preserve">
+    <value>If the script opens two positions and closes both, the count stays at 2. Opening another position raises it to 3.</value>
+  </data>
+  <data name="AllPositionsCount.Meaning.en" xml:space="preserve">
+    <value>If the script opens two positions and closes both, the count stays at 2. Opening another position raises it to 3.</value>
+  </data>
+  <data name="AllPositionsCount.Meaning.ru" xml:space="preserve">
+    <value>Если скрипт открыл две позиции и закрыл обе, результат остаётся равным 2. При открытии новой позиции он увеличится до 3.</value>
+  </data>
+  <data name="AllPositionsCount.Plot" xml:space="preserve">
+    <value>The block returns 0 before the first entry. Changing the size of an existing position leaves the count unchanged.</value>
+  </data>
+  <data name="AllPositionsCount.Plot.en" xml:space="preserve">
+    <value>The block returns 0 before the first entry. Changing the size of an existing position leaves the count unchanged.</value>
+  </data>
+  <data name="AllPositionsCount.Plot.ru" xml:space="preserve">
+    <value>До первого входа блок возвращает 0. Если скрипт меняет размер позиции, общее число позиций остаётся прежним.</value>
+  </data>
 </root>
