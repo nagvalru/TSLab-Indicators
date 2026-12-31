@@ -29418,4 +29418,49 @@
   <data name="CandleOi.CalcFullCandle.Effect.ru" xml:space="preserve">
     <value>Если флажок установлен, блок учитывает открытый интерес по всем сделкам за бар, включая нулевые значения. Если список сделок пуст или недоступен, блок использует данные баров, как и при снятом флажке.</value>
   </data>
+  <data name="SuperSum.Name" xml:space="preserve">
+    <value>Sum of Multiple Series</value>
+  </data>
+  <data name="SuperSum.Name.en" xml:space="preserve">
+    <value>Sum of Multiple Series</value>
+  </data>
+  <data name="SuperSum.Name.ru" xml:space="preserve">
+    <value>Сумма нескольких рядов</value>
+  </data>
+  <data name="SuperSum.Description" xml:space="preserve">
+    <value>Adds the values of 2 to 100 numeric series on each bar.</value>
+  </data>
+  <data name="SuperSum.Description.en" xml:space="preserve">
+    <value>Adds the values of 2 to 100 numeric series on each bar.</value>
+  </data>
+  <data name="SuperSum.Description.ru" xml:space="preserve">
+    <value>На каждом баре складывает значения всех подключённых рядов. К блоку можно подключить от 2 до 100 числовых рядов.</value>
+  </data>
+  <data name="SuperSum.Formula" xml:space="preserve">
+    <value>On each bar, the block adds one value from each series. Negative values reduce the sum.</value>
+  </data>
+  <data name="SuperSum.Formula.en" xml:space="preserve">
+    <value>On each bar, the block adds one value from each series. Negative values reduce the sum.</value>
+  </data>
+  <data name="SuperSum.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок берёт по одному значению из каждого ряда и складывает их с учётом знака.</value>
+  </data>
+  <data name="SuperSum.Meaning" xml:space="preserve">
+    <value>The result is a single series. Values from earlier bars do not contribute to the sum.</value>
+  </data>
+  <data name="SuperSum.Meaning.en" xml:space="preserve">
+    <value>The result is a single series. Values from earlier bars do not contribute to the sum.</value>
+  </data>
+  <data name="SuperSum.Meaning.ru" xml:space="preserve">
+    <value>На выходе получается один ряд. Значения с предыдущих баров в сумму не входят.</value>
+  </data>
+  <data name="SuperSum.Plot" xml:space="preserve">
+    <value>Plot the output to see the sum for each bar.</value>
+  </data>
+  <data name="SuperSum.Plot.en" xml:space="preserve">
+    <value>Plot the output to see the sum for each bar.</value>
+  </data>
+  <data name="SuperSum.Plot.ru" xml:space="preserve">
+    <value>Выведите результат на график, чтобы увидеть сумму на каждом баре.</value>
+  </data>
 </root>

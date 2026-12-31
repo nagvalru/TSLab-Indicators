@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.297.0.0</FileVersion>
-    <Version>1.297.0</Version>
+    <FileVersion>1.298.0.0</FileVersion>
+    <Version>1.298.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -58,6 +58,7 @@
     <Compile Include="..\..\Indicators\ProfitDealsCount\ProfitDealsCount.cs" />
     <Compile Include="..\..\Indicators\Renko\Renko.cs" />
     <Compile Include="..\..\Indicators\CandleOi\CandleOi.cs" />
+    <Compile Include="..\..\Indicators\SuperSum\SuperSum.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
