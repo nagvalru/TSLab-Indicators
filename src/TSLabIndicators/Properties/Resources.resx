@@ -30147,4 +30147,49 @@
   <data name="CandleBodyComparison.Coef.Effect.ru" xml:space="preserve">
     <value>Чем больше коэффициент, тем выше порог для одной и той же предыдущей свечи. Если она открылась и закрылась по одной цене, порог всегда равен нулю.</value>
   </data>
+  <data name="GetTimeframe.Name" xml:space="preserve">
+    <value>Estimated Timeframe</value>
+  </data>
+  <data name="GetTimeframe.Name.en" xml:space="preserve">
+    <value>Estimated Timeframe</value>
+  </data>
+  <data name="GetTimeframe.Name.ru" xml:space="preserve">
+    <value>Оценка таймфрейма</value>
+  </data>
+  <data name="GetTimeframe.Description" xml:space="preserve">
+    <value>The indicator estimates the bar interval from the opening times of the first four bars. It returns a number without specifying the unit.</value>
+  </data>
+  <data name="GetTimeframe.Description.en" xml:space="preserve">
+    <value>The indicator estimates the bar interval from the opening times of the first four bars. It returns a number without specifying the unit.</value>
+  </data>
+  <data name="GetTimeframe.Description.ru" xml:space="preserve">
+    <value>Индикатор оценивает интервал между барами по времени открытия первых четырёх баров. Он возвращает число без указания единицы измерения.</value>
+  </data>
+  <data name="GetTimeframe.Formula" xml:space="preserve">
+    <value>The indicator compares the three intervals between consecutive bar openings. It first looks for two intervals that span the same number of whole calendar months. If none match, it compares elapsed times. If no positive interval repeats, the result is 0.</value>
+  </data>
+  <data name="GetTimeframe.Formula.en" xml:space="preserve">
+    <value>The indicator compares the three intervals between consecutive bar openings. It first looks for two intervals that span the same number of whole calendar months. If none match, it compares elapsed times. If no positive interval repeats, the result is 0.</value>
+  </data>
+  <data name="GetTimeframe.Formula.ru" xml:space="preserve">
+    <value>Индикатор сравнивает три промежутка между открытиями соседних баров. Сначала он ищет два промежутка с одинаковым числом полных календарных месяцев. Если совпадения нет, он ищет два промежутка равной длительности. Если ни один положительный интервал не повторяется, результат равен 0.</value>
+  </data>
+  <data name="GetTimeframe.Meaning" xml:space="preserve">
+    <value>The first three values are 0. The value stays fixed from the fourth bar onward. If the intervals match in calendar months, the indicator returns the number of months. Otherwise, it uses the largest unit that divides the interval evenly, checking days, hours, and minutes in that order. If none fit, it returns the interval in seconds.</value>
+  </data>
+  <data name="GetTimeframe.Meaning.en" xml:space="preserve">
+    <value>The first three values are 0. The value stays fixed from the fourth bar onward. If the intervals match in calendar months, the indicator returns the number of months. Otherwise, it uses the largest unit that divides the interval evenly, checking days, hours, and minutes in that order. If none fit, it returns the interval in seconds.</value>
+  </data>
+  <data name="GetTimeframe.Meaning.ru" xml:space="preserve">
+    <value>На первых трёх барах результат равен 0. С четвёртого бара значение постоянно. При совпадении по месяцам индикатор возвращает число месяцев. В остальных случаях он выражает интервал в целых днях, часах или минутах, выбирая самую крупную подходящую единицу. Если остаётся неполная минута, он возвращает число секунд.</value>
+  </data>
+  <data name="GetTimeframe.Plot" xml:space="preserve">
+    <value>Plot the result as columns below the price chart. If the first four bars open five minutes apart, the columns reach 5 starting with the fourth bar.</value>
+  </data>
+  <data name="GetTimeframe.Plot.en" xml:space="preserve">
+    <value>Plot the result as columns below the price chart. If the first four bars open five minutes apart, the columns reach 5 starting with the fourth bar.</value>
+  </data>
+  <data name="GetTimeframe.Plot.ru" xml:space="preserve">
+    <value>Выведите результат в виде столбцов под графиком цены. Если первые четыре бара открываются каждые пять минут, с четвёртого бара высота столбцов равна 5.</value>
+  </data>
 </root>

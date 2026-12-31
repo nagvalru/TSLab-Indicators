@@ -48,6 +48,7 @@
     <Project Path="tests/AdaptiveRenkoCandles.Tests/AdaptiveRenkoCandles.Tests.csproj" />
     <Project Path="tests/AtrRenkoCandles.Tests/AtrRenkoCandles.Tests.csproj" />
     <Project Path="tests/CandleBodyComparison.Tests/CandleBodyComparison.Tests.csproj" />
+    <Project Path="tests/GetTimeframe.Tests/GetTimeframe.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
