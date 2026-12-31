@@ -28932,4 +28932,49 @@
   <data name="LossIn3LastTrades.Plot.ru" xml:space="preserve">
     <value>Результат сохраняется до следующего полного закрытия позиции, в том числе при смене дня.</value>
   </data>
+  <data name="LotsInLastTrade.Name" xml:space="preserve">
+    <value>Last Closed Position Size in Lots</value>
+  </data>
+  <data name="LotsInLastTrade.Name.en" xml:space="preserve">
+    <value>Last Closed Position Size in Lots</value>
+  </data>
+  <data name="LotsInLastTrade.Name.ru" xml:space="preserve">
+    <value>Размер последней закрытой позиции в лотах</value>
+  </data>
+  <data name="LotsInLastTrade.Description" xml:space="preserve">
+    <value>Shows how many lots were left in the position just before the script’s last full exit on the selected instrument.</value>
+  </data>
+  <data name="LotsInLastTrade.Description.en" xml:space="preserve">
+    <value>Shows how many lots were left in the position just before the script’s last full exit on the selected instrument.</value>
+  </data>
+  <data name="LotsInLastTrade.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько лотов оставалось в позиции перед последним полным выходом по выбранному инструменту.</value>
+  </data>
+  <data name="LotsInLastTrade.Formula" xml:space="preserve">
+    <value>On each bar, the indicator finds the most recent position to close in full and returns its size in lots immediately before the exit.</value>
+  </data>
+  <data name="LotsInLastTrade.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator finds the most recent position to close in full and returns its size in lots immediately before the exit.</value>
+  </data>
+  <data name="LotsInLastTrade.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор находит последнюю полностью закрытую позицию и берёт её размер в лотах непосредственно перед выходом.</value>
+  </data>
+  <data name="LotsInLastTrade.Meaning" xml:space="preserve">
+    <value>The result is zero until the first full exit. The lot count is positive for both long and short positions.</value>
+  </data>
+  <data name="LotsInLastTrade.Meaning.en" xml:space="preserve">
+    <value>The result is zero until the first full exit. The lot count is positive for both long and short positions.</value>
+  </data>
+  <data name="LotsInLastTrade.Meaning.ru" xml:space="preserve">
+    <value>До первого полного выхода результат равен нулю. Для длинных и коротких позиций число лотов положительное.</value>
+  </data>
+  <data name="LotsInLastTrade.Plot" xml:space="preserve">
+    <value>A partial exit leaves the reading unchanged. When the script closes the rest of the position, the indicator shows how many lots remained before that exit.</value>
+  </data>
+  <data name="LotsInLastTrade.Plot.en" xml:space="preserve">
+    <value>A partial exit leaves the reading unchanged. When the script closes the rest of the position, the indicator shows how many lots remained before that exit.</value>
+  </data>
+  <data name="LotsInLastTrade.Plot.ru" xml:space="preserve">
+    <value>Частичное закрытие не меняет показание. Когда скрипт закроет остаток позиции, индикатор покажет, сколько лотов оставалось к этому моменту.</value>
+  </data>
 </root>
