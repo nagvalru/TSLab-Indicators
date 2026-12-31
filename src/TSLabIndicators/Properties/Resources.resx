@@ -28635,4 +28635,49 @@
   <data name="Last3LossedLongs.Plot.ru" xml:space="preserve">
     <value>Если закрытых позиций меньше трёх или хотя бы одна из трёх последних была короткой, принесла прибыль или закрылась с нулевым результатом, индикатор возвращает ложь.</value>
   </data>
+  <data name="Last3LossedShorts.Name" xml:space="preserve">
+    <value>Three Consecutive Losing Short Positions</value>
+  </data>
+  <data name="Last3LossedShorts.Name.en" xml:space="preserve">
+    <value>Three Consecutive Losing Short Positions</value>
+  </data>
+  <data name="Last3LossedShorts.Name.ru" xml:space="preserve">
+    <value>Три убыточные короткие позиции подряд</value>
+  </data>
+  <data name="Last3LossedShorts.Description" xml:space="preserve">
+    <value>Checks whether the last three positions closed on the instrument were all losing short positions.</value>
+  </data>
+  <data name="Last3LossedShorts.Description.en" xml:space="preserve">
+    <value>Checks whether the last three positions closed on the instrument were all losing short positions.</value>
+  </data>
+  <data name="Last3LossedShorts.Description.ru" xml:space="preserve">
+    <value>Проверяет, были ли три последние закрытые позиции по инструменту короткими и принесла ли каждая из них убыток.</value>
+  </data>
+  <data name="Last3LossedShorts.Formula" xml:space="preserve">
+    <value>The indicator returns true if all three positions were short and the net profit after commissions was negative for each one.</value>
+  </data>
+  <data name="Last3LossedShorts.Formula.en" xml:space="preserve">
+    <value>The indicator returns true if all three positions were short and the net profit after commissions was negative for each one.</value>
+  </data>
+  <data name="Last3LossedShorts.Formula.ru" xml:space="preserve">
+    <value>Индикатор возвращает истину, если все три позиции были короткими и результат каждой с учётом комиссий меньше нуля.</value>
+  </data>
+  <data name="Last3LossedShorts.Meaning" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last3LossedShorts.Meaning.en" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last3LossedShorts.Meaning.ru" xml:space="preserve">
+    <value>Индикатор учитывает позиции в порядке полного закрытия. Открытые и частично закрытые позиции он пропускает.</value>
+  </data>
+  <data name="Last3LossedShorts.Plot" xml:space="preserve">
+    <value>The indicator returns false if fewer than three positions have closed or if any of the last three was long, made a profit or broke even.</value>
+  </data>
+  <data name="Last3LossedShorts.Plot.en" xml:space="preserve">
+    <value>The indicator returns false if fewer than three positions have closed or if any of the last three was long, made a profit or broke even.</value>
+  </data>
+  <data name="Last3LossedShorts.Plot.ru" xml:space="preserve">
+    <value>Если закрытых позиций меньше трёх или хотя бы одна из трёх последних была длинной, принесла прибыль или закрылась с нулевым результатом, индикатор возвращает ложь.</value>
+  </data>
 </root>

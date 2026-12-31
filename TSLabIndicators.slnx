@@ -24,6 +24,7 @@
     <Project Path="tests/Last2TradesWereLong.Tests/Last2TradesWereLong.Tests.csproj" />
     <Project Path="tests/Last2TradesWereShort.Tests/Last2TradesWereShort.Tests.csproj" />
     <Project Path="tests/Last3LossedLongs.Tests/Last3LossedLongs.Tests.csproj" />
+    <Project Path="tests/Last3LossedShorts.Tests/Last3LossedShorts.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
