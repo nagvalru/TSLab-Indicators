@@ -30984,4 +30984,157 @@
   <data name="TotalBars.Plot.ru" xml:space="preserve">
     <value>На отдельной панели горизонтальная линия показывает число баров во всей истории, включая бары за пределами видимой части графика.</value>
   </data>
+  <data name="HorizVolumes.Name" xml:space="preserve">
+    <value>Volume Threshold Price</value>
+  </data>
+  <data name="HorizVolumes.Name.en" xml:space="preserve">
+    <value>Volume Threshold Price</value>
+  </data>
+  <data name="HorizVolumes.Name.ru" xml:space="preserve">
+    <value>Цена кластера с заданным объёмом</value>
+  </data>
+  <data name="HorizVolumes.Description" xml:space="preserve">
+    <value>If the total volume in a price range meets or exceeds the threshold after a trade in that range, the indicator shows its lower edge. Otherwise, it keeps the previous level.</value>
+  </data>
+  <data name="HorizVolumes.Description.en" xml:space="preserve">
+    <value>If the total volume in a price range meets or exceeds the threshold after a trade in that range, the indicator shows its lower edge. Otherwise, it keeps the previous level.</value>
+  </data>
+  <data name="HorizVolumes.Description.ru" xml:space="preserve">
+    <value>Если после сделки объём в её ценовом диапазоне не меньше порога, индикатор показывает нижнюю границу этого диапазона. Иначе он сохраняет прежний уровень.</value>
+  </data>
+  <data name="HorizVolumes.Formula" xml:space="preserve">
+    <value>The indicator divides the price scale into equal ranges (clusters) starting at zero. For each trade, it divides the quantity traded by the lot size and adds the result to the cluster’s volume.</value>
+  </data>
+  <data name="HorizVolumes.Formula.en" xml:space="preserve">
+    <value>The indicator divides the price scale into equal ranges (clusters) starting at zero. For each trade, it divides the quantity traded by the lot size and adds the result to the cluster’s volume.</value>
+  </data>
+  <data name="HorizVolumes.Formula.ru" xml:space="preserve">
+    <value>Индикатор делит шкалу цен на равные диапазоны (кластеры), начиная с нуля. Для каждой сделки он делит количество единиц инструмента на размер лота и прибавляет результат к объёму кластера.</value>
+  </data>
+  <data name="HorizVolumes.Meaning" xml:space="preserve">
+    <value>The indicator requires individual trade history. Calculation starts at the first bar stamped 10:00 on intraday charts and at the first available bar on daily charts. The indicator returns 0 before calculation starts and until a cluster reaches the threshold in each period.</value>
+  </data>
+  <data name="HorizVolumes.Meaning.en" xml:space="preserve">
+    <value>The indicator requires individual trade history. Calculation starts at the first bar stamped 10:00 on intraday charts and at the first available bar on daily charts. The indicator returns 0 before calculation starts and until a cluster reaches the threshold in each period.</value>
+  </data>
+  <data name="HorizVolumes.Meaning.ru" xml:space="preserve">
+    <value>Нужна история отдельных сделок. На внутридневном графике расчёт начинается с первого бара с отметкой 10:00, на дневном — с первого бара в истории. До начала расчёта и в начале каждого периода индикатор возвращает 0, пока хотя бы в одном кластере объём не достигнет порога.</value>
+  </data>
+  <data name="HorizVolumes.Plot" xml:space="preserve">
+    <value>In the example, the line on the price chart marks the lower edge of the cluster. Zero values are hidden.</value>
+  </data>
+  <data name="HorizVolumes.Plot.en" xml:space="preserve">
+    <value>In the example, the line on the price chart marks the lower edge of the cluster. Zero values are hidden.</value>
+  </data>
+  <data name="HorizVolumes.Plot.ru" xml:space="preserve">
+    <value>В примере линия на графике цены показывает нижнюю границу кластера. Нули скрыты.</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Name" xml:space="preserve">
+    <value>Ticks per cluster</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Name.en" xml:space="preserve">
+    <value>Ticks per cluster</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Name.ru" xml:space="preserve">
+    <value>Шагов в кластере</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Description" xml:space="preserve">
+    <value>The number of adjacent price ticks in each cluster.</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Description.en" xml:space="preserve">
+    <value>The number of adjacent price ticks in each cluster.</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Description.ru" xml:space="preserve">
+    <value>Сколько соседних шагов цены входит в один кластер.</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Effect" xml:space="preserve">
+    <value>Higher values group volume across a wider price range.</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Effect.en" xml:space="preserve">
+    <value>Higher values group volume across a wider price range.</value>
+  </data>
+  <data name="HorizVolumes.ClasterWidth.Effect.ru" xml:space="preserve">
+    <value>Чем больше значение, тем шире диапазон цен, в котором суммируется объём.</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Name" xml:space="preserve">
+    <value>Threshold in lots</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Name.en" xml:space="preserve">
+    <value>Threshold in lots</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Name.ru" xml:space="preserve">
+    <value>Порог в лотах</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Description" xml:space="preserve">
+    <value>The minimum total volume in a cluster required to display its lower edge.</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Description.en" xml:space="preserve">
+    <value>The minimum total volume in a cluster required to display its lower edge.</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Description.ru" xml:space="preserve">
+    <value>Минимальный суммарный объём сделок в кластере для отображения его нижней границы.</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Effect" xml:space="preserve">
+    <value>A higher threshold requires more lots in the cluster.</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Effect.en" xml:space="preserve">
+    <value>A higher threshold requires more lots in the cluster.</value>
+  </data>
+  <data name="HorizVolumes.LotCount.Effect.ru" xml:space="preserve">
+    <value>При большем пороге в кластере должно накопиться больше лотов.</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Name" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Name.en" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Name.ru" xml:space="preserve">
+    <value>Период сброса</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Description" xml:space="preserve">
+    <value>The number of bars or days with data in each accumulation period.</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars or days with data in each accumulation period.</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Description.ru" xml:space="preserve">
+    <value>Сколько баров или дней с данными входит в один период накопления.</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Effect" xml:space="preserve">
+    <value>At the start of the next period, the block clears all cluster volumes and the previous level.</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Effect.en" xml:space="preserve">
+    <value>At the start of the next period, the block clears all cluster volumes and the previous level.</value>
+  </data>
+  <data name="HorizVolumes.ResetPeriod.Effect.ru" xml:space="preserve">
+    <value>В начале следующего периода блок обнуляет объёмы всех кластеров и прежний уровень.</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Name" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Name.en" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Name.ru" xml:space="preserve">
+    <value>Считать в днях</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Description" xml:space="preserve">
+    <value>Select this option to count days with bars. Clear it to count bars.</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Description.en" xml:space="preserve">
+    <value>Select this option to count days with bars. Clear it to count bars.</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Description.ru" xml:space="preserve">
+    <value>Если флажок установлен, блок считает дни с барами. Если снят, блок считает бары.</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Effect" xml:space="preserve">
+    <value>Each calendar day with data counts once, regardless of how many bars it contains.</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Effect.en" xml:space="preserve">
+    <value>Each calendar day with data counts once, regardless of how many bars it contains.</value>
+  </data>
+  <data name="HorizVolumes.UseDayNotBars.Effect.ru" xml:space="preserve">
+    <value>Каждый календарный день с данными учитывается один раз независимо от числа баров.</value>
+  </data>
 </root>
