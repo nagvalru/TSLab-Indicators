@@ -27159,4 +27159,103 @@
   <data name="ShrinkingWindowStop.MaxStopLoss.Effect.ru" xml:space="preserve">
     <value>При нуле ограничение отключено. Если цена входа равна 100, а отступ равен 5, блок вернёт уровень не ниже 95 для длинной позиции и не выше 105 для короткой. Цена исполнения заявки может отличаться от уровня стопа.</value>
   </data>
+  <data name="RollingExtremesStop.Name" xml:space="preserve">
+    <value>High-Low Stop with a Distance Limit</value>
+  </data>
+  <data name="RollingExtremesStop.Name.en" xml:space="preserve">
+    <value>High-Low Stop with a Distance Limit</value>
+  </data>
+  <data name="RollingExtremesStop.Name.ru" xml:space="preserve">
+    <value>Стоп по экстремумам с ограничением</value>
+  </data>
+  <data name="RollingExtremesStop.Description" xml:space="preserve">
+    <value>Connect a position. The block uses the lowest low for a long position or the highest high for a short position. By default, it includes the current bar and the previous 14 bars, so a low or high from before the trade can put the stop far from your entry price. Set MaxStopLoss to a positive value in price units to limit how far below a long entry or above a short entry the stop can be.</value>
+  </data>
+  <data name="RollingExtremesStop.Description.en" xml:space="preserve">
+    <value>Connect a position. The block uses the lowest low for a long position or the highest high for a short position. By default, it includes the current bar and the previous 14 bars, so a low or high from before the trade can put the stop far from your entry price. Set MaxStopLoss to a positive value in price units to limit how far below a long entry or above a short entry the stop can be.</value>
+  </data>
+  <data name="RollingExtremesStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Блок рассчитывает стоп по минимуму последних свечей для длинной позиции и по максимуму для короткой. По умолчанию он учитывает текущую свечу и 14 предыдущих. Поэтому сразу после входа стоп может оказаться далеко от цены входа. Чтобы ограничить отступ в сторону убытка, задайте в поле MaxStopLoss положительное число в единицах цены.</value>
+  </data>
+  <data name="RollingExtremesStop.Formula" xml:space="preserve">
+    <value>Period sets the number of bars, including the current bar. If fewer bars are available, the block uses all of them. When MaxStopLoss is positive, the block takes the higher of the lowest low and the entry price minus MaxStopLoss for a long position. For a short position, it takes the lower of the highest high and the entry price plus MaxStopLoss.</value>
+  </data>
+  <data name="RollingExtremesStop.Formula.en" xml:space="preserve">
+    <value>Period sets the number of bars, including the current bar. If fewer bars are available, the block uses all of them. When MaxStopLoss is positive, the block takes the higher of the lowest low and the entry price minus MaxStopLoss for a long position. For a short position, it takes the lower of the highest high and the entry price plus MaxStopLoss.</value>
+  </data>
+  <data name="RollingExtremesStop.Formula.ru" xml:space="preserve">
+    <value>В поле Period задайте число свечей, включая текущую. Если свечей пока меньше, блок учитывает все доступные. Если MaxStopLoss больше нуля, для длинной позиции блок сравнивает минимум за период с ценой входа за вычетом MaxStopLoss и выбирает более высокую цену. Для короткой позиции он сравнивает максимум за период с суммой цены входа и MaxStopLoss и выбирает меньшую цену.</value>
+  </data>
+  <data name="RollingExtremesStop.Meaning" xml:space="preserve">
+    <value>Once a full period is available, each new bar replaces the oldest bar. If the oldest bar had the lowest low, the stop for a long position can rise. If the position already has an active stop, the block compares it with the calculated level and keeps the higher level for a long position or the lower level for a short position. Without an active stop, the calculated price can move in either direction. The block returns 0 when there is no open position.</value>
+  </data>
+  <data name="RollingExtremesStop.Meaning.en" xml:space="preserve">
+    <value>Once a full period is available, each new bar replaces the oldest bar. If the oldest bar had the lowest low, the stop for a long position can rise. If the position already has an active stop, the block compares it with the calculated level and keeps the higher level for a long position or the lower level for a short position. Without an active stop, the calculated price can move in either direction. The block returns 0 when there is no open position.</value>
+  </data>
+  <data name="RollingExtremesStop.Meaning.ru" xml:space="preserve">
+    <value>Когда свечей уже столько, сколько задано в поле Period, каждая новая свеча заменяет в расчёте самую старую. Если на самой старой свече был минимум за период, стоп для длинной позиции может подняться. Блок сравнивает рассчитанный уровень с действующим стопом и выбирает более высокий уровень для длинной позиции или более низкий для короткой. Без действующего стопа расчётная цена может двигаться в обе стороны. Если открытой позиции нет, блок возвращает 0.</value>
+  </data>
+  <data name="RollingExtremesStop.Plot" xml:space="preserve">
+    <value>The block does not place orders. Connect the same position to the stop exit block and feed the calculated level to its stop price input. Plot the level on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="RollingExtremesStop.Plot.en" xml:space="preserve">
+    <value>The block does not place orders. Connect the same position to the stop exit block and feed the calculated level to its stop price input. Plot the level on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="RollingExtremesStop.Plot.ru" xml:space="preserve">
+    <value>Сам блок не выставляет заявку. Подключите ту же позицию к блоку закрытия по стопу, а рассчитанный уровень подайте на вход цены стопа. На графике выведите уровень на шкалу цены и скройте нули между сделками.</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Name" xml:space="preserve">
+    <value>Lookback bars</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Name.en" xml:space="preserve">
+    <value>Lookback bars</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Name.ru" xml:space="preserve">
+    <value>Число свечей</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Description" xml:space="preserve">
+    <value>Number of bars to check for the lowest low or highest high, including the current bar.</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Description.en" xml:space="preserve">
+    <value>Number of bars to check for the lowest low or highest high, including the current bar.</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Description.ru" xml:space="preserve">
+    <value>Сколько последних свечей учитывать при поиске минимума или максимума, включая текущую.</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Effect" xml:space="preserve">
+    <value>A setting of 1 uses only the current bar. With a setting of 15, the calculation on the entry bar can include up to 14 bars before entry.</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Effect.en" xml:space="preserve">
+    <value>A setting of 1 uses only the current bar. With a setting of 15, the calculation on the entry bar can include up to 14 bars before entry.</value>
+  </data>
+  <data name="RollingExtremesStop.Period.Effect.ru" xml:space="preserve">
+    <value>При значении 1 блок учитывает только текущую свечу. При значении 15 в расчёт на свече входа могут попасть ещё 14 свечей, которые предшествовали открытию позиции.</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Name" xml:space="preserve">
+    <value>Max. distance from entry</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Name.en" xml:space="preserve">
+    <value>Max. distance from entry</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Name.ru" xml:space="preserve">
+    <value>Макс. отступ от входа</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Description" xml:space="preserve">
+    <value>Maximum distance in price units below a long entry or above a short entry.</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Description.en" xml:space="preserve">
+    <value>Maximum distance in price units below a long entry or above a short entry.</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Description.ru" xml:space="preserve">
+    <value>На сколько единиц цены стоп может быть ниже цены входа для длинной позиции или выше неё для короткой.</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Effect" xml:space="preserve">
+    <value>Zero disables the limit. With an entry price of 100 and a limit of 5, the block returns a stop level of at least 95 for a long position and at most 105 for a short position. The order may fill at a different price.</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Effect.en" xml:space="preserve">
+    <value>Zero disables the limit. With an entry price of 100 and a limit of 5, the block returns a stop level of at least 95 for a long position and at most 105 for a short position. The order may fill at a different price.</value>
+  </data>
+  <data name="RollingExtremesStop.MaxStopLoss.Effect.ru" xml:space="preserve">
+    <value>При нуле ограничение отключено. Если цена входа равна 100, а отступ равен 5, блок вернёт уровень не ниже 95 для длинной позиции и не выше 105 для короткой. Цена исполнения заявки может отличаться от уровня стопа.</value>
+  </data>
 </root>

@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.256.0.0</FileVersion>
-    <Version>1.256.0</Version>
+    <FileVersion>1.257.0.0</FileVersion>
+    <Version>1.257.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -240,6 +240,7 @@
     <Compile Include="..\..\Indicators\AdaptiveAtrTrail\AdaptiveAtrTrail.cs" />
     <Compile Include="..\..\Indicators\AdaptiveShadowStop\AdaptiveShadowStop.cs" />
     <Compile Include="..\..\Indicators\ShrinkingWindowStop\ShrinkingWindowStop.cs" />
+    <Compile Include="..\..\Indicators\RollingExtremesStop\RollingExtremesStop.cs" />
     <Compile Include="..\..\Indicators\StandardErrorBands\RegressionWindow.cs" />
     <Compile Include="..\..\Indicators\ThreePoleSuperSmootherFilter\ThreePoleSuperSmootherFilter.cs" />
     <Compile Include="..\..\Indicators\TriangularMA\TriangularMA.cs" />
