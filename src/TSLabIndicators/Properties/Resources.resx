@@ -29094,4 +29094,49 @@
   <data name="NoActivePosition.Plot.ru" xml:space="preserve">
     <value>После полного закрытия последней открытой позиции индикатор снова возвращает истину, если на этом баре не открылась другая позиция.</value>
   </data>
+  <data name="PosHighPrice.Name" xml:space="preserve">
+    <value>Position High</value>
+  </data>
+  <data name="PosHighPrice.Name.en" xml:space="preserve">
+    <value>Position High</value>
+  </data>
+  <data name="PosHighPrice.Name.ru" xml:space="preserve">
+    <value>Максимум позиции</value>
+  </data>
+  <data name="PosHighPrice.Description" xml:space="preserve">
+    <value>Shows the highest price from the entry bar through the current bar while the position is open.</value>
+  </data>
+  <data name="PosHighPrice.Description.en" xml:space="preserve">
+    <value>Shows the highest price from the entry bar through the current bar while the position is open.</value>
+  </data>
+  <data name="PosHighPrice.Description.ru" xml:space="preserve">
+    <value>Показывает самую высокую цену с бара входа по текущий бар, пока позиция открыта.</value>
+  </data>
+  <data name="PosHighPrice.Formula" xml:space="preserve">
+    <value>The indicator compares the highs of all bars from the entry bar through the current bar and returns the highest price.</value>
+  </data>
+  <data name="PosHighPrice.Formula.en" xml:space="preserve">
+    <value>The indicator compares the highs of all bars from the entry bar through the current bar and returns the highest price.</value>
+  </data>
+  <data name="PosHighPrice.Formula.ru" xml:space="preserve">
+    <value>Индикатор выбирает наибольший из максимумов свечей с бара входа по текущий бар включительно.</value>
+  </data>
+  <data name="PosHighPrice.Meaning" xml:space="preserve">
+    <value>The calculation is the same for long and short positions. It includes the entire entry bar, even if the high occurred before entry.</value>
+  </data>
+  <data name="PosHighPrice.Meaning.en" xml:space="preserve">
+    <value>The calculation is the same for long and short positions. It includes the entire entry bar, even if the high occurred before entry.</value>
+  </data>
+  <data name="PosHighPrice.Meaning.ru" xml:space="preserve">
+    <value>Расчёт одинаков для длинных и коротких позиций. Индикатор учитывает всю свечу входа, даже если максимум сформировался до сделки.</value>
+  </data>
+  <data name="PosHighPrice.Plot" xml:space="preserve">
+    <value>The value rises only when the price reaches a new high. A partial exit does not reset the calculation. The indicator returns zero when no position is open, including on the exit bar.</value>
+  </data>
+  <data name="PosHighPrice.Plot.en" xml:space="preserve">
+    <value>The value rises only when the price reaches a new high. A partial exit does not reset the calculation. The indicator returns zero when no position is open, including on the exit bar.</value>
+  </data>
+  <data name="PosHighPrice.Plot.ru" xml:space="preserve">
+    <value>Значение растёт только при новом максимуме. Частичный выход не прерывает расчёт. Если позиции нет, в том числе на баре полного выхода, индикатор возвращает ноль.</value>
+  </data>
 </root>
