@@ -31344,4 +31344,76 @@
   <data name="TradesCount.Plot.ru" xml:space="preserve">
     <value>В примере каждый столбец гистограммы под графиком цены показывает число сделок за минуту.</value>
   </data>
+  <data name="TickVolumeDirection.Name" xml:space="preserve">
+    <value>Directional Trade Volume</value>
+  </data>
+  <data name="TickVolumeDirection.Name.en" xml:space="preserve">
+    <value>Directional Trade Volume</value>
+  </data>
+  <data name="TickVolumeDirection.Name.ru" xml:space="preserve">
+    <value>Объём сделок по направлению</value>
+  </data>
+  <data name="TickVolumeDirection.Description" xml:space="preserve">
+    <value>The indicator compares trade volumes on each bar. It groups trades by price change or by the buy and sell labels supplied by the data provider.</value>
+  </data>
+  <data name="TickVolumeDirection.Description.en" xml:space="preserve">
+    <value>The indicator compares trade volumes on each bar. It groups trades by price change or by the buy and sell labels supplied by the data provider.</value>
+  </data>
+  <data name="TickVolumeDirection.Description.ru" xml:space="preserve">
+    <value>Индикатор сравнивает объёмы сделок на каждом баре. Он определяет направление по изменению цены или по отметкам о покупке и продаже в данных поставщика.</value>
+  </data>
+  <data name="TickVolumeDirection.Formula" xml:space="preserve">
+    <value>Modes 0–3 total uptick and downtick volumes separately within each bar. They skip the first trade and trades at an unchanged price. If the instrument description is available, the indicator converts each trade’s volume to lots. Modes 4 and 5 total all trades the provider labels as buys or sells without converting quantities to lots.</value>
+  </data>
+  <data name="TickVolumeDirection.Formula.en" xml:space="preserve">
+    <value>Modes 0–3 total uptick and downtick volumes separately within each bar. They skip the first trade and trades at an unchanged price. If the instrument description is available, the indicator converts each trade’s volume to lots. Modes 4 and 5 total all trades the provider labels as buys or sells without converting quantities to lots.</value>
+  </data>
+  <data name="TickVolumeDirection.Formula.ru" xml:space="preserve">
+    <value>В режимах 0–3 индикатор отдельно суммирует объёмы на повышениях и понижениях цены внутри бара. Первую сделку и сделки без изменения цены он пропускает. Если доступно описание инструмента, он переводит объём каждой сделки в лоты. В режимах 4 и 5 он суммирует объёмы всех отмеченных поставщиком покупок и продаж без пересчёта в лоты.</value>
+  </data>
+  <data name="TickVolumeDirection.Meaning" xml:space="preserve">
+    <value>Individual trade records are required. Mode 1 returns 0 if either group has zero volume. Modes 2–5 return NaN if the denominator is zero.</value>
+  </data>
+  <data name="TickVolumeDirection.Meaning.en" xml:space="preserve">
+    <value>Individual trade records are required. Mode 1 returns 0 if either group has zero volume. Modes 2–5 return NaN if the denominator is zero.</value>
+  </data>
+  <data name="TickVolumeDirection.Meaning.ru" xml:space="preserve">
+    <value>Нужна история отдельных сделок. В режиме 1 при нулевом объёме хотя бы в одной группе результат равен 0. В режимах 2–5 при делении на ноль индикатор возвращает NaN.</value>
+  </data>
+  <data name="TickVolumeDirection.Plot" xml:space="preserve">
+    <value>The example uses mode 0. Each histogram column below the price chart shows uptick volume minus downtick volume for one minute.</value>
+  </data>
+  <data name="TickVolumeDirection.Plot.en" xml:space="preserve">
+    <value>The example uses mode 0. Each histogram column below the price chart shows uptick volume minus downtick volume for one minute.</value>
+  </data>
+  <data name="TickVolumeDirection.Plot.ru" xml:space="preserve">
+    <value>В примере при выборе режима 0 каждый столбец гистограммы под графиком цены показывает разность объёмов на повышениях и понижениях цены за минуту.</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Name" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Name.en" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Name.ru" xml:space="preserve">
+    <value>Режим</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Description" xml:space="preserve">
+    <value>0 subtracts downtick volume from uptick volume. 1 divides the larger volume by the smaller and gives the result a minus sign if downtick volume is larger. Equal positive volumes give 1.</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Description.en" xml:space="preserve">
+    <value>0 subtracts downtick volume from uptick volume. 1 divides the larger volume by the smaller and gives the result a minus sign if downtick volume is larger. Equal positive volumes give 1.</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Description.ru" xml:space="preserve">
+    <value>0 — объём на повышениях цены минус объём на понижениях. 1 — отношение большего объёма к меньшему. Если объём на понижениях больше, индикатор ставит перед результатом знак минус. При равных положительных объёмах результат равен 1.</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Effect" xml:space="preserve">
+    <value>2 divides uptick volume by downtick volume. 3 reverses that ratio. 4 divides buy volume by sell volume. 5 divides sell volume by buy volume.</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Effect.en" xml:space="preserve">
+    <value>2 divides uptick volume by downtick volume. 3 reverses that ratio. 4 divides buy volume by sell volume. 5 divides sell volume by buy volume.</value>
+  </data>
+  <data name="TickVolumeDirection.Mode.Effect.ru" xml:space="preserve">
+    <value>2 — объём на повышениях цены, делённый на объём на понижениях. 3 — обратное отношение. 4 — объём покупок, делённый на объём продаж. 5 — объём продаж, делённый на объём покупок.</value>
+  </data>
 </root>
