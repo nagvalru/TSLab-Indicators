@@ -27825,4 +27825,49 @@
   <data name="ActivePositionsCount.Plot.ru" xml:space="preserve">
     <value>После частичного закрытия блок по-прежнему учитывает позицию. При полном закрытии блок перестаёт учитывать её уже на баре исполнения заявки.</value>
   </data>
+  <data name="ActiveShortsCount.Name" xml:space="preserve">
+    <value>Active Short Position Count</value>
+  </data>
+  <data name="ActiveShortsCount.Name.en" xml:space="preserve">
+    <value>Active Short Position Count</value>
+  </data>
+  <data name="ActiveShortsCount.Name.ru" xml:space="preserve">
+    <value>Количество активных коротких позиций</value>
+  </data>
+  <data name="ActiveShortsCount.Description" xml:space="preserve">
+    <value>Shows how many short positions the script has open in the selected instrument on a given bar.</value>
+  </data>
+  <data name="ActiveShortsCount.Description.en" xml:space="preserve">
+    <value>Shows how many short positions the script has open in the selected instrument on a given bar.</value>
+  </data>
+  <data name="ActiveShortsCount.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько коротких позиций скрипта открыто по выбранному инструменту на данном баре.</value>
+  </data>
+  <data name="ActiveShortsCount.Formula" xml:space="preserve">
+    <value>The block counts each open short position once and ignores long positions.</value>
+  </data>
+  <data name="ActiveShortsCount.Formula.en" xml:space="preserve">
+    <value>The block counts each open short position once and ignores long positions.</value>
+  </data>
+  <data name="ActiveShortsCount.Formula.ru" xml:space="preserve">
+    <value>Блок учитывает каждую открытую короткую позицию один раз. Длинные позиции в расчёт не входят.</value>
+  </data>
+  <data name="ActiveShortsCount.Meaning" xml:space="preserve">
+    <value>With one short position and one long position open, the block returns 1. With two short positions open, it returns 2.</value>
+  </data>
+  <data name="ActiveShortsCount.Meaning.en" xml:space="preserve">
+    <value>With one short position and one long position open, the block returns 1. With two short positions open, it returns 2.</value>
+  </data>
+  <data name="ActiveShortsCount.Meaning.ru" xml:space="preserve">
+    <value>Если открыты одна короткая и одна длинная позиция, блок возвращает 1. Если открыты две короткие позиции, он возвращает 2.</value>
+  </data>
+  <data name="ActiveShortsCount.Plot" xml:space="preserve">
+    <value>Position size does not affect the count. The block returns 0 if no short positions are open.</value>
+  </data>
+  <data name="ActiveShortsCount.Plot.en" xml:space="preserve">
+    <value>Position size does not affect the count. The block returns 0 if no short positions are open.</value>
+  </data>
+  <data name="ActiveShortsCount.Plot.ru" xml:space="preserve">
+    <value>Размер позиции на результат не влияет. Если открытых коротких позиций нет, блок возвращает 0.</value>
+  </data>
 </root>
