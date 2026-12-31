@@ -28977,4 +28977,76 @@
   <data name="LotsInLastTrade.Plot.ru" xml:space="preserve">
     <value>Частичное закрытие не меняет показание. Когда скрипт закроет остаток позиции, индикатор покажет, сколько лотов оставалось к этому моменту.</value>
   </data>
+  <data name="NLastDealProfit.Name" xml:space="preserve">
+    <value>Profit of the Nth Most Recently Closed Position</value>
+  </data>
+  <data name="NLastDealProfit.Name.en" xml:space="preserve">
+    <value>Profit of the Nth Most Recently Closed Position</value>
+  </data>
+  <data name="NLastDealProfit.Name.ru" xml:space="preserve">
+    <value>Прибыль N-й закрытой позиции с конца</value>
+  </data>
+  <data name="NLastDealProfit.Description" xml:space="preserve">
+    <value>Returns the profit or loss of one position on the instrument. The count starts with the most recently closed position and includes only fully closed positions.</value>
+  </data>
+  <data name="NLastDealProfit.Description.en" xml:space="preserve">
+    <value>Returns the profit or loss of one position on the instrument. The count starts with the most recently closed position and includes only fully closed positions.</value>
+  </data>
+  <data name="NLastDealProfit.Description.ru" xml:space="preserve">
+    <value>Показывает прибыль или убыток одной полностью закрытой позиции по инструменту. Отсчёт начинается с последней закрытой позиции.</value>
+  </data>
+  <data name="NLastDealProfit.Formula" xml:space="preserve">
+    <value>On each bar, the indicator selects the Nth most recently closed position and returns its profit or loss after entry and exit commissions.</value>
+  </data>
+  <data name="NLastDealProfit.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator selects the Nth most recently closed position and returns its profit or loss after entry and exit commissions.</value>
+  </data>
+  <data name="NLastDealProfit.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор выбирает N-ю с конца полностью закрытую позицию и возвращает её результат за вычетом комиссий за вход и выход.</value>
+  </data>
+  <data name="NLastDealProfit.Meaning" xml:space="preserve">
+    <value>N = 1 selects the most recently closed position. N = 2 selects the one before it. If fewer than N positions have closed, the indicator returns zero.</value>
+  </data>
+  <data name="NLastDealProfit.Meaning.en" xml:space="preserve">
+    <value>N = 1 selects the most recently closed position. N = 2 selects the one before it. If fewer than N positions have closed, the indicator returns zero.</value>
+  </data>
+  <data name="NLastDealProfit.Meaning.ru" xml:space="preserve">
+    <value>При N = 1 индикатор показывает результат последней закрытой позиции, при N = 2 — предпоследней. Если закрытых позиций меньше N, результат равен нулю.</value>
+  </data>
+  <data name="NLastDealProfit.Plot" xml:space="preserve">
+    <value>The indicator includes a position on its exit bar only if the position is fully closed.</value>
+  </data>
+  <data name="NLastDealProfit.Plot.en" xml:space="preserve">
+    <value>The indicator includes a position on its exit bar only if the position is fully closed.</value>
+  </data>
+  <data name="NLastDealProfit.Plot.ru" xml:space="preserve">
+    <value>Индикатор учитывает позицию уже на баре выхода, если она закрыта полностью.</value>
+  </data>
+  <data name="NLastDealProfit.N.Name" xml:space="preserve">
+    <value>Position number from the end</value>
+  </data>
+  <data name="NLastDealProfit.N.Name.en" xml:space="preserve">
+    <value>Position number from the end</value>
+  </data>
+  <data name="NLastDealProfit.N.Name.ru" xml:space="preserve">
+    <value>Номер позиции с конца</value>
+  </data>
+  <data name="NLastDealProfit.N.Description" xml:space="preserve">
+    <value>Enter an integer of 1 or more. A value of 1 selects the most recently closed position.</value>
+  </data>
+  <data name="NLastDealProfit.N.Description.en" xml:space="preserve">
+    <value>Enter an integer of 1 or more. A value of 1 selects the most recently closed position.</value>
+  </data>
+  <data name="NLastDealProfit.N.Description.ru" xml:space="preserve">
+    <value>Укажите целое число от 1. Единица соответствует последней полностью закрытой позиции.</value>
+  </data>
+  <data name="NLastDealProfit.N.Effect" xml:space="preserve">
+    <value>Increase N by one to see the result of the previous closed position.</value>
+  </data>
+  <data name="NLastDealProfit.N.Effect.en" xml:space="preserve">
+    <value>Increase N by one to see the result of the previous closed position.</value>
+  </data>
+  <data name="NLastDealProfit.N.Effect.ru" xml:space="preserve">
+    <value>Увеличьте N на единицу, чтобы узнать результат предыдущей закрытой позиции.</value>
+  </data>
 </root>
