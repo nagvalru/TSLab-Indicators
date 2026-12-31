@@ -27780,4 +27780,49 @@
   <data name="ActiveLongsCount.Plot.ru" xml:space="preserve">
     <value>Если открытых длинных позиций нет, значение равно нулю. Размер открытой позиции на результат не влияет.</value>
   </data>
+  <data name="ActivePositionsCount.Name" xml:space="preserve">
+    <value>Active Position Count</value>
+  </data>
+  <data name="ActivePositionsCount.Name.en" xml:space="preserve">
+    <value>Active Position Count</value>
+  </data>
+  <data name="ActivePositionsCount.Name.ru" xml:space="preserve">
+    <value>Количество активных позиций</value>
+  </data>
+  <data name="ActivePositionsCount.Description" xml:space="preserve">
+    <value>Shows how many positions the script has open in the selected instrument on a given bar.</value>
+  </data>
+  <data name="ActivePositionsCount.Description.en" xml:space="preserve">
+    <value>Shows how many positions the script has open in the selected instrument on a given bar.</value>
+  </data>
+  <data name="ActivePositionsCount.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько открытых позиций есть у скрипта по выбранному инструменту на каждом баре.</value>
+  </data>
+  <data name="ActivePositionsCount.Formula" xml:space="preserve">
+    <value>The block counts each open position once, regardless of its direction or size. It returns zero if no positions are open.</value>
+  </data>
+  <data name="ActivePositionsCount.Formula.en" xml:space="preserve">
+    <value>The block counts each open position once, regardless of its direction or size. It returns zero if no positions are open.</value>
+  </data>
+  <data name="ActivePositionsCount.Formula.ru" xml:space="preserve">
+    <value>Блок учитывает каждую открытую позицию один раз независимо от её направления и размера. Если открытых позиций нет, результат равен нулю.</value>
+  </data>
+  <data name="ActivePositionsCount.Meaning" xml:space="preserve">
+    <value>One open long position and one open short position count as two positions.</value>
+  </data>
+  <data name="ActivePositionsCount.Meaning.en" xml:space="preserve">
+    <value>One open long position and one open short position count as two positions.</value>
+  </data>
+  <data name="ActivePositionsCount.Meaning.ru" xml:space="preserve">
+    <value>Если открыты одна длинная и одна короткая позиция, блок возвращает 2.</value>
+  </data>
+  <data name="ActivePositionsCount.Plot" xml:space="preserve">
+    <value>The block still counts a position after a partial exit. It stops counting the position on the bar when the final exit order fills.</value>
+  </data>
+  <data name="ActivePositionsCount.Plot.en" xml:space="preserve">
+    <value>The block still counts a position after a partial exit. It stops counting the position on the bar when the final exit order fills.</value>
+  </data>
+  <data name="ActivePositionsCount.Plot.ru" xml:space="preserve">
+    <value>После частичного закрытия блок по-прежнему учитывает позицию. При полном закрытии блок перестаёт учитывать её уже на баре исполнения заявки.</value>
+  </data>
 </root>
