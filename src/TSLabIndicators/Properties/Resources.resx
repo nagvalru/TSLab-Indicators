@@ -30534,4 +30534,49 @@
   <data name="NBlackBarsInARow.backshift.Effect.ru" xml:space="preserve">
     <value>При нуле в серию входит текущая свеча. При единице серия заканчивается на предыдущей свече. Число проверяемых свечей сохраняется.</value>
   </data>
+  <data name="NoCrossesCount.Name" xml:space="preserve">
+    <value>Bars Without a Cross</value>
+  </data>
+  <data name="NoCrossesCount.Name.en" xml:space="preserve">
+    <value>Bars Without a Cross</value>
+  </data>
+  <data name="NoCrossesCount.Name.ru" xml:space="preserve">
+    <value>Бары без пересечения</value>
+  </data>
+  <data name="NoCrossesCount.Description" xml:space="preserve">
+    <value>Counts the bars since two numeric series last crossed in either direction. The count starts at zero on the first bar.</value>
+  </data>
+  <data name="NoCrossesCount.Description.en" xml:space="preserve">
+    <value>Counts the bars since two numeric series last crossed in either direction. The count starts at zero on the first bar.</value>
+  </data>
+  <data name="NoCrossesCount.Description.ru" xml:space="preserve">
+    <value>Считает, сколько баров прошло с последнего пересечения двух числовых рядов в любом направлении. На первом баре счётчик равен нулю.</value>
+  </data>
+  <data name="NoCrossesCount.Formula" xml:space="preserve">
+    <value>The count resets to zero if the first series was at or below the second on the previous bar and is now above it. It also resets if the first series was at or above the second and is now below it. Otherwise, the count increases by one.</value>
+  </data>
+  <data name="NoCrossesCount.Formula.en" xml:space="preserve">
+    <value>The count resets to zero if the first series was at or below the second on the previous bar and is now above it. It also resets if the first series was at or above the second and is now below it. Otherwise, the count increases by one.</value>
+  </data>
+  <data name="NoCrossesCount.Formula.ru" xml:space="preserve">
+    <value>Если первый ряд был ниже второго или равен ему, а теперь стал выше, счётчик обнуляется. То же происходит, если первый ряд был выше второго или равен ему, а теперь стал ниже. На остальных барах счётчик увеличивается на один.</value>
+  </data>
+  <data name="NoCrossesCount.Meaning" xml:space="preserve">
+    <value>Equal values do not reset the count. If either value is missing or infinite, the count is zero on that bar and on the first bar where both values are finite again.</value>
+  </data>
+  <data name="NoCrossesCount.Meaning.en" xml:space="preserve">
+    <value>Equal values do not reset the count. If either value is missing or infinite, the count is zero on that bar and on the first bar where both values are finite again.</value>
+  </data>
+  <data name="NoCrossesCount.Meaning.ru" xml:space="preserve">
+    <value>Равенство значений не обнуляет счётчик. Если хотя бы одно значение отсутствует или бесконечно, результат равен нулю на этом баре и на первом баре, где оба значения снова конечны.</value>
+  </data>
+  <data name="NoCrossesCount.Plot" xml:space="preserve">
+    <value>In the example, the upper chart shows two moving averages. The lower chart shows the number of bars without a cross.</value>
+  </data>
+  <data name="NoCrossesCount.Plot.en" xml:space="preserve">
+    <value>In the example, the upper chart shows two moving averages. The lower chart shows the number of bars without a cross.</value>
+  </data>
+  <data name="NoCrossesCount.Plot.ru" xml:space="preserve">
+    <value>В примере на верхнем графике видны две скользящие средние, а на нижнем — число баров без пересечения.</value>
+  </data>
 </root>
