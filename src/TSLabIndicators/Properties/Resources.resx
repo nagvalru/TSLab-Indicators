@@ -29346,4 +29346,76 @@
   <data name="Renko.Range.Effect.ru" xml:space="preserve">
     <value>Чем больше размер блока, тем дальше от линии должна закрыться свеча, чтобы линия сдвинулась.</value>
   </data>
+  <data name="CandleOi.Name" xml:space="preserve">
+    <value>Open Interest Candles</value>
+  </data>
+  <data name="CandleOi.Name.en" xml:space="preserve">
+    <value>Open Interest Candles</value>
+  </data>
+  <data name="CandleOi.Name.ru" xml:space="preserve">
+    <value>Свечи открытого интереса</value>
+  </data>
+  <data name="CandleOi.Description" xml:space="preserve">
+    <value>Builds candles from a security’s open interest values.</value>
+  </data>
+  <data name="CandleOi.Description.en" xml:space="preserve">
+    <value>Builds candles from a security’s open interest values.</value>
+  </data>
+  <data name="CandleOi.Description.ru" xml:space="preserve">
+    <value>Строит свечи по значениям открытого интереса инструмента.</value>
+  </data>
+  <data name="CandleOi.Formula" xml:space="preserve">
+    <value>By default, each candle opens at the previous bar’s open interest and closes at the current bar’s open interest. The first candle opens and closes at the same value. In full calculation mode, the block uses open interest at the first and last trades in the bar for the open and close. The high and low are the highest and lowest open interest values used for the candle.</value>
+  </data>
+  <data name="CandleOi.Formula.en" xml:space="preserve">
+    <value>By default, each candle opens at the previous bar’s open interest and closes at the current bar’s open interest. The first candle opens and closes at the same value. In full calculation mode, the block uses open interest at the first and last trades in the bar for the open and close. The high and low are the highest and lowest open interest values used for the candle.</value>
+  </data>
+  <data name="CandleOi.Formula.ru" xml:space="preserve">
+    <value>По умолчанию свеча открывается на значении открытого интереса предыдущего бара и закрывается на значении текущего бара. На первом баре открытие равно закрытию. При полном расчёте открытие и закрытие свечи равны значениям открытого интереса на первой и последней сделках за бар. Максимум и минимум свечи блок находит среди всех значений открытого интереса, которые участвуют в расчёте.</value>
+  </data>
+  <data name="CandleOi.Meaning" xml:space="preserve">
+    <value>Candle volume is the absolute change in open interest from the candle’s open to its close.</value>
+  </data>
+  <data name="CandleOi.Meaning.en" xml:space="preserve">
+    <value>Candle volume is the absolute change in open interest from the candle’s open to its close.</value>
+  </data>
+  <data name="CandleOi.Meaning.ru" xml:space="preserve">
+    <value>Объём свечи равен модулю разности между значениями открытого интереса на закрытии и открытии свечи.</value>
+  </data>
+  <data name="CandleOi.Plot" xml:space="preserve">
+    <value>Plot the open interest candles in a separate pane below the price chart.</value>
+  </data>
+  <data name="CandleOi.Plot.en" xml:space="preserve">
+    <value>Plot the open interest candles in a separate pane below the price chart.</value>
+  </data>
+  <data name="CandleOi.Plot.ru" xml:space="preserve">
+    <value>Выведите свечи открытого интереса на отдельный график под графиком цены.</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Name" xml:space="preserve">
+    <value>Full calculation</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Name.en" xml:space="preserve">
+    <value>Full calculation</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Name.ru" xml:space="preserve">
+    <value>Полный расчет</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Description" xml:space="preserve">
+    <value>Use the open interest reported with each trade in the bar.</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Description.en" xml:space="preserve">
+    <value>Use the open interest reported with each trade in the bar.</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Description.ru" xml:space="preserve">
+    <value>Использовать открытый интерес по каждой сделке внутри бара.</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Effect" xml:space="preserve">
+    <value>Select this option to include open interest values from all trades in the bar, including zeros. If the trade list is empty or unavailable, the block uses bar data just as it does when the option is off.</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Effect.en" xml:space="preserve">
+    <value>Select this option to include open interest values from all trades in the bar, including zeros. If the trade list is empty or unavailable, the block uses bar data just as it does when the option is off.</value>
+  </data>
+  <data name="CandleOi.CalcFullCandle.Effect.ru" xml:space="preserve">
+    <value>Если флажок установлен, блок учитывает открытый интерес по всем сделкам за бар, включая нулевые значения. Если список сделок пуст или недоступен, блок использует данные баров, как и при снятом флажке.</value>
+  </data>
 </root>

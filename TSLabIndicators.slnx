@@ -38,6 +38,7 @@
     <Project Path="tests/PosLowPrice.Tests/PosLowPrice.Tests.csproj" />
     <Project Path="tests/ProfitDealsCount.Tests/ProfitDealsCount.Tests.csproj" />
     <Project Path="tests/Renko.Tests/Renko.Tests.csproj" />
+    <Project Path="tests/CandleOi.Tests/CandleOi.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
