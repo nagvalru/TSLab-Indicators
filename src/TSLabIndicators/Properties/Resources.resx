@@ -30579,4 +30579,76 @@
   <data name="NoCrossesCount.Plot.ru" xml:space="preserve">
     <value>В примере на верхнем графике видны две скользящие средние, а на нижнем — число баров без пересечения.</value>
   </data>
+  <data name="Normalizer.Name" xml:space="preserve">
+    <value>Normalizer</value>
+  </data>
+  <data name="Normalizer.Name.en" xml:space="preserve">
+    <value>Normalizer</value>
+  </data>
+  <data name="Normalizer.Name.ru" xml:space="preserve">
+    <value>Нормализатор</value>
+  </data>
+  <data name="Normalizer.Description" xml:space="preserve">
+    <value>Shows on a scale of 0 to 100 where the current value falls within the range for the selected period.</value>
+  </data>
+  <data name="Normalizer.Description.en" xml:space="preserve">
+    <value>Shows on a scale of 0 to 100 where the current value falls within the range for the selected period.</value>
+  </data>
+  <data name="Normalizer.Description.ru" xml:space="preserve">
+    <value>Показывает на шкале от 0 до 100, где находится текущее значение ряда относительно минимума и максимума за выбранный период.</value>
+  </data>
+  <data name="Normalizer.Formula" xml:space="preserve">
+    <value>The block subtracts the period low from the current value, divides the difference by the range over the same period, and multiplies the result by 100. The range is the high minus the low.</value>
+  </data>
+  <data name="Normalizer.Formula.en" xml:space="preserve">
+    <value>The block subtracts the period low from the current value, divides the difference by the range over the same period, and multiplies the result by 100. The range is the high minus the low.</value>
+  </data>
+  <data name="Normalizer.Formula.ru" xml:space="preserve">
+    <value>Из текущего значения блок вычитает минимум за период, делит разность на размах ряда за тот же период и умножает результат на 100. Размах равен разности максимума и минимума.</value>
+  </data>
+  <data name="Normalizer.Meaning" xml:space="preserve">
+    <value>If all values are equal, the result is 50. At the start of the series, the block uses the available bars. If any value in the period is NaN (not a number) or infinite, the result is undefined (NaN).</value>
+  </data>
+  <data name="Normalizer.Meaning.en" xml:space="preserve">
+    <value>If all values are equal, the result is 50. At the start of the series, the block uses the available bars. If any value in the period is NaN (not a number) or infinite, the result is undefined (NaN).</value>
+  </data>
+  <data name="Normalizer.Meaning.ru" xml:space="preserve">
+    <value>Если все значения одинаковы, результат равен 50. В начале истории блок использует доступные бары. Если в ряду за период встречается NaN (не число) или бесконечность, результат не определён (NaN).</value>
+  </data>
+  <data name="Normalizer.Plot" xml:space="preserve">
+    <value>In the example, the upper chart shows candles and an exponential moving average. The lower chart shows the same average on a scale of 0 to 100.</value>
+  </data>
+  <data name="Normalizer.Plot.en" xml:space="preserve">
+    <value>In the example, the upper chart shows candles and an exponential moving average. The lower chart shows the same average on a scale of 0 to 100.</value>
+  </data>
+  <data name="Normalizer.Plot.ru" xml:space="preserve">
+    <value>В примере на верхнем графике видны свечи и экспоненциальная скользящая средняя, на нижнем — значения этой скользящей средней на шкале от 0 до 100.</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Description" xml:space="preserve">
+    <value>The number of bars, including the current bar, used to find the lowest and highest values.</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars, including the current bar, used to find the lowest and highest values.</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних баров, по которым блок определяет минимум и максимум ряда. Текущий бар входит в расчёт.</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Effect" xml:space="preserve">
+    <value>With a period of 1, the low and high are equal, so every finite input gives a result of 50.</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the low and high are equal, so every finite input gives a result of 50.</value>
+  </data>
+  <data name="Normalizer.NormalizationPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 минимум и максимум совпадают, поэтому для любого конечного значения результат равен 50.</value>
+  </data>
 </root>
