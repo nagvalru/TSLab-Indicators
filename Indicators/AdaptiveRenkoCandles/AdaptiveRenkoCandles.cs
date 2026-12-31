@@ -48,21 +48,24 @@ public sealed class AdaptiveRenkoCandles : IBar2BarHandler
     public ISecurity Execute(ISecurity source)
     {
         ArgumentNullException.ThrowIfNull(source);
-        // Repeated panel steps of 0.1 can land a few ulps off the displayed
-        // value. Correct only this narrow interval, not arbitrary input prices.
-        double nearest = Math.Round(K, 1);
-        double value = Math.Abs(K - nearest) <= 4e-16 ? nearest : K;
-        if (!double.IsFinite(value) || value is < 0.1 or > 1)
-            throw new ArgumentOutOfRangeException(nameof(K));
         if (VltMethod is < 0 or > 1) throw new ArgumentOutOfRangeException(nameof(VltMethod));
         if (VltPeriod is < 100 or > 500) throw new ArgumentOutOfRangeException(nameof(VltPeriod));
+        return Calculate(source, K, VltMethod, VltPeriod, nameof(K));
+    }
 
+    internal static ISecurity Calculate(ISecurity source, double coefficient, int method, int period, string coefficientName)
+    {
+        // Repeated panel steps of 0.1 can land a few ulps off the displayed
+        // value. Correct only this narrow interval, not arbitrary input prices.
+        double nearest = Math.Round(coefficient, 1);
+        double value = Math.Abs(coefficient - nearest) <= 4e-16 ? nearest : coefficient;
+        if (!double.IsFinite(value) || value is < 0.1 or > 1)
+            throw new ArgumentOutOfRangeException(coefficientName);
         decimal multiplier = GridValue(value);
-        int period = VltPeriod;
         var bars = source.Bars;
         var result = new IDataBar[bars.Count];
         var boundaries = new (decimal Low, decimal High)[10];
-        var closes = VltMethod == 1 ? new decimal[period] : null;
+        var closes = method == 1 ? new decimal[period] : null;
         decimal bottom = 0, top = 0, step = 0, previous = 0, atr = 0, sum = 0;
         bool up = true;
         int valid = 0;

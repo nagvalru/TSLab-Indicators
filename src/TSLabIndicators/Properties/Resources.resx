@@ -29976,4 +29976,103 @@
   <data name="AdaptiveRenkoCandles.VltPeriod.Effect.ru" xml:space="preserve">
     <value>При увеличении периода прошлые бары сильнее влияют на оценку волатильности.</value>
   </data>
+  <data name="AtrRenkoCandles.Name" xml:space="preserve">
+    <value>ATR Renko Candles</value>
+  </data>
+  <data name="AtrRenkoCandles.Name.en" xml:space="preserve">
+    <value>ATR Renko Candles</value>
+  </data>
+  <data name="AtrRenkoCandles.Name.ru" xml:space="preserve">
+    <value>Свечи Ренко по ATR</value>
+  </data>
+  <data name="AtrRenkoCandles.Description" xml:space="preserve">
+    <value>Shows the latest Renko brick on each source bar. The indicator uses the average true range (ATR) to adjust brick size.</value>
+  </data>
+  <data name="AtrRenkoCandles.Description.en" xml:space="preserve">
+    <value>Shows the latest Renko brick on each source bar. The indicator uses the average true range (ATR) to adjust brick size.</value>
+  </data>
+  <data name="AtrRenkoCandles.Description.ru" xml:space="preserve">
+    <value>Показывает последнюю свечу Ренко на каждом исходном баре. При пересчёте высоты свечи использует средний истинный диапазон (ATR).</value>
+  </data>
+  <data name="AtrRenkoCandles.Formula" xml:space="preserve">
+    <value>The initial step equals the second bar’s high-low range multiplied by atrK. The indicator checks whether the source bar closes at least one step above the previous brick’s high or below its low. From bar 12 on, when the close reaches this threshold, the indicator compares that high or low with its values 5 and 10 source bars ago. If all three match, it tests a new step of ATR × atrK. This test can occur earlier if the initial step is zero. The indicator adopts a positive new step only if the close is at least that far beyond the same boundary.</value>
+  </data>
+  <data name="AtrRenkoCandles.Formula.en" xml:space="preserve">
+    <value>The initial step equals the second bar’s high-low range multiplied by atrK. The indicator checks whether the source bar closes at least one step above the previous brick’s high or below its low. From bar 12 on, when the close reaches this threshold, the indicator compares that high or low with its values 5 and 10 source bars ago. If all three match, it tests a new step of ATR × atrK. This test can occur earlier if the initial step is zero. The indicator adopts a positive new step only if the close is at least that far beyond the same boundary.</value>
+  </data>
+  <data name="AtrRenkoCandles.Formula.ru" xml:space="preserve">
+    <value>Начальный шаг равен размаху второго бара, умноженному на atrK. Индикатор проверяет, закрывается ли исходный бар хотя бы на один шаг выше максимума или ниже минимума предыдущей свечи Ренко. С 12-го бара при достижении этого порога индикатор сравнивает соответствующую границу свечи Ренко с её значениями 5 и 10 исходных баров назад. Если все три значения совпадают, он проверяет новый шаг ATR × atrK. При нулевом начальном шаге проверка возможна и раньше. Для перехода на новый положительный шаг цена закрытия должна отстоять от той же границы как минимум на этот шаг.</value>
+  </data>
+  <data name="AtrRenkoCandles.Meaning" xml:space="preserve">
+    <value>If the price moves several steps, only the last completed brick appears. The previous brick repeats until a new one forms.</value>
+  </data>
+  <data name="AtrRenkoCandles.Meaning.en" xml:space="preserve">
+    <value>If the price moves several steps, only the last completed brick appears. The previous brick repeats until a new one forms.</value>
+  </data>
+  <data name="AtrRenkoCandles.Meaning.ru" xml:space="preserve">
+    <value>При скачке цены на несколько шагов видна последняя сформированная свеча. Пока новая свеча Ренко не сформировалась, предыдущая повторяется.</value>
+  </data>
+  <data name="AtrRenkoCandles.Plot" xml:space="preserve">
+    <value>Plot the resulting instrument as candlesticks in a separate chart pane.</value>
+  </data>
+  <data name="AtrRenkoCandles.Plot.en" xml:space="preserve">
+    <value>Plot the resulting instrument as candlesticks in a separate chart pane.</value>
+  </data>
+  <data name="AtrRenkoCandles.Plot.ru" xml:space="preserve">
+    <value>Выведите полученный инструмент в виде свечей в отдельной области графика.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Name.ru" xml:space="preserve">
+    <value>Коэффициент</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Description" xml:space="preserve">
+    <value>The indicator multiplies the second bar’s range by this factor for the initial step. It uses the same factor to scale ATR when the step changes.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Description.en" xml:space="preserve">
+    <value>The indicator multiplies the second bar’s range by this factor for the initial step. It uses the same factor to scale ATR when the step changes.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Description.ru" xml:space="preserve">
+    <value>Для начального шага индикатор умножает на коэффициент размах второго бара, при пересчёте — текущий ATR.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Effect" xml:space="preserve">
+    <value>A lower multiplier reduces the move needed to form a brick at the same ATR.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Effect.en" xml:space="preserve">
+    <value>A lower multiplier reduces the move needed to form a brick at the same ATR.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrK.Effect.ru" xml:space="preserve">
+    <value>Чем меньше коэффициент, тем меньшее движение цены нужно для новой свечи Ренко при том же ATR.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Name" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Name.en" xml:space="preserve">
+    <value>ATR period</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Name.ru" xml:space="preserve">
+    <value>Период ATR</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to calculate the average true range.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate the average true range.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Description.ru" xml:space="preserve">
+    <value>Период расчёта среднего истинного диапазона в барах.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Effect" xml:space="preserve">
+    <value>A longer period makes ATR less sensitive to changes in the range of individual bars.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period makes ATR less sensitive to changes in the range of individual bars.</value>
+  </data>
+  <data name="AtrRenkoCandles.atrPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем медленнее ATR реагирует на изменение размаха свечей.</value>
+  </data>
 </root>
