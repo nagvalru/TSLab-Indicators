@@ -29049,4 +29049,49 @@
   <data name="NLastDealProfit.N.Effect.ru" xml:space="preserve">
     <value>Увеличьте N на единицу, чтобы узнать результат предыдущей закрытой позиции.</value>
   </data>
+  <data name="NoActivePosition.Name" xml:space="preserve">
+    <value>No Active Position</value>
+  </data>
+  <data name="NoActivePosition.Name.en" xml:space="preserve">
+    <value>No Active Position</value>
+  </data>
+  <data name="NoActivePosition.Name.ru" xml:space="preserve">
+    <value>Нет активной позиции</value>
+  </data>
+  <data name="NoActivePosition.Description" xml:space="preserve">
+    <value>Returns true on bars where the script has no open positions in the selected instrument.</value>
+  </data>
+  <data name="NoActivePosition.Description.en" xml:space="preserve">
+    <value>Returns true on bars where the script has no open positions in the selected instrument.</value>
+  </data>
+  <data name="NoActivePosition.Description.ru" xml:space="preserve">
+    <value>Проверяет, нет ли у скрипта открытых позиций по выбранному инструменту на текущем баре.</value>
+  </data>
+  <data name="NoActivePosition.Formula" xml:space="preserve">
+    <value>On each bar, the indicator checks the list of positions the script holds in the selected instrument. It returns true if the list is empty and false if at least one position is open.</value>
+  </data>
+  <data name="NoActivePosition.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator checks the list of positions the script holds in the selected instrument. It returns true if the list is empty and false if at least one position is open.</value>
+  </data>
+  <data name="NoActivePosition.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор запрашивает открытые позиции скрипта по инструменту. Если список пуст, индикатор возвращает истину. Если открыта хотя бы одна позиция, он возвращает ложь.</value>
+  </data>
+  <data name="NoActivePosition.Meaning" xml:space="preserve">
+    <value>Both long and short positions count. A partially closed position still counts as open.</value>
+  </data>
+  <data name="NoActivePosition.Meaning.en" xml:space="preserve">
+    <value>Both long and short positions count. A partially closed position still counts as open.</value>
+  </data>
+  <data name="NoActivePosition.Meaning.ru" xml:space="preserve">
+    <value>Учитываются и длинные, и короткие позиции. Частично закрытая позиция остаётся открытой.</value>
+  </data>
+  <data name="NoActivePosition.Plot" xml:space="preserve">
+    <value>The indicator returns true on the bar where the last position closes in full, provided no other position opens on that bar.</value>
+  </data>
+  <data name="NoActivePosition.Plot.en" xml:space="preserve">
+    <value>The indicator returns true on the bar where the last position closes in full, provided no other position opens on that bar.</value>
+  </data>
+  <data name="NoActivePosition.Plot.ru" xml:space="preserve">
+    <value>После полного закрытия последней открытой позиции индикатор снова возвращает истину, если на этом баре не открылась другая позиция.</value>
+  </data>
 </root>
