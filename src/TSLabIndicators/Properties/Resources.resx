@@ -29634,4 +29634,76 @@
   <data name="HeikenAshiSmoothed.MaPeriod2.Effect.ru" xml:space="preserve">
     <value>Увеличение периода расширяет окно для SMA, LWMA и LRMA. Для EMA и SMMA оно уменьшает вес текущей цены после начального расчёта.</value>
   </data>
+  <data name="ThreeLineBreak.Name" xml:space="preserve">
+    <value>Range Breakout Candles</value>
+  </data>
+  <data name="ThreeLineBreak.Name.en" xml:space="preserve">
+    <value>Range Breakout Candles</value>
+  </data>
+  <data name="ThreeLineBreak.Name.ru" xml:space="preserve">
+    <value>Свечи по пробою диапазона</value>
+  </data>
+  <data name="ThreeLineBreak.Description" xml:space="preserve">
+    <value>Draws candles that show the direction of the latest breakout. Preserves each bar’s timestamp, high, low, volume, and open interest.</value>
+  </data>
+  <data name="ThreeLineBreak.Description.en" xml:space="preserve">
+    <value>Draws candles that show the direction of the latest breakout. Preserves each bar’s timestamp, high, low, volume, and open interest.</value>
+  </data>
+  <data name="ThreeLineBreak.Description.ru" xml:space="preserve">
+    <value>Строит свечи, которые показывают направление последнего пробоя. Сохраняет время, максимум, минимум, объём и открытый интерес каждого бара.</value>
+  </data>
+  <data name="ThreeLineBreak.Formula" xml:space="preserve">
+    <value>The initial direction is up. If the original bar closes above the highest high of the selected number of previous bars, the direction is up. If it closes below their lowest low, the direction is down. Otherwise, the direction stays the same. An up candle opens at the current low and closes at the high. A down candle does the reverse.</value>
+  </data>
+  <data name="ThreeLineBreak.Formula.en" xml:space="preserve">
+    <value>The initial direction is up. If the original bar closes above the highest high of the selected number of previous bars, the direction is up. If it closes below their lowest low, the direction is down. Otherwise, the direction stays the same. An up candle opens at the current low and closes at the high. A down candle does the reverse.</value>
+  </data>
+  <data name="ThreeLineBreak.Formula.ru" xml:space="preserve">
+    <value>Сначала блок задаёт направление вверх. Если исходная свеча закрывается выше наибольшего максимума за выбранное число предыдущих свечей, блок задаёт направление вверх. Если она закрывается ниже наименьшего минимума за тот же период, блок задаёт направление вниз. В остальных случаях направление сохраняется. Восходящая свеча открывается на минимуме текущего бара и закрывается на максимуме, нисходящая — наоборот.</value>
+  </data>
+  <data name="ThreeLineBreak.Meaning" xml:space="preserve">
+    <value>The direction is up by default until the first breakout. The block starts checking for breakouts once the specified number of previous bars is available.</value>
+  </data>
+  <data name="ThreeLineBreak.Meaning.en" xml:space="preserve">
+    <value>The direction is up by default until the first breakout. The block starts checking for breakouts once the specified number of previous bars is available.</value>
+  </data>
+  <data name="ThreeLineBreak.Meaning.ru" xml:space="preserve">
+    <value>До первого пробоя блок задаёт направление вверх. Он начинает проверять пробои, когда для расчёта диапазона уже есть заданное число предыдущих свечей.</value>
+  </data>
+  <data name="ThreeLineBreak.Plot" xml:space="preserve">
+    <value>Plot the original and transformed candles on separate charts. Read actual opening and closing prices from the original chart.</value>
+  </data>
+  <data name="ThreeLineBreak.Plot.en" xml:space="preserve">
+    <value>Plot the original and transformed candles on separate charts. Read actual opening and closing prices from the original chart.</value>
+  </data>
+  <data name="ThreeLineBreak.Plot.ru" xml:space="preserve">
+    <value>Выведите исходные и преобразованные свечи на отдельные графики. Фактические цены открытия и закрытия смотрите на исходном графике.</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Name" xml:space="preserve">
+    <value>Number of bars</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Name.en" xml:space="preserve">
+    <value>Number of bars</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Name.ru" xml:space="preserve">
+    <value>Число свечей</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Description" xml:space="preserve">
+    <value>Number of preceding original bars used to determine the range.</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Description.en" xml:space="preserve">
+    <value>Number of preceding original bars used to determine the range.</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Description.ru" xml:space="preserve">
+    <value>Число предыдущих исходных свечей, по которым блок находит границы диапазона.</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Effect" xml:space="preserve">
+    <value>A longer period delays the first breakout check. On the same bar, increasing the period can widen the range or leave it unchanged.</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Effect.en" xml:space="preserve">
+    <value>A longer period delays the first breakout check. On the same bar, increasing the period can widen the range or leave it unchanged.</value>
+  </data>
+  <data name="ThreeLineBreak.LinesBreak.Effect.ru" xml:space="preserve">
+    <value>Чем больше свечей вы выбрали, тем позже блок впервые проверит пробой. При увеличении периода диапазон на том же баре может расшириться или остаться прежним.</value>
+  </data>
 </root>
