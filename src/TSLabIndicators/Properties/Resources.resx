@@ -27060,4 +27060,103 @@
   <data name="AdaptiveShadowStop.ERPeriod.Effect.ru" xml:space="preserve">
     <value>При нулевом периоде блок всегда использует число свечей, заданное для ER = 0. При периоде 4 для расчёта нужны пять последовательных закрытий.</value>
   </data>
+  <data name="ShrinkingWindowStop.Name" xml:space="preserve">
+    <value>Shortening Lookback Stop</value>
+  </data>
+  <data name="ShrinkingWindowStop.Name.en" xml:space="preserve">
+    <value>Shortening Lookback Stop</value>
+  </data>
+  <data name="ShrinkingWindowStop.Name.ru" xml:space="preserve">
+    <value>Стоп с сокращением периода</value>
+  </data>
+  <data name="ShrinkingWindowStop.Description" xml:space="preserve">
+    <value>Connect a position to the block. It uses the lowest low of the most recent bars for a long position and the highest high for a short position. Each new bar after entry shortens the lookback by one bar until only the current bar remains. When an earlier low or high drops out of the calculation, the stop can move closer to the market price.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Description.en" xml:space="preserve">
+    <value>Connect a position to the block. It uses the lowest low of the most recent bars for a long position and the highest high for a short position. Each new bar after entry shortens the lookback by one bar until only the current bar remains. When an earlier low or high drops out of the calculation, the stop can move closer to the market price.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию к блоку. Для длинной позиции блок ищет самую низкую цену за последние свечи, для короткой — самую высокую. После входа каждая новая свеча сокращает период поиска на одну свечу, пока в расчёте не останется только текущая. Когда прежний минимум или максимум выходит из расчёта, стоп может приблизиться к рыночной цене.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Formula" xml:space="preserve">
+    <value>By default, the lookback starts at 10 bars, including the entry bar. On the next bar, the block looks at the 9 most recent bars, then 8, and so on down to 1. It always includes the current bar. If fewer bars are available, the block uses all of them.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Formula.en" xml:space="preserve">
+    <value>By default, the lookback starts at 10 bars, including the entry bar. On the next bar, the block looks at the 9 most recent bars, then 8, and so on down to 1. It always includes the current bar. If fewer bars are available, the block uses all of them.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Formula.ru" xml:space="preserve">
+    <value>По умолчанию блок начинает с 10 свечей, включая свечу входа. На следующей свече он учитывает 9 последних свечей, затем 8 и так до одной. Текущая свеча всегда входит в расчёт. Если истории не хватает, блок использует все доступные свечи.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Meaning" xml:space="preserve">
+    <value>MaxStopLoss limits how far the stop can be below the entry price for a long position or above it for a short position. The block then compares the calculated level with any active stop on the position. It returns the higher level for a long position and the lower level for a short position. Without an active stop, the calculated level can move in either direction. If there is no open position, the block returns 0.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Meaning.en" xml:space="preserve">
+    <value>MaxStopLoss limits how far the stop can be below the entry price for a long position or above it for a short position. The block then compares the calculated level with any active stop on the position. It returns the higher level for a long position and the lower level for a short position. Without an active stop, the calculated level can move in either direction. If there is no open position, the block returns 0.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Meaning.ru" xml:space="preserve">
+    <value>Параметр MaxStopLoss ограничивает расстояние от цены входа до стопа в сторону убытка. Если у позиции уже есть действующий стоп, блок сравнивает его с рассчитанным уровнем. Для длинной позиции блок возвращает более высокий из двух уровней, для короткой — более низкий. Без действующего стопа расчётный уровень может двигаться в обе стороны. Если открытой позиции нет, блок возвращает 0.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Plot" xml:space="preserve">
+    <value>The block does not place orders. Connect the same position to the stop exit block and feed the calculated level to its stop price input. Plot the level on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Plot.en" xml:space="preserve">
+    <value>The block does not place orders. Connect the same position to the stop exit block and feed the calculated level to its stop price input. Plot the level on the price scale and hide zeros between trades.</value>
+  </data>
+  <data name="ShrinkingWindowStop.Plot.ru" xml:space="preserve">
+    <value>Сам блок не выставляет заявку. Подключите ту же позицию к блоку закрытия по стопу, а рассчитанный уровень подайте на вход цены стопа. На графике выведите уровень на шкалу цены и скройте нули между сделками.</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Name" xml:space="preserve">
+    <value>Bars at entry</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Name.en" xml:space="preserve">
+    <value>Bars at entry</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Name.ru" xml:space="preserve">
+    <value>Свечей при входе</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Description" xml:space="preserve">
+    <value>Number of bars to use at entry, including the entry bar.</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Description.en" xml:space="preserve">
+    <value>Number of bars to use at entry, including the entry bar.</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Description.ru" xml:space="preserve">
+    <value>Сколько последних свечей учитывать на свече входа, включая её саму.</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Effect" xml:space="preserve">
+    <value>Set this to 3 to use three bars at entry and two on the next bar. From the third bar of the trade onward, the block uses only the current bar.</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Effect.en" xml:space="preserve">
+    <value>Set this to 3 to use three bars at entry and two on the next bar. From the third bar of the trade onward, the block uses only the current bar.</value>
+  </data>
+  <data name="ShrinkingWindowStop.InitialBars.Effect.ru" xml:space="preserve">
+    <value>Если задать 3, на свече входа блок учтёт три свечи, на следующей — две. Начиная с третьей свечи позиции в расчёт входит только текущая свеча.</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Name" xml:space="preserve">
+    <value>Max. distance from entry</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Name.en" xml:space="preserve">
+    <value>Max. distance from entry</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Name.ru" xml:space="preserve">
+    <value>Макс. отступ от входа</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Description" xml:space="preserve">
+    <value>Maximum distance in price units that the stop can be below the entry price for a long position or above it for a short position.</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Description.en" xml:space="preserve">
+    <value>Maximum distance in price units that the stop can be below the entry price for a long position or above it for a short position.</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Description.ru" xml:space="preserve">
+    <value>На сколько единиц цены стоп может быть ниже цены входа для длинной позиции или выше неё для короткой.</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Effect" xml:space="preserve">
+    <value>Zero disables the limit. With an entry price of 100 and a limit of 5, the block returns a stop level of at least 95 for a long position and at most 105 for a short position. The order may fill at a different price.</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Effect.en" xml:space="preserve">
+    <value>Zero disables the limit. With an entry price of 100 and a limit of 5, the block returns a stop level of at least 95 for a long position and at most 105 for a short position. The order may fill at a different price.</value>
+  </data>
+  <data name="ShrinkingWindowStop.MaxStopLoss.Effect.ru" xml:space="preserve">
+    <value>При нуле ограничение отключено. Если цена входа равна 100, а отступ равен 5, блок вернёт уровень не ниже 95 для длинной позиции и не выше 105 для короткой. Цена исполнения заявки может отличаться от уровня стопа.</value>
+  </data>
 </root>
