@@ -28887,4 +28887,49 @@
   <data name="LastDealProfit.Plot.ru" xml:space="preserve">
     <value>Значение сохраняется до полного закрытия следующей позиции по этому инструменту.</value>
   </data>
+  <data name="LossIn3LastTrades.Name" xml:space="preserve">
+    <value>Three Consecutive Losing Positions</value>
+  </data>
+  <data name="LossIn3LastTrades.Name.en" xml:space="preserve">
+    <value>Three Consecutive Losing Positions</value>
+  </data>
+  <data name="LossIn3LastTrades.Name.ru" xml:space="preserve">
+    <value>Три убыточные позиции подряд</value>
+  </data>
+  <data name="LossIn3LastTrades.Description" xml:space="preserve">
+    <value>Checks whether each of the last three positions closed on the instrument resulted in a loss.</value>
+  </data>
+  <data name="LossIn3LastTrades.Description.en" xml:space="preserve">
+    <value>Checks whether each of the last three positions closed on the instrument resulted in a loss.</value>
+  </data>
+  <data name="LossIn3LastTrades.Description.ru" xml:space="preserve">
+    <value>Проверяет, принесли ли убыток все три последние закрытые позиции по инструменту.</value>
+  </data>
+  <data name="LossIn3LastTrades.Formula" xml:space="preserve">
+    <value>On each bar, the indicator selects the three most recent positions to close in full and checks whether each had a negative net result after commissions.</value>
+  </data>
+  <data name="LossIn3LastTrades.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator selects the three most recent positions to close in full and checks whether each had a negative net result after commissions.</value>
+  </data>
+  <data name="LossIn3LastTrades.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор выбирает три последние полностью закрытые позиции и проверяет, что результат каждой из них после вычета комиссий меньше нуля.</value>
+  </data>
+  <data name="LossIn3LastTrades.Meaning" xml:space="preserve">
+    <value>The result is false if fewer than three positions have closed or if any of the three made a profit or broke even. Positions can be long or short.</value>
+  </data>
+  <data name="LossIn3LastTrades.Meaning.en" xml:space="preserve">
+    <value>The result is false if fewer than three positions have closed or if any of the three made a profit or broke even. Positions can be long or short.</value>
+  </data>
+  <data name="LossIn3LastTrades.Meaning.ru" xml:space="preserve">
+    <value>Если закрытых позиций меньше трёх или хотя бы одна из трёх закрылась с прибылью или нулевым результатом, результат — ложь. Направление позиции значения не имеет.</value>
+  </data>
+  <data name="LossIn3LastTrades.Plot" xml:space="preserve">
+    <value>The result stays the same until another position closes in full, even if a new trading day begins.</value>
+  </data>
+  <data name="LossIn3LastTrades.Plot.en" xml:space="preserve">
+    <value>The result stays the same until another position closes in full, even if a new trading day begins.</value>
+  </data>
+  <data name="LossIn3LastTrades.Plot.ru" xml:space="preserve">
+    <value>Результат сохраняется до следующего полного закрытия позиции, в том числе при смене дня.</value>
+  </data>
 </root>
