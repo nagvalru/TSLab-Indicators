@@ -31416,4 +31416,103 @@
   <data name="TickVolumeDirection.Mode.Effect.ru" xml:space="preserve">
     <value>2 — объём на повышениях цены, делённый на объём на понижениях. 3 — обратное отношение. 4 — объём покупок, делённый на объём продаж. 5 — объём продаж, делённый на объём покупок.</value>
   </data>
+  <data name="MaxQueueQty.Name" xml:space="preserve">
+    <value>Price of the Largest Order Book Level</value>
+  </data>
+  <data name="MaxQueueQty.Name.en" xml:space="preserve">
+    <value>Price of the Largest Order Book Level</value>
+  </data>
+  <data name="MaxQueueQty.Name.ru" xml:space="preserve">
+    <value>Цена уровня с наибольшим объёмом заявок</value>
+  </data>
+  <data name="MaxQueueQty.Description" xml:space="preserve">
+    <value>The indicator finds the price with the largest total order volume among the selected bid or ask levels. It shows the same price from a single order book snapshot on every bar.</value>
+  </data>
+  <data name="MaxQueueQty.Description.en" xml:space="preserve">
+    <value>The indicator finds the price with the largest total order volume among the selected bid or ask levels. It shows the same price from a single order book snapshot on every bar.</value>
+  </data>
+  <data name="MaxQueueQty.Description.ru" xml:space="preserve">
+    <value>Индикатор находит в выбранных строках стакана цену с наибольшим суммарным объёмом заявок на покупку или продажу. На всех барах он показывает одну и ту же цену из снимка стакана.</value>
+  </data>
+  <data name="MaxQueueQty.Formula" xml:space="preserve">
+    <value>The block starts at the best price on the selected side of the book and finds the level with the largest positive volume. If several levels tie, it takes the first one.</value>
+  </data>
+  <data name="MaxQueueQty.Formula.en" xml:space="preserve">
+    <value>The block starts at the best price on the selected side of the book and finds the level with the largest positive volume. If several levels tie, it takes the first one.</value>
+  </data>
+  <data name="MaxQueueQty.Formula.ru" xml:space="preserve">
+    <value>Блок просматривает строки выбранной стороны стакана от лучшей цены и выбирает строку с наибольшим положительным объёмом. При равенстве объёмов он берёт первую из этих строк.</value>
+  </data>
+  <data name="MaxQueueQty.Meaning" xml:space="preserve">
+    <value>Each time the script recalculates, the block updates the price for the entire chart. You cannot tell from the line where orders stood on earlier bars. The block returns 0 if no selected level has positive volume.</value>
+  </data>
+  <data name="MaxQueueQty.Meaning.en" xml:space="preserve">
+    <value>Each time the script recalculates, the block updates the price for the entire chart. You cannot tell from the line where orders stood on earlier bars. The block returns 0 if no selected level has positive volume.</value>
+  </data>
+  <data name="MaxQueueQty.Meaning.ru" xml:space="preserve">
+    <value>При пересчёте блок заново определяет цену для всего графика. По линии нельзя узнать, где стояли заявки на прошлых барах. Если в выбранных строках нет положительного объёма, блок возвращает 0.</value>
+  </data>
+  <data name="MaxQueueQty.Plot" xml:space="preserve">
+    <value>In the example, the turquoise line marks the bid level and the orange line marks the ask level. If a block returns 0, the chart hides its line.</value>
+  </data>
+  <data name="MaxQueueQty.Plot.en" xml:space="preserve">
+    <value>In the example, the turquoise line marks the bid level and the orange line marks the ask level. If a block returns 0, the chart hides its line.</value>
+  </data>
+  <data name="MaxQueueQty.Plot.ru" xml:space="preserve">
+    <value>В примере бирюзовая линия отмечает уровень покупок, оранжевая — уровень продаж. Если блок возвращает 0, его линия не отображается.</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Name" xml:space="preserve">
+    <value>Use asks</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Name.en" xml:space="preserve">
+    <value>Use asks</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Name.ru" xml:space="preserve">
+    <value>Заявки на продажу</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Description" xml:space="preserve">
+    <value>Select this option to search the asks. Clear it to search the bids.</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Description.en" xml:space="preserve">
+    <value>Select this option to search the asks. Clear it to search the bids.</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Description.ru" xml:space="preserve">
+    <value>Установите флажок для поиска среди заявок на продажу. Если флажок снят, блок ищет среди заявок на покупку.</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Effect" xml:space="preserve">
+    <value>The search starts at the highest bid or the lowest ask.</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Effect.en" xml:space="preserve">
+    <value>The search starts at the highest bid or the lowest ask.</value>
+  </data>
+  <data name="MaxQueueQty.AskZone.Effect.ru" xml:space="preserve">
+    <value>Для покупок поиск начинается с самой высокой цены, для продаж — с самой низкой.</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Name" xml:space="preserve">
+    <value>Number of levels</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Name.en" xml:space="preserve">
+    <value>Number of levels</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Name.ru" xml:space="preserve">
+    <value>Число строк</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Description" xml:space="preserve">
+    <value>How many levels to check on the selected side, starting at the best price. The minimum is 1 and the default is 10.</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Description.en" xml:space="preserve">
+    <value>How many levels to check on the selected side, starting at the best price. The minimum is 1 and the default is 10.</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Description.ru" xml:space="preserve">
+    <value>Сколько строк стакана проверить на выбранной стороне, начиная с лучшей цены. Минимум — одна строка, по умолчанию — 10.</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Effect" xml:space="preserve">
+    <value>If the book has fewer levels, the block checks all available levels on that side.</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Effect.en" xml:space="preserve">
+    <value>If the book has fewer levels, the block checks all available levels on that side.</value>
+  </data>
+  <data name="MaxQueueQty.RowCount.Effect.ru" xml:space="preserve">
+    <value>Если в стакане меньше строк, блок проверяет все доступные строки на этой стороне.</value>
+  </data>
 </root>
