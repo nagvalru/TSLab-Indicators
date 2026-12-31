@@ -31227,4 +31227,76 @@
   <data name="SellVolumeDelta.Plot.ru" xml:space="preserve">
     <value>В примере под графиком цены показана гистограмма. Высота столбца равна отношению объёмов на этом баре.</value>
   </data>
+  <data name="TickCount.Name" xml:space="preserve">
+    <value>Trade Count by Direction</value>
+  </data>
+  <data name="TickCount.Name.en" xml:space="preserve">
+    <value>Trade Count by Direction</value>
+  </data>
+  <data name="TickCount.Name.ru" xml:space="preserve">
+    <value>Число сделок по направлению</value>
+  </data>
+  <data name="TickCount.Description" xml:space="preserve">
+    <value>The indicator counts trades in the selected direction on each bar. It uses the trade direction reported by the data provider.</value>
+  </data>
+  <data name="TickCount.Description.en" xml:space="preserve">
+    <value>The indicator counts trades in the selected direction on each bar. It uses the trade direction reported by the data provider.</value>
+  </data>
+  <data name="TickCount.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько сделок выбранного направления прошло на каждом баре. Он учитывает направление, которое указал поставщик данных.</value>
+  </data>
+  <data name="TickCount.Formula" xml:space="preserve">
+    <value>Each matching trade adds one to the count, regardless of trade size. The count starts at zero on each new bar.</value>
+  </data>
+  <data name="TickCount.Formula.en" xml:space="preserve">
+    <value>Each matching trade adds one to the count, regardless of trade size. The count starts at zero on each new bar.</value>
+  </data>
+  <data name="TickCount.Formula.ru" xml:space="preserve">
+    <value>За каждую сделку выбранного направления блок прибавляет единицу независимо от объёма сделки. На следующем баре подсчёт начинается с нуля.</value>
+  </data>
+  <data name="TickCount.Meaning" xml:space="preserve">
+    <value>A zero means there were no matching trades on the bar or trade history was unavailable.</value>
+  </data>
+  <data name="TickCount.Meaning.en" xml:space="preserve">
+    <value>A zero means there were no matching trades on the bar or trade history was unavailable.</value>
+  </data>
+  <data name="TickCount.Meaning.ru" xml:space="preserve">
+    <value>Ноль означает, что на баре нет сделок выбранного направления или недоступна история сделок.</value>
+  </data>
+  <data name="TickCount.Plot" xml:space="preserve">
+    <value>In the example, each column below the price chart shows the number of buy trades in one minute.</value>
+  </data>
+  <data name="TickCount.Plot.en" xml:space="preserve">
+    <value>In the example, each column below the price chart shows the number of buy trades in one minute.</value>
+  </data>
+  <data name="TickCount.Plot.ru" xml:space="preserve">
+    <value>В примере высота столбца под графиком цены показывает число покупок за минуту.</value>
+  </data>
+  <data name="TickCount.Direction.Name" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="TickCount.Direction.Name.en" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="TickCount.Direction.Name.ru" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="TickCount.Direction.Description" xml:space="preserve">
+    <value>Select Buy to count buy trades, Sell to count sell trades, or Unknown to count trades with no reported direction.</value>
+  </data>
+  <data name="TickCount.Direction.Description.en" xml:space="preserve">
+    <value>Select Buy to count buy trades, Sell to count sell trades, or Unknown to count trades with no reported direction.</value>
+  </data>
+  <data name="TickCount.Direction.Description.ru" xml:space="preserve">
+    <value>Выберите, какие сделки учитывать. «К» — покупки, «П» — продажи, Unknown — сделки без указанного направления.</value>
+  </data>
+  <data name="TickCount.Direction.Effect" xml:space="preserve">
+    <value>The default is Unknown. If every trade has a reported direction, this setting gives a count of zero.</value>
+  </data>
+  <data name="TickCount.Direction.Effect.en" xml:space="preserve">
+    <value>The default is Unknown. If every trade has a reported direction, this setting gives a count of zero.</value>
+  </data>
+  <data name="TickCount.Direction.Effect.ru" xml:space="preserve">
+    <value>По умолчанию выбрано Unknown. Если у всех сделок указано направление, в этом режиме блок показывает ноль.</value>
+  </data>
 </root>
