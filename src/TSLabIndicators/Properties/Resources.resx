@@ -30939,4 +30939,49 @@
   <data name="SessionMidPrice.Sessions.Effect.ru" xml:space="preserve">
     <value>Чем больше значение, тем более раннюю сессию выбирает блок. Дни без баров блок пропускает.</value>
   </data>
+  <data name="TotalBars.Name" xml:space="preserve">
+    <value>Total Bars</value>
+  </data>
+  <data name="TotalBars.Name.en" xml:space="preserve">
+    <value>Total Bars</value>
+  </data>
+  <data name="TotalBars.Name.ru" xml:space="preserve">
+    <value>Всего баров</value>
+  </data>
+  <data name="TotalBars.Description" xml:space="preserve">
+    <value>Shows the same total on every bar — the number of bars loaded for the instrument.</value>
+  </data>
+  <data name="TotalBars.Description.en" xml:space="preserve">
+    <value>Shows the same total on every bar — the number of bars loaded for the instrument.</value>
+  </data>
+  <data name="TotalBars.Description.ru" xml:space="preserve">
+    <value>На каждой свече показывает общее число баров в загруженной истории инструмента.</value>
+  </data>
+  <data name="TotalBars.Formula" xml:space="preserve">
+    <value>The block counts all the bars the data source supplies for the calculation. The current bar’s index does not affect the result.</value>
+  </data>
+  <data name="TotalBars.Formula.en" xml:space="preserve">
+    <value>The block counts all the bars the data source supplies for the calculation. The current bar’s index does not affect the result.</value>
+  </data>
+  <data name="TotalBars.Formula.ru" xml:space="preserve">
+    <value>Блок считает все бары, которые источник передал для расчёта. Номер текущего бара на результат не влияет.</value>
+  </data>
+  <data name="TotalBars.Meaning" xml:space="preserve">
+    <value>If the bar count changes, recalculation updates the values on closed bars too. In live automated trading, the algorithm knows only the current bar count. During optimization, do not assume the final count was known on each bar.</value>
+  </data>
+  <data name="TotalBars.Meaning.en" xml:space="preserve">
+    <value>If the bar count changes, recalculation updates the values on closed bars too. In live automated trading, the algorithm knows only the current bar count. During optimization, do not assume the final count was known on each bar.</value>
+  </data>
+  <data name="TotalBars.Meaning.ru" xml:space="preserve">
+    <value>Если при пересчёте баров стало больше или меньше, значение меняется и на закрытых барах. При автоматической торговле алгоритму известно только текущее число баров. При оптимизации не считайте, что итоговое число баров было известно на каждой свече.</value>
+  </data>
+  <data name="TotalBars.Plot" xml:space="preserve">
+    <value>A horizontal line in a separate pane shows the full count, including bars outside the visible chart area.</value>
+  </data>
+  <data name="TotalBars.Plot.en" xml:space="preserve">
+    <value>A horizontal line in a separate pane shows the full count, including bars outside the visible chart area.</value>
+  </data>
+  <data name="TotalBars.Plot.ru" xml:space="preserve">
+    <value>На отдельной панели горизонтальная линия показывает число баров во всей истории, включая бары за пределами видимой части графика.</value>
+  </data>
 </root>

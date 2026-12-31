@@ -59,6 +59,7 @@
     <Project Path="tests/NWhiteBarsInARow.Tests/NWhiteBarsInARow.Tests.csproj" />
     <Project Path="tests/Pifagor.Tests/Pifagor.Tests.csproj" />
     <Project Path="tests/SessionMidPrice.Tests/SessionMidPrice.Tests.csproj" />
+    <Project Path="tests/TotalBars.Tests/TotalBars.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
