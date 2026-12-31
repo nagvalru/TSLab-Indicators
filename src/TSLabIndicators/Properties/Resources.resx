@@ -28770,4 +28770,76 @@
   <data name="Last3ProfitShorts.Plot.ru" xml:space="preserve">
     <value>Если закрытых позиций меньше трёх или хотя бы одна из трёх последних была длинной, принесла убыток или закрылась с нулевым результатом, индикатор возвращает ложь.</value>
   </data>
+  <data name="LastClosedNamedPositionProfit.Name" xml:space="preserve">
+    <value>Profit of the Last Closed Position by Entry Name</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.en" xml:space="preserve">
+    <value>Profit of the Last Closed Position by Entry Name</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.ru" xml:space="preserve">
+    <value>Прибыль последней закрытой позиции по имени</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Description" xml:space="preserve">
+    <value>Shows the net profit or loss of the most recently closed position with the specified entry signal name.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Description.en" xml:space="preserve">
+    <value>Shows the net profit or loss of the most recently closed position with the specified entry signal name.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Description.ru" xml:space="preserve">
+    <value>Показывает прибыль или убыток последней закрытой позиции с указанным именем сигнала входа.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Formula" xml:space="preserve">
+    <value>The indicator selects the most recently closed position with that entry name and returns its profit or loss after commissions.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Formula.en" xml:space="preserve">
+    <value>The indicator selects the most recently closed position with that entry name and returns its profit or loss after commissions.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Formula.ru" xml:space="preserve">
+    <value>Индикатор выбирает последнюю полностью закрытую позицию с этим именем и возвращает её результат с учётом комиссий.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Meaning" xml:space="preserve">
+    <value>A positive value means a profit and a negative value means a loss. Zero means the position broke even or no matching position has closed yet.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Meaning.en" xml:space="preserve">
+    <value>A positive value means a profit and a negative value means a loss. Zero means the position broke even or no matching position has closed yet.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает прибыль, отрицательное — убыток. Ноль означает, что позиция закрылась без прибыли и убытка или что подходящих закрытых позиций пока нет.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Plot" xml:space="preserve">
+    <value>The value stays the same until another position with the same entry signal name closes in full.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Plot.en" xml:space="preserve">
+    <value>The value stays the same until another position with the same entry signal name closes in full.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Plot.ru" xml:space="preserve">
+    <value>Значение сохраняется до полного закрытия следующей позиции с тем же именем сигнала входа.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Name" xml:space="preserve">
+    <value>Entry block name</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Name.en" xml:space="preserve">
+    <value>Entry block name</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Name.ru" xml:space="preserve">
+    <value>Имя блока открытия</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Description" xml:space="preserve">
+    <value>Enter the name of the block that opened the position. Capitalization and spaces matter.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Description.en" xml:space="preserve">
+    <value>Enter the name of the block that opened the position. Capitalization and spaces matter.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Description.ru" xml:space="preserve">
+    <value>Укажите имя блока, который открыл позицию. Учитывайте регистр букв и пробелы.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Effect" xml:space="preserve">
+    <value>The indicator considers only positions with this entry signal name.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Effect.en" xml:space="preserve">
+    <value>The indicator considers only positions with this entry signal name.</value>
+  </data>
+  <data name="LastClosedNamedPositionProfit.Name.Effect.ru" xml:space="preserve">
+    <value>Индикатор учитывает только позиции с этим именем сигнала входа.</value>
+  </data>
 </root>
