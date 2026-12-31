@@ -249,6 +249,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [Adaptive High-Low Stop](Indicators/AdaptiveShadowStop/AdaptiveShadowStop.cs) calculates a stop price from recent lows for a long position or highs for a short position. You can use a fixed number of bars or let the block adjust the count using Kaufman’s efficiency ratio.
 - [Shortening Lookback Stop](Indicators/ShrinkingWindowStop/ShrinkingWindowStop.cs) uses the lowest low for a long position and the highest high for a short position. With each new bar after entry, the lookback decreases by one bar until only the current bar remains.
 - [High-Low Stop with a Distance Limit](Indicators/RollingExtremesStop/RollingExtremesStop.cs) uses the lowest low for a long position and the highest high for a short position. You can limit how far the stop can sit below a long entry or above a short entry.
+- [Two-Stage High-Low Stop](Indicators/TwoStageExtremesStop/TwoStageExtremesStop.cs) keeps the initial stop level while the largest price move in your favor is at or below the threshold you set. Above that threshold, it calculates the stop using the lowest low of recent bars for a long position or the highest high for a short position.
 
 ## How to load the DLL into TSLab
 

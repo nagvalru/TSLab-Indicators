@@ -27258,4 +27258,130 @@
   <data name="RollingExtremesStop.MaxStopLoss.Effect.ru" xml:space="preserve">
     <value>При нуле ограничение отключено. Если цена входа равна 100, а отступ равен 5, блок вернёт уровень не ниже 95 для длинной позиции и не выше 105 для короткой. Цена исполнения заявки может отличаться от уровня стопа.</value>
   </data>
+  <data name="TwoStageExtremesStop.Name" xml:space="preserve">
+    <value>Two-Stage High-Low Stop</value>
+  </data>
+  <data name="TwoStageExtremesStop.Name.en" xml:space="preserve">
+    <value>Two-Stage High-Low Stop</value>
+  </data>
+  <data name="TwoStageExtremesStop.Name.ru" xml:space="preserve">
+    <value>Двухэтапный стоп по экстремумам</value>
+  </data>
+  <data name="TwoStageExtremesStop.Description" xml:space="preserve">
+    <value>Connect a position to calculate its stop price. By default, the block uses the entry bar and the four preceding bars. It takes the lowest low for a long position or the highest high for a short position. It keeps this initial level while the largest price move in your favor is 0.5% or less. Above 0.5%, it calculates the stop using the latest 15 bars.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Description.en" xml:space="preserve">
+    <value>Connect a position to calculate its stop price. By default, the block uses the entry bar and the four preceding bars. It takes the lowest low for a long position or the highest high for a short position. It keeps this initial level while the largest price move in your favor is 0.5% or less. Above 0.5%, it calculates the stop using the latest 15 bars.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию, чтобы рассчитать цену стопа. По умолчанию блок берёт свечу входа и четыре предыдущие свечи. Для длинной позиции он находит минимум этих пяти свечей, для короткой — максимум. Пока наибольшее движение цены в пользу позиции не превышает 0,5 %, блок сохраняет начальный уровень. Если движение превышает 0,5 %, блок рассчитывает стоп по последним 15 свечам.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Formula" xml:space="preserve">
+    <value>On each bar, the block compares the largest favorable move reported by TSLab (OpenMFEPct) with the activation threshold (TrailEnable). For a position of constant size, this is the largest percentage rise from the entry price for a long position or the largest percentage drop for a short position. Changing the position size can reset this measure. At or below the threshold, the lookback ends on the entry bar (EntryBars). Above the threshold, it ends on the current bar (TrailBars). Both counts include the last bar. If there are too few bars, the block counts back to the start of the available history.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Formula.en" xml:space="preserve">
+    <value>On each bar, the block compares the largest favorable move reported by TSLab (OpenMFEPct) with the activation threshold (TrailEnable). For a position of constant size, this is the largest percentage rise from the entry price for a long position or the largest percentage drop for a short position. Changing the position size can reset this measure. At or below the threshold, the lookback ends on the entry bar (EntryBars). Above the threshold, it ends on the current bar (TrailBars). Both counts include the last bar. If there are too few bars, the block counts back to the start of the available history.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Formula.ru" xml:space="preserve">
+    <value>На каждой свече блок сравнивает максимальное движение цены в пользу позиции (OpenMFEPct) с порогом переноса (TrailEnable). Если вы не меняете объём позиции, TSLab измеряет в процентах от цены входа наибольший рост для длинной позиции или наибольшее снижение для короткой. При изменении объёма позиции TSLab может сбросить это значение. Если движение меньше порога или равно ему, блок отсчитывает EntryBars свечей назад от свечи входа. Если движение превышает порог, блок отсчитывает TrailBars свечей назад от текущей свечи. В обоих случаях он включает в расчёт свечу, с которой начинает отсчёт. Если свечей не хватает, блок берёт все доступные к этому моменту.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Meaning" xml:space="preserve">
+    <value>A longer lookback can bring older bars back into the calculation. Above the threshold, the block compares the new level with the active stop and keeps the higher price for a long position or the lower price for a short position. Without an active stop, the level can move down for a long position or up for a short position. At or below the threshold, the block returns the initial level even if a stop is active.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Meaning.en" xml:space="preserve">
+    <value>A longer lookback can bring older bars back into the calculation. Above the threshold, the block compares the new level with the active stop and keeps the higher price for a long position or the lower price for a short position. Without an active stop, the level can move down for a long position or up for a short position. At or below the threshold, the block returns the initial level even if a stop is active.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Meaning.ru" xml:space="preserve">
+    <value>При переходе на более длинный период в расчёт могут вернуться свечи до входа. Если движение превышает порог, блок сравнивает новый уровень с действующим стопом. Для длинной позиции он оставляет более высокий уровень, для короткой — более низкий. Без действующего стопа уровень может снизиться для длинной позиции или повыситься для короткой. Если движение не превышает порог, блок возвращает начальный уровень даже при наличии действующего стопа.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Plot" xml:space="preserve">
+    <value>Connect the same position to the stop exit block and feed the calculated level to its stop price input. The indicator does not place orders. Plot the line on the price scale and hide the zeros returned when no position is open.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Plot.en" xml:space="preserve">
+    <value>Connect the same position to the stop exit block and feed the calculated level to its stop price input. The indicator does not place orders. Plot the line on the price scale and hide the zeros returned when no position is open.</value>
+  </data>
+  <data name="TwoStageExtremesStop.Plot.ru" xml:space="preserve">
+    <value>Подайте ту же позицию на блок закрытия по стопу, а результат расчёта — на вход цены стопа. Сам индикатор не выставляет заявку. Выведите линию на шкалу цены. Скройте нули, которые блок возвращает при отсутствии открытой позиции.</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Name" xml:space="preserve">
+    <value>Initial lookback</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Name.en" xml:space="preserve">
+    <value>Initial lookback</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Name.ru" xml:space="preserve">
+    <value>Свечей для начального стопа</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Description" xml:space="preserve">
+    <value>Number of bars used for the initial stop, including the entry bar.</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Description.en" xml:space="preserve">
+    <value>Number of bars used for the initial stop, including the entry bar.</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Description.ru" xml:space="preserve">
+    <value>Сколько свечей учитывать при расчёте исходного уровня, включая свечу входа.</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Effect" xml:space="preserve">
+    <value>With a setting of 1, the block uses the low or high of the entry bar. That level stays in place until the threshold is exceeded.</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Effect.en" xml:space="preserve">
+    <value>With a setting of 1, the block uses the low or high of the entry bar. That level stays in place until the threshold is exceeded.</value>
+  </data>
+  <data name="TwoStageExtremesStop.EntryBars.Effect.ru" xml:space="preserve">
+    <value>При значении 1 блок берёт минимум или максимум свечи входа. До превышения порога этот уровень сохраняется.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Name" xml:space="preserve">
+    <value>Trailing lookback</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Name.en" xml:space="preserve">
+    <value>Trailing lookback</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Name.ru" xml:space="preserve">
+    <value>Свечей для переноса стопа</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Description" xml:space="preserve">
+    <value>Number of recent bars to use while the largest favorable move exceeds the threshold. The count includes the current bar.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Description.en" xml:space="preserve">
+    <value>Number of recent bars to use while the largest favorable move exceeds the threshold. The count includes the current bar.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Description.ru" xml:space="preserve">
+    <value>Сколько последних свечей брать для расчёта, если максимальное движение цены в пользу позиции превышает порог. Текущая свеча входит в это число.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Effect" xml:space="preserve">
+    <value>A longer lookback keeps earlier lows in the calculation for a long position and earlier highs for a short position. As a result, the stop may tighten later.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Effect.en" xml:space="preserve">
+    <value>A longer lookback keeps earlier lows in the calculation for a long position and earlier highs for a short position. As a result, the stop may tighten later.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailBars.Effect.ru" xml:space="preserve">
+    <value>Чем больше свечей вы зададите, тем дольше блок будет учитывать прежние минимумы для длинной позиции и максимумы для короткой. Поэтому стоп может сдвинуться в сторону прибыли позже.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Name" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Name.en" xml:space="preserve">
+    <value>Activation threshold, %</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Name.ru" xml:space="preserve">
+    <value>Порог переноса, %</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Description" xml:space="preserve">
+    <value>The block uses recent bars only when the largest percentage rise for a long position or drop for a short position exceeds this threshold.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Description.en" xml:space="preserve">
+    <value>The block uses recent bars only when the largest percentage rise for a long position or drop for a short position exceeds this threshold.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает стоп по последним свечам, только если максимальный рост цены для длинной позиции или максимальное снижение для короткой превышает заданный процент.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Effect" xml:space="preserve">
+    <value>Suppose you enter a long position at 100 and keep its size constant. With a threshold of 0.5%, a maximum gain of exactly 0.5% leaves the initial level unchanged. If the price reaches 100.6, the block uses recent bars even if the price closes below 100.5.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Effect.en" xml:space="preserve">
+    <value>Suppose you enter a long position at 100 and keep its size constant. With a threshold of 0.5%, a maximum gain of exactly 0.5% leaves the initial level unchanged. If the price reaches 100.6, the block uses recent bars even if the price closes below 100.5.</value>
+  </data>
+  <data name="TwoStageExtremesStop.TrailEnable.Effect.ru" xml:space="preserve">
+    <value>Допустим, вы открыли длинную позицию по цене 100 и не меняли её объём. Если порог равен 0,5 % и максимальный рост составил ровно 0,5 %, блок сохраняет начальный уровень. Если цена достигла 100,6, блок рассчитывает стоп по последним свечам, даже если свеча закрылась ниже 100,5.</value>
+  </data>
 </root>
