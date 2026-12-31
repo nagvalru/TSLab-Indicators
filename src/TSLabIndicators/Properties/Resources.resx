@@ -29706,4 +29706,76 @@
   <data name="ThreeLineBreak.LinesBreak.Effect.ru" xml:space="preserve">
     <value>Чем больше свечей вы выбрали, тем позже блок впервые проверит пробой. При увеличении периода диапазон на том же баре может расшириться или остаться прежним.</value>
   </data>
+  <data name="BarPriceSelector.Name" xml:space="preserve">
+    <value>Bar Price Selector</value>
+  </data>
+  <data name="BarPriceSelector.Name.en" xml:space="preserve">
+    <value>Bar Price Selector</value>
+  </data>
+  <data name="BarPriceSelector.Name.ru" xml:space="preserve">
+    <value>Выбор цены свечи</value>
+  </data>
+  <data name="BarPriceSelector.Description" xml:space="preserve">
+    <value>Returns a single price series. You can change the price type without reconnecting the blocks.</value>
+  </data>
+  <data name="BarPriceSelector.Description.en" xml:space="preserve">
+    <value>Returns a single price series. You can change the price type without reconnecting the blocks.</value>
+  </data>
+  <data name="BarPriceSelector.Description.ru" xml:space="preserve">
+    <value>Возвращает один ряд цен. Вид цены можно изменить без переподключения блоков.</value>
+  </data>
+  <data name="BarPriceSelector.Formula" xml:space="preserve">
+    <value>The block returns the open, high, low, or close directly. The median price is the midpoint between the high and low. The typical price is the mean of the high, low, and close. The weighted close is the sum of the high, low, and twice the close, divided by four.</value>
+  </data>
+  <data name="BarPriceSelector.Formula.en" xml:space="preserve">
+    <value>The block returns the open, high, low, or close directly. The median price is the midpoint between the high and low. The typical price is the mean of the high, low, and close. The weighted close is the sum of the high, low, and twice the close, divided by four.</value>
+  </data>
+  <data name="BarPriceSelector.Formula.ru" xml:space="preserve">
+    <value>Блок берёт цену открытия, максимум, минимум или цену закрытия. Медианная цена равна полусумме максимума и минимума. Для типичной цены блок складывает максимум, минимум и цену закрытия, затем делит сумму на три. Для взвешенной цены закрытия он складывает максимум, минимум и удвоенную цену закрытия и делит сумму на четыре.</value>
+  </data>
+  <data name="BarPriceSelector.Meaning" xml:space="preserve">
+    <value>Each value depends only on the prices of that bar.</value>
+  </data>
+  <data name="BarPriceSelector.Meaning.en" xml:space="preserve">
+    <value>Each value depends only on the prices of that bar.</value>
+  </data>
+  <data name="BarPriceSelector.Meaning.ru" xml:space="preserve">
+    <value>Каждое значение зависит только от цен соответствующей свечи.</value>
+  </data>
+  <data name="BarPriceSelector.Plot" xml:space="preserve">
+    <value>Plot the selected price on the original candlestick chart.</value>
+  </data>
+  <data name="BarPriceSelector.Plot.en" xml:space="preserve">
+    <value>Plot the selected price on the original candlestick chart.</value>
+  </data>
+  <data name="BarPriceSelector.Plot.ru" xml:space="preserve">
+    <value>Выведите линию выбранной цены на график исходных свечей.</value>
+  </data>
+  <data name="BarPriceSelector.Price.Name" xml:space="preserve">
+    <value>Price type</value>
+  </data>
+  <data name="BarPriceSelector.Price.Name.en" xml:space="preserve">
+    <value>Price type</value>
+  </data>
+  <data name="BarPriceSelector.Price.Name.ru" xml:space="preserve">
+    <value>Вид цены</value>
+  </data>
+  <data name="BarPriceSelector.Price.Description" xml:space="preserve">
+    <value>0 = close, 1 = open, 2 = low, 3 = high, 4 = median price, 5 = typical price, 6 = weighted close.</value>
+  </data>
+  <data name="BarPriceSelector.Price.Description.en" xml:space="preserve">
+    <value>0 = close, 1 = open, 2 = low, 3 = high, 4 = median price, 5 = typical price, 6 = weighted close.</value>
+  </data>
+  <data name="BarPriceSelector.Price.Description.ru" xml:space="preserve">
+    <value>0 — закрытие, 1 — открытие, 2 — минимум, 3 — максимум, 4 — медианная цена, 5 — типичная цена, 6 — взвешенная цена закрытия.</value>
+  </data>
+  <data name="BarPriceSelector.Price.Effect" xml:space="preserve">
+    <value>Changing the code changes the price series that connected blocks receive.</value>
+  </data>
+  <data name="BarPriceSelector.Price.Effect.en" xml:space="preserve">
+    <value>Changing the code changes the price series that connected blocks receive.</value>
+  </data>
+  <data name="BarPriceSelector.Price.Effect.ru" xml:space="preserve">
+    <value>Когда вы меняете код, подключённые блоки получают другой ряд цен.</value>
+  </data>
 </root>
