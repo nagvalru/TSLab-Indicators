@@ -29778,4 +29778,76 @@
   <data name="BarPriceSelector.Price.Effect.ru" xml:space="preserve">
     <value>Когда вы меняете код, подключённые блоки получают другой ряд цен.</value>
   </data>
+  <data name="RenkoCandles.Name" xml:space="preserve">
+    <value>Renko Candles</value>
+  </data>
+  <data name="RenkoCandles.Name.en" xml:space="preserve">
+    <value>Renko Candles</value>
+  </data>
+  <data name="RenkoCandles.Name.ru" xml:space="preserve">
+    <value>Свечи Ренко</value>
+  </data>
+  <data name="RenkoCandles.Description" xml:space="preserve">
+    <value>Builds fixed-size Renko bricks from closing prices. Each source bar shows the latest brick.</value>
+  </data>
+  <data name="RenkoCandles.Description.en" xml:space="preserve">
+    <value>Builds fixed-size Renko bricks from closing prices. Each source bar shows the latest brick.</value>
+  </data>
+  <data name="RenkoCandles.Description.ru" xml:space="preserve">
+    <value>По ценам закрытия строит свечи Ренко одинакового размера. На каждом исходном баре показывает последний сформированный блок Ренко.</value>
+  </data>
+  <data name="RenkoCandles.Formula" xml:space="preserve">
+    <value>The indicator spaces grid lines one brick size apart starting at zero. The first brick opens at the nearest grid line at or below the first closing price and closes one step higher. A new brick forms when a source bar closes at least one step above the current brick’s high or below its low. The indicator counts all full steps and shows only the last brick. If no new brick forms, the previous brick repeats.</value>
+  </data>
+  <data name="RenkoCandles.Formula.en" xml:space="preserve">
+    <value>The indicator spaces grid lines one brick size apart starting at zero. The first brick opens at the nearest grid line at or below the first closing price and closes one step higher. A new brick forms when a source bar closes at least one step above the current brick’s high or below its low. The indicator counts all full steps and shows only the last brick. If no new brick forms, the previous brick repeats.</value>
+  </data>
+  <data name="RenkoCandles.Formula.ru" xml:space="preserve">
+    <value>Индикатор размечает шкалу цен от нуля с шагом в один блок Ренко. Первая свеча открывается на ближайшей отметке на уровне первой цены закрытия или ниже неё и закрывается на шаг выше. Чтобы появился новый блок, исходная свеча должна закрыться хотя бы на шаг выше верхней границы текущего блока или на шаг ниже его нижней границы. Индикатор учитывает все полные шаги и показывает последний блок. Если нового блока нет, повторяется предыдущий.</value>
+  </data>
+  <data name="RenkoCandles.Meaning" xml:space="preserve">
+    <value>A reversal requires the source bar to close at least two steps in the opposite direction from the last brick’s close. Renko prices can differ from actual trade prices.</value>
+  </data>
+  <data name="RenkoCandles.Meaning.en" xml:space="preserve">
+    <value>A reversal requires the source bar to close at least two steps in the opposite direction from the last brick’s close. Renko prices can differ from actual trade prices.</value>
+  </data>
+  <data name="RenkoCandles.Meaning.ru" xml:space="preserve">
+    <value>Для разворота цена закрытия исходной свечи должна пройти не менее двух шагов в обратную сторону от цены закрытия последней свечи Ренко. Цены свечей Ренко могут отличаться от цен сделок.</value>
+  </data>
+  <data name="RenkoCandles.Plot" xml:space="preserve">
+    <value>Plot the resulting instrument as candlesticks in a separate chart pane.</value>
+  </data>
+  <data name="RenkoCandles.Plot.en" xml:space="preserve">
+    <value>Plot the resulting instrument as candlesticks in a separate chart pane.</value>
+  </data>
+  <data name="RenkoCandles.Plot.ru" xml:space="preserve">
+    <value>Выведите полученный инструмент в виде свечей в отдельной области графика.</value>
+  </data>
+  <data name="RenkoCandles.Range.Name" xml:space="preserve">
+    <value>Brick size</value>
+  </data>
+  <data name="RenkoCandles.Range.Name.en" xml:space="preserve">
+    <value>Brick size</value>
+  </data>
+  <data name="RenkoCandles.Range.Name.ru" xml:space="preserve">
+    <value>Размер блока</value>
+  </data>
+  <data name="RenkoCandles.Range.Description" xml:space="preserve">
+    <value>The distance between the top and bottom of a Renko brick, in price units.</value>
+  </data>
+  <data name="RenkoCandles.Range.Description.en" xml:space="preserve">
+    <value>The distance between the top and bottom of a Renko brick, in price units.</value>
+  </data>
+  <data name="RenkoCandles.Range.Description.ru" xml:space="preserve">
+    <value>Разница между верхней и нижней границами блока Ренко в единицах цены.</value>
+  </data>
+  <data name="RenkoCandles.Range.Effect" xml:space="preserve">
+    <value>A larger brick size means the price must close farther beyond the current brick’s high or low to form a new brick.</value>
+  </data>
+  <data name="RenkoCandles.Range.Effect.en" xml:space="preserve">
+    <value>A larger brick size means the price must close farther beyond the current brick’s high or low to form a new brick.</value>
+  </data>
+  <data name="RenkoCandles.Range.Effect.ru" xml:space="preserve">
+    <value>Чем больше размер блока, тем дальше должна сместиться цена закрытия за его границу, чтобы появился следующий блок.</value>
+  </data>
 </root>
