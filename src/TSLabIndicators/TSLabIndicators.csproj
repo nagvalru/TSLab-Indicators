@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.316.0.0</FileVersion>
-    <Version>1.316.0</Version>
+    <FileVersion>1.317.0.0</FileVersion>
+    <Version>1.317.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -77,6 +77,7 @@
     <Compile Include="..\..\Indicators\Normalizer01\Normalizer01.cs" />
     <Compile Include="..\..\Indicators\NWhiteBarsInARow\NWhiteBarsInARow.cs" />
     <Compile Include="..\..\Indicators\Pifagor\Pifagor.cs" />
+    <Compile Include="..\..\Indicators\SessionMidPrice\SessionMidPrice.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

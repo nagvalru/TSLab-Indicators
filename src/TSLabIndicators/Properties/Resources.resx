@@ -30867,4 +30867,76 @@
   <data name="Pifagor.Plot.ru" xml:space="preserve">
     <value>В примере высота столбца на нижнем графике равна цифровому корню цены закрытия свечи.</value>
   </data>
+  <data name="SessionMidPrice.Name" xml:space="preserve">
+    <value>Session Range Midpoint</value>
+  </data>
+  <data name="SessionMidPrice.Name.en" xml:space="preserve">
+    <value>Session Range Midpoint</value>
+  </data>
+  <data name="SessionMidPrice.Name.ru" xml:space="preserve">
+    <value>Середина диапазона сессии</value>
+  </data>
+  <data name="SessionMidPrice.Description" xml:space="preserve">
+    <value>Shows the level halfway between the high and low of the selected session.</value>
+  </data>
+  <data name="SessionMidPrice.Description.en" xml:space="preserve">
+    <value>Shows the level halfway between the high and low of the selected session.</value>
+  </data>
+  <data name="SessionMidPrice.Description.ru" xml:space="preserve">
+    <value>Показывает уровень посередине между максимумом и минимумом выбранной сессии.</value>
+  </data>
+  <data name="SessionMidPrice.Formula" xml:space="preserve">
+    <value>The block adds the high and low of one session and divides the sum by two. Each session includes all bars with the same calendar date.</value>
+  </data>
+  <data name="SessionMidPrice.Formula.en" xml:space="preserve">
+    <value>The block adds the high and low of one session and divides the sum by two. Each session includes all bars with the same calendar date.</value>
+  </data>
+  <data name="SessionMidPrice.Formula.ru" xml:space="preserve">
+    <value>Блок складывает максимум и минимум одной сессии и делит сумму на два. В одну сессию входят все бары с одной календарной датой.</value>
+  </data>
+  <data name="SessionMidPrice.Meaning" xml:space="preserve">
+    <value>With Sessions back set to 0, the block uses all bars from the start of the day through the current bar. If the selected session is unavailable, the chart shows a gap.</value>
+  </data>
+  <data name="SessionMidPrice.Meaning.en" xml:space="preserve">
+    <value>With Sessions back set to 0, the block uses all bars from the start of the day through the current bar. If the selected session is unavailable, the chart shows a gap.</value>
+  </data>
+  <data name="SessionMidPrice.Meaning.ru" xml:space="preserve">
+    <value>Если в поле «Сессий назад» указано 0, блок учитывает бары с начала дня до текущего бара включительно. Если в истории нет выбранной сессии, на графике остаётся пропуск.</value>
+  </data>
+  <data name="SessionMidPrice.Plot" xml:space="preserve">
+    <value>In the example, the line on the price chart marks the midpoint of the previous session’s range.</value>
+  </data>
+  <data name="SessionMidPrice.Plot.en" xml:space="preserve">
+    <value>In the example, the line on the price chart marks the midpoint of the previous session’s range.</value>
+  </data>
+  <data name="SessionMidPrice.Plot.ru" xml:space="preserve">
+    <value>В примере линия на графике цены показывает середину диапазона предыдущей сессии.</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Name" xml:space="preserve">
+    <value>Sessions back</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Name.en" xml:space="preserve">
+    <value>Sessions back</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Name.ru" xml:space="preserve">
+    <value>Сессий назад</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Description" xml:space="preserve">
+    <value>How many sessions to look back. Use 0 for the current session or 1 for the previous session.</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Description.en" xml:space="preserve">
+    <value>How many sessions to look back. Use 0 for the current session or 1 for the previous session.</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Description.ru" xml:space="preserve">
+    <value>Сколько сессий отсчитать назад от текущей. При 0 блок выбирает текущую сессию, при 1 — предыдущую.</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Effect" xml:space="preserve">
+    <value>Higher values select earlier sessions. The block skips days with no bars.</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Effect.en" xml:space="preserve">
+    <value>Higher values select earlier sessions. The block skips days with no bars.</value>
+  </data>
+  <data name="SessionMidPrice.Sessions.Effect.ru" xml:space="preserve">
+    <value>Чем больше значение, тем более раннюю сессию выбирает блок. Дни без баров блок пропускает.</value>
+  </data>
 </root>
