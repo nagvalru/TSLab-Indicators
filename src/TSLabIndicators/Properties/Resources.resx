@@ -28842,4 +28842,49 @@
   <data name="LastClosedNamedPositionProfit.Name.Effect.ru" xml:space="preserve">
     <value>Индикатор учитывает только позиции с этим именем сигнала входа.</value>
   </data>
+  <data name="LastDealProfit.Name" xml:space="preserve">
+    <value>Profit of the Last Closed Position</value>
+  </data>
+  <data name="LastDealProfit.Name.en" xml:space="preserve">
+    <value>Profit of the Last Closed Position</value>
+  </data>
+  <data name="LastDealProfit.Name.ru" xml:space="preserve">
+    <value>Прибыль последней закрытой позиции</value>
+  </data>
+  <data name="LastDealProfit.Description" xml:space="preserve">
+    <value>Shows the net profit or loss of the most recently closed position on the instrument.</value>
+  </data>
+  <data name="LastDealProfit.Description.en" xml:space="preserve">
+    <value>Shows the net profit or loss of the most recently closed position on the instrument.</value>
+  </data>
+  <data name="LastDealProfit.Description.ru" xml:space="preserve">
+    <value>Показывает прибыль или убыток последней закрытой позиции по инструменту с учётом комиссий.</value>
+  </data>
+  <data name="LastDealProfit.Formula" xml:space="preserve">
+    <value>On each bar, the indicator finds the most recent position to close in full and returns its profit or loss after commissions.</value>
+  </data>
+  <data name="LastDealProfit.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator finds the most recent position to close in full and returns its profit or loss after commissions.</value>
+  </data>
+  <data name="LastDealProfit.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор находит последнюю полностью закрытую позицию и возвращает её результат за вычетом комиссий.</value>
+  </data>
+  <data name="LastDealProfit.Meaning" xml:space="preserve">
+    <value>A positive value means a profit and a negative value means a loss. Zero means the position broke even or no position has closed yet.</value>
+  </data>
+  <data name="LastDealProfit.Meaning.en" xml:space="preserve">
+    <value>A positive value means a profit and a negative value means a loss. Zero means the position broke even or no position has closed yet.</value>
+  </data>
+  <data name="LastDealProfit.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает прибыль, отрицательное — убыток. Ноль означает, что позиция закрылась без прибыли и убытка или что закрытых позиций пока нет.</value>
+  </data>
+  <data name="LastDealProfit.Plot" xml:space="preserve">
+    <value>The value stays the same until another position on the instrument closes in full.</value>
+  </data>
+  <data name="LastDealProfit.Plot.en" xml:space="preserve">
+    <value>The value stays the same until another position on the instrument closes in full.</value>
+  </data>
+  <data name="LastDealProfit.Plot.ru" xml:space="preserve">
+    <value>Значение сохраняется до полного закрытия следующей позиции по этому инструменту.</value>
+  </data>
 </root>

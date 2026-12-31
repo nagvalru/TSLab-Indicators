@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.286.0.0</FileVersion>
-    <Version>1.286.0</Version>
+    <FileVersion>1.287.0.0</FileVersion>
+    <Version>1.287.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -47,6 +47,7 @@
     <Compile Include="..\..\Indicators\Last3ProfitLongs\Last3ProfitLongs.cs" />
     <Compile Include="..\..\Indicators\Last3ProfitShorts\Last3ProfitShorts.cs" />
     <Compile Include="..\..\Indicators\LastClosedNamedPositionProfit\LastClosedNamedPositionProfit.cs" />
+    <Compile Include="..\..\Indicators\LastDealProfit\LastDealProfit.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
