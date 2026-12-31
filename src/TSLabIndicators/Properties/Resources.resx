@@ -28185,4 +28185,49 @@
   <data name="CumulatedLoss.Plot.ru" xml:space="preserve">
     <value>Линия опускается при каждом новом убытке. Частичное закрытие позиции не меняет показание.</value>
   </data>
+  <data name="EntryBarNumFromSrc.Name" xml:space="preserve">
+    <value>Entry Bar of Last Closed Position</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Name.en" xml:space="preserve">
+    <value>Entry Bar of Last Closed Position</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Name.ru" xml:space="preserve">
+    <value>Номер бара входа в последнюю закрытую позицию</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Description" xml:space="preserve">
+    <value>Returns the entry bar number of the position the script closed most recently in the selected instrument.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Description.en" xml:space="preserve">
+    <value>Returns the entry bar number of the position the script closed most recently in the selected instrument.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Description.ru" xml:space="preserve">
+    <value>Показывает номер бара, на котором скрипт открыл последнюю закрытую позицию по выбранному инструменту.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Formula" xml:space="preserve">
+    <value>On each bar, the block finds the most recently closed position and returns its entry bar number. Bar numbering starts at zero.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Formula.en" xml:space="preserve">
+    <value>On each bar, the block finds the most recently closed position and returns its entry bar number. Bar numbering starts at zero.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок находит последнюю полностью закрытую позицию и возвращает номер бара её открытия. Нумерация баров начинается с нуля.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Meaning" xml:space="preserve">
+    <value>The block returns 0 until the first full exit. A partial exit or a new entry leaves the value unchanged.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Meaning.en" xml:space="preserve">
+    <value>The block returns 0 until the first full exit. A partial exit or a new entry leaves the value unchanged.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Meaning.ru" xml:space="preserve">
+    <value>До первого полного закрытия позиции блок возвращает 0. Частичное закрытие и открытие новой позиции не меняют показание.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Plot" xml:space="preserve">
+    <value>The entry bar number can decrease because positions can close in a different order than they opened.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Plot.en" xml:space="preserve">
+    <value>The entry bar number can decrease because positions can close in a different order than they opened.</value>
+  </data>
+  <data name="EntryBarNumFromSrc.Plot.ru" xml:space="preserve">
+    <value>Номер бара входа может уменьшиться, поскольку порядок закрытия позиций не всегда совпадает с порядком их открытия.</value>
+  </data>
 </root>
