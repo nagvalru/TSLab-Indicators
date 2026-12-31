@@ -27735,4 +27735,49 @@
   <data name="ExtremeAtrTrailingStop.ATRperiod.Effect.ru" xml:space="preserve">
     <value>Чем короче период, тем раньше широкая свеча перестанет влиять на ATR. Период ATR не ограничивает поиск максимума или минимума. Блок учитывает все свечи с момента входа или последнего увеличения позиции.</value>
   </data>
+  <data name="ActiveLongsCount.Name" xml:space="preserve">
+    <value>Active Long Position Count</value>
+  </data>
+  <data name="ActiveLongsCount.Name.en" xml:space="preserve">
+    <value>Active Long Position Count</value>
+  </data>
+  <data name="ActiveLongsCount.Name.ru" xml:space="preserve">
+    <value>Количество активных длинных позиций</value>
+  </data>
+  <data name="ActiveLongsCount.Description" xml:space="preserve">
+    <value>Shows how many long positions the script has open in the selected instrument on a given bar.</value>
+  </data>
+  <data name="ActiveLongsCount.Description.en" xml:space="preserve">
+    <value>Shows how many long positions the script has open in the selected instrument on a given bar.</value>
+  </data>
+  <data name="ActiveLongsCount.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько длинных позиций скрипта открыто по выбранному инструменту на данном баре.</value>
+  </data>
+  <data name="ActiveLongsCount.Formula" xml:space="preserve">
+    <value>The block counts each open long position once and ignores short positions.</value>
+  </data>
+  <data name="ActiveLongsCount.Formula.en" xml:space="preserve">
+    <value>The block counts each open long position once and ignores short positions.</value>
+  </data>
+  <data name="ActiveLongsCount.Formula.ru" xml:space="preserve">
+    <value>Блок прибавляет единицу за каждую активную длинную позицию. Короткие позиции в расчёт не входят.</value>
+  </data>
+  <data name="ActiveLongsCount.Meaning" xml:space="preserve">
+    <value>One five-contract long position counts as 1. Two separate long positions of two and three contracts count as 2.</value>
+  </data>
+  <data name="ActiveLongsCount.Meaning.en" xml:space="preserve">
+    <value>One five-contract long position counts as 1. Two separate long positions of two and three contracts count as 2.</value>
+  </data>
+  <data name="ActiveLongsCount.Meaning.ru" xml:space="preserve">
+    <value>Одна длинная позиция на пять контрактов даёт 1. Две отдельные длинные позиции на два и три контракта дают 2.</value>
+  </data>
+  <data name="ActiveLongsCount.Plot" xml:space="preserve">
+    <value>The count is zero when no long positions are open. Changing the size of an open position leaves the count unchanged.</value>
+  </data>
+  <data name="ActiveLongsCount.Plot.en" xml:space="preserve">
+    <value>The count is zero when no long positions are open. Changing the size of an open position leaves the count unchanged.</value>
+  </data>
+  <data name="ActiveLongsCount.Plot.ru" xml:space="preserve">
+    <value>Если открытых длинных позиций нет, значение равно нулю. Размер открытой позиции на результат не влияет.</value>
+  </data>
 </root>
