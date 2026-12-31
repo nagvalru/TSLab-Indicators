@@ -29463,4 +29463,49 @@
   <data name="SuperSum.Plot.ru" xml:space="preserve">
     <value>Выведите результат на график, чтобы увидеть сумму на каждом баре.</value>
   </data>
+  <data name="HeikenAshi.Name" xml:space="preserve">
+    <value>Heikin-Ashi Candles</value>
+  </data>
+  <data name="HeikenAshi.Name.en" xml:space="preserve">
+    <value>Heikin-Ashi Candles</value>
+  </data>
+  <data name="HeikenAshi.Name.ru" xml:space="preserve">
+    <value>Свечи Хейкен Аши</value>
+  </data>
+  <data name="HeikenAshi.Description" xml:space="preserve">
+    <value>Converts regular candles into smoothed candles and preserves the timestamp, volume, and open interest of each bar.</value>
+  </data>
+  <data name="HeikenAshi.Description.en" xml:space="preserve">
+    <value>Converts regular candles into smoothed candles and preserves the timestamp, volume, and open interest of each bar.</value>
+  </data>
+  <data name="HeikenAshi.Description.ru" xml:space="preserve">
+    <value>Преобразует обычные свечи в сглаженные. Сохраняет время, объём и открытый интерес каждой свечи.</value>
+  </data>
+  <data name="HeikenAshi.Formula" xml:space="preserve">
+    <value>The Heikin-Ashi close is the average of the original open, high, low, and close. The first Heikin-Ashi candle opens halfway between the original open and close. Each subsequent candle opens at the midpoint of the previous Heikin-Ashi candle’s body. The block extends the original price range to include the calculated open and close if either falls outside it.</value>
+  </data>
+  <data name="HeikenAshi.Formula.en" xml:space="preserve">
+    <value>The Heikin-Ashi close is the average of the original open, high, low, and close. The first Heikin-Ashi candle opens halfway between the original open and close. Each subsequent candle opens at the midpoint of the previous Heikin-Ashi candle’s body. The block extends the original price range to include the calculated open and close if either falls outside it.</value>
+  </data>
+  <data name="HeikenAshi.Formula.ru" xml:space="preserve">
+    <value>Для расчёта цены закрытия блок усредняет цены открытия, максимума, минимума и закрытия исходной свечи. Цена открытия первой свечи Хейкен Аши равна полусумме цен открытия и закрытия первой исходной свечи. Каждая следующая свеча открывается на середине тела предыдущей свечи Хейкен Аши. Блок расширяет исходный диапазон цен, если рассчитанная цена открытия или закрытия выходит за его пределы.</value>
+  </data>
+  <data name="HeikenAshi.Meaning" xml:space="preserve">
+    <value>Smoothed candles can make the trend easier to see. Check the original chart for the actual closing price.</value>
+  </data>
+  <data name="HeikenAshi.Meaning.en" xml:space="preserve">
+    <value>Smoothed candles can make the trend easier to see. Check the original chart for the actual closing price.</value>
+  </data>
+  <data name="HeikenAshi.Meaning.ru" xml:space="preserve">
+    <value>По последовательности сглаженных свечей легче увидеть направление тренда. Фактическую цену закрытия смотрите на исходном графике.</value>
+  </data>
+  <data name="HeikenAshi.Plot" xml:space="preserve">
+    <value>Plot the output and the original candles on separate charts to compare them.</value>
+  </data>
+  <data name="HeikenAshi.Plot.en" xml:space="preserve">
+    <value>Plot the output and the original candles on separate charts to compare them.</value>
+  </data>
+  <data name="HeikenAshi.Plot.ru" xml:space="preserve">
+    <value>Выведите результат и исходные свечи на отдельные графики, чтобы сравнить их.</value>
+  </data>
 </root>
