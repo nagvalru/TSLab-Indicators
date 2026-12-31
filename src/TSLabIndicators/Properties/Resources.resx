@@ -30264,4 +30264,103 @@
   <data name="NBarsDown.NBars.Effect.ru" xml:space="preserve">
     <value>Если увеличить число снижений с 3 до 4, условие впервые выполнится на четвёртом снижении подряд.</value>
   </data>
+  <data name="NBarsEqual.Name" xml:space="preserve">
+    <value>Unchanged Values</value>
+  </data>
+  <data name="NBarsEqual.Name.en" xml:space="preserve">
+    <value>Unchanged Values</value>
+  </data>
+  <data name="NBarsEqual.Name.ru" xml:space="preserve">
+    <value>Значение без изменений</value>
+  </data>
+  <data name="NBarsEqual.Description" xml:space="preserve">
+    <value>Returns true when the input has matched its previous value at least the specified number of times in a row.</value>
+  </data>
+  <data name="NBarsEqual.Description.en" xml:space="preserve">
+    <value>Returns true when the input has matched its previous value at least the specified number of times in a row.</value>
+  </data>
+  <data name="NBarsEqual.Description.ru" xml:space="preserve">
+    <value>Возвращает true, если значение ряда совпало с предыдущим не меньше заданного числа раз подряд.</value>
+  </data>
+  <data name="NBarsEqual.Formula" xml:space="preserve">
+    <value>For N matches, the block checks N + 1 consecutive values. Shift determines how far back from the current bar the comparison ends. The block returns true only if all values are finite and exactly equal.</value>
+  </data>
+  <data name="NBarsEqual.Formula.en" xml:space="preserve">
+    <value>For N matches, the block checks N + 1 consecutive values. Shift determines how far back from the current bar the comparison ends. The block returns true only if all values are finite and exactly equal.</value>
+  </data>
+  <data name="NBarsEqual.Formula.ru" xml:space="preserve">
+    <value>Число проверяемых значений на единицу больше заданного числа совпадений. Сдвиг задаёт, на сколько баров раньше текущего заканчивается проверяемый отрезок. Блок возвращает true, только если все значения на этом отрезке конечны и точно равны.</value>
+  </data>
+  <data name="NBarsEqual.Meaning" xml:space="preserve">
+    <value>Three consecutive matches require four identical values. The result is false if there are too few bars or any value in the window is missing.</value>
+  </data>
+  <data name="NBarsEqual.Meaning.en" xml:space="preserve">
+    <value>Three consecutive matches require four identical values. The result is false if there are too few bars or any value in the window is missing.</value>
+  </data>
+  <data name="NBarsEqual.Meaning.ru" xml:space="preserve">
+    <value>Для трёх совпадений подряд нужны четыре одинаковых значения. Если баров недостаточно или хотя бы одно значение пропущено, блок возвращает false.</value>
+  </data>
+  <data name="NBarsEqual.Plot" xml:space="preserve">
+    <value>In the example, a column on the lower chart marks each bar where the block returns true.</value>
+  </data>
+  <data name="NBarsEqual.Plot.en" xml:space="preserve">
+    <value>In the example, a column on the lower chart marks each bar where the block returns true.</value>
+  </data>
+  <data name="NBarsEqual.Plot.ru" xml:space="preserve">
+    <value>В примере столбец на нижнем графике отмечает бар, на котором блок возвращает true.</value>
+  </data>
+  <data name="NBarsEqual.NBars.Name" xml:space="preserve">
+    <value>Matches</value>
+  </data>
+  <data name="NBarsEqual.NBars.Name.en" xml:space="preserve">
+    <value>Matches</value>
+  </data>
+  <data name="NBarsEqual.NBars.Name.ru" xml:space="preserve">
+    <value>Число совпадений</value>
+  </data>
+  <data name="NBarsEqual.NBars.Description" xml:space="preserve">
+    <value>The minimum number of consecutive times a value must match the preceding value.</value>
+  </data>
+  <data name="NBarsEqual.NBars.Description.en" xml:space="preserve">
+    <value>The minimum number of consecutive times a value must match the preceding value.</value>
+  </data>
+  <data name="NBarsEqual.NBars.Description.ru" xml:space="preserve">
+    <value>Сколько раз подряд значение должно совпасть с предыдущим.</value>
+  </data>
+  <data name="NBarsEqual.NBars.Effect" xml:space="preserve">
+    <value>Increasing this setting from 3 to 4 requires five identical values in a row instead of four.</value>
+  </data>
+  <data name="NBarsEqual.NBars.Effect.en" xml:space="preserve">
+    <value>Increasing this setting from 3 to 4 requires five identical values in a row instead of four.</value>
+  </data>
+  <data name="NBarsEqual.NBars.Effect.ru" xml:space="preserve">
+    <value>При увеличении числа совпадений с 3 до 4 нужны пять одинаковых значений подряд вместо четырёх.</value>
+  </data>
+  <data name="NBarsEqual.Shift.Name" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="NBarsEqual.Shift.Name.en" xml:space="preserve">
+    <value>Shift</value>
+  </data>
+  <data name="NBarsEqual.Shift.Name.ru" xml:space="preserve">
+    <value>Сдвиг</value>
+  </data>
+  <data name="NBarsEqual.Shift.Description" xml:space="preserve">
+    <value>How far back to move the end of the comparison, in bars.</value>
+  </data>
+  <data name="NBarsEqual.Shift.Description.en" xml:space="preserve">
+    <value>How far back to move the end of the comparison, in bars.</value>
+  </data>
+  <data name="NBarsEqual.Shift.Description.ru" xml:space="preserve">
+    <value>На сколько баров назад от текущего бара отступить перед проверкой.</value>
+  </data>
+  <data name="NBarsEqual.Shift.Effect" xml:space="preserve">
+    <value>A shift of 0 includes the current bar. A shift of 1 ends the comparison on the previous bar.</value>
+  </data>
+  <data name="NBarsEqual.Shift.Effect.en" xml:space="preserve">
+    <value>A shift of 0 includes the current bar. A shift of 1 ends the comparison on the previous bar.</value>
+  </data>
+  <data name="NBarsEqual.Shift.Effect.ru" xml:space="preserve">
+    <value>При нуле проверка включает текущий бар. При единице она заканчивается на предыдущем баре.</value>
+  </data>
 </root>
