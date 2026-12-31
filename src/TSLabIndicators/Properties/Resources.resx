@@ -30363,4 +30363,76 @@
   <data name="NBarsEqual.Shift.Effect.ru" xml:space="preserve">
     <value>При нуле проверка включает текущий бар. При единице она заканчивается на предыдущем баре.</value>
   </data>
+  <data name="NBarsUp.Name" xml:space="preserve">
+    <value>Consecutive Increases</value>
+  </data>
+  <data name="NBarsUp.Name.en" xml:space="preserve">
+    <value>Consecutive Increases</value>
+  </data>
+  <data name="NBarsUp.Name.ru" xml:space="preserve">
+    <value>Рост подряд</value>
+  </data>
+  <data name="NBarsUp.Description" xml:space="preserve">
+    <value>Checks whether the input value was higher than on the previous bar for each of the last N bars.</value>
+  </data>
+  <data name="NBarsUp.Description.en" xml:space="preserve">
+    <value>Checks whether the input value was higher than on the previous bar for each of the last N bars.</value>
+  </data>
+  <data name="NBarsUp.Description.ru" xml:space="preserve">
+    <value>Проверяет, было ли на каждом из последних N баров значение ряда выше, чем на предыдущем баре.</value>
+  </data>
+  <data name="NBarsUp.Formula" xml:space="preserve">
+    <value>The block returns true if the last N + 1 values are all finite and each is strictly greater than the one before it. Otherwise, it returns false.</value>
+  </data>
+  <data name="NBarsUp.Formula.en" xml:space="preserve">
+    <value>The block returns true if the last N + 1 values are all finite and each is strictly greater than the one before it. Otherwise, it returns false.</value>
+  </data>
+  <data name="NBarsUp.Formula.ru" xml:space="preserve">
+    <value>Блок возвращает true, если последние N + 1 значений — конечные числа и каждое следующее значение строго больше предыдущего. Во всех остальных случаях блок возвращает false.</value>
+  </data>
+  <data name="NBarsUp.Meaning" xml:space="preserve">
+    <value>Three consecutive increases require four values. A decrease, an unchanged value, or a missing value breaks the streak. The result is false if there are too few bars.</value>
+  </data>
+  <data name="NBarsUp.Meaning.en" xml:space="preserve">
+    <value>Three consecutive increases require four values. A decrease, an unchanged value, or a missing value breaks the streak. The result is false if there are too few bars.</value>
+  </data>
+  <data name="NBarsUp.Meaning.ru" xml:space="preserve">
+    <value>Для трёх повышений подряд нужны четыре значения. Снижение, равенство или пропуск прерывают серию. Если данных пока недостаточно, результат равен false.</value>
+  </data>
+  <data name="NBarsUp.Plot" xml:space="preserve">
+    <value>In the example, a column on the lower chart marks each bar where the block returns true.</value>
+  </data>
+  <data name="NBarsUp.Plot.en" xml:space="preserve">
+    <value>In the example, a column on the lower chart marks each bar where the block returns true.</value>
+  </data>
+  <data name="NBarsUp.Plot.ru" xml:space="preserve">
+    <value>В примере столбец на нижнем графике отмечает каждый бар, на котором блок возвращает true.</value>
+  </data>
+  <data name="NBarsUp.NBars.Name" xml:space="preserve">
+    <value>Increases</value>
+  </data>
+  <data name="NBarsUp.NBars.Name.en" xml:space="preserve">
+    <value>Increases</value>
+  </data>
+  <data name="NBarsUp.NBars.Name.ru" xml:space="preserve">
+    <value>Число повышений</value>
+  </data>
+  <data name="NBarsUp.NBars.Description" xml:space="preserve">
+    <value>The minimum number of consecutive increases between adjacent bars.</value>
+  </data>
+  <data name="NBarsUp.NBars.Description.en" xml:space="preserve">
+    <value>The minimum number of consecutive increases between adjacent bars.</value>
+  </data>
+  <data name="NBarsUp.NBars.Description.ru" xml:space="preserve">
+    <value>Сколько раз подряд значение должно увеличиться по сравнению с предыдущим баром.</value>
+  </data>
+  <data name="NBarsUp.NBars.Effect" xml:space="preserve">
+    <value>If you set Increases to 4 instead of 3, the block needs four consecutive increases to return true. That takes five values.</value>
+  </data>
+  <data name="NBarsUp.NBars.Effect.en" xml:space="preserve">
+    <value>If you set Increases to 4 instead of 3, the block needs four consecutive increases to return true. That takes five values.</value>
+  </data>
+  <data name="NBarsUp.NBars.Effect.ru" xml:space="preserve">
+    <value>Если задать 4 вместо 3, блок вернёт true только после четырёх повышений подряд. Для этого нужны пять значений.</value>
+  </data>
 </root>
