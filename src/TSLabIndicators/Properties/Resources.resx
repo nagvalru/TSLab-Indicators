@@ -28230,4 +28230,49 @@
   <data name="EntryBarNumFromSrc.Plot.ru" xml:space="preserve">
     <value>Номер бара входа может уменьшиться, поскольку порядок закрытия позиций не всегда совпадает с порядком их открытия.</value>
   </data>
+  <data name="ExitBarNum.Name" xml:space="preserve">
+    <value>Position Exit Bar Number</value>
+  </data>
+  <data name="ExitBarNum.Name.en" xml:space="preserve">
+    <value>Position Exit Bar Number</value>
+  </data>
+  <data name="ExitBarNum.Name.ru" xml:space="preserve">
+    <value>Номер бара выхода из позиции</value>
+  </data>
+  <data name="ExitBarNum.Description" xml:space="preserve">
+    <value>Shows the exit bar number when the script fully closes the position opened by the selected entry block.</value>
+  </data>
+  <data name="ExitBarNum.Description.en" xml:space="preserve">
+    <value>Shows the exit bar number when the script fully closes the position opened by the selected entry block.</value>
+  </data>
+  <data name="ExitBarNum.Description.ru" xml:space="preserve">
+    <value>Показывает, на каком баре скрипт полностью закрыл позицию, открытую выбранным блоком входа.</value>
+  </data>
+  <data name="ExitBarNum.Formula" xml:space="preserve">
+    <value>On a full exit, the block returns the number of the exit bar. Bar numbering starts at zero.</value>
+  </data>
+  <data name="ExitBarNum.Formula.en" xml:space="preserve">
+    <value>On a full exit, the block returns the number of the exit bar. Bar numbering starts at zero.</value>
+  </data>
+  <data name="ExitBarNum.Formula.ru" xml:space="preserve">
+    <value>На баре полного выхода блок возвращает номер этого бара. Нумерация начинается с нуля.</value>
+  </data>
+  <data name="ExitBarNum.Meaning" xml:space="preserve">
+    <value>A partial exit leaves the position open, so the block returns 0.</value>
+  </data>
+  <data name="ExitBarNum.Meaning.en" xml:space="preserve">
+    <value>A partial exit leaves the position open, so the block returns 0.</value>
+  </data>
+  <data name="ExitBarNum.Meaning.ru" xml:space="preserve">
+    <value>При частичном выходе позиция остаётся открытой, поэтому блок показывает 0.</value>
+  </data>
+  <data name="ExitBarNum.Plot" xml:space="preserve">
+    <value>When connected to an entry block, the indicator shows the exit bar number only on the bar where the position closes. It returns 0 on all other bars.</value>
+  </data>
+  <data name="ExitBarNum.Plot.en" xml:space="preserve">
+    <value>When connected to an entry block, the indicator shows the exit bar number only on the bar where the position closes. It returns 0 on all other bars.</value>
+  </data>
+  <data name="ExitBarNum.Plot.ru" xml:space="preserve">
+    <value>Если подключить индикатор к блоку входа, он покажет номер бара выхода только на том баре, где позиция полностью закрылась. На остальных барах значение равно 0.</value>
+  </data>
 </root>

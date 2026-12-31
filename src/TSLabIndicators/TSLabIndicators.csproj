@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.273.0.0</FileVersion>
-    <Version>1.273.0</Version>
+    <FileVersion>1.274.0.0</FileVersion>
+    <Version>1.274.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -34,6 +34,7 @@
     <Compile Include="..\..\Indicators\BarsFromLastShortClosed12\BarsFromLastShortClosed12.cs" />
     <Compile Include="..\..\Indicators\CumulatedLoss\CumulatedLoss.cs" />
     <Compile Include="..\..\Indicators\EntryBarNumFromSrc\EntryBarNumFromSrc.cs" />
+    <Compile Include="..\..\Indicators\ExitBarNum\ExitBarNum.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
