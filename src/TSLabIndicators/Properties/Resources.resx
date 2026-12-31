@@ -29139,4 +29139,49 @@
   <data name="PosHighPrice.Plot.ru" xml:space="preserve">
     <value>Значение растёт только при новом максимуме. Частичный выход не прерывает расчёт. Если позиции нет, в том числе на баре полного выхода, индикатор возвращает ноль.</value>
   </data>
+  <data name="PosIsActive.Name" xml:space="preserve">
+    <value>Is This Position Active? (1/0)</value>
+  </data>
+  <data name="PosIsActive.Name.en" xml:space="preserve">
+    <value>Is This Position Active? (1/0)</value>
+  </data>
+  <data name="PosIsActive.Name.ru" xml:space="preserve">
+    <value>Эта позиция активна? (1/0)</value>
+  </data>
+  <data name="PosIsActive.Description" xml:space="preserve">
+    <value>Returns 1 if the selected position is open on the current bar and 0 otherwise.</value>
+  </data>
+  <data name="PosIsActive.Description.en" xml:space="preserve">
+    <value>Returns 1 if the selected position is open on the current bar and 0 otherwise.</value>
+  </data>
+  <data name="PosIsActive.Description.ru" xml:space="preserve">
+    <value>Возвращает 1, если на текущем баре выбранная позиция открыта, и 0 в остальных случаях.</value>
+  </data>
+  <data name="PosIsActive.Formula" xml:space="preserve">
+    <value>On each bar, the indicator checks the position supplied by the connected entry block.</value>
+  </data>
+  <data name="PosIsActive.Formula.en" xml:space="preserve">
+    <value>On each bar, the indicator checks the position supplied by the connected entry block.</value>
+  </data>
+  <data name="PosIsActive.Formula.ru" xml:space="preserve">
+    <value>На каждом баре индикатор проверяет позицию, которую открыл подключённый блок входа.</value>
+  </data>
+  <data name="PosIsActive.Meaning" xml:space="preserve">
+    <value>Other positions in the same instrument do not affect the result. Long and short positions are treated the same way.</value>
+  </data>
+  <data name="PosIsActive.Meaning.en" xml:space="preserve">
+    <value>Other positions in the same instrument do not affect the result. Long and short positions are treated the same way.</value>
+  </data>
+  <data name="PosIsActive.Meaning.ru" xml:space="preserve">
+    <value>Другие позиции по тому же инструменту не влияют на результат. Расчёт одинаков для длинных и коротких позиций.</value>
+  </data>
+  <data name="PosIsActive.Plot" xml:space="preserve">
+    <value>The value changes to 1 on the entry bar. It stays at 1 after a partial exit and returns to 0 on the bar where the position closes in full.</value>
+  </data>
+  <data name="PosIsActive.Plot.en" xml:space="preserve">
+    <value>The value changes to 1 on the entry bar. It stays at 1 after a partial exit and returns to 0 on the bar where the position closes in full.</value>
+  </data>
+  <data name="PosIsActive.Plot.ru" xml:space="preserve">
+    <value>На баре входа значение меняется на 1. После частичного выхода единица сохраняется. На баре полного выхода значение возвращается к нулю.</value>
+  </data>
 </root>
