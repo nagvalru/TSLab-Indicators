@@ -28455,4 +28455,49 @@
   <data name="Last2ProfitLongs.Plot.ru" xml:space="preserve">
     <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была короткой, принесла убыток или закрылась с нулевым результатом, индикатор возвращает ложь.</value>
   </data>
+  <data name="Last2ProfitShorts.Name" xml:space="preserve">
+    <value>Two Consecutive Profitable Short Positions</value>
+  </data>
+  <data name="Last2ProfitShorts.Name.en" xml:space="preserve">
+    <value>Two Consecutive Profitable Short Positions</value>
+  </data>
+  <data name="Last2ProfitShorts.Name.ru" xml:space="preserve">
+    <value>Две прибыльные короткие позиции подряд</value>
+  </data>
+  <data name="Last2ProfitShorts.Description" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both profitable short positions.</value>
+  </data>
+  <data name="Last2ProfitShorts.Description.en" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both profitable short positions.</value>
+  </data>
+  <data name="Last2ProfitShorts.Description.ru" xml:space="preserve">
+    <value>Проверяет, были ли две последние закрытые позиции по инструменту короткими и прибыльными.</value>
+  </data>
+  <data name="Last2ProfitShorts.Formula" xml:space="preserve">
+    <value>The indicator returns true if both positions were short and each made a profit after commissions.</value>
+  </data>
+  <data name="Last2ProfitShorts.Formula.en" xml:space="preserve">
+    <value>The indicator returns true if both positions were short and each made a profit after commissions.</value>
+  </data>
+  <data name="Last2ProfitShorts.Formula.ru" xml:space="preserve">
+    <value>Индикатор возвращает истину, если обе позиции короткие и результат каждой с учётом комиссий больше нуля.</value>
+  </data>
+  <data name="Last2ProfitShorts.Meaning" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2ProfitShorts.Meaning.en" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2ProfitShorts.Meaning.ru" xml:space="preserve">
+    <value>Индикатор учитывает позиции в порядке полного закрытия. Открытые и частично закрытые позиции он пропускает.</value>
+  </data>
+  <data name="Last2ProfitShorts.Plot" xml:space="preserve">
+    <value>The indicator returns false if fewer than two positions have closed or if either of the last two was long, resulted in a loss or broke even.</value>
+  </data>
+  <data name="Last2ProfitShorts.Plot.en" xml:space="preserve">
+    <value>The indicator returns false if fewer than two positions have closed or if either of the last two was long, resulted in a loss or broke even.</value>
+  </data>
+  <data name="Last2ProfitShorts.Plot.ru" xml:space="preserve">
+    <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была длинной, принесла убыток или закрылась с нулевым результатом, индикатор возвращает ложь.</value>
+  </data>
 </root>
