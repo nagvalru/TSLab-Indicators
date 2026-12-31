@@ -27384,4 +27384,157 @@
   <data name="TwoStageExtremesStop.TrailEnable.Effect.ru" xml:space="preserve">
     <value>Допустим, вы открыли длинную позицию по цене 100 и не меняли её объём. Если порог равен 0,5 % и максимальный рост составил ровно 0,5 %, блок сохраняет начальный уровень. Если цена достигла 100,6, блок рассчитывает стоп по последним свечам, даже если свеча закрылась ниже 100,5.</value>
   </data>
+  <data name="AdjustedPriceTrailingStop.Name" xml:space="preserve">
+    <value>Trailing Stop in Price Units</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Name.en" xml:space="preserve">
+    <value>Trailing Stop in Price Units</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Name.ru" xml:space="preserve">
+    <value>Следящий стоп в единицах цены</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Description" xml:space="preserve">
+    <value>Connect a position. By default, the block calculates the initial stop 150 price units below entry for a long position or 150 units above entry for a short position. Once the price moves more than 50 units in your favor, the block calculates a level 50 units below the highest price since entry for a long position or 50 units above the lowest price for a short position. A tighter stop already in place takes precedence.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Description.en" xml:space="preserve">
+    <value>Connect a position. By default, the block calculates the initial stop 150 price units below entry for a long position or 150 units above entry for a short position. Once the price moves more than 50 units in your favor, the block calculates a level 50 units below the highest price since entry for a long position or 50 units above the lowest price for a short position. A tighter stop already in place takes precedence.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. По умолчанию блок рассчитывает начальный уровень стопа на 150 единиц цены ниже цены входа для длинной позиции и на 150 единиц выше для короткой. Когда цена пройдёт в пользу позиции больше 50 единиц, блок начнёт отсчитывать 50 единиц вниз от максимума с момента покупки или вверх от минимума с момента открытия короткой позиции. Блок сохраняет уровень действующего стопа, если он выше расчётного для длинной позиции или ниже для короткой.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Formula" xml:space="preserve">
+    <value>As long as the largest price move in your favor is at or below the activation threshold, the block compares the initial stop with any existing stop. Once the move exceeds the threshold, the block subtracts the trailing distance from the size of the move. It adds the difference to the entry price for a long position or subtracts it from the entry price for a short position.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Formula.en" xml:space="preserve">
+    <value>As long as the largest price move in your favor is at or below the activation threshold, the block compares the initial stop with any existing stop. Once the move exceeds the threshold, the block subtracts the trailing distance from the size of the move. It adds the difference to the entry price for a long position or subtracts it from the entry price for a short position.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Formula.ru" xml:space="preserve">
+    <value>Пока максимальное движение цены в пользу позиции не превышает порога переноса, блок сравнивает начальный уровень с действующим стопом, если он есть. Когда движение превысит порог, блок вычтет из величины движения отступ после переноса. Полученную разность он прибавит к цене входа для длинной позиции или вычтет из неё для короткой.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Meaning" xml:space="preserve">
+    <value>The block compares the new level with the initial level and any existing stop. It returns the highest of these levels for a long position or the lowest for a short position. A smaller trailing distance can bring the stop closer to the price, so even a small pullback may trigger an exit.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Meaning.en" xml:space="preserve">
+    <value>The block compares the new level with the initial level and any existing stop. It returns the highest of these levels for a long position or the lowest for a short position. A smaller trailing distance can bring the stop closer to the price, so even a small pullback may trigger an exit.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Meaning.ru" xml:space="preserve">
+    <value>Блок сравнивает новый уровень с начальным и с действующим стопом, если он есть. Для длинной позиции блок возвращает самый высокий из этих уровней, для короткой — самый низкий. При меньшем отступе стоп может оказаться ближе к цене. Тогда даже небольшой откат может привести к выходу из позиции.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Plot" xml:space="preserve">
+    <value>Connect the same position to the stop exit block and feed the calculated level to its stop price input. The indicator does not place orders. Plot the line on the price scale and hide the zeros returned when no position is open.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Plot.en" xml:space="preserve">
+    <value>Connect the same position to the stop exit block and feed the calculated level to its stop price input. The indicator does not place orders. Plot the line on the price scale and hide the zeros returned when no position is open.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.Plot.ru" xml:space="preserve">
+    <value>Подайте ту же позицию на блок закрытия по стопу, а результат расчёта — на вход цены стопа. Сам индикатор не выставляет заявку. Выведите линию на шкалу цены. Скройте нули, которые блок возвращает при отсутствии открытой позиции.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Name" xml:space="preserve">
+    <value>Initial distance</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Name.en" xml:space="preserve">
+    <value>Initial distance</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Name.ru" xml:space="preserve">
+    <value>Начальный отступ</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Description" xml:space="preserve">
+    <value>Distance from entry to the initial stop in price units.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Description.en" xml:space="preserve">
+    <value>Distance from entry to the initial stop in price units.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от цены входа до начального стопа в единицах цены.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Effect" xml:space="preserve">
+    <value>For a long entry at 10,000, a distance of 150 gives an initial stop level of 9,850.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Effect.en" xml:space="preserve">
+    <value>For a long entry at 10,000, a distance of 150 gives an initial stop level of 9,850.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.StopLoss.Effect.ru" xml:space="preserve">
+    <value>При покупке по 10 000 и отступе 150 начальный стоп равен 9 850.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Name" xml:space="preserve">
+    <value>Activation threshold</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Name.en" xml:space="preserve">
+    <value>Activation threshold</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Name.ru" xml:space="preserve">
+    <value>Порог переноса</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Description" xml:space="preserve">
+    <value>Set the threshold in price units. Trailing begins only when the largest price move in your favor exceeds this threshold.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Description.en" xml:space="preserve">
+    <value>Set the threshold in price units. Trailing begins only when the largest price move in your favor exceeds this threshold.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Description.ru" xml:space="preserve">
+    <value>Задайте порог в единицах цены. Сопровождение начнётся, только когда максимальное движение цены в пользу позиции превысит этот порог.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Effect" xml:space="preserve">
+    <value>With a threshold of 50, a move of exactly 50 units does not activate trailing. The block still compares the initial level with any existing stop.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Effect.en" xml:space="preserve">
+    <value>With a threshold of 50, a move of exactly 50 units does not activate trailing. The block still compares the initial level with any existing stop.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailEnable.Effect.ru" xml:space="preserve">
+    <value>Если порог равен 50 и цена прошла в пользу позиции ровно 50 единиц, сопровождение ещё не начинается. Блок по-прежнему сравнивает начальный уровень с действующим стопом, если он есть.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Name" xml:space="preserve">
+    <value>Trailing distance</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Name.en" xml:space="preserve">
+    <value>Trailing distance</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Name.ru" xml:space="preserve">
+    <value>Отступ после переноса</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Description" xml:space="preserve">
+    <value>Set the trailing distance in price units. By default, the block measures down from the highest price since entry for a long position or up from the lowest price for a short position.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Description.en" xml:space="preserve">
+    <value>Set the trailing distance in price units. By default, the block measures down from the highest price since entry for a long position or up from the lowest price for a short position.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Description.ru" xml:space="preserve">
+    <value>Задайте отступ в единицах цены. По умолчанию для длинной позиции блок отсчитывает отступ вниз от самой высокой цены с момента входа, а для короткой — вверх от самой низкой.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Effect" xml:space="preserve">
+    <value>With the default settings, a long entry at 10,000 and a high of 10,120 give a trailing level of 10,120 − 50 = 10,070. If the existing stop is at 10,080, the block returns 10,080.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Effect.en" xml:space="preserve">
+    <value>With the default settings, a long entry at 10,000 and a high of 10,120 give a trailing level of 10,120 − 50 = 10,070. If the existing stop is at 10,080, the block returns 10,080.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.TrailLoss.Effect.ru" xml:space="preserve">
+    <value>При покупке по 10 000 и максимуме 10 120 блок с настройками по умолчанию рассчитывает уровень 10 120 − 50 = 10 070. Если действующий стоп уже на уровне 10 080, блок вернёт 10 080.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Name" xml:space="preserve">
+    <value>Use calculated entry price</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Name.en" xml:space="preserve">
+    <value>Use calculated entry price</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Name.ru" xml:space="preserve">
+    <value>Учитывать расчётную цену</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Description" xml:space="preserve">
+    <value>Whether to account for the difference between the position’s entry price and the entry price calculated by TSLab.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Description.en" xml:space="preserve">
+    <value>Whether to account for the difference between the position’s entry price and the entry price calculated by TSLab.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Description.ru" xml:space="preserve">
+    <value>Учитывать ли различие между ценой входа позиции и расчётной ценой входа TSLab.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Effect" xml:space="preserve">
+    <value>When you enable this option, the block subtracts the calculated entry price from the position’s entry price. It adds the difference to the favorable move for a long position or subtracts it for a short position. The block uses the adjusted move both to check the threshold and to calculate the trailing level. The initial stop is unchanged.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Effect.en" xml:space="preserve">
+    <value>When you enable this option, the block subtracts the calculated entry price from the position’s entry price. It adds the difference to the favorable move for a long position or subtracts it for a short position. The block uses the adjusted move both to check the threshold and to calculate the trailing level. The initial stop is unchanged.</value>
+  </data>
+  <data name="AdjustedPriceTrailingStop.UseCalcPrice.Effect.ru" xml:space="preserve">
+    <value>Если включить настройку, блок вычтет расчётную цену входа из цены входа по позиции. Для длинной позиции он прибавит разность к величине движения цены в пользу позиции, для короткой — вычтет. Блок учтёт поправку и при сравнении с порогом, и при расчёте нового уровня. Начальный стоп останется прежним.</value>
+  </data>
 </root>
