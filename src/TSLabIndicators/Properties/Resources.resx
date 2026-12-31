@@ -27915,4 +27915,49 @@
   <data name="AllPositionsCount.Plot.ru" xml:space="preserve">
     <value>До первого входа блок возвращает 0. Если скрипт меняет размер позиции, общее число позиций остаётся прежним.</value>
   </data>
+  <data name="BarsFromEntrySrc.Name" xml:space="preserve">
+    <value>Bars Since Entry</value>
+  </data>
+  <data name="BarsFromEntrySrc.Name.en" xml:space="preserve">
+    <value>Bars Since Entry</value>
+  </data>
+  <data name="BarsFromEntrySrc.Name.ru" xml:space="preserve">
+    <value>Баров с момента входа в позицию</value>
+  </data>
+  <data name="BarsFromEntrySrc.Description" xml:space="preserve">
+    <value>Counts bars since the most recent entry among the script’s open positions in the selected instrument.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Description.en" xml:space="preserve">
+    <value>Counts bars since the most recent entry among the script’s open positions in the selected instrument.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько баров прошло с момента открытия позиции по выбранному инструменту. Если у скрипта несколько открытых позиций по этому инструменту, блок учитывает ту, которую скрипт открыл последней.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Formula" xml:space="preserve">
+    <value>The block subtracts the entry bar number from the current bar number.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Formula.en" xml:space="preserve">
+    <value>The block subtracts the entry bar number from the current bar number.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Formula.ru" xml:space="preserve">
+    <value>Из номера текущего бара блок вычитает номер бара входа в выбранную позицию.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Meaning" xml:space="preserve">
+    <value>The count is 0 on the entry bar and rises to 1 on the next bar if the block still tracks the same position. The block also returns 0 when no positions are open.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Meaning.en" xml:space="preserve">
+    <value>The count is 0 on the entry bar and rises to 1 on the next bar if the block still tracks the same position. The block also returns 0 when no positions are open.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Meaning.ru" xml:space="preserve">
+    <value>На баре входа результат равен 0. Если на следующем баре блок по-прежнему учитывает эту позицию, результат равен 1. Если открытых позиций нет, блок тоже возвращает 0.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Plot" xml:space="preserve">
+    <value>If the script closes the newer of two open positions, the block resumes counting from the entry bar of the remaining position.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Plot.en" xml:space="preserve">
+    <value>If the script closes the newer of two open positions, the block resumes counting from the entry bar of the remaining position.</value>
+  </data>
+  <data name="BarsFromEntrySrc.Plot.ru" xml:space="preserve">
+    <value>Если из двух позиций скрипт закрывает ту, которую открыл позже, блок снова считает бары с момента входа в оставшуюся позицию.</value>
+  </data>
 </root>
