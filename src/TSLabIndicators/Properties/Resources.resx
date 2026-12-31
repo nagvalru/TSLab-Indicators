@@ -28005,4 +28005,49 @@
   <data name="BarsFromLastLongClosed12.Plot.ru" xml:space="preserve">
     <value>Частичное закрытие длинной позиции и закрытие короткой позиции не сбрасывают счётчик.</value>
   </data>
+  <data name="BarsFromLastPositionClosed12.Name" xml:space="preserve">
+    <value>Bars Since Exit</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Name.en" xml:space="preserve">
+    <value>Bars Since Exit</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Name.ru" xml:space="preserve">
+    <value>Баров с момента закрытия позиции</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Description" xml:space="preserve">
+    <value>Counts the bars since the script last fully closed a position in the selected instrument.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Description.en" xml:space="preserve">
+    <value>Counts the bars since the script last fully closed a position in the selected instrument.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Description.ru" xml:space="preserve">
+    <value>Показывает, сколько баров прошло с тех пор, как скрипт в последний раз полностью закрыл позицию по выбранному инструменту.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Formula" xml:space="preserve">
+    <value>The block finds the most recent bar on which the script fully closed a long or short position. It subtracts that bar’s number from the current bar number.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Formula.en" xml:space="preserve">
+    <value>The block finds the most recent bar on which the script fully closed a long or short position. It subtracts that bar’s number from the current bar number.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Formula.ru" xml:space="preserve">
+    <value>Из номера текущего бара блок вычитает номер бара, на котором скрипт в последний раз полностью закрыл длинную или короткую позицию.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Meaning" xml:space="preserve">
+    <value>The count is 0 before the first full exit and resets to 0 on the bar of each full exit.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Meaning.en" xml:space="preserve">
+    <value>The count is 0 before the first full exit and resets to 0 on the bar of each full exit.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Meaning.ru" xml:space="preserve">
+    <value>До первого полного закрытия позиции блок показывает 0. На баре каждого полного закрытия счётчик обнуляется.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Plot" xml:space="preserve">
+    <value>Opening a new position or reducing an existing one does not reset the count.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Plot.en" xml:space="preserve">
+    <value>Opening a new position or reducing an existing one does not reset the count.</value>
+  </data>
+  <data name="BarsFromLastPositionClosed12.Plot.ru" xml:space="preserve">
+    <value>Открытие новой позиции и частичное закрытие позиции не сбрасывают счётчик.</value>
+  </data>
 </root>
