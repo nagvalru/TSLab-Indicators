@@ -30723,4 +30723,103 @@
   <data name="Normalizer01.NormalizationPeriod.Effect.ru" xml:space="preserve">
     <value>При периоде 1 минимум и максимум совпадают, поэтому для любого конечного значения результат равен 0,5.</value>
   </data>
+  <data name="NWhiteBarsInARow.Name" xml:space="preserve">
+    <value>Consecutive Bullish Candles</value>
+  </data>
+  <data name="NWhiteBarsInARow.Name.en" xml:space="preserve">
+    <value>Consecutive Bullish Candles</value>
+  </data>
+  <data name="NWhiteBarsInARow.Name.ru" xml:space="preserve">
+    <value>Бычьи свечи подряд</value>
+  </data>
+  <data name="NWhiteBarsInARow.Description" xml:space="preserve">
+    <value>Checks whether every candle in the specified sequence closed above its own opening price.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Description.en" xml:space="preserve">
+    <value>Checks whether every candle in the specified sequence closed above its own opening price.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Description.ru" xml:space="preserve">
+    <value>Проверяет, у каждой ли свечи в серии цена закрытия выше цены открытия.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Formula" xml:space="preserve">
+    <value>With Bars back set to 0, the sequence ends on the current candle. At 1, it ends on the previous candle. The block returns true if each candle in the sequence closed above its own open and false otherwise.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Formula.en" xml:space="preserve">
+    <value>With Bars back set to 0, the sequence ends on the current candle. At 1, it ends on the previous candle. The block returns true if each candle in the sequence closed above its own open and false otherwise.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Formula.ru" xml:space="preserve">
+    <value>При нулевом сдвиге серия заканчивается на текущей свече. Сдвиг на один бар переносит конец серии на предыдущую свечу. Блок возвращает true, если каждая свеча в серии закрылась выше цены открытия, и false в остальных случаях.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Meaning" xml:space="preserve">
+    <value>The block returns false if there are too few candles, if any candle opens and closes at the same price, or if any opening or closing price is missing or infinite.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Meaning.en" xml:space="preserve">
+    <value>The block returns false if there are too few candles, if any candle opens and closes at the same price, or if any opening or closing price is missing or infinite.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Meaning.ru" xml:space="preserve">
+    <value>Блок возвращает false, если свечей недостаточно или хотя бы у одной из них цены открытия и закрытия совпадают. Если хотя бы одна цена открытия или закрытия отсутствует или бесконечна, блок также возвращает false.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Plot" xml:space="preserve">
+    <value>In the example, a column on the lower chart marks each bar where the block returns true.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Plot.en" xml:space="preserve">
+    <value>In the example, a column on the lower chart marks each bar where the block returns true.</value>
+  </data>
+  <data name="NWhiteBarsInARow.Plot.ru" xml:space="preserve">
+    <value>В примере столбец на нижнем графике отмечает каждый бар, на котором блок возвращает true.</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Name" xml:space="preserve">
+    <value>Candles</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Name.en" xml:space="preserve">
+    <value>Candles</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Name.ru" xml:space="preserve">
+    <value>Число свечей</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Description" xml:space="preserve">
+    <value>The number of consecutive bullish candles required.</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Description.en" xml:space="preserve">
+    <value>The number of consecutive bullish candles required.</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Description.ru" xml:space="preserve">
+    <value>Сколько бычьих свечей подряд требуется для выполнения условия.</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Effect" xml:space="preserve">
+    <value>A setting of 3 requires three consecutive bullish candles. A setting of 4 requires one more.</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Effect.en" xml:space="preserve">
+    <value>A setting of 3 requires three consecutive bullish candles. A setting of 4 requires one more.</value>
+  </data>
+  <data name="NWhiteBarsInARow.NBars.Effect.ru" xml:space="preserve">
+    <value>При значении 3 достаточно трёх бычьих свечей подряд. При значении 4 нужна ещё одна.</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Name" xml:space="preserve">
+    <value>Bars back</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Name.en" xml:space="preserve">
+    <value>Bars back</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Name.ru" xml:space="preserve">
+    <value>Сдвиг в барах</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Description" xml:space="preserve">
+    <value>How far back to shift the end of the sequence, in bars.</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Description.en" xml:space="preserve">
+    <value>How far back to shift the end of the sequence, in bars.</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Description.ru" xml:space="preserve">
+    <value>На сколько баров назад сдвинуть конец серии относительно текущей свечи.</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Effect" xml:space="preserve">
+    <value>At 0, the sequence includes the current candle. At 1, it ends on the previous candle. The number of candles checked stays the same.</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Effect.en" xml:space="preserve">
+    <value>At 0, the sequence includes the current candle. At 1, it ends on the previous candle. The number of candles checked stays the same.</value>
+  </data>
+  <data name="NWhiteBarsInARow.backshift.Effect.ru" xml:space="preserve">
+    <value>При нуле в серию входит текущая свеча. При единице серия заканчивается на предыдущей свече. Число проверяемых свечей сохраняется.</value>
+  </data>
 </root>
