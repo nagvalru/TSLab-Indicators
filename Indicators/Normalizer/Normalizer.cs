@@ -27,10 +27,13 @@ public sealed class Normalizer : IStreamHandler, IOneSourceHandler, IDoubleInput
     [HandlerParameter(true, "10", Min = "1", Max = "30", Step = "1", EditorMin = "1", EditorMax = "30")]
     public int NormalizationPeriod { get; set; } = 10;
 
-    public IList<double> Execute(IList<double> source)
+    public IList<double> Execute(IList<double> source) =>
+        Calculate(source, NormalizationPeriod, 100);
+
+    // Both scales use the same rolling extrema and midpoint for a flat window.
+    internal static IList<double> Calculate(IList<double> source, int period, double scale)
     {
         ArgumentNullException.ThrowIfNull(source);
-        int period = NormalizationPeriod;
         if (period is < 1 or > 30)
             throw new ArgumentOutOfRangeException(nameof(NormalizationPeriod));
 
@@ -57,7 +60,7 @@ public sealed class Normalizer : IStreamHandler, IOneSourceHandler, IDoubleInput
             }
             if (high == low)
             {
-                result[i] = 50;
+                result[i] = scale * 0.5;
                 continue;
             }
 
@@ -67,7 +70,7 @@ public sealed class Normalizer : IStreamHandler, IOneSourceHandler, IDoubleInput
             double fraction = double.IsInfinity(range)
                 ? (current * 0.5 - low * 0.5) / (high * 0.5 - low * 0.5)
                 : (current - low) / range;
-            result[i] = 100 * fraction;
+            result[i] = scale * fraction;
         }
         return result;
     }

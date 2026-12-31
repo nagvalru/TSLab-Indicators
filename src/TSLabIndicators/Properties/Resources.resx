@@ -30651,4 +30651,76 @@
   <data name="Normalizer.NormalizationPeriod.Effect.ru" xml:space="preserve">
     <value>При периоде 1 минимум и максимум совпадают, поэтому для любого конечного значения результат равен 50.</value>
   </data>
+  <data name="Normalizer01.Name" xml:space="preserve">
+    <value>Normalizer (0 to 1)</value>
+  </data>
+  <data name="Normalizer01.Name.en" xml:space="preserve">
+    <value>Normalizer (0 to 1)</value>
+  </data>
+  <data name="Normalizer01.Name.ru" xml:space="preserve">
+    <value>Нормализатор от 0 до 1</value>
+  </data>
+  <data name="Normalizer01.Description" xml:space="preserve">
+    <value>Scales the current value from 0 to 1 using the minimum and maximum over the selected period.</value>
+  </data>
+  <data name="Normalizer01.Description.en" xml:space="preserve">
+    <value>Scales the current value from 0 to 1 using the minimum and maximum over the selected period.</value>
+  </data>
+  <data name="Normalizer01.Description.ru" xml:space="preserve">
+    <value>Переводит текущее значение ряда на шкалу от 0 до 1 по минимуму и максимуму за выбранный период.</value>
+  </data>
+  <data name="Normalizer01.Formula" xml:space="preserve">
+    <value>The block subtracts the lowest value in the period from the current value and divides the result by the difference between the highest and lowest values in that period.</value>
+  </data>
+  <data name="Normalizer01.Formula.en" xml:space="preserve">
+    <value>The block subtracts the lowest value in the period from the current value and divides the result by the difference between the highest and lowest values in that period.</value>
+  </data>
+  <data name="Normalizer01.Formula.ru" xml:space="preserve">
+    <value>Из текущего значения блок вычитает минимум за период и делит результат на разность между максимумом и минимумом за тот же период.</value>
+  </data>
+  <data name="Normalizer01.Meaning" xml:space="preserve">
+    <value>The calculation starts on the first bar and uses the available data. If all values in the period are equal, the result is 0.5. If any value in the period is NaN (not a number) or infinite, the block returns NaN.</value>
+  </data>
+  <data name="Normalizer01.Meaning.en" xml:space="preserve">
+    <value>The calculation starts on the first bar and uses the available data. If all values in the period are equal, the result is 0.5. If any value in the period is NaN (not a number) or infinite, the block returns NaN.</value>
+  </data>
+  <data name="Normalizer01.Meaning.ru" xml:space="preserve">
+    <value>Блок начинает расчёт с первого бара и использует доступные данные. Если все значения за период одинаковы, результат равен 0,5. Пока в расчёт входит NaN (не число) или бесконечность, блок возвращает NaN.</value>
+  </data>
+  <data name="Normalizer01.Plot" xml:space="preserve">
+    <value>The upper chart in the example shows candles. The lower chart shows the closing price on a scale of 0 to 1.</value>
+  </data>
+  <data name="Normalizer01.Plot.en" xml:space="preserve">
+    <value>The upper chart in the example shows candles. The lower chart shows the closing price on a scale of 0 to 1.</value>
+  </data>
+  <data name="Normalizer01.Plot.ru" xml:space="preserve">
+    <value>В примере на верхнем графике видны свечи, а на нижнем — положение цены закрытия на шкале от 0 до 1.</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Description" xml:space="preserve">
+    <value>The number of bars, including the current bar, used to find the lowest and highest values.</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars, including the current bar, used to find the lowest and highest values.</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Description.ru" xml:space="preserve">
+    <value>Число последних баров, по которым блок определяет минимум и максимум ряда. Текущий бар входит в расчёт.</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Effect" xml:space="preserve">
+    <value>With a period of 1, the minimum and maximum are equal, so every finite input gives a result of 0.5.</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the minimum and maximum are equal, so every finite input gives a result of 0.5.</value>
+  </data>
+  <data name="Normalizer01.NormalizationPeriod.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 минимум и максимум совпадают, поэтому для любого конечного значения результат равен 0,5.</value>
+  </data>
 </root>
