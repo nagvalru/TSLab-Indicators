@@ -31182,4 +31182,49 @@
   <data name="BuyVolumeDelta.Plot.ru" xml:space="preserve">
     <value>В примере под графиком цены показана гистограмма. Высота столбца равна отношению объёмов на этом баре.</value>
   </data>
+  <data name="SellVolumeDelta.Name" xml:space="preserve">
+    <value>Sell/Buy Volume Ratio</value>
+  </data>
+  <data name="SellVolumeDelta.Name.en" xml:space="preserve">
+    <value>Sell/Buy Volume Ratio</value>
+  </data>
+  <data name="SellVolumeDelta.Name.ru" xml:space="preserve">
+    <value>Отношение объёма продаж к объёму покупок</value>
+  </data>
+  <data name="SellVolumeDelta.Description" xml:space="preserve">
+    <value>For each bar, the indicator divides sell volume by buy volume. It uses the trade direction reported by the data provider.</value>
+  </data>
+  <data name="SellVolumeDelta.Description.en" xml:space="preserve">
+    <value>For each bar, the indicator divides sell volume by buy volume. It uses the trade direction reported by the data provider.</value>
+  </data>
+  <data name="SellVolumeDelta.Description.ru" xml:space="preserve">
+    <value>На каждом баре индикатор делит объём продаж на объём покупок. Направление каждой сделки он берёт из данных поставщика.</value>
+  </data>
+  <data name="SellVolumeDelta.Formula" xml:space="preserve">
+    <value>The block totals trade quantities separately for trades marked Sell and those marked Buy. It ignores trades with no reported direction.</value>
+  </data>
+  <data name="SellVolumeDelta.Formula.en" xml:space="preserve">
+    <value>The block totals trade quantities separately for trades marked Sell and those marked Buy. It ignores trades with no reported direction.</value>
+  </data>
+  <data name="SellVolumeDelta.Formula.ru" xml:space="preserve">
+    <value>Блок отдельно складывает количество единиц инструмента в сделках с отметкой Sell и в сделках с отметкой Buy. Сделки без указанного направления он пропускает.</value>
+  </data>
+  <data name="SellVolumeDelta.Meaning" xml:space="preserve">
+    <value>Equal nonzero volumes give a ratio of 1. If there are only buys, the ratio is 0. If buy volume is zero or trade history is unavailable, the block returns NaN (no value).</value>
+  </data>
+  <data name="SellVolumeDelta.Meaning.en" xml:space="preserve">
+    <value>Equal nonzero volumes give a ratio of 1. If there are only buys, the ratio is 0. If buy volume is zero or trade history is unavailable, the block returns NaN (no value).</value>
+  </data>
+  <data name="SellVolumeDelta.Meaning.ru" xml:space="preserve">
+    <value>При равных ненулевых объёмах результат равен 1. Если есть только покупки, результат равен 0. Если объём покупок равен нулю или история сделок недоступна, блок возвращает NaN (нет значения).</value>
+  </data>
+  <data name="SellVolumeDelta.Plot" xml:space="preserve">
+    <value>The example plots a histogram below the price chart. The height of each column is the volume ratio for that bar.</value>
+  </data>
+  <data name="SellVolumeDelta.Plot.en" xml:space="preserve">
+    <value>The example plots a histogram below the price chart. The height of each column is the volume ratio for that bar.</value>
+  </data>
+  <data name="SellVolumeDelta.Plot.ru" xml:space="preserve">
+    <value>В примере под графиком цены показана гистограмма. Высота столбца равна отношению объёмов на этом баре.</value>
+  </data>
 </root>

@@ -62,6 +62,7 @@
     <Project Path="tests/TotalBars.Tests/TotalBars.Tests.csproj" />
     <Project Path="tests/HorizVolumes.Tests/HorizVolumes.Tests.csproj" />
     <Project Path="tests/BuyVolumeDelta.Tests/BuyVolumeDelta.Tests.csproj" />
+    <Project Path="tests/SellVolumeDelta.Tests/SellVolumeDelta.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
