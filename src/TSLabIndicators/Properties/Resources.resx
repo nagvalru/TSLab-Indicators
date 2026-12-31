@@ -28545,4 +28545,49 @@
   <data name="Last2TradesWereLong.Plot.ru" xml:space="preserve">
     <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была короткой, индикатор возвращает ложь.</value>
   </data>
+  <data name="Last2TradesWereShort.Name" xml:space="preserve">
+    <value>Two Consecutive Short Positions</value>
+  </data>
+  <data name="Last2TradesWereShort.Name.en" xml:space="preserve">
+    <value>Two Consecutive Short Positions</value>
+  </data>
+  <data name="Last2TradesWereShort.Name.ru" xml:space="preserve">
+    <value>Две короткие позиции подряд</value>
+  </data>
+  <data name="Last2TradesWereShort.Description" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both short.</value>
+  </data>
+  <data name="Last2TradesWereShort.Description.en" xml:space="preserve">
+    <value>Checks whether the last two positions closed on the instrument were both short.</value>
+  </data>
+  <data name="Last2TradesWereShort.Description.ru" xml:space="preserve">
+    <value>Проверяет, были ли две последние закрытые позиции по инструменту короткими.</value>
+  </data>
+  <data name="Last2TradesWereShort.Formula" xml:space="preserve">
+    <value>The indicator returns true if both positions were short, regardless of the profit or loss on either position.</value>
+  </data>
+  <data name="Last2TradesWereShort.Formula.en" xml:space="preserve">
+    <value>The indicator returns true if both positions were short, regardless of the profit or loss on either position.</value>
+  </data>
+  <data name="Last2TradesWereShort.Formula.ru" xml:space="preserve">
+    <value>Индикатор возвращает истину, если обе позиции были короткими. При этом он не проверяет, принесли ли они прибыль.</value>
+  </data>
+  <data name="Last2TradesWereShort.Meaning" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2TradesWereShort.Meaning.en" xml:space="preserve">
+    <value>The indicator considers positions in the order in which they closed in full. It skips open and partially closed positions.</value>
+  </data>
+  <data name="Last2TradesWereShort.Meaning.ru" xml:space="preserve">
+    <value>Индикатор учитывает позиции в порядке полного закрытия. Открытые и частично закрытые позиции он пропускает.</value>
+  </data>
+  <data name="Last2TradesWereShort.Plot" xml:space="preserve">
+    <value>The indicator returns false if fewer than two positions have closed or if either of the last two was long.</value>
+  </data>
+  <data name="Last2TradesWereShort.Plot.en" xml:space="preserve">
+    <value>The indicator returns false if fewer than two positions have closed or if either of the last two was long.</value>
+  </data>
+  <data name="Last2TradesWereShort.Plot.ru" xml:space="preserve">
+    <value>Если закрытых позиций меньше двух или хотя бы одна из двух последних была длинной, индикатор возвращает ложь.</value>
+  </data>
 </root>
