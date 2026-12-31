@@ -29850,4 +29850,130 @@
   <data name="RenkoCandles.Range.Effect.ru" xml:space="preserve">
     <value>Чем больше размер блока, тем дальше должна сместиться цена закрытия за его границу, чтобы появился следующий блок.</value>
   </data>
+  <data name="AdaptiveRenkoCandles.Name" xml:space="preserve">
+    <value>Adaptive Renko Candles</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Name.en" xml:space="preserve">
+    <value>Adaptive Renko Candles</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Name.ru" xml:space="preserve">
+    <value>Адаптивные свечи Ренко</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Description" xml:space="preserve">
+    <value>Shows the latest Renko brick on each source bar. Brick size can change with volatility.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Description.en" xml:space="preserve">
+    <value>Shows the latest Renko brick on each source bar. Brick size can change with volatility.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Description.ru" xml:space="preserve">
+    <value>Показывает последнюю свечу Ренко на каждом исходном баре. Размер следующей свечи может меняться вместе с волатильностью.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Formula" xml:space="preserve">
+    <value>Each of the first two bricks opens at its source bar’s low and closes at its high. The initial step is the second bar’s range multiplied by K. A new brick requires a close at least one step above the previous brick’s high or below its low. From bar 12 on, when the close reaches either threshold, the indicator compares that high or low with its values 5 and 10 bars ago. If all three match, it checks whether the move covers a new step equal to current volatility times K.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Formula.en" xml:space="preserve">
+    <value>Each of the first two bricks opens at its source bar’s low and closes at its high. The initial step is the second bar’s range multiplied by K. A new brick requires a close at least one step above the previous brick’s high or below its low. From bar 12 on, when the close reaches either threshold, the indicator compares that high or low with its values 5 and 10 bars ago. If all three match, it checks whether the move covers a new step equal to current volatility times K.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Formula.ru" xml:space="preserve">
+    <value>Первые две свечи Ренко строятся от минимума до максимума каждого исходного бара. Начальный шаг равен размаху второго бара, умноженному на K. Для новой свечи цена закрытия должна пройти хотя бы один шаг за верхнюю или нижнюю границу предыдущей свечи Ренко. С 12-го бара при достижении порога индикатор сравнивает эту границу с её значениями 5 и 10 баров назад. Если все три значения совпадают, он проверяет, прошла ли цена шаг, равный текущей волатильности, умноженной на K.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Meaning" xml:space="preserve">
+    <value>If the price moves several steps, only the last completed brick appears. The previous brick repeats until a new one forms.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Meaning.en" xml:space="preserve">
+    <value>If the price moves several steps, only the last completed brick appears. The previous brick repeats until a new one forms.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Meaning.ru" xml:space="preserve">
+    <value>При скачке цены на несколько шагов видна последняя сформированная свеча. Пока новая свеча Ренко не сформировалась, предыдущая повторяется.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Plot" xml:space="preserve">
+    <value>Plot the resulting instrument as candlesticks in a separate chart pane.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Plot.en" xml:space="preserve">
+    <value>Plot the resulting instrument as candlesticks in a separate chart pane.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.Plot.ru" xml:space="preserve">
+    <value>Выведите полученный инструмент в виде свечей в отдельной области графика.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Name" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Name.en" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Name.ru" xml:space="preserve">
+    <value>Коэффициент</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Description" xml:space="preserve">
+    <value>The indicator multiplies the second bar’s range by this factor for the initial step and uses the same factor to scale volatility when recalculating the step.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Description.en" xml:space="preserve">
+    <value>The indicator multiplies the second bar’s range by this factor for the initial step and uses the same factor to scale volatility when recalculating the step.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Description.ru" xml:space="preserve">
+    <value>Для начального шага индикатор умножает на коэффициент разность максимума и минимума второго бара, а при пересчёте — текущую волатильность.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Effect" xml:space="preserve">
+    <value>A lower multiplier reduces the move needed to form a brick at the same volatility.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Effect.en" xml:space="preserve">
+    <value>A lower multiplier reduces the move needed to form a brick at the same volatility.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.K.Effect.ru" xml:space="preserve">
+    <value>Чем меньше коэффициент, тем меньшее движение цены нужно для новой свечи Ренко при той же волатильности.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Name" xml:space="preserve">
+    <value>Method</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Name.en" xml:space="preserve">
+    <value>Method</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Name.ru" xml:space="preserve">
+    <value>Метод</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Description" xml:space="preserve">
+    <value>0 = average true range (ATR), 1 = standard deviation of closing prices.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Description.en" xml:space="preserve">
+    <value>0 = average true range (ATR), 1 = standard deviation of closing prices.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Description.ru" xml:space="preserve">
+    <value>0 — средний истинный диапазон (ATR), 1 — стандартное отклонение цен закрытия.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Effect" xml:space="preserve">
+    <value>ATR includes highs, lows and gaps between bars. Standard deviation uses only closing prices.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Effect.en" xml:space="preserve">
+    <value>ATR includes highs, lows and gaps between bars. Standard deviation uses only closing prices.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltMethod.Effect.ru" xml:space="preserve">
+    <value>ATR учитывает максимумы, минимумы и разрывы между барами. Стандартное отклонение учитывает только цены закрытия.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Description" xml:space="preserve">
+    <value>The number of bars used to calculate volatility.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Description.en" xml:space="preserve">
+    <value>The number of bars used to calculate volatility.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Description.ru" xml:space="preserve">
+    <value>Период расчёта выбранной меры волатильности в барах.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives past bars more weight in the volatility estimate.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives past bars more weight in the volatility estimate.</value>
+  </data>
+  <data name="AdaptiveRenkoCandles.VltPeriod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода прошлые бары сильнее влияют на оценку волатильности.</value>
+  </data>
 </root>

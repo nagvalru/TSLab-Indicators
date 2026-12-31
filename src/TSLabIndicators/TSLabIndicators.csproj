@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.303.0.0</FileVersion>
-    <Version>1.303.0</Version>
+    <FileVersion>1.304.0.0</FileVersion>
+    <Version>1.304.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -64,6 +64,7 @@
     <Compile Include="..\..\Indicators\ThreeLineBreak\ThreeLineBreak.cs" />
     <Compile Include="..\..\Indicators\BarPriceSelector\BarPriceSelector.cs" />
     <Compile Include="..\..\Indicators\RenkoCandles\RenkoCandles.cs" />
+    <Compile Include="..\..\Indicators\AdaptiveRenkoCandles\AdaptiveRenkoCandles.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

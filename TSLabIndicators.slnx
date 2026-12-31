@@ -45,6 +45,7 @@
     <Project Path="tests/ThreeLineBreak.Tests/ThreeLineBreak.Tests.csproj" />
     <Project Path="tests/BarPriceSelector.Tests/BarPriceSelector.Tests.csproj" />
     <Project Path="tests/RenkoCandles.Tests/RenkoCandles.Tests.csproj" />
+    <Project Path="tests/AdaptiveRenkoCandles.Tests/AdaptiveRenkoCandles.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
