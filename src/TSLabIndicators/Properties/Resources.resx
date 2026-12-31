@@ -30822,4 +30822,49 @@
   <data name="NWhiteBarsInARow.backshift.Effect.ru" xml:space="preserve">
     <value>При нуле в серию входит текущая свеча. При единице серия заканчивается на предыдущей свече. Число проверяемых свечей сохраняется.</value>
   </data>
+  <data name="Pifagor.Name" xml:space="preserve">
+    <value>Digital Root</value>
+  </data>
+  <data name="Pifagor.Name.en" xml:space="preserve">
+    <value>Digital Root</value>
+  </data>
+  <data name="Pifagor.Name.ru" xml:space="preserve">
+    <value>Цифровой корень</value>
+  </data>
+  <data name="Pifagor.Description" xml:space="preserve">
+    <value>Repeatedly adds the digits of each input value until a single digit remains.</value>
+  </data>
+  <data name="Pifagor.Description.en" xml:space="preserve">
+    <value>Repeatedly adds the digits of each input value until a single digit remains.</value>
+  </data>
+  <data name="Pifagor.Description.ru" xml:space="preserve">
+    <value>Складывает цифры каждого числа в ряду, пока не останется одна цифра.</value>
+  </data>
+  <data name="Pifagor.Formula" xml:space="preserve">
+    <value>The block adds all the digits in the number, ignoring the sign and the decimal point. For example, the digits of 123.45 add up to 15. Adding 1 and 5 gives 6.</value>
+  </data>
+  <data name="Pifagor.Formula.en" xml:space="preserve">
+    <value>The block adds all the digits in the number, ignoring the sign and the decimal point. For example, the digits of 123.45 add up to 15. Adding 1 and 5 gives 6.</value>
+  </data>
+  <data name="Pifagor.Formula.ru" xml:space="preserve">
+    <value>Блок складывает цифры целой и дробной частей числа. Знак и десятичный разделитель он пропускает. Например, для 123,45 сумма цифр равна 15. Затем блок складывает 1 и 5 и получает 6.</value>
+  </data>
+  <data name="Pifagor.Meaning" xml:space="preserve">
+    <value>The digital root of zero is 0. For every other finite number, the result is a digit from 1 to 9. If the input is NaN (not a number) or infinite, the block returns NaN for that bar only.</value>
+  </data>
+  <data name="Pifagor.Meaning.en" xml:space="preserve">
+    <value>The digital root of zero is 0. For every other finite number, the result is a digit from 1 to 9. If the input is NaN (not a number) or infinite, the block returns NaN for that bar only.</value>
+  </data>
+  <data name="Pifagor.Meaning.ru" xml:space="preserve">
+    <value>Для нуля результат равен 0, для остальных конечных чисел — от 1 до 9. Если на вход поступает NaN («не число») или бесконечность, блок возвращает NaN только на этом баре.</value>
+  </data>
+  <data name="Pifagor.Plot" xml:space="preserve">
+    <value>In the example, each column on the lower chart shows the digital root of the corresponding candle’s closing price.</value>
+  </data>
+  <data name="Pifagor.Plot.en" xml:space="preserve">
+    <value>In the example, each column on the lower chart shows the digital root of the corresponding candle’s closing price.</value>
+  </data>
+  <data name="Pifagor.Plot.ru" xml:space="preserve">
+    <value>В примере высота столбца на нижнем графике равна цифровому корню цены закрытия свечи.</value>
+  </data>
 </root>
