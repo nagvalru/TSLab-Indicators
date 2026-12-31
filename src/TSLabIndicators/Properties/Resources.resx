@@ -27537,4 +27537,103 @@
   <data name="AdjustedPriceTrailingStop.UseCalcPrice.Effect.ru" xml:space="preserve">
     <value>Если включить настройку, блок вычтет расчётную цену входа из цены входа по позиции. Для длинной позиции он прибавит разность к величине движения цены в пользу позиции, для короткой — вычтет. Блок учтёт поправку и при сравнении с порогом, и при расчёте нового уровня. Начальный стоп останется прежним.</value>
   </data>
+  <data name="PriceBasedTrailingStop.Name" xml:space="preserve">
+    <value>Trailing Stop Based on Bar Price</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Name.en" xml:space="preserve">
+    <value>Trailing Stop Based on Bar Price</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Name.ru" xml:space="preserve">
+    <value>Следящий стоп от цены свечи</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Description" xml:space="preserve">
+    <value>Connect a position to calculate the stop level for the next bar. By default, the block uses the current bar’s close and a distance of 50 price units. You can use the high or low instead.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Description.en" xml:space="preserve">
+    <value>Connect a position to calculate the stop level for the next bar. By default, the block uses the current bar’s close and a distance of 50 price units. You can use the high or low instead.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Description.ru" xml:space="preserve">
+    <value>Подключите позицию. Блок рассчитает уровень стопа для следующей свечи. По умолчанию он берёт цену закрытия текущей свечи и отступ в 50 единиц цены. Вместо цены закрытия можно выбрать максимум или минимум свечи.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Formula" xml:space="preserve">
+    <value>For a long position, the block subtracts the trailing distance from the selected price. For a short position, it adds the distance. If a stop is already in place, the block compares its level with the new one and returns the higher level for a long position or the lower level for a short position.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Formula.en" xml:space="preserve">
+    <value>For a long position, the block subtracts the trailing distance from the selected price. For a short position, it adds the distance. If a stop is already in place, the block compares its level with the new one and returns the higher level for a long position or the lower level for a short position.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Formula.ru" xml:space="preserve">
+    <value>Для длинной позиции блок вычитает отступ из выбранной цены, для короткой — прибавляет его к этой цене. Если стоп уже действует, блок сравнивает его уровень с новым и возвращает более высокий уровень для длинной позиции или более низкий для короткой.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Meaning" xml:space="preserve">
+    <value>For a long position, the high can raise the stop even if the price falls back before the close. If you use the close, that intrabar rise alone has no effect. Without a working stop, the line can move in either direction.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Meaning.en" xml:space="preserve">
+    <value>For a long position, the high can raise the stop even if the price falls back before the close. If you use the close, that intrabar rise alone has no effect. Without a working stop, the line can move in either direction.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Meaning.ru" xml:space="preserve">
+    <value>При покупке максимум может поднять стоп, даже если к закрытию свечи цена успела снизиться. При расчёте от закрытия такой подъём цены внутри свечи сам по себе не изменит стоп. Без действующего стопа линия может двигаться в обе стороны.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Plot" xml:space="preserve">
+    <value>Connect the same position to the stop exit block and feed the calculated level to its stop price input. The indicator does not place orders. Plot the line on the price scale and hide the zeros returned when no position is open.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Plot.en" xml:space="preserve">
+    <value>Connect the same position to the stop exit block and feed the calculated level to its stop price input. The indicator does not place orders. Plot the line on the price scale and hide the zeros returned when no position is open.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.Plot.ru" xml:space="preserve">
+    <value>Подайте ту же позицию на блок закрытия по стопу, а результат расчёта — на вход цены стопа. Сам индикатор не выставляет заявку. Выведите линию на шкалу цены. Скройте нули, которые блок возвращает при отсутствии открытой позиции.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Name" xml:space="preserve">
+    <value>Trailing distance</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Name.en" xml:space="preserve">
+    <value>Trailing distance</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Name.ru" xml:space="preserve">
+    <value>Отступ</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Description" xml:space="preserve">
+    <value>Distance from the selected bar price, in price units.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Description.en" xml:space="preserve">
+    <value>Distance from the selected bar price, in price units.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Description.ru" xml:space="preserve">
+    <value>Расстояние от выбранной цены свечи в единицах цены.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Effect" xml:space="preserve">
+    <value>Suppose you use the close and set the distance to 50. If the bar closes at 10,000, the block calculates a level of 9,950 for a long position. If the working stop is already at 9,970, the block returns 9,970.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Effect.en" xml:space="preserve">
+    <value>Suppose you use the close and set the distance to 50. If the bar closes at 10,000, the block calculates a level of 9,950 for a long position. If the working stop is already at 9,970, the block returns 9,970.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.TrailLoss.Effect.ru" xml:space="preserve">
+    <value>Допустим, вы выбрали цену закрытия и задали отступ 50. Если свеча закрылась по цене 10 000, для длинной позиции получится 9 950. Если стоп уже действует на уровне 9 970, блок вернёт 9 970.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Name" xml:space="preserve">
+    <value>Bar price</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Name.en" xml:space="preserve">
+    <value>Bar price</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Name.ru" xml:space="preserve">
+    <value>Цена свечи</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Description" xml:space="preserve">
+    <value>Choose the current bar’s price. Use 0 for the close, 1 for the high or −1 for the low.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Description.en" xml:space="preserve">
+    <value>Choose the current bar’s price. Use 0 for the close, 1 for the high or −1 for the low.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Description.ru" xml:space="preserve">
+    <value>Выберите цену текущей свечи. 0 — закрытие, 1 — максимум, −1 — минимум.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Effect" xml:space="preserve">
+    <value>The block uses the same price for long and short positions. For example, if you select 1, it uses the high in both cases.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Effect.en" xml:space="preserve">
+    <value>The block uses the same price for long and short positions. For example, if you select 1, it uses the high in both cases.</value>
+  </data>
+  <data name="PriceBasedTrailingStop.UseHighOrLow.Effect.ru" xml:space="preserve">
+    <value>Блок использует одну и ту же цену для длинной и короткой позиции. Например, если вы выберете 1, в обоих случаях блок возьмёт максимум свечи.</value>
+  </data>
 </root>

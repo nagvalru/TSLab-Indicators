@@ -251,6 +251,7 @@ All TSLab indicators and utility blocks in this repository are free to use. No s
 - [High-Low Stop with a Distance Limit](Indicators/RollingExtremesStop/RollingExtremesStop.cs) uses the lowest low for a long position and the highest high for a short position. You can limit how far the stop can sit below a long entry or above a short entry.
 - [Two-Stage High-Low Stop](Indicators/TwoStageExtremesStop/TwoStageExtremesStop.cs) keeps the initial stop level while the largest price move in your favor is at or below the threshold you set. Above that threshold, it calculates the stop using the lowest low of recent bars for a long position or the highest high for a short position.
 - [Trailing Stop in Price Units](Indicators/AdjustedPriceTrailingStop/AdjustedPriceTrailingStop.cs) calculates the stop level for an open position. Set the activation threshold and trailing distance in price units. Trailing begins only when the price moves in your favor by more than the threshold. If a stop is already in place, the block never returns a lower level for a long position or a higher level for a short position.
+- [Trailing Stop Based on Bar Price](Indicators/PriceBasedTrailingStop/PriceBasedTrailingStop.cs) calculates the stop level for the next bar. Choose whether to measure the trailing distance from the current bar’s close, high, or low. If a stop is already in place, the block never lowers it for a long position or raises it for a short position.
 
 ## How to load the DLL into TSLab
 
