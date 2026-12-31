@@ -28275,4 +28275,49 @@
   <data name="ExitBarNum.Plot.ru" xml:space="preserve">
     <value>Если подключить индикатор к блоку входа, он покажет номер бара выхода только на том баре, где позиция полностью закрылась. На остальных барах значение равно 0.</value>
   </data>
+  <data name="ExitPrice.Name" xml:space="preserve">
+    <value>Position Exit Price</value>
+  </data>
+  <data name="ExitPrice.Name.en" xml:space="preserve">
+    <value>Position Exit Price</value>
+  </data>
+  <data name="ExitPrice.Name.ru" xml:space="preserve">
+    <value>Цена выхода из позиции</value>
+  </data>
+  <data name="ExitPrice.Description" xml:space="preserve">
+    <value>Shows the price at which the script fully closed the position opened by the selected entry block.</value>
+  </data>
+  <data name="ExitPrice.Description.en" xml:space="preserve">
+    <value>Shows the price at which the script fully closed the position opened by the selected entry block.</value>
+  </data>
+  <data name="ExitPrice.Description.ru" xml:space="preserve">
+    <value>Показывает цену, по которой скрипт полностью закрыл позицию, открытую выбранным блоком входа.</value>
+  </data>
+  <data name="ExitPrice.Formula" xml:space="preserve">
+    <value>On the bar where the position closes in full, the indicator returns the exit price for the remaining quantity.</value>
+  </data>
+  <data name="ExitPrice.Formula.en" xml:space="preserve">
+    <value>On the bar where the position closes in full, the indicator returns the exit price for the remaining quantity.</value>
+  </data>
+  <data name="ExitPrice.Formula.ru" xml:space="preserve">
+    <value>На баре полного выхода индикатор возвращает цену закрытия оставшейся части позиции.</value>
+  </data>
+  <data name="ExitPrice.Meaning" xml:space="preserve">
+    <value>If the script closes the position in stages, the block uses only the final exit price. It does not average the exit prices.</value>
+  </data>
+  <data name="ExitPrice.Meaning.en" xml:space="preserve">
+    <value>If the script closes the position in stages, the block uses only the final exit price. It does not average the exit prices.</value>
+  </data>
+  <data name="ExitPrice.Meaning.ru" xml:space="preserve">
+    <value>Если скрипт закрывает позицию по частям, блок учитывает только цену, по которой скрипт закрыл остаток. Блок не усредняет цены выходов.</value>
+  </data>
+  <data name="ExitPrice.Plot" xml:space="preserve">
+    <value>When connected to an entry block, the indicator shows the price only on the bar where the position closes in full. It returns 0 on all other bars.</value>
+  </data>
+  <data name="ExitPrice.Plot.en" xml:space="preserve">
+    <value>When connected to an entry block, the indicator shows the price only on the bar where the position closes in full. It returns 0 on all other bars.</value>
+  </data>
+  <data name="ExitPrice.Plot.ru" xml:space="preserve">
+    <value>При подключении к блоку входа индикатор показывает цену только на баре полного выхода. На остальных барах он показывает 0.</value>
+  </data>
 </root>
