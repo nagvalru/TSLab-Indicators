@@ -27,10 +27,19 @@ IDataBar[] Verify(IDataBar[] bars, bool synthetic = false)
     var raw = bars.Select(b => (b.Open, b.High, b.Low, b.Close, b.Volume, b.Interest)).ToArray();
     var output = block.Execute(input);
     Require(input != output && output.Bars.Count == bars.Length, "Output shape");
+    // Check the four native price outputs attached to the same transformed security.
+    var opens = new TSLab.Script.Handlers.Open().Execute(output);
+    var highs = new TSLab.Script.Handlers.High().Execute(output);
+    var lows = new TSLab.Script.Handlers.Low().Execute(output);
+    var closes = new TSLab.Script.Handlers.Close().Execute(output);
+    Require(opens.Count == bars.Length && highs.Count == bars.Length &&
+            lows.Count == bars.Length && closes.Count == bars.Length, "Price series lengths");
     decimal nextOpen = 0;
     for (int i = 0; i < bars.Length; ++i)
     {
         var b = output.Bars[i];
+        Require(opens[i] == b.Open && highs[i] == b.High &&
+                lows[i] == b.Low && closes[i] == b.Close, "Native price blocks");
         var src = bars[i];
         var v = raw[i];
         // Independent decimal reference for prices in eighths of a point.
@@ -109,6 +118,10 @@ public class Feed : DispatchProxy
     protected override object? Invoke(MethodInfo? m, object?[]? args) => m?.Name switch
     {
         "get_Bars" => bars,
+        "get_OpenPrices" => bars.Select(b => b.Open).ToArray(),
+        "get_HighPrices" => bars.Select(b => b.High).ToArray(),
+        "get_LowPrices" => bars.Select(b => b.Low).ToArray(),
+        "get_ClosePrices" => bars.Select(b => b.Close).ToArray(),
         "get_Symbol" => "Source",
         "get_IntervalInstance" => default(Interval),
         "CloneAndReplaceBars" when synthetic => throw new NotSupportedException(),
