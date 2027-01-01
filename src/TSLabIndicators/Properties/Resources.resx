@@ -37158,4 +37158,103 @@
   <data name="EhlersCG_Oscillator.Length.Effect.ru" xml:space="preserve">
     <value>Чем длиннее окно, тем дольше каждое значение участвует в расчёте.</value>
   </data>
+  <data name="EhlersCyberCycle.Name" xml:space="preserve">
+    <value>Ehlers Cyber Cycle</value>
+  </data>
+  <data name="EhlersCyberCycle.Name.en" xml:space="preserve">
+    <value>Ehlers Cyber Cycle</value>
+  </data>
+  <data name="EhlersCyberCycle.Name.ru" xml:space="preserve">
+    <value>Киберцикл Элерса</value>
+  </data>
+  <data name="EhlersCyberCycle.Description" xml:space="preserve">
+    <value>The Ehlers Cyber Cycle isolates price swings around the underlying trend. The line oscillates around zero and uses the same units as the price.</value>
+  </data>
+  <data name="EhlersCyberCycle.Description.en" xml:space="preserve">
+    <value>The Ehlers Cyber Cycle isolates price swings around the underlying trend. The line oscillates around zero and uses the same units as the price.</value>
+  </data>
+  <data name="EhlersCyberCycle.Description.ru" xml:space="preserve">
+    <value>Киберцикл Элерса выделяет колебания цены вокруг её медленно меняющейся составляющей. Линия киберцикла колеблется вокруг нуля. Значения выражены в тех же единицах, что и цена.</value>
+  </data>
+  <data name="EhlersCyberCycle.Formula" xml:space="preserve">
+    <value>The first three values are zero. From bars 4 through 9, the block divides the difference between two consecutive changes in the input by four. From bar 10 onward, it uses the smoothed input and the previous two cycle readings.</value>
+  </data>
+  <data name="EhlersCyberCycle.Formula.en" xml:space="preserve">
+    <value>The first three values are zero. From bars 4 through 9, the block divides the difference between two consecutive changes in the input by four. From bar 10 onward, it uses the smoothed input and the previous two cycle readings.</value>
+  </data>
+  <data name="EhlersCyberCycle.Formula.ru" xml:space="preserve">
+    <value>Первые три значения равны нулю. С четвёртого по девятый бар блок делит разность двух последовательных изменений входного ряда на четыре. С десятого бара он использует сглаженные значения ряда и два предыдущих показания киберцикла.</value>
+  </data>
+  <data name="EhlersCyberCycle.Meaning" xml:space="preserve">
+    <value>A higher filter coefficient reduces the influence of past readings more quickly. If you change the start date, you may see different readings on the same bars.</value>
+  </data>
+  <data name="EhlersCyberCycle.Meaning.en" xml:space="preserve">
+    <value>A higher filter coefficient reduces the influence of past readings more quickly. If you change the start date, you may see different readings on the same bars.</value>
+  </data>
+  <data name="EhlersCyberCycle.Meaning.ru" xml:space="preserve">
+    <value>Чем выше коэффициент фильтра, тем быстрее ослабевает влияние прошлых показаний. Если изменить начало истории, показания на одних и тех же барах могут различаться.</value>
+  </data>
+  <data name="EhlersCyberCycle.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. To plot both lines, connect two instances of the block to the same series, set the same coefficient for both and enable the signal line on the second.</value>
+  </data>
+  <data name="EhlersCyberCycle.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. To plot both lines, connect two instances of the block to the same series, set the same coefficient for both and enable the signal line on the second.</value>
+  </data>
+  <data name="EhlersCyberCycle.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Чтобы увидеть обе линии, подключите к ряду два экземпляра блока с одинаковым коэффициентом и включите сигнальную линию во втором.</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Name" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Name.en" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Name.ru" xml:space="preserve">
+    <value>Коэффициент фильтра</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Description" xml:space="preserve">
+    <value>The filter coefficient must be greater than zero and at most one. The default is 0.07.</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Description.en" xml:space="preserve">
+    <value>The filter coefficient must be greater than zero and at most one. The default is 0.07.</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Description.ru" xml:space="preserve">
+    <value>Коэффициент фильтра. Укажите число больше нуля и не больше единицы. По умолчанию 0,07.</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Effect" xml:space="preserve">
+    <value>The closer the coefficient is to one, the less past readings affect the current value. With a coefficient of 1, the block uses only smoothed input values from bar 10 onward.</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Effect.en" xml:space="preserve">
+    <value>The closer the coefficient is to one, the less past readings affect the current value. With a coefficient of 1, the block uses only smoothed input values from bar 10 onward.</value>
+  </data>
+  <data name="EhlersCyberCycle.Alpha.Effect.ru" xml:space="preserve">
+    <value>Чем ближе коэффициент к единице, тем меньше прошлые показания влияют на текущее. При коэффициенте 1 с десятого бара блок использует только сглаженные значения входного ряда.</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Description" xml:space="preserve">
+    <value>The block returns the main line by default. Enable this setting to return the signal line.</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Description.en" xml:space="preserve">
+    <value>The block returns the main line by default. Enable this setting to return the signal line.</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию. Включите этот параметр, чтобы получить сигнальную линию.</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Effect" xml:space="preserve">
+    <value>The signal line starts at zero. Each subsequent value equals the main line on the previous bar.</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Effect.en" xml:space="preserve">
+    <value>The signal line starts at zero. Each subsequent value equals the main line on the previous bar.</value>
+  </data>
+  <data name="EhlersCyberCycle.Trigger.Effect.ru" xml:space="preserve">
+    <value>На первом баре сигнальная линия равна нулю. Затем она повторяет значение основной линии на предыдущем баре.</value>
+  </data>
 </root>
