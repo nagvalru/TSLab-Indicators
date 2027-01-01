@@ -33369,4 +33369,76 @@
   <data name="FinInfoReaderBuySqty.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderChange.Name" xml:space="preserve">
+    <value>Archived Price Change</value>
+  </data>
+  <data name="FinInfoReaderChange.Name.en" xml:space="preserve">
+    <value>Archived Price Change</value>
+  </data>
+  <data name="FinInfoReaderChange.Name.ru" xml:space="preserve">
+    <value>Изменение цены из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderChange.Description" xml:space="preserve">
+    <value>The indicator shows how much the instrument’s price has risen or fallen. It reads the value from the Change field in a FinInfo snapshot and preserves its sign.</value>
+  </data>
+  <data name="FinInfoReaderChange.Description.en" xml:space="preserve">
+    <value>The indicator shows how much the instrument’s price has risen or fallen. It reads the value from the Change field in a FinInfo snapshot and preserves its sign.</value>
+  </data>
+  <data name="FinInfoReaderChange.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, на сколько единиц выросла или снизилась цена инструмента. Он берёт значение из поля Change в снимке FinInfo и сохраняет его знак.</value>
+  </data>
+  <data name="FinInfoReaderChange.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last update strictly before the end of the interval. For a tick bar, it uses the last update at or before the tick time. If several snapshots share a timestamp, it uses the last one in the file with that timestamp.</value>
+  </data>
+  <data name="FinInfoReaderChange.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last update strictly before the end of the interval. For a tick bar, it uses the last update at or before the tick time. If several snapshots share a timestamp, it uses the last one in the file with that timestamp.</value>
+  </data>
+  <data name="FinInfoReaderChange.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике индикатор берёт последнее обновление строго до конца интервала. Для тикового бара он берёт последнее обновление до тика или в момент самого тика. Если время обновления совпадает у нескольких снимков, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderChange.Meaning" xml:space="preserve">
+    <value>Check with your data provider to find out which price it uses as a reference. Between snapshots, the line holds its last value. If the provider omits the price change, the block records zero in Change. The indicator also shows zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderChange.Meaning.en" xml:space="preserve">
+    <value>Check with your data provider to find out which price it uses as a reference. Between snapshots, the line holds its last value. If the provider omits the price change, the block records zero in Change. The indicator also shows zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderChange.Meaning.ru" xml:space="preserve">
+    <value>Уточните у поставщика данных, относительно какой цены он рассчитывает изменение. Между снимками линия сохраняет последнее значение. Если поставщик не передал изменение цены, блок записывает в поле Change ноль. До первого снимка и при отсутствии файла индикатор тоже показывает ноль.</value>
+  </data>
+  <data name="FinInfoReaderChange.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderChange.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderChange.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию индикатора на отдельную панель. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderChange.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
