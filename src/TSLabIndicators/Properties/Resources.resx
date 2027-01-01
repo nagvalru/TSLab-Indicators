@@ -32865,4 +32865,76 @@
   <data name="FinInfoReaderAskVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderAvgBuy.Name" xml:space="preserve">
+    <value>Archived Average Buy Order Size</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Name.en" xml:space="preserve">
+    <value>Archived Average Buy Order Size</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Name.ru" xml:space="preserve">
+    <value>Средний объём заявки на покупку из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Description" xml:space="preserve">
+    <value>The indicator shows the average number of units per buy order in the selected FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Description.en" xml:space="preserve">
+    <value>The indicator shows the average number of units per buy order in the selected FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько единиц инструмента в среднем приходится на одну заявку на покупку в выбранном снимке FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Formula" xml:space="preserve">
+    <value>The block divides the total quantity in buy orders (BuySqty) by the number of buy orders (BuyCount) in the same snapshot. If the count is zero, the result is zero.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Formula.en" xml:space="preserve">
+    <value>The block divides the total quantity in buy orders (BuySqty) by the number of buy orders (BuyCount) in the same snapshot. If the count is zero, the result is zero.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Formula.ru" xml:space="preserve">
+    <value>Блок делит общий объём заявок на покупку (BuySqty) на их число (BuyCount) из того же снимка. Если заявок на покупку нет, индикатор показывает ноль.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Meaning" xml:space="preserve">
+    <value>For a time bar, the block uses the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time. The indicator shows zero before the first snapshot or if the file is missing. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Meaning.en" xml:space="preserve">
+    <value>For a time bar, the block uses the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time. The indicator shows zero before the first snapshot or if the file is missing. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Meaning.ru" xml:space="preserve">
+    <value>Для свечи на временном графике блок берёт последний снимок до конца интервала. Для тикового бара он берёт последний снимок на момент бара или раньше. До первого снимка и при отсутствии файла индикатор показывает ноль. Между снимками линия сохраняет последнее значение.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат на отдельный график. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the instrument’s symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the instrument’s symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAvgBuy.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>

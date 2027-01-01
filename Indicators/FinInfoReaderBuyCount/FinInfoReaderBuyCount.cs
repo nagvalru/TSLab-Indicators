@@ -71,7 +71,8 @@ internal static partial class FidArchive
         return Math.Max(0, lo - 1);
     }
 
-    internal static double[] ReadValues(ISecurity source, string folder, int offset, int? addOffset = null)
+    internal static double[] ReadValues(ISecurity source, string folder, int offset, int? addOffset = null,
+        int? divisorOffset = null)
     {
         var bars = source.Bars;
         int n = bars.Count;
@@ -122,6 +123,14 @@ internal static partial class FidArchive
                     // Accumulate in double so a small order is not lost to Single rounding.
                     if (addOffset is int other)
                         value += BinaryPrimitives.ReadSingleLittleEndian(record[other..]);
+                    if (divisorOffset is int divisor)
+                    {
+                        // Select both fields from this record and divide after widening to double.
+                        double orders = BinaryPrimitives.ReadSingleLittleEndian(record[divisor..]);
+                        if (!double.IsFinite(orders) || !double.IsFinite(value))
+                            throw new InvalidDataException("Invalid .fid ratio.");
+                        value = orders == 0 ? 0 : value / orders;
+                    }
                     if (!double.IsFinite(value) || record[FlagOffset] > 1)
                         throw new InvalidDataException("Invalid .fid record.");
                     if (++index == count) break;
