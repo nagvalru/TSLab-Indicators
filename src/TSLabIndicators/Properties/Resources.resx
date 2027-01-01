@@ -35439,4 +35439,76 @@
   <data name="FinInfoReaderSellSqty.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderStepPrice.Name" xml:space="preserve">
+    <value>Archived Tick Value</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Name.en" xml:space="preserve">
+    <value>Archived Tick Value</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Name.ru" xml:space="preserve">
+    <value>Стоимость шага цены из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Description" xml:space="preserve">
+    <value>The indicator shows the monetary value of one tick for the instrument. For each bar, it reads StepPrice from the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the monetary value of one tick for the instrument. For each bar, it reads StepPrice from the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько стоит один шаг цены инструмента. Для каждой свечи он читает поле StepPrice из архива FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Formula" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Formula.en" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Formula.ru" xml:space="preserve">
+    <value>Индикатор отбирает снимки FinInfo по времени обновления данных у поставщика (LastUpdate). Для свечи на временном графике он выбирает последнее обновление строго до конца интервала, для тикового бара — до тика или в момент тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Meaning" xml:space="preserve">
+    <value>The tick size is the smallest price increment. StepPrice gives the monetary value of that increment. If the provider omits this field, the snapshot stores zero. The indicator also returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Meaning.en" xml:space="preserve">
+    <value>The tick size is the smallest price increment. StepPrice gives the monetary value of that increment. If the provider omits this field, the snapshot stores zero. The indicator also returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Meaning.ru" xml:space="preserve">
+    <value>Шаг цены — это минимальное изменение котировки. В поле StepPrice поставщик передаёт денежную стоимость такого изменения. Если поставщик пропустил это поле, в архиве сохраняется ноль. До первого снимка и при отсутствии файла индикатор тоже возвращает ноль.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate chart pane. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate chart pane. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию на отдельную панель графика. Если доступны текущие данные FinInfo, блок может сохранить снимок перед чтением архива.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderStepPrice.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
