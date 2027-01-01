@@ -37599,4 +37599,76 @@
   <data name="EhlersFisherTransform.TriggerLine.Effect.ru" xml:space="preserve">
     <value>На каждом баре вы получаете значение основной линии за предыдущий бар.</value>
   </data>
+  <data name="EhlersFRAMA.Name" xml:space="preserve">
+    <value>Ehlers Fractal Adaptive Moving Average (FRAMA)</value>
+  </data>
+  <data name="EhlersFRAMA.Name.en" xml:space="preserve">
+    <value>Ehlers Fractal Adaptive Moving Average (FRAMA)</value>
+  </data>
+  <data name="EhlersFRAMA.Name.ru" xml:space="preserve">
+    <value>Фрактальная адаптивная средняя Элерса (FRAMA)</value>
+  </data>
+  <data name="EhlersFRAMA.Description" xml:space="preserve">
+    <value>FRAMA smooths a numeric series or closing prices. It compares the ranges of values in the two halves of the period. The greater the overlap as a share of the full range, the less weight FRAMA gives the current value. If there is no overlap or the ranges meet at a single point, FRAMA matches the current value.</value>
+  </data>
+  <data name="EhlersFRAMA.Description.en" xml:space="preserve">
+    <value>FRAMA smooths a numeric series or closing prices. It compares the ranges of values in the two halves of the period. The greater the overlap as a share of the full range, the less weight FRAMA gives the current value. If there is no overlap or the ranges meet at a single point, FRAMA matches the current value.</value>
+  </data>
+  <data name="EhlersFRAMA.Description.ru" xml:space="preserve">
+    <value>FRAMA сглаживает числовой ряд или цены закрытия. Индикатор сравнивает диапазоны значений в двух половинах периода. Чем большую долю полного диапазона занимает их общая часть, тем меньше вес текущего значения. Если диапазоны не пересекаются или имеют лишь одну общую точку, FRAMA повторяет текущее значение.</value>
+  </data>
+  <data name="EhlersFRAMA.Formula" xml:space="preserve">
+    <value>For the first N bars, FRAMA matches the original values. On each subsequent bar, it splits the last N bars into two equal halves and uses their ranges to determine the weight of the current value. The remaining weight goes to the previous FRAMA value.</value>
+  </data>
+  <data name="EhlersFRAMA.Formula.en" xml:space="preserve">
+    <value>For the first N bars, FRAMA matches the original values. On each subsequent bar, it splits the last N bars into two equal halves and uses their ranges to determine the weight of the current value. The remaining weight goes to the previous FRAMA value.</value>
+  </data>
+  <data name="EhlersFRAMA.Formula.ru" xml:space="preserve">
+    <value>Первые N баров линия FRAMA повторяет исходный ряд. Затем на каждом баре индикатор делит последние N баров пополам и по диапазонам обеих половин определяет вес текущего значения. Остальной вес приходится на предыдущее значение FRAMA.</value>
+  </data>
+  <data name="EhlersFRAMA.Meaning" xml:space="preserve">
+    <value>For a numeric series, the block measures the ranges from the series itself. For an instrument, it measures the ranges from bar highs and lows and smooths closing prices.</value>
+  </data>
+  <data name="EhlersFRAMA.Meaning.en" xml:space="preserve">
+    <value>For a numeric series, the block measures the ranges from the series itself. For an instrument, it measures the ranges from bar highs and lows and smooths closing prices.</value>
+  </data>
+  <data name="EhlersFRAMA.Meaning.ru" xml:space="preserve">
+    <value>При подключении числового ряда блок определяет диапазоны по его значениям. При подключении инструмента он использует максимумы и минимумы свечей, а сглаживает цены закрытия.</value>
+  </data>
+  <data name="EhlersFRAMA.Plot" xml:space="preserve">
+    <value>Plot FRAMA alongside the original series.</value>
+  </data>
+  <data name="EhlersFRAMA.Plot.en" xml:space="preserve">
+    <value>Plot FRAMA alongside the original series.</value>
+  </data>
+  <data name="EhlersFRAMA.Plot.ru" xml:space="preserve">
+    <value>Выведите FRAMA на график вместе с исходным рядом.</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Description" xml:space="preserve">
+    <value>The total number of bars in both halves of the period, including the current bar. The default is 16 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Description.en" xml:space="preserve">
+    <value>The total number of bars in both halves of the period, including the current bar. The default is 16 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Description.ru" xml:space="preserve">
+    <value>Число баров в обеих половинах периода вместе, включая текущий бар. По умолчанию 16, минимум 2.</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Effect" xml:space="preserve">
+    <value>The block rounds an odd period up to the next even number and splits the period in half.</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Effect.en" xml:space="preserve">
+    <value>The block rounds an odd period up to the next even number and splits the period in half.</value>
+  </data>
+  <data name="EhlersFRAMA.Period.Effect.ru" xml:space="preserve">
+    <value>Блок округляет нечётный период вверх до ближайшего чётного числа и делит период пополам.</value>
+  </data>
 </root>
