@@ -37257,4 +37257,76 @@
   <data name="EhlersCyberCycle.Trigger.Effect.ru" xml:space="preserve">
     <value>На первом баре сигнальная линия равна нулю. Затем она повторяет значение основной линии на предыдущем баре.</value>
   </data>
+  <data name="EhlersDecycler.Name" xml:space="preserve">
+    <value>Ehlers Decycler</value>
+  </data>
+  <data name="EhlersDecycler.Name.en" xml:space="preserve">
+    <value>Ehlers Decycler</value>
+  </data>
+  <data name="EhlersDecycler.Name.ru" xml:space="preserve">
+    <value>Фильтр тренда Элерса (Decycler)</value>
+  </data>
+  <data name="EhlersDecycler.Description" xml:space="preserve">
+    <value>The Ehlers Decycler smooths out rapid price fluctuations so you can see the direction of the trend more clearly.</value>
+  </data>
+  <data name="EhlersDecycler.Description.en" xml:space="preserve">
+    <value>The Ehlers Decycler smooths out rapid price fluctuations so you can see the direction of the trend more clearly.</value>
+  </data>
+  <data name="EhlersDecycler.Description.ru" xml:space="preserve">
+    <value>Фильтр тренда Элерса (Decycler) сглаживает быстрые колебания цены, чтобы на графике было легче увидеть направление тренда.</value>
+  </data>
+  <data name="EhlersDecycler.Formula" xml:space="preserve">
+    <value>The block uses a second-order high-pass filter to isolate rapid fluctuations in the input series. On each bar it subtracts the filter output from the input value. It treats missing inputs (NaN) as zeros.</value>
+  </data>
+  <data name="EhlersDecycler.Formula.en" xml:space="preserve">
+    <value>The block uses a second-order high-pass filter to isolate rapid fluctuations in the input series. On each bar it subtracts the filter output from the input value. It treats missing inputs (NaN) as zeros.</value>
+  </data>
+  <data name="EhlersDecycler.Formula.ru" xml:space="preserve">
+    <value>Блок выделяет быстрые колебания входного ряда с помощью фильтра высоких частот второго порядка. На каждом баре блок вычитает значение фильтра из входного значения. Пропуски (NaN) блок заменяет нулями.</value>
+  </data>
+  <data name="EhlersDecycler.Meaning" xml:space="preserve">
+    <value>On the first two bars, the line matches the input series. Later readings depend on previous filter values, so changing the start date of the data series can affect the result.</value>
+  </data>
+  <data name="EhlersDecycler.Meaning.en" xml:space="preserve">
+    <value>On the first two bars, the line matches the input series. Later readings depend on previous filter values, so changing the start date of the data series can affect the result.</value>
+  </data>
+  <data name="EhlersDecycler.Meaning.ru" xml:space="preserve">
+    <value>На первых двух барах линия совпадает с исходным рядом. Дальше расчёт зависит от предыдущих значений фильтра, поэтому при смене начала истории показания могут измениться.</value>
+  </data>
+  <data name="EhlersDecycler.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the line over the candles to compare it with price.</value>
+  </data>
+  <data name="EhlersDecycler.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the line over the candles to compare it with price.</value>
+  </data>
+  <data name="EhlersDecycler.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Чтобы сравнить линию фильтра с ценой, выведите её поверх свечей.</value>
+  </data>
+  <data name="EhlersDecycler.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersDecycler.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersDecycler.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersDecycler.Period.Description" xml:space="preserve">
+    <value>The filter period in bars. Enter an integer of 2 or more. The default is 60 bars.</value>
+  </data>
+  <data name="EhlersDecycler.Period.Description.en" xml:space="preserve">
+    <value>The filter period in bars. Enter an integer of 2 or more. The default is 60 bars.</value>
+  </data>
+  <data name="EhlersDecycler.Period.Description.ru" xml:space="preserve">
+    <value>Период фильтра в барах. Укажите целое число от 2. По умолчанию период равен 60 барам.</value>
+  </data>
+  <data name="EhlersDecycler.Period.Effect" xml:space="preserve">
+    <value>Increasing the period smooths out longer cycles.</value>
+  </data>
+  <data name="EhlersDecycler.Period.Effect.en" xml:space="preserve">
+    <value>Increasing the period smooths out longer cycles.</value>
+  </data>
+  <data name="EhlersDecycler.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем более длительные колебания сглаживает фильтр.</value>
+  </data>
 </root>

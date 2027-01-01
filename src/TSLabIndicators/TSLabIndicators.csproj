@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.410.0.0</FileVersion>
-    <Version>1.410.0</Version>
+    <FileVersion>1.411.0.0</FileVersion>
+    <Version>1.411.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -171,6 +171,7 @@
     <Compile Include="..\..\Indicators\EhlersBandpass\EhlersBandpass.cs" />
     <Compile Include="..\..\Indicators\EhlersCG_Oscillator\EhlersCG_Oscillator.cs" />
     <Compile Include="..\..\Indicators\EhlersCyberCycle\EhlersCyberCycle.cs" />
+    <Compile Include="..\..\Indicators\EhlersDecycler\EhlersDecycler.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
