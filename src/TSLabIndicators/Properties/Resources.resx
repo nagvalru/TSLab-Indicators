@@ -36888,4 +36888,103 @@
   <data name="EhlersAdaptiveCyberCycle.Plot.ru" xml:space="preserve">
     <value>Подайте на вход числовой ряд, например цены закрытия. Выведите линию на отдельную панель под свечами.</value>
   </data>
+  <data name="EhlersAutocorrelationPeriodogram.Name" xml:space="preserve">
+    <value>Ehlers Autocorrelation Periodogram</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Name.en" xml:space="preserve">
+    <value>Ehlers Autocorrelation Periodogram</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Name.ru" xml:space="preserve">
+    <value>Автокорреляционная периодограмма Элерса</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Description" xml:space="preserve">
+    <value>The indicator estimates the dominant cycle length in bars. It selects the period with the strongest cyclical component within the specified range.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Description.en" xml:space="preserve">
+    <value>The indicator estimates the dominant cycle length in bars. It selects the period with the strongest cyclical component within the specified range.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Description.ru" xml:space="preserve">
+    <value>Индикатор оценивает длину преобладающего цикла в барах. Из заданного диапазона он выбирает период, для которого колебания входного ряда выражены сильнее всего.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Formula" xml:space="preserve">
+    <value>For each lag from one bar to the maximum period, the indicator calculates the correlation between two segments of the series. Each segment spans the maximum period. It then selects the period with the highest spectral power.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Formula.en" xml:space="preserve">
+    <value>For each lag from one bar to the maximum period, the indicator calculates the correlation between two segments of the series. Each segment spans the maximum period. It then selects the period with the highest spectral power.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Formula.ru" xml:space="preserve">
+    <value>Для каждого сдвига от одного бара до максимального периода индикатор вычисляет корреляцию между двумя отрезками ряда. Длина каждого отрезка равна максимальному периоду. Затем индикатор выбирает период с наибольшей спектральной мощностью.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Meaning" xml:space="preserve">
+    <value>If several periods have the same maximum power, the indicator chooses the shortest one. When the latest segment is flat, the line shows the minimum period. That reading alone does not establish that a cycle exists.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Meaning.en" xml:space="preserve">
+    <value>If several periods have the same maximum power, the indicator chooses the shortest one. When the latest segment is flat, the line shows the minimum period. That reading alone does not establish that a cycle exists.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Meaning.ru" xml:space="preserve">
+    <value>Если у нескольких периодов мощность максимальна, индикатор выбирает самый короткий из них. Если все значения на последнем отрезке одинаковы, линия показывает минимальный период. Такое показание само по себе не подтверждает наличие цикла.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the line in a separate pane. With a maximum period of 48, the first reading appears on bar 97.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the line in a separate pane. With a maximum period of 48, the first reading appears on bar 97.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Выведите линию на отдельную панель. При максимальном периоде 48 первое значение появится на 97-м баре.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Name" xml:space="preserve">
+    <value>Minimum period</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Name.en" xml:space="preserve">
+    <value>Minimum period</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Name.ru" xml:space="preserve">
+    <value>Минимальный период</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Description" xml:space="preserve">
+    <value>The shortest cycle to test, in bars. Set it to at least two bars and below the maximum period.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Description.en" xml:space="preserve">
+    <value>The shortest cycle to test, in bars. Set it to at least two bars and below the maximum period.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Description.ru" xml:space="preserve">
+    <value>Длина самого короткого цикла, который проверяет индикатор. Укажите число баров не меньше двух. Минимальный период должен быть меньше максимального.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Effect" xml:space="preserve">
+    <value>Raising the minimum period excludes shorter cycles from the comparison.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Effect.en" xml:space="preserve">
+    <value>Raising the minimum period excludes shorter cycles from the comparison.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MinPeriod.Effect.ru" xml:space="preserve">
+    <value>Если увеличить минимальный период, индикатор исключит более короткие циклы из сравнения.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Name" xml:space="preserve">
+    <value>Maximum period</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Name.en" xml:space="preserve">
+    <value>Maximum period</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Name.ru" xml:space="preserve">
+    <value>Максимальный период</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Description" xml:space="preserve">
+    <value>The longest cycle to test, in bars. Set it above the minimum period.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Description.en" xml:space="preserve">
+    <value>The longest cycle to test, in bars. Set it above the minimum period.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Description.ru" xml:space="preserve">
+    <value>Длина самого длинного цикла, который проверяет индикатор. Максимальный период должен быть больше минимального.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Effect" xml:space="preserve">
+    <value>The maximum period also sets the length of the segments being compared. Increasing it by one bar delays the first reading by two bars.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Effect.en" xml:space="preserve">
+    <value>The maximum period also sets the length of the segments being compared. Increasing it by one bar delays the first reading by two bars.</value>
+  </data>
+  <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Effect.ru" xml:space="preserve">
+    <value>Максимальный период задаёт также длину сравниваемых отрезков. При увеличении периода на один бар первое показание появится на два бара позже.</value>
+  </data>
 </root>

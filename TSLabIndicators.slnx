@@ -148,6 +148,7 @@
     <Project Path="tests/FinInfoRtSumQty.Tests/FinInfoRtSumQty.Tests.csproj" />
     <Project Path="tests/FinInfoRtSumVolume.Tests/FinInfoRtSumVolume.Tests.csproj" />
     <Project Path="tests/EhlersAdaptiveCyberCycle.Tests/EhlersAdaptiveCyberCycle.Tests.csproj" />
+    <Project Path="tests/EhlersAutocorrelationPeriodogram.Tests/EhlersAutocorrelationPeriodogram.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
