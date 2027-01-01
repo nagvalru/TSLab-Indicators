@@ -36303,4 +36303,49 @@
   <data name="FinInfoRtDeltaSqty.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите дельту на отдельную панель под свечами. Линия горизонтальная, потому что для всех свечей индикатор использует один снимок.</value>
   </data>
+  <data name="FinInfoRtLastPrice.Name" xml:space="preserve">
+    <value>Current Last Trade Price</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Name.en" xml:space="preserve">
+    <value>Current Last Trade Price</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Name.ru" xml:space="preserve">
+    <value>Цена последней сделки по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Description" xml:space="preserve">
+    <value>The indicator shows the last trade price from the current FinInfo snapshot. It uses the same price for every bar.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the last trade price from the current FinInfo snapshot. It uses the same price for every bar.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает цену последней сделки из текущего снимка FinInfo. Для всех свечей он использует одну и ту же цену.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Formula" xml:space="preserve">
+    <value>The indicator reads LastPrice. It returns zero if the snapshot is missing or the provider has not supplied the last trade price.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Formula.en" xml:space="preserve">
+    <value>The indicator reads LastPrice. It returns zero if the snapshot is missing or the provider has not supplied the last trade price.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Formula.ru" xml:space="preserve">
+    <value>Индикатор читает поле LastPrice. Если снимка нет или поставщик не передал цену последней сделки, индикатор показывает ноль.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Meaning" xml:space="preserve">
+    <value>If the last trade price changes, recalculation updates the value on every bar, including closed bars. The line does not show the history of trades.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Meaning.en" xml:space="preserve">
+    <value>If the last trade price changes, recalculation updates the value on every bar, including closed bars. The line does not show the history of trades.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Meaning.ru" xml:space="preserve">
+    <value>Если цена последней сделки изменилась, после пересчёта вы увидите новую цену на всех свечах, включая закрытые. По этой линии нельзя восстановить историю сделок.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtLastPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
+  </data>
 </root>
