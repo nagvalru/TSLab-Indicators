@@ -34935,4 +34935,76 @@
   <data name="FinInfoReaderPrevPrice.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Name" xml:space="preserve">
+    <value>Archived Last Trade Price Relative to the Previous Day’s Valuation</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Name.en" xml:space="preserve">
+    <value>Archived Last Trade Price Relative to the Previous Day’s Valuation</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Name.ru" xml:space="preserve">
+    <value>Цена последней сделки относительно оценки предыдущего дня из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Description" xml:space="preserve">
+    <value>For each bar, the indicator reads the Price2PrevAvg value from the FinInfo archive. Ask your data provider how it calculates this value and which units it uses.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Description.en" xml:space="preserve">
+    <value>For each bar, the indicator reads the Price2PrevAvg value from the FinInfo archive. Ask your data provider how it calculates this value and which units it uses.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Description.ru" xml:space="preserve">
+    <value>Для каждой свечи индикатор берёт значение Price2PrevAvg из архива FinInfo. Способ расчёта и единицы измерения уточните у поставщика данных.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Formula" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file. The block does not convert the value to a percentage.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Formula.en" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file. The block does not convert the value to a percentage.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Formula.ru" xml:space="preserve">
+    <value>Индикатор отбирает снимки FinInfo по времени обновления данных у поставщика (LastUpdate). Для свечи на временном графике он выбирает последнее обновление строго до конца интервала, для тикового бара — до тика или в момент тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле. Блок не пересчитывает значение в проценты.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Meaning" xml:space="preserve">
+    <value>The indicator reads Price2PrevAvg from the selected FinInfo snapshot and holds the value between updates. If the provider omits Price2PrevAvg, the block records zero in that field. Before the first snapshot or if the file is empty or missing, the indicator returns zero.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Meaning.en" xml:space="preserve">
+    <value>The indicator reads Price2PrevAvg from the selected FinInfo snapshot and holds the value between updates. If the provider omits Price2PrevAvg, the block records zero in that field. Before the first snapshot or if the file is empty or missing, the indicator returns zero.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Meaning.ru" xml:space="preserve">
+    <value>Индикатор читает Price2PrevAvg из выбранного снимка FinInfo. Между снимками он сохраняет последнее значение. Если поставщик не передал Price2PrevAvg, в архив записывается ноль. До первого снимка, а также при пустом или отсутствующем файле индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию на отдельную панель под графиком цены. Если доступны текущие данные FinInfo, блок может сохранить снимок перед чтением архива.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderPrice2PrevAvg.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>

@@ -113,6 +113,7 @@
     <Project Path="tests/FinInfoReaderOpenInterest.Tests/FinInfoReaderOpenInterest.Tests.csproj" />
     <Project Path="tests/FinInfoReaderOpenPrice.Tests/FinInfoReaderOpenPrice.Tests.csproj" />
     <Project Path="tests/FinInfoReaderPrevPrice.Tests/FinInfoReaderPrevPrice.Tests.csproj" />
+    <Project Path="tests/FinInfoReaderPrice2PrevAvg.Tests/FinInfoReaderPrice2PrevAvg.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
