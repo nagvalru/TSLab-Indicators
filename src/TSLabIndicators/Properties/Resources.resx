@@ -36573,4 +36573,49 @@
   <data name="FinInfoRtNoDeal.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель графика, чтобы у цены и числа сделок были разные шкалы.</value>
   </data>
+  <data name="FinInfoRtOpenPrice.Name" xml:space="preserve">
+    <value>Current Session Open Price</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Name.en" xml:space="preserve">
+    <value>Current Session Open Price</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Name.ru" xml:space="preserve">
+    <value>Цена открытия по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Description" xml:space="preserve">
+    <value>The indicator shows the opening price of the trading session. It uses the same price from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the opening price of the trading session. It uses the same price from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает цену открытия торговой сессии. Для всех свечей он берёт одну и ту же цену из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads OpenPrice once per calculation. It returns zero if the snapshot is missing or the provider has not reported the session open.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads OpenPrice once per calculation. It returns zero if the snapshot is missing or the provider has not reported the session open.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть свечи, индикатор читает поле OpenPrice один раз за расчёт. Если снимка нет или поставщик не передал цену открытия сессии, индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Meaning" xml:space="preserve">
+    <value>When the provider reports a new session open, the next recalculation applies that price to all earlier bars too. You cannot use the line to reconstruct the opening price of each past session.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Meaning.en" xml:space="preserve">
+    <value>When the provider reports a new session open, the next recalculation applies that price to all earlier bars too. You cannot use the line to reconstruct the opening price of each past session.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Meaning.ru" xml:space="preserve">
+    <value>Когда поставщик передаст цену открытия новой сессии, при пересчёте она появится и на свечах прошлых сессий. По линии нельзя восстановить цену открытия каждой сессии.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtOpenPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
+  </data>
 </root>
