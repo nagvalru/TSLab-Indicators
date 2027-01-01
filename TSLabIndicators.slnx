@@ -100,6 +100,7 @@
     <Project Path="tests/FinInfoReaderDeltaSqty.Tests/FinInfoReaderDeltaSqty.Tests.csproj" />
     <Project Path="tests/FinInfoReaderDeltaSqtyMoment.Tests/FinInfoReaderDeltaSqtyMoment.Tests.csproj" />
     <Project Path="tests/FinInfoReaderDeltaVolume.Tests/FinInfoReaderDeltaVolume.Tests.csproj" />
+    <Project Path="tests/FinInfoReaderHighBid.Tests/FinInfoReaderHighBid.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />

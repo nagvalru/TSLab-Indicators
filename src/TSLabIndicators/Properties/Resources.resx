@@ -33999,4 +33999,76 @@
   <data name="FinInfoReaderDeltaVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderHighBid.Name" xml:space="preserve">
+    <value>Archived Highest Bid Price</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Name.en" xml:space="preserve">
+    <value>Archived Highest Bid Price</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Name.ru" xml:space="preserve">
+    <value>Наибольшая цена спроса из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Description" xml:space="preserve">
+    <value>The indicator shows the highest bid price since the start of the trading session, as reported in the HighBid field of the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Description.en" xml:space="preserve">
+    <value>The indicator shows the highest bid price since the start of the trading session, as reported in the HighBid field of the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает наибольшую цену заявки на покупку с начала торговой сессии по данным из поля HighBid в архиве FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last snapshot strictly before the end of the interval. For a tick bar, it uses the last snapshot at or before the tick time. If several snapshots share a timestamp, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last snapshot strictly before the end of the interval. For a tick bar, it uses the last snapshot at or before the tick time. If several snapshots share a timestamp, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике индикатор выбирает снимок с последним обновлением строго до конца интервала. Для тикового бара он выбирает снимок с последним обновлением до тика или в момент самого тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Meaning" xml:space="preserve">
+    <value>The data provider reports the session high bid in HighBid. The indicator reads this value from the selected snapshot and holds it between updates. If the provider omits HighBid, the block stores zero in that field. The indicator returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Meaning.en" xml:space="preserve">
+    <value>The data provider reports the session high bid in HighBid. The indicator reads this value from the selected snapshot and holds it between updates. If the provider omits HighBid, the block stores zero in that field. The indicator returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Meaning.ru" xml:space="preserve">
+    <value>Поставщик передаёт максимум за сессию в поле HighBid. Индикатор берёт его из выбранного снимка. Между снимками линия сохраняет последнее значение. Если поставщик не передал HighBid, блок записывает в это поле ноль. До первого снимка или без файла индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line on the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line on the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию на график цены. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderHighBid.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
