@@ -36393,4 +36393,49 @@
   <data name="FinInfoRtLastTradeUpdate.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель графика, чтобы у времени и цены были разные шкалы.</value>
   </data>
+  <data name="FinInfoRtLastUpdate.Name" xml:space="preserve">
+    <value>Current Update Time</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Name.en" xml:space="preserve">
+    <value>Current Update Time</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Name.ru" xml:space="preserve">
+    <value>Время обновления по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Description" xml:space="preserve">
+    <value>The indicator shows when the instrument data was last updated. It displays the update time from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Description.en" xml:space="preserve">
+    <value>The indicator shows when the instrument data was last updated. It displays the update time from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает время последнего обновления данных об инструменте. На всех свечах он выводит время из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Formula" xml:space="preserve">
+    <value>The indicator divides the tick count in LastUpdate by 10,000 to get the number of milliseconds since midnight on January 1, 0001. It returns zero if the snapshot is missing or the update time is unset.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Formula.en" xml:space="preserve">
+    <value>The indicator divides the tick count in LastUpdate by 10,000 to get the number of milliseconds since midnight on January 1, 0001. It returns zero if the snapshot is missing or the update time is unset.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Formula.ru" xml:space="preserve">
+    <value>Индикатор делит число тиков в LastUpdate на 10 000 и получает число миллисекунд с полуночи 1 января 0001 года. Если снимка нет или время обновления не задано, результат равен нулю.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Meaning" xml:space="preserve">
+    <value>If the update time in the snapshot changes, the indicator displays the new time on every bar, including closed bars, when you recalculate. It also uses the current snapshot during backtesting and optimization.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Meaning.en" xml:space="preserve">
+    <value>If the update time in the snapshot changes, the indicator displays the new time on every bar, including closed bars, when you recalculate. It also uses the current snapshot during backtesting and optimization.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Meaning.ru" xml:space="preserve">
+    <value>Если время обновления в снимке изменилось, при пересчёте индикатор покажет новое время на всех свечах, включая закрытые. При тестировании и оптимизации он тоже использует текущий снимок.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line in a separate pane so that time and price each have their own scale.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line in a separate pane so that time and price each have their own scale.</value>
+  </data>
+  <data name="FinInfoRtLastUpdate.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель графика, чтобы у времени и цены были разные шкалы.</value>
+  </data>
 </root>
