@@ -33153,4 +33153,76 @@
   <data name="FinInfoReaderBid.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderBidVolume.Name" xml:space="preserve">
+    <value>Archived Best Bid Size</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Name.en" xml:space="preserve">
+    <value>Archived Best Bid Size</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Name.ru" xml:space="preserve">
+    <value>Объём по лучшей цене покупки из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Description" xml:space="preserve">
+    <value>The indicator shows the total size of buy orders at the highest bid price in a FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Description.en" xml:space="preserve">
+    <value>The indicator shows the total size of buy orders at the highest bid price in a FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает суммарный объём заявок по самой высокой цене покупки на момент снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator reads the best bid size from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator reads the best bid size from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике индикатор берёт объём по лучшей цене покупки из последнего снимка до конца интервала. Для тикового бара он выбирает последний снимок, время которого совпадает со временем тика или предшествует ему.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Meaning" xml:space="preserve">
+    <value>The indicator shows zero before the first snapshot. It also shows zero if the order book was unavailable or contained no buy orders when the snapshot was recorded, even if the bid price was known. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Meaning.en" xml:space="preserve">
+    <value>The indicator shows zero before the first snapshot. It also shows zero if the order book was unavailable or contained no buy orders when the snapshot was recorded, even if the bid price was known. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Meaning.ru" xml:space="preserve">
+    <value>До первого снимка индикатор показывает ноль. Если при записи снимка стакан недоступен или в нём нет заявок на покупку, результат тоже равен нулю, даже если известна цена покупки. Между снимками линия сохраняет последнее значение.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию индикатора на отдельную панель. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderBidVolume.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
