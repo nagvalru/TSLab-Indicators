@@ -36123,4 +36123,49 @@
   <data name="FinInfoRtChange.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите изменение цены на отдельную панель под свечами.</value>
   </data>
+  <data name="FinInfoRtChangePercent.Name" xml:space="preserve">
+    <value>Current Percentage Price Change</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Name.en" xml:space="preserve">
+    <value>Current Percentage Price Change</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Name.ru" xml:space="preserve">
+    <value>Изменение цены в процентах по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Description" xml:space="preserve">
+    <value>The indicator shows the percentage change in the instrument’s price. Every bar shows the same value from the current FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Description.en" xml:space="preserve">
+    <value>The indicator shows the percentage change in the instrument’s price. Every bar shows the same value from the current FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, на сколько процентов выросла или снизилась цена инструмента. На всех свечах вы видите одно значение из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Formula" xml:space="preserve">
+    <value>The indicator keeps the sign of ChangePercent and does not multiply the value by 100. It returns zero if the snapshot or the field is missing.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Formula.en" xml:space="preserve">
+    <value>The indicator keeps the sign of ChangePercent and does not multiply the value by 100. It returns zero if the snapshot or the field is missing.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Formula.ru" xml:space="preserve">
+    <value>Индикатор выводит значение поля ChangePercent с исходным знаком и не умножает его на 100. Если снимка или поля нет, индикатор показывает ноль.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Meaning" xml:space="preserve">
+    <value>Recalculation replaces the previous value on every bar, including closed bars. Ask your data provider which price it uses as the reference.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Meaning.en" xml:space="preserve">
+    <value>Recalculation replaces the previous value on every bar, including closed bars. Ask your data provider which price it uses as the reference.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Meaning.ru" xml:space="preserve">
+    <value>При пересчёте новое значение заменяет прежнее на всех свечах, включая закрытые. Уточните у поставщика, с какой ценой он сравнивает текущую цену.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the percentage change in a separate pane below the price chart.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the percentage change in a separate pane below the price chart.</value>
+  </data>
+  <data name="FinInfoRtChangePercent.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите изменение цены в процентах на отдельную панель под свечами.</value>
+  </data>
 </root>
