@@ -36708,4 +36708,49 @@
   <data name="FinInfoRtPrice2PrevAvg.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Линия горизонтальная, поскольку индикатор берёт одно значение для всех свечей.</value>
   </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Name" xml:space="preserve">
+    <value>Current Trading Status</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Name.en" xml:space="preserve">
+    <value>Current Trading Status</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Name.ru" xml:space="preserve">
+    <value>Статус торгов по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Description" xml:space="preserve">
+    <value>The indicator shows whether trading in the instrument is enabled. It uses the provider’s latest status for every bar.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Description.en" xml:space="preserve">
+    <value>The indicator shows whether trading in the instrument is enabled. It uses the provider’s latest status for every bar.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, разрешены ли торги по инструменту. Для всех свечей он берёт один и тот же статус из последних данных поставщика.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads IsTradingEnabled from the current FinInfo snapshot once per calculation. If the snapshot is missing, it returns false.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads IsTradingEnabled from the current FinInfo snapshot once per calculation. If the snapshot is missing, it returns false.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть свечи, индикатор один раз за расчёт читает поле IsTradingEnabled из текущего снимка FinInfo. Если снимка нет, он возвращает false.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Meaning" xml:space="preserve">
+    <value>The indicator returns true if the provider reports that trading is enabled. It returns false if trading is disabled or the status is unavailable. Recalculation can change the status on closed bars too.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Meaning.en" xml:space="preserve">
+    <value>The indicator returns true if the provider reports that trading is enabled. It returns false if trading is disabled or the status is unavailable. Recalculation can change the status on closed bars too.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Meaning.ru" xml:space="preserve">
+    <value>Если поставщик сообщает, что торги разрешены, индикатор возвращает true. Если торги запрещены или данных о статусе нет, он возвращает false. При пересчёте статус может измениться и на закрытых свечах.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Plot" xml:space="preserve">
+    <value>Connect the instrument to the input. In a separate pane below the price chart, the line is at 1 for true and 0 for false.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the input. In a separate pane below the price chart, the line is at 1 for true and 0 for false.</value>
+  </data>
+  <data name="FinInfoRtReaderIsTradingEnabled.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. На отдельной панели под свечами линия проходит на уровне 1 при true и на уровне 0 при false.</value>
+  </data>
 </root>
