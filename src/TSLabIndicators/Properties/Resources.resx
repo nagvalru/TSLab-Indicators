@@ -35655,4 +35655,76 @@
   <data name="FinInfoReaderSumVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderTheoreticPrice.Name" xml:space="preserve">
+    <value>Archived Theoretical Option Price</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Name.en" xml:space="preserve">
+    <value>Archived Theoretical Option Price</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Name.ru" xml:space="preserve">
+    <value>Теоретическая цена опциона из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Description" xml:space="preserve">
+    <value>The indicator shows the theoretical option price reported by the data provider. For each bar, it reads TheoreticalPrice from the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the theoretical option price reported by the data provider. For each bar, it reads TheoreticalPrice from the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает теоретическую цену опциона, которую передал поставщик данных. Для каждой свечи он читает поле TheoreticalPrice из архива FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Formula" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Formula.en" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Formula.ru" xml:space="preserve">
+    <value>Индикатор отбирает снимки FinInfo по времени обновления данных у поставщика (LastUpdate). Для свечи на временном графике он выбирает последнее обновление строго до конца интервала, для тикового бара — до тика или в момент тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Meaning" xml:space="preserve">
+    <value>The theoretical price is an estimate of the option’s value. It may differ from the last trade price. The indicator does not calculate the price from a model. If the provider omits TheoreticalPrice, the block stores zero in that field. The indicator also returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Meaning.en" xml:space="preserve">
+    <value>The theoretical price is an estimate of the option’s value. It may differ from the last trade price. The indicator does not calculate the price from a model. If the provider omits TheoreticalPrice, the block stores zero in that field. The indicator also returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Meaning.ru" xml:space="preserve">
+    <value>Теоретическая цена — это расчётная стоимость опциона. Она может отличаться от цены последней сделки. Блок не рассчитывает её по модели. Если поставщик не передал теоретическую цену, блок записывает ноль в поле TheoreticalPrice. До первого снимка и при отсутствии файла индикатор тоже возвращает ноль.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Plot" xml:space="preserve">
+    <value>Connect the option’s data source to the block’s input and plot the line in a separate chart pane. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Plot.en" xml:space="preserve">
+    <value>Connect the option’s data source to the block’s input and plot the line in a separate chart pane. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите ко входу блока источник данных об опционе и выведите линию на отдельную панель графика. Если доступны текущие данные FinInfo, блок может сохранить снимок перед чтением архива.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the instrument’s symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the instrument’s symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderTheoreticPrice.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
