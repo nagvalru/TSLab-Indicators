@@ -33,7 +33,7 @@ public sealed class FinInfoReaderBuyCount : IBar2DoubleHandler
     public IList<double> Execute(ISecurity source)
     {
         ArgumentNullException.ThrowIfNull(source);
-        return FidArchive.ReadCounts(source, DataPath, FidArchive.BuyCountOffset);
+        return FidArchive.ReadValues(source, DataPath, FidArchive.BuyCountOffset);
     }
 }
 
@@ -71,7 +71,7 @@ internal static partial class FidArchive
         return Math.Max(0, lo - 1);
     }
 
-    internal static double[] ReadCounts(ISecurity source, string folder, int offset)
+    internal static double[] ReadValues(ISecurity source, string folder, int offset)
     {
         var bars = source.Bars;
         int n = bars.Count;

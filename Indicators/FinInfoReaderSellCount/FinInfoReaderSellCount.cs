@@ -31,6 +31,6 @@ public sealed class FinInfoReaderSellCount : IBar2DoubleHandler
     public IList<double> Execute(ISecurity source)
     {
         ArgumentNullException.ThrowIfNull(source);
-        return FidArchive.ReadCounts(source, DataPath, FidArchive.SellCountOffset);
+        return FidArchive.ReadValues(source, DataPath, FidArchive.SellCountOffset);
     }
 }
