@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.357.0.0</FileVersion>
-    <Version>1.357.0</Version>
+    <FileVersion>1.358.0.0</FileVersion>
+    <Version>1.358.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -118,6 +118,7 @@
     <Compile Include="..\..\Indicators\FinInfoReaderDeltaCountMoment\FinInfoReaderDeltaCountMoment.cs" />
     <Compile Include="..\..\Indicators\FinInfoReaderDeltaSqty\FinInfoReaderDeltaSqty.cs" />
     <Compile Include="..\..\Indicators\FinInfoReaderDeltaSqtyMoment\FinInfoReaderDeltaSqtyMoment.cs" />
+    <Compile Include="..\..\Indicators\FinInfoReaderDeltaVolume\FinInfoReaderDeltaVolume.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

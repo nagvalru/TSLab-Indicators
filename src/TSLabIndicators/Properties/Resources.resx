@@ -33927,4 +33927,76 @@
   <data name="FinInfoReaderDeltaSqtyMoment.Period.Effect.ru" xml:space="preserve">
     <value>При периоде 1 блок вычитает из текущей дельты дельту предыдущего бара. При периоде 2 он вычитает дельту, которая была два бара назад.</value>
   </data>
+  <data name="FinInfoReaderDeltaVolume.Name" xml:space="preserve">
+    <value>Archived Order Book Volume Delta</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Name.en" xml:space="preserve">
+    <value>Archived Order Book Volume Delta</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Name.ru" xml:space="preserve">
+    <value>Дельта объёма в стакане из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Description" xml:space="preserve">
+    <value>The indicator compares sell and buy order volumes across all order book levels available when the FinInfo snapshot was recorded.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Description.en" xml:space="preserve">
+    <value>The indicator compares sell and buy order volumes across all order book levels available when the FinInfo snapshot was recorded.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Description.ru" xml:space="preserve">
+    <value>Индикатор сравнивает объёмы заявок на продажу и покупку по всем уровням стакана, доступным при записи снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Formula" xml:space="preserve">
+    <value>The indicator subtracts total bid volume (AllBidVolume) from total ask volume (AllAskVolume) in the same snapshot. For a time-based bar, it uses the last snapshot strictly before the bar ends. For a tick bar, it uses the last snapshot at or before the tick time.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts total bid volume (AllBidVolume) from total ask volume (AllAskVolume) in the same snapshot. For a time-based bar, it uses the last snapshot strictly before the bar ends. For a tick bar, it uses the last snapshot at or before the tick time.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Formula.ru" xml:space="preserve">
+    <value>Из суммарного объёма заявок на продажу (AllAskVolume) индикатор вычитает суммарный объём заявок на покупку (AllBidVolume). Оба значения берёт из одного снимка. Для свечи на временном графике это последний снимок строго до конца интервала, для тикового бара — последний снимок на момент тика включительно.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Meaning" xml:space="preserve">
+    <value>The delta is positive when ask volume is higher and negative when bid volume is higher. If data for one side of the book is unavailable when the snapshot is recorded, the archive stores zero for that side. The indicator returns zero before the first snapshot or if the file is missing when the block tries to read it.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Meaning.en" xml:space="preserve">
+    <value>The delta is positive when ask volume is higher and negative when bid volume is higher. If data for one side of the book is unavailable when the snapshot is recorded, the archive stores zero for that side. The indicator returns zero before the first snapshot or if the file is missing when the block tries to read it.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Meaning.ru" xml:space="preserve">
+    <value>Если объём заявок на продажу больше, дельта положительна. Если больше объём заявок на покупку, дельта отрицательна. Если при записи снимка нет данных по одной стороне стакана, в архиве для неё сохраняется ноль. Индикатор возвращает ноль до первого снимка или если к моменту чтения файла нет.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderDeltaVolume.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
