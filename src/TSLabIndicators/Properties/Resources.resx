@@ -33657,4 +33657,103 @@
   <data name="FinInfoReaderDeltaCount.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderDeltaCountMoment.Name" xml:space="preserve">
+    <value>Change in Archived Order Count Delta</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Name.en" xml:space="preserve">
+    <value>Change in Archived Order Count Delta</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Name.ru" xml:space="preserve">
+    <value>Изменение дельты заявок из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Description" xml:space="preserve">
+    <value>Order count delta is the number of buy orders minus the number of sell orders. The indicator shows how much this delta has changed over a specified number of bars.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Description.en" xml:space="preserve">
+    <value>Order count delta is the number of buy orders minus the number of sell orders. The indicator shows how much this delta has changed over a specified number of bars.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Description.ru" xml:space="preserve">
+    <value>Дельта заявок — это число заявок на покупку за вычетом числа заявок на продажу. Индикатор показывает, насколько изменилась дельта за заданное число баров.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Formula" xml:space="preserve">
+    <value>The block looks back the specified number of bars and subtracts that bar’s delta from the current delta. Until enough bars are available, it subtracts the first bar’s delta.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Formula.en" xml:space="preserve">
+    <value>The block looks back the specified number of bars and subtracts that bar’s delta from the current delta. Until enough bars are available, it subtracts the first bar’s delta.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Formula.ru" xml:space="preserve">
+    <value>Блок отсчитывает от текущего бара назад заданное число баров и вычитает дельту найденного бара из текущей дельты. Пока баров недостаточно, он вычитает дельту первого бара.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Meaning" xml:space="preserve">
+    <value>A positive value means the delta increased. The delta itself can still be negative. The block treats the delta as zero before the first FinInfo snapshot or when the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Meaning.en" xml:space="preserve">
+    <value>A positive value means the delta increased. The delta itself can still be negative. The block treats the delta as zero before the first FinInfo snapshot or when the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает, что дельта выросла. Сама дельта при этом может оставаться отрицательной. До первого снимка FinInfo и при отсутствии файла блок принимает дельту за ноль.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Description" xml:space="preserve">
+    <value>The number of bars between the two delta values.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Description.en" xml:space="preserve">
+    <value>The number of bars between the two delta values.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Description.ru" xml:space="preserve">
+    <value>Число баров между сравниваемыми значениями дельты.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Effect" xml:space="preserve">
+    <value>With a period of 1, the block subtracts the previous bar’s delta from the current delta. With a period of 2, it subtracts the delta from two bars ago.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the block subtracts the previous bar’s delta from the current delta. With a period of 2, it subtracts the delta from two bars ago.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCountMoment.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок вычитает из текущей дельты дельту предыдущего бара. При периоде 2 он вычитает дельту, которая была два бара назад.</value>
+  </data>
 </root>
