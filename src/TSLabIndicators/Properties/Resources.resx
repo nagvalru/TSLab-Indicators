@@ -36843,4 +36843,49 @@
   <data name="FinInfoRtSumVolume.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Линия горизонтальная, потому что на всех свечах показана одна и та же сумма.</value>
   </data>
+  <data name="EhlersAdaptiveCyberCycle.Name" xml:space="preserve">
+    <value>Ehlers Adaptive Cyber Cycle</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Name.en" xml:space="preserve">
+    <value>Ehlers Adaptive Cyber Cycle</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Name.ru" xml:space="preserve">
+    <value>Адаптивный киберцикл Элерса</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Description" xml:space="preserve">
+    <value>The indicator extracts cyclical movements from the input series. On each bar it estimates the length of the dominant cycle and adjusts the filter accordingly.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Description.en" xml:space="preserve">
+    <value>The indicator extracts cyclical movements from the input series. On each bar it estimates the length of the dominant cycle and adjusts the filter accordingly.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Description.ru" xml:space="preserve">
+    <value>Индикатор выделяет циклические колебания входного ряда. На каждом баре он оценивает длину преобладающего цикла и подстраивает под неё фильтр.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Formula" xml:space="preserve">
+    <value>For the first seven bars, the indicator divides the difference between two consecutive changes in the input by four. From the eighth bar on, it filters the smoothed series. The filter coefficient depends on the estimated cycle length.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Formula.en" xml:space="preserve">
+    <value>For the first seven bars, the indicator divides the difference between two consecutive changes in the input by four. From the eighth bar on, it filters the smoothed series. The filter coefficient depends on the estimated cycle length.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Formula.ru" xml:space="preserve">
+    <value>На первых семи барах индикатор делит на четыре разность двух последовательных изменений входного ряда. С восьмого бара он фильтрует сглаженный ряд. Коэффициент фильтра зависит от оценки длины цикла.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Meaning" xml:space="preserve">
+    <value>The line shows the cyclical component in the same units as the input. Changing the start of the data series can affect both the estimated cycle length and the output.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Meaning.en" xml:space="preserve">
+    <value>The line shows the cyclical component in the same units as the input. Changing the start of the data series can affect both the estimated cycle length and the output.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Meaning.ru" xml:space="preserve">
+    <value>Линия показывает циклическую составляющую в тех же единицах, что и входной ряд. Если изменить начало истории, оценка длины цикла и показания индикатора могут измениться.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersAdaptiveCyberCycle.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Выведите линию на отдельную панель под свечами.</value>
+  </data>
 </root>
