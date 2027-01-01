@@ -32100,4 +32100,76 @@
   <data name="ExportTrades.FilePath.Effect.ru" xml:space="preserve">
     <value>Используйте отдельный файл для каждого скрипта. Блок создаёт недостающие папки. Если заголовки столбцов в существующем файле совпадают с заголовками выгрузки, блок заменяет файл целиком. Если они различаются, блок сообщает об ошибке и оставляет файл без изменений.</value>
   </data>
+  <data name="Messanger.Name" xml:space="preserve">
+    <value>Last Closed Bar Message</value>
+  </data>
+  <data name="Messanger.Name.en" xml:space="preserve">
+    <value>Last Closed Bar Message</value>
+  </data>
+  <data name="Messanger.Name.ru" xml:space="preserve">
+    <value>Сообщение на последнем закрытом баре</value>
+  </data>
+  <data name="Messanger.Description" xml:space="preserve">
+    <value>The block writes a message to the TSLab log if the condition is true on the last closed bar. It passes the input signal through unchanged on every bar.</value>
+  </data>
+  <data name="Messanger.Description.en" xml:space="preserve">
+    <value>The block writes a message to the TSLab log if the condition is true on the last closed bar. It passes the input signal through unchanged on every bar.</value>
+  </data>
+  <data name="Messanger.Description.ru" xml:space="preserve">
+    <value>Если условие выполнено на последнем закрытом баре, блок записывает сообщение в журнал TSLab. На каждом баре он передаёт входной сигнал на выход без изменений.</value>
+  </data>
+  <data name="Messanger.Formula" xml:space="preserve">
+    <value>If the last bar has closed, the block checks the signal on that bar. If the last bar is still forming, the block checks the preceding bar. The block writes nothing until a bar closes.</value>
+  </data>
+  <data name="Messanger.Formula.en" xml:space="preserve">
+    <value>If the last bar has closed, the block checks the signal on that bar. If the last bar is still forming, the block checks the preceding bar. The block writes nothing until a bar closes.</value>
+  </data>
+  <data name="Messanger.Formula.ru" xml:space="preserve">
+    <value>Если последняя свеча закрылась, блок проверяет сигнал на ней. Если она ещё формируется, блок проверяет сигнал на предыдущей свече. Пока нет закрытых свечей, блок ничего не записывает.</value>
+  </data>
+  <data name="Messanger.Meaning" xml:space="preserve">
+    <value>Recalculating the same bar can add another entry to the TSLab log.</value>
+  </data>
+  <data name="Messanger.Meaning.en" xml:space="preserve">
+    <value>Recalculating the same bar can add another entry to the TSLab log.</value>
+  </data>
+  <data name="Messanger.Meaning.ru" xml:space="preserve">
+    <value>При повторном расчёте того же бара сообщение может появиться в журнале TSLab ещё раз.</value>
+  </data>
+  <data name="Messanger.Plot" xml:space="preserve">
+    <value>The output shows whether the condition is true on each bar. It does not indicate whether the block logged a message.</value>
+  </data>
+  <data name="Messanger.Plot.en" xml:space="preserve">
+    <value>The output shows whether the condition is true on each bar. It does not indicate whether the block logged a message.</value>
+  </data>
+  <data name="Messanger.Plot.ru" xml:space="preserve">
+    <value>На выходе вы получаете значение условия на каждом баре. По этому значению нельзя определить, есть ли запись в журнале.</value>
+  </data>
+  <data name="Messanger.Message.Name" xml:space="preserve">
+    <value>Message text</value>
+  </data>
+  <data name="Messanger.Message.Name.en" xml:space="preserve">
+    <value>Message text</value>
+  </data>
+  <data name="Messanger.Message.Name.ru" xml:space="preserve">
+    <value>Текст сообщения</value>
+  </data>
+  <data name="Messanger.Message.Description" xml:space="preserve">
+    <value>The text the block writes to the TSLab log.</value>
+  </data>
+  <data name="Messanger.Message.Description.en" xml:space="preserve">
+    <value>The text the block writes to the TSLab log.</value>
+  </data>
+  <data name="Messanger.Message.Description.ru" xml:space="preserve">
+    <value>Текст, который блок записывает в журнал TSLab.</value>
+  </data>
+  <data name="Messanger.Message.Effect" xml:space="preserve">
+    <value>Changing the text leaves the condition and output signal unchanged.</value>
+  </data>
+  <data name="Messanger.Message.Effect.en" xml:space="preserve">
+    <value>Changing the text leaves the condition and output signal unchanged.</value>
+  </data>
+  <data name="Messanger.Message.Effect.ru" xml:space="preserve">
+    <value>При изменении текста условие и выходной сигнал остаются прежними.</value>
+  </data>
 </root>
