@@ -36033,4 +36033,49 @@
   <data name="FinInfoRtAvgPrice.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите среднюю цену на шкалу свечей и отключите для линии автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
   </data>
+  <data name="FinInfoRtAvgSell.Name" xml:space="preserve">
+    <value>Current Average Sell Order Size</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Name.en" xml:space="preserve">
+    <value>Current Average Sell Order Size</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Name.ru" xml:space="preserve">
+    <value>Средний объём заявки на продажу по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Description" xml:space="preserve">
+    <value>The indicator shows the average number of units per resting sell order. It uses the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Description.en" xml:space="preserve">
+    <value>The indicator shows the average number of units per resting sell order. It uses the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько единиц инструмента в среднем приходится на одну заявку на продажу в очереди. Для всех свечей он использует текущие данные FinInfo.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Formula" xml:space="preserve">
+    <value>The indicator divides the total quantity offered for sale in the order book (SellSqty) by the number of sell orders (SellCount). It returns zero if the snapshot or either field is missing or if the order count is zero.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Formula.en" xml:space="preserve">
+    <value>The indicator divides the total quantity offered for sale in the order book (SellSqty) by the number of sell orders (SellCount). It returns zero if the snapshot or either field is missing or if the order count is zero.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Formula.ru" xml:space="preserve">
+    <value>Индикатор делит суммарный объём заявок на продажу в очереди (SellSqty) на число этих заявок (SellCount). Если снимка или одного из полей нет либо число заявок равно нулю, результат равен нулю.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Meaning" xml:space="preserve">
+    <value>Each recalculation replaces the previous average on all bars, including closed bars. The line cannot tell you what the average order size was in the past.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Meaning.en" xml:space="preserve">
+    <value>Each recalculation replaces the previous average on all bars, including closed bars. The line cannot tell you what the average order size was in the past.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Meaning.ru" xml:space="preserve">
+    <value>При каждом пересчёте индикатор выводит текущее значение на всех свечах, в том числе закрытых. По этой линии нельзя узнать, каким был средний объём заявки в прошлом.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the result in a separate pane below the price chart to see a horizontal line.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the result in a separate pane below the price chart to see a horizontal line.</value>
+  </data>
+  <data name="FinInfoRtAvgSell.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите результат на отдельную панель под графиком цены. Вы увидите горизонтальную линию.</value>
+  </data>
 </root>
