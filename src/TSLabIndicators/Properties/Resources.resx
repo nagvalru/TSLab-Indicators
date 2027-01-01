@@ -36438,4 +36438,49 @@
   <data name="FinInfoRtLastUpdate.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель графика, чтобы у времени и цены были разные шкалы.</value>
   </data>
+  <data name="FinInfoRtMaxDeal.Name" xml:space="preserve">
+    <value>Current Highest Trade Price</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Name.en" xml:space="preserve">
+    <value>Current Highest Trade Price</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Name.ru" xml:space="preserve">
+    <value>Максимальная цена сделки по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Description" xml:space="preserve">
+    <value>The indicator shows the highest trade price of the session. It uses the same price from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Description.en" xml:space="preserve">
+    <value>The indicator shows the highest trade price of the session. It uses the same price from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает максимальную цену сделки за сессию. Для всех свечей он берёт одну и ту же цену из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Formula" xml:space="preserve">
+    <value>The indicator reads MaxDeal once per calculation. It returns zero if the snapshot is missing or the provider has not supplied the session high.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Formula.en" xml:space="preserve">
+    <value>The indicator reads MaxDeal once per calculation. It returns zero if the snapshot is missing or the provider has not supplied the session high.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Formula.ru" xml:space="preserve">
+    <value>Индикатор читает поле MaxDeal один раз за расчёт. Если снимка нет или поставщик не передал максимальную цену сделки, индикатор показывает ноль.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Meaning" xml:space="preserve">
+    <value>If the session high changes, recalculation updates the value on closed bars as well. The line cannot tell you what the session high was when each bar closed.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Meaning.en" xml:space="preserve">
+    <value>If the session high changes, recalculation updates the value on closed bars as well. The line cannot tell you what the session high was when each bar closed.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Meaning.ru" xml:space="preserve">
+    <value>Если максимум сессии изменился, при пересчёте новое значение появится и на закрытых свечах. По этой линии нельзя узнать, каким был максимум в момент закрытия каждой свечи.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtMaxDeal.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
+  </data>
 </root>
