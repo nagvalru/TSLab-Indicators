@@ -33585,4 +33585,76 @@
   <data name="FinInfoReaderClosePrice.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderDeltaCount.Name" xml:space="preserve">
+    <value>Archived Order Count Delta</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Name.en" xml:space="preserve">
+    <value>Archived Order Count Delta</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Name.ru" xml:space="preserve">
+    <value>Дельта заявок из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Description" xml:space="preserve">
+    <value>The indicator subtracts the number of sell orders from the number of buy orders in the same archived FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Description.en" xml:space="preserve">
+    <value>The indicator subtracts the number of sell orders from the number of buy orders in the same archived FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Description.ru" xml:space="preserve">
+    <value>Индикатор берёт из одного снимка архива FinInfo число заявок на покупку и вычитает из него число заявок на продажу.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last snapshot strictly before the end of the interval. For a tick bar, it uses the last snapshot at or before the tick time. If several snapshots share a timestamp, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last snapshot strictly before the end of the interval. For a tick bar, it uses the last snapshot at or before the tick time. If several snapshots share a timestamp, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике индикатор выбирает снимок с последним обновлением строго до конца интервала. Для тикового бара он выбирает снимок с последним обновлением до тика или в момент самого тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Meaning" xml:space="preserve">
+    <value>The block subtracts the sell order count (SellCount) from the buy order count (BuyCount). If the provider omits either count, the archive stores zero for that field. The indicator returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Meaning.en" xml:space="preserve">
+    <value>The block subtracts the sell order count (SellCount) from the buy order count (BuyCount). If the provider omits either count, the archive stores zero for that field. The indicator returns zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Meaning.ru" xml:space="preserve">
+    <value>Из числа заявок на покупку (BuyCount) блок вычитает число заявок на продажу (SellCount). Если поставщик не передал одно из значений, в архиве на его месте будет ноль. До первого снимка и при отсутствии файла индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderDeltaCount.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>

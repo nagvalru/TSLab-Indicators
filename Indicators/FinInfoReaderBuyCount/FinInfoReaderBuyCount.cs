@@ -72,7 +72,7 @@ internal static partial class FidArchive
     }
 
     internal static double[] ReadValues(ISecurity source, string folder, int offset, int? addOffset = null,
-        int? divisorOffset = null)
+        int? divisorOffset = null, int? subtractOffset = null)
     {
         var bars = source.Bars;
         int n = bars.Count;
@@ -123,6 +123,8 @@ internal static partial class FidArchive
                     // Accumulate in double so a small order is not lost to Single rounding.
                     if (addOffset is int other)
                         value += BinaryPrimitives.ReadSingleLittleEndian(record[other..]);
+                    if (subtractOffset is int subtrahend)
+                        value -= BinaryPrimitives.ReadSingleLittleEndian(record[subtrahend..]);
                     if (divisorOffset is int divisor)
                     {
                         // Select both fields from this record and divide after widening to double.
