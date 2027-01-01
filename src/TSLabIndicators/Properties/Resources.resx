@@ -32361,4 +32361,49 @@
   <data name="WholeContractProfit.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока и выведите результат на отдельный график.</value>
   </data>
+  <data name="WholeDayContractProfit.Name" xml:space="preserve">
+    <value>Daily Profit per Contract</value>
+  </data>
+  <data name="WholeDayContractProfit.Name.en" xml:space="preserve">
+    <value>Daily Profit per Contract</value>
+  </data>
+  <data name="WholeDayContractProfit.Name.ru" xml:space="preserve">
+    <value>Прибыль за день на контракт</value>
+  </data>
+  <data name="WholeDayContractProfit.Description" xml:space="preserve">
+    <value>The indicator adds up the profit or loss per contract across all positions in an instrument and shows how much that total has changed during the calendar day.</value>
+  </data>
+  <data name="WholeDayContractProfit.Description.en" xml:space="preserve">
+    <value>The indicator adds up the profit or loss per contract across all positions in an instrument and shows how much that total has changed during the calendar day.</value>
+  </data>
+  <data name="WholeDayContractProfit.Description.ru" xml:space="preserve">
+    <value>Индикатор рассчитывает прибыль или убыток на один контракт по каждой позиции инструмента и показывает, как изменилась сумма этих результатов за календарный день.</value>
+  </data>
+  <data name="WholeDayContractProfit.Formula" xml:space="preserve">
+    <value>The indicator subtracts the total on the last bar before the start of the day from the current total. On the first day of loaded history, it uses the first bar as the reference.</value>
+  </data>
+  <data name="WholeDayContractProfit.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts the total on the last bar before the start of the day from the current total. On the first day of loaded history, it uses the first bar as the reference.</value>
+  </data>
+  <data name="WholeDayContractProfit.Formula.ru" xml:space="preserve">
+    <value>Индикатор вычитает из текущей суммы её значение на последнем баре до начала текущего дня. В первый день загруженной истории отсчёт идёт от первого бара.</value>
+  </data>
+  <data name="WholeDayContractProfit.Meaning" xml:space="preserve">
+    <value>If you hold a position overnight, the first bar of the new day already reflects any change since the previous day’s last bar. The result can therefore be nonzero.</value>
+  </data>
+  <data name="WholeDayContractProfit.Meaning.en" xml:space="preserve">
+    <value>If you hold a position overnight, the first bar of the new day already reflects any change since the previous day’s last bar. The result can therefore be nonzero.</value>
+  </data>
+  <data name="WholeDayContractProfit.Meaning.ru" xml:space="preserve">
+    <value>Если вы оставили позицию открытой на ночь, на первом баре нового дня индикатор уже учитывает изменение результата с последнего бара предыдущего дня. Поэтому показание может отличаться от нуля.</value>
+  </data>
+  <data name="WholeDayContractProfit.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the result in a separate pane.</value>
+  </data>
+  <data name="WholeDayContractProfit.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the result in a separate pane.</value>
+  </data>
+  <data name="WholeDayContractProfit.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите результат на отдельный график.</value>
+  </data>
 </root>
