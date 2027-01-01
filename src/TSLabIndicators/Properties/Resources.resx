@@ -35988,4 +35988,49 @@
   <data name="FinInfoRtAvgBuy.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока и выведите результат на отдельную панель под графиком цены. Вы увидите горизонтальную линию.</value>
   </data>
+  <data name="FinInfoRtAvgPrice.Name" xml:space="preserve">
+    <value>Current Average Price</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Name.en" xml:space="preserve">
+    <value>Current Average Price</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Name.ru" xml:space="preserve">
+    <value>Средняя цена по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Description" xml:space="preserve">
+    <value>The indicator shows the average price of the instrument for the trading session. It displays the value from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the average price of the instrument for the trading session. It displays the value from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает среднюю цену инструмента за торговую сессию. Он берёт её из текущего снимка FinInfo и выводит на всех свечах.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Formula" xml:space="preserve">
+    <value>The indicator reads AvgPrice from the current FinInfo snapshot. It returns zero if the snapshot is missing or the provider has not supplied the average price.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Formula.en" xml:space="preserve">
+    <value>The indicator reads AvgPrice from the current FinInfo snapshot. It returns zero if the snapshot is missing or the provider has not supplied the average price.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Formula.ru" xml:space="preserve">
+    <value>Индикатор читает поле AvgPrice из текущего снимка FinInfo. Если снимка нет или поставщик не передал среднюю цену, индикатор показывает ноль.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Meaning" xml:space="preserve">
+    <value>Recalculation updates the value on all bars, including closed bars. The line cannot show how the average price changed during the session.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Meaning.en" xml:space="preserve">
+    <value>Recalculation updates the value on all bars, including closed bars. The line cannot show how the average price changed during the session.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Meaning.ru" xml:space="preserve">
+    <value>При пересчёте индикатор обновляет значение на всех свечах, включая закрытые. По этой линии нельзя восстановить, как менялась средняя цена в течение сессии.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the average price on the same scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the average price on the same scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtAvgPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите среднюю цену на шкалу свечей и отключите для линии автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
+  </data>
 </root>
