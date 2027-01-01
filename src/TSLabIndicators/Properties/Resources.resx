@@ -36618,4 +36618,49 @@
   <data name="FinInfoRtOpenPrice.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
   </data>
+  <data name="FinInfoRtPrevPrice.Name" xml:space="preserve">
+    <value>Last Trade Price for the Previous Trading Day</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Name.en" xml:space="preserve">
+    <value>Last Trade Price for the Previous Trading Day</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Name.ru" xml:space="preserve">
+    <value>Цена последней сделки предыдущего дня по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Description" xml:space="preserve">
+    <value>The indicator shows the price of the last trade on the previous trading day. It uses the same price from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the price of the last trade on the previous trading day. It uses the same price from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает цену последней сделки предыдущего торгового дня. Для всех свечей он берёт одну и ту же цену из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads PrevPrice once per calculation. It returns zero if the snapshot is missing or the provider has not reported the price.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads PrevPrice once per calculation. It returns zero if the snapshot is missing or the provider has not reported the price.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть свечи, индикатор один раз за расчёт читает поле PrevPrice. Если снимка нет или поставщик не передал цену, индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Meaning" xml:space="preserve">
+    <value>The indicator uses the current snapshot regardless of the bar’s date. When the provider updates the price, recalculation applies the new value to closed bars too.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Meaning.en" xml:space="preserve">
+    <value>The indicator uses the current snapshot regardless of the bar’s date. When the provider updates the price, recalculation applies the new value to closed bars too.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Meaning.ru" xml:space="preserve">
+    <value>Индикатор берёт цену из текущего снимка независимо от даты свечи. Если поставщик обновит цену, после пересчёта вы увидите новое значение и на закрытых свечах.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line on the same price scale as the bars and turn off autoscaling for the line. This keeps a zero value from changing the chart scale when data is missing.</value>
+  </data>
+  <data name="FinInfoRtPrevPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
+  </data>
 </root>
