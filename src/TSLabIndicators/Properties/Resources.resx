@@ -32649,4 +32649,76 @@
   <data name="FinInfoReaderAllBidVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderAllDomVolume.Name" xml:space="preserve">
+    <value>Archived Total Order Book Volume</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Name.en" xml:space="preserve">
+    <value>Archived Total Order Book Volume</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Name.ru" xml:space="preserve">
+    <value>Суммарный объём заявок в стакане из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Description" xml:space="preserve">
+    <value>The indicator uses archived FinInfo snapshots to show how the combined size of buy and sell orders has changed across all available price levels.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Description.en" xml:space="preserve">
+    <value>The indicator uses archived FinInfo snapshots to show how the combined size of buy and sell orders has changed across all available price levels.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, как менялся общий объём заявок на покупку и продажу по всем доступным ценовым уровням стакана. Для расчёта он использует снимки FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Formula" xml:space="preserve">
+    <value>The block adds the total bid and ask sizes from a single snapshot. For a time bar, it uses the last snapshot before the interval ends. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Formula.en" xml:space="preserve">
+    <value>The block adds the total bid and ask sizes from a single snapshot. For a time bar, it uses the last snapshot before the interval ends. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Formula.ru" xml:space="preserve">
+    <value>Блок складывает объёмы заявок на покупку и продажу из одного снимка. Для свечи на временном графике он берёт последний снимок до конца интервала. Для тикового бара он берёт последний снимок с отметкой времени не позднее времени бара.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Meaning" xml:space="preserve">
+    <value>If the snapshot contains orders on only one side of the book, the indicator shows the volume on that side. It shows zero before the first snapshot and carries the last reading forward between snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Meaning.en" xml:space="preserve">
+    <value>If the snapshot contains orders on only one side of the book, the indicator shows the volume on that side. It shows zero before the first snapshot and carries the last reading forward between snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Meaning.ru" xml:space="preserve">
+    <value>Если в снимке есть заявки только с одной стороны стакана, индикатор показывает их объём. До первого снимка он показывает ноль, а между снимками сохраняет последнее значение.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат на отдельный график. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Select the folder where you record FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Select the folder where you record FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAllDomVolume.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
