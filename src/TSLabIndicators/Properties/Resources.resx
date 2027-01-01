@@ -33225,4 +33225,76 @@
   <data name="FinInfoReaderBidVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderBuyDeposit.Name" xml:space="preserve">
+    <value>Archived Buyer Margin</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Name.en" xml:space="preserve">
+    <value>Archived Buyer Margin</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Name.ru" xml:space="preserve">
+    <value>Гарантийное обеспечение покупателя из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Description" xml:space="preserve">
+    <value>The indicator reads a FinInfo snapshot to show the buyer’s margin requirement at the time of the market data update.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Description.en" xml:space="preserve">
+    <value>The indicator reads a FinInfo snapshot to show the buyer’s margin requirement at the time of the market data update.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, какое гарантийное обеспечение требовалось покупателю на момент обновления данных об инструменте. Значение он берёт из снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator reads BuyDeposit from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator reads BuyDeposit from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике индикатор берёт значение BuyDeposit из последнего снимка до конца интервала. Для тикового бара он выбирает последний снимок, у которого время обновления не позже времени бара.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Meaning" xml:space="preserve">
+    <value>Between snapshots, the line holds the last value. If the data provider omits the buyer’s margin requirement, the snapshot stores zero. The indicator also shows zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Meaning.en" xml:space="preserve">
+    <value>Between snapshots, the line holds the last value. If the data provider omits the buyer’s margin requirement, the snapshot stores zero. The indicator also shows zero before the first snapshot or if the file is missing.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Meaning.ru" xml:space="preserve">
+    <value>Между снимками линия сохраняет последнее значение. Если поставщик не передал гарантийное обеспечение покупателя, в снимке записан ноль. До первого снимка и при отсутствии файла индикатор тоже показывает ноль.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию индикатора на отдельную панель. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderBuyDeposit.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
