@@ -36663,4 +36663,49 @@
   <data name="FinInfoRtPrevPrice.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
   </data>
+  <data name="FinInfoRtPrice2PrevAvg.Name" xml:space="preserve">
+    <value>Current Last Trade Price Relative to the Previous Day’s Valuation</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Name.en" xml:space="preserve">
+    <value>Current Last Trade Price Relative to the Previous Day’s Valuation</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Name.ru" xml:space="preserve">
+    <value>Цена последней сделки относительно оценки предыдущего дня по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Description" xml:space="preserve">
+    <value>The indicator shows the last trade price relative to the previous day’s valuation. It displays the same value from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Description.en" xml:space="preserve">
+    <value>The indicator shows the last trade price relative to the previous day’s valuation. It displays the same value from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, как цена последней сделки соотносится с оценкой предыдущего дня. На всех свечах он выводит одно значение из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads Price2PrevAvg once per calculation. If the snapshot is missing or the field is unset, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads Price2PrevAvg once per calculation. If the snapshot is missing or the field is unset, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть свечи, индикатор один раз за расчёт читает поле Price2PrevAvg. Если снимка нет или поле не заполнено, индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Meaning" xml:space="preserve">
+    <value>Ask your data provider how it calculates this value and which units it uses. When the provider updates the value, recalculation applies the new reading to closed bars too.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Meaning.en" xml:space="preserve">
+    <value>Ask your data provider how it calculates this value and which units it uses. When the provider updates the value, recalculation applies the new reading to closed bars too.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Meaning.ru" xml:space="preserve">
+    <value>Способ расчёта и единицы измерения уточните у поставщика данных. Если поставщик изменит значение, после пересчёта вы увидите новое число и на закрытых свечах.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the bars. The line is horizontal because the indicator uses the same value for every bar.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the bars. The line is horizontal because the indicator uses the same value for every bar.</value>
+  </data>
+  <data name="FinInfoRtPrice2PrevAvg.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Линия горизонтальная, поскольку индикатор берёт одно значение для всех свечей.</value>
+  </data>
 </root>
