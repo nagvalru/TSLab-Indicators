@@ -45,9 +45,6 @@ internal static partial class FidArchive
         var utc = DateTime.FromBinary(ReadStamp(record[TradeTimeOffset..]));
         var local = TimeZoneInfo.ConvertTimeFromUtc(utc, Exchange);
         if (local.Year < 2000) return 0;
-
-        // Converting the full tick count to double first can shift the result by one ULP.
-        long seconds = Math.DivRem(local.Ticks, TimeSpan.TicksPerSecond, out long fraction);
-        return seconds + fraction / (double)TimeSpan.TicksPerSecond;
+        return SecondsFromTicks(local.Ticks);
     }
 }

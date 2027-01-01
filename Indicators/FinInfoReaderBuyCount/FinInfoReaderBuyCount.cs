@@ -55,6 +55,13 @@ internal static partial class FidArchive
         return binary;
     }
 
+    private static double SecondsFromTicks(long ticks)
+    {
+        // Converting the full tick count to double first can shift the result by one ULP.
+        long seconds = Math.DivRem(ticks, TimeSpan.TicksPerSecond, out long fraction);
+        return seconds + fraction / (double)TimeSpan.TicksPerSecond;
+    }
+
     // Seek once to the last snapshot available for the first bar, including ties.
     private static long StartIndex(FileStream file, long count, long limit)
     {
