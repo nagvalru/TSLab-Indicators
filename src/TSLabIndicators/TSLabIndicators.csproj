@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.325.0.0</FileVersion>
-    <Version>1.325.0</Version>
+    <FileVersion>1.326.0.0</FileVersion>
+    <Version>1.326.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -86,6 +86,7 @@
     <Compile Include="..\..\Indicators\TradesCount\TradesCount.cs" />
     <Compile Include="..\..\Indicators\TickVolumeDirection\TickVolumeDirection.cs" />
     <Compile Include="..\..\Indicators\MaxQueueQty\MaxQueueQty.cs" />
+    <Compile Include="..\..\Indicators\QDelta\QDelta.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

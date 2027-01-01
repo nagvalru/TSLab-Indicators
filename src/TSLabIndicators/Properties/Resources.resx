@@ -31515,4 +31515,49 @@
   <data name="MaxQueueQty.RowCount.Effect.ru" xml:space="preserve">
     <value>Если в стакане меньше строк, блок проверяет все доступные строки на этой стороне.</value>
   </data>
+  <data name="QDelta.Name" xml:space="preserve">
+    <value>Ask Minus Bid Volume in the Order Book</value>
+  </data>
+  <data name="QDelta.Name.en" xml:space="preserve">
+    <value>Ask Minus Bid Volume in the Order Book</value>
+  </data>
+  <data name="QDelta.Name.ru" xml:space="preserve">
+    <value>Разность объёмов заявок на продажу и покупку</value>
+  </data>
+  <data name="QDelta.Description" xml:space="preserve">
+    <value>The indicator subtracts total bid volume from total ask volume. Each time the script recalculates, the block assigns that difference to every bar.</value>
+  </data>
+  <data name="QDelta.Description.en" xml:space="preserve">
+    <value>The indicator subtracts total bid volume from total ask volume. Each time the script recalculates, the block assigns that difference to every bar.</value>
+  </data>
+  <data name="QDelta.Description.ru" xml:space="preserve">
+    <value>Индикатор вычитает суммарный объём заявок на покупку из суммарного объёма заявок на продажу. При каждом пересчёте блок записывает полученную разность на все бары.</value>
+  </data>
+  <data name="QDelta.Formula" xml:space="preserve">
+    <value>The block sums order volumes across all available levels on each side of the book. An empty side contributes zero.</value>
+  </data>
+  <data name="QDelta.Formula.en" xml:space="preserve">
+    <value>The block sums order volumes across all available levels on each side of the book. An empty side contributes zero.</value>
+  </data>
+  <data name="QDelta.Formula.ru" xml:space="preserve">
+    <value>Блок суммирует объёмы по всем доступным строкам каждой стороны стакана. Если на одной стороне нет заявок, её объём равен нулю.</value>
+  </data>
+  <data name="QDelta.Meaning" xml:space="preserve">
+    <value>A positive value means ask volume is greater. A negative value means bid volume is greater. Zero can mean equal volumes or missing data. You cannot use this line to backtest signals.</value>
+  </data>
+  <data name="QDelta.Meaning.en" xml:space="preserve">
+    <value>A positive value means ask volume is greater. A negative value means bid volume is greater. Zero can mean equal volumes or missing data. You cannot use this line to backtest signals.</value>
+  </data>
+  <data name="QDelta.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает, что объём заявок на продажу больше. Отрицательное означает, что больше объём заявок на покупку. Ноль возможен и при равных объёмах, и при отсутствии данных. По линии нельзя проверить сигналы на прошлых барах.</value>
+  </data>
+  <data name="QDelta.Plot" xml:space="preserve">
+    <value>In the example, the orange line below the price chart shows the volume difference from a single order book snapshot.</value>
+  </data>
+  <data name="QDelta.Plot.en" xml:space="preserve">
+    <value>In the example, the orange line below the price chart shows the volume difference from a single order book snapshot.</value>
+  </data>
+  <data name="QDelta.Plot.ru" xml:space="preserve">
+    <value>В примере оранжевая линия под графиком цены показывает разность объёмов по одному снимку стакана.</value>
+  </data>
 </root>
