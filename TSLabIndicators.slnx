@@ -127,6 +127,7 @@
     <Project Path="tests/FinInfoReaderVolatility.Tests/FinInfoReaderVolatility.Tests.csproj" />
     <Project Path="tests/FinInfoReaderVolumeOfHiAskVolume.Tests/FinInfoReaderVolumeOfHiAskVolume.Tests.csproj" />
     <Project Path="tests/FinInfoReaderVolumeOfHiBidVolume.Tests/FinInfoReaderVolumeOfHiBidVolume.Tests.csproj" />
+    <Project Path="tests/FinInfoRtAvgBuy.Tests/FinInfoRtAvgBuy.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />

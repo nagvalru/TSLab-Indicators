@@ -35943,4 +35943,49 @@
   <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoRtAvgBuy.Name" xml:space="preserve">
+    <value>Current Average Buy Order Size</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Name.en" xml:space="preserve">
+    <value>Current Average Buy Order Size</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Name.ru" xml:space="preserve">
+    <value>Средний объём заявки на покупку по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Description" xml:space="preserve">
+    <value>The indicator shows the average number of units per buy order. It uses the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Description.en" xml:space="preserve">
+    <value>The indicator shows the average number of units per buy order. It uses the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько единиц инструмента в среднем приходится на одну заявку на покупку. Для всех свечей он использует текущие данные FinInfo.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Formula" xml:space="preserve">
+    <value>The indicator divides the total quantity in buy orders (BuySqty) by the number of buy orders (BuyCount). It returns zero if the snapshot or either field is missing or if the order count is zero.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Formula.en" xml:space="preserve">
+    <value>The indicator divides the total quantity in buy orders (BuySqty) by the number of buy orders (BuyCount). It returns zero if the snapshot or either field is missing or if the order count is zero.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Formula.ru" xml:space="preserve">
+    <value>Индикатор делит суммарный объём заявок на покупку (BuySqty) на число этих заявок (BuyCount). Если снимка или одного из полей нет либо число заявок равно нулю, результат равен нулю.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Meaning" xml:space="preserve">
+    <value>Each recalculation replaces the previous average on all bars, including closed bars. The line cannot tell you what the average order size was in the past.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Meaning.en" xml:space="preserve">
+    <value>Each recalculation replaces the previous average on all bars, including closed bars. The line cannot tell you what the average order size was in the past.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Meaning.ru" xml:space="preserve">
+    <value>При каждом пересчёте индикатор выводит текущее значение на всех свечах, в том числе закрытых. По этой линии нельзя узнать, каким был средний объём заявки в прошлом.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the result in a separate pane below the price chart to see a horizontal line.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the result in a separate pane below the price chart to see a horizontal line.</value>
+  </data>
+  <data name="FinInfoRtAvgBuy.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите результат на отдельную панель под графиком цены. Вы увидите горизонтальную линию.</value>
+  </data>
 </root>
