@@ -32217,4 +32217,103 @@
   <data name="SaveToScriptResult.Plot.ru" xml:space="preserve">
     <value>Если подключить выход блока к графику, вы увидите входное значение на каждом баре.</value>
   </data>
+  <data name="AvgLinRegError.Name" xml:space="preserve">
+    <value>Mean Relative Error of Linear Regression</value>
+  </data>
+  <data name="AvgLinRegError.Name.en" xml:space="preserve">
+    <value>Mean Relative Error of Linear Regression</value>
+  </data>
+  <data name="AvgLinRegError.Name.ru" xml:space="preserve">
+    <value>Средняя относительная ошибка линейной регрессии</value>
+  </data>
+  <data name="AvgLinRegError.Description" xml:space="preserve">
+    <value>The block measures the average deviation of a series from its fitted line. A result of 0.01 means an average relative deviation of 1%.</value>
+  </data>
+  <data name="AvgLinRegError.Description.en" xml:space="preserve">
+    <value>The block measures the average deviation of a series from its fitted line. A result of 0.01 means an average relative deviation of 1%.</value>
+  </data>
+  <data name="AvgLinRegError.Description.ru" xml:space="preserve">
+    <value>Блок показывает, насколько в среднем значения ряда отклоняются от прямой линейной регрессии. Результат 0,01 означает среднее отклонение на 1 %.</value>
+  </data>
+  <data name="AvgLinRegError.Formula" xml:space="preserve">
+    <value>The block fits a least-squares line. For each nonzero observation it divides the absolute deviation from the line by the absolute value of the observation, then averages these ratios.</value>
+  </data>
+  <data name="AvgLinRegError.Formula.en" xml:space="preserve">
+    <value>The block fits a least-squares line. For each nonzero observation it divides the absolute deviation from the line by the absolute value of the observation, then averages these ratios.</value>
+  </data>
+  <data name="AvgLinRegError.Formula.ru" xml:space="preserve">
+    <value>Блок строит прямую методом наименьших квадратов. Для каждого ненулевого значения ряда он делит модуль отклонения от прямой на модуль этого значения. Затем блок усредняет полученные доли.</value>
+  </data>
+  <data name="AvgLinRegError.Meaning" xml:space="preserve">
+    <value>Zeros affect the fitted line but do not enter the average error. The result is zero if there are fewer than three observations or all values are zero.</value>
+  </data>
+  <data name="AvgLinRegError.Meaning.en" xml:space="preserve">
+    <value>Zeros affect the fitted line but do not enter the average error. The result is zero if there are fewer than three observations or all values are zero.</value>
+  </data>
+  <data name="AvgLinRegError.Meaning.ru" xml:space="preserve">
+    <value>Нулевые значения влияют на положение прямой. При усреднении ошибок блок их пропускает. Если точек меньше трёх или все значения равны нулю, результат равен нулю.</value>
+  </data>
+  <data name="AvgLinRegError.Plot" xml:space="preserve">
+    <value>By default, only the last bar shows the result. When the script recalculates after a new bar arrives, the block replaces the previous result with zero. Enable calculation on each bar to see the history.</value>
+  </data>
+  <data name="AvgLinRegError.Plot.en" xml:space="preserve">
+    <value>By default, only the last bar shows the result. When the script recalculates after a new bar arrives, the block replaces the previous result with zero. Enable calculation on each bar to see the history.</value>
+  </data>
+  <data name="AvgLinRegError.Plot.ru" xml:space="preserve">
+    <value>По умолчанию результат виден только на последнем баре. После добавления нового бара при пересчёте блок заменяет прежний результат нулём. Чтобы видеть историю, включите расчёт на каждом баре.</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Name" xml:space="preserve">
+    <value>Compression</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Name.en" xml:space="preserve">
+    <value>Compression</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Name.ru" xml:space="preserve">
+    <value>Сжатие</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Description" xml:space="preserve">
+    <value>None uses every observation. Hour and Day use one observation per hour or day.</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Description.en" xml:space="preserve">
+    <value>None uses every observation. Hour and Day use one observation per hour or day.</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Description.ru" xml:space="preserve">
+    <value>В режиме None блок берёт все значения. В режимах Hour и Day он берёт по одному значению за час или день.</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Effect" xml:space="preserve">
+    <value>With compression, the last value of an hour or day enters the calculation on the first bar of the next period. The bar interval must be shorter than the selected period.</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Effect.en" xml:space="preserve">
+    <value>With compression, the last value of an hour or day enters the calculation on the first bar of the next period. The bar interval must be shorter than the selected period.</value>
+  </data>
+  <data name="AvgLinRegError.CompressMode.Effect.ru" xml:space="preserve">
+    <value>При сжатии последнее значение часа или дня входит в расчёт на первом баре следующего периода. Интервал свечей должен быть короче выбранного периода.</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Name" xml:space="preserve">
+    <value>Calculate on each bar</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Name.en" xml:space="preserve">
+    <value>Calculate on each bar</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Name.ru" xml:space="preserve">
+    <value>Рассчитывать на каждом баре</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Description" xml:space="preserve">
+    <value>Choose whether to display the full history or only the result on the last bar.</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Description.en" xml:space="preserve">
+    <value>Choose whether to display the full history or only the result on the last bar.</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Description.ru" xml:space="preserve">
+    <value>Выберите, нужна ли история значений или только итог на последнем баре.</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Effect" xml:space="preserve">
+    <value>When enabled, the block uses only the observations available on each bar. With compression, the result stays the same until the next period begins.</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Effect.en" xml:space="preserve">
+    <value>When enabled, the block uses only the observations available on each bar. With compression, the result stays the same until the next period begins.</value>
+  </data>
+  <data name="AvgLinRegError.Continuous.Effect.ru" xml:space="preserve">
+    <value>Если настройка включена, блок рассчитывает ошибку по данным, доступным на каждом баре. При сжатии он сохраняет результат до смены периода.</value>
+  </data>
 </root>

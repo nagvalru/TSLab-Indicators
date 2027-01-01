@@ -76,6 +76,7 @@
     <Project Path="tests/ExportTrades.Tests/ExportTrades.Tests.csproj" />
     <Project Path="tests/Messanger.Tests/Messanger.Tests.csproj" />
     <Project Path="tests/SaveToScriptResult.Tests/SaveToScriptResult.Tests.csproj" />
+    <Project Path="tests/AvgLinRegError.Tests/AvgLinRegError.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
