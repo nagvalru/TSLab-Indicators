@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.335.0.0</FileVersion>
-    <Version>1.335.0</Version>
+    <FileVersion>1.336.0.0</FileVersion>
+    <Version>1.336.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -96,6 +96,7 @@
     <Compile Include="..\..\Indicators\Messanger\Messanger.cs" />
     <Compile Include="..\..\Indicators\SaveToScriptResult\SaveToScriptResult.cs" />
     <Compile Include="..\..\Indicators\AvgLinRegError\AvgLinRegError.cs" />
+    <Compile Include="..\..\Indicators\WholeContractProfit\WholeContractProfit.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

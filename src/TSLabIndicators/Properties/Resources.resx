@@ -32316,4 +32316,49 @@
   <data name="AvgLinRegError.Continuous.Effect.ru" xml:space="preserve">
     <value>Если настройка включена, блок рассчитывает ошибку по данным, доступным на каждом баре. При сжатии он сохраняет результат до смены периода.</value>
   </data>
+  <data name="WholeContractProfit.Name" xml:space="preserve">
+    <value>Total Profit per Contract</value>
+  </data>
+  <data name="WholeContractProfit.Name.en" xml:space="preserve">
+    <value>Total Profit per Contract</value>
+  </data>
+  <data name="WholeContractProfit.Name.ru" xml:space="preserve">
+    <value>Вся прибыль на контракт</value>
+  </data>
+  <data name="WholeContractProfit.Description" xml:space="preserve">
+    <value>The block calculates profit or loss per contract for each position in the instrument and adds the results.</value>
+  </data>
+  <data name="WholeContractProfit.Description.en" xml:space="preserve">
+    <value>The block calculates profit or loss per contract for each position in the instrument and adds the results.</value>
+  </data>
+  <data name="WholeContractProfit.Description.ru" xml:space="preserve">
+    <value>Для каждой позиции по инструменту блок рассчитывает прибыль или убыток на один контракт и складывает результаты.</value>
+  </data>
+  <data name="WholeContractProfit.Formula" xml:space="preserve">
+    <value>For an open position, the block divides unrealized profit or loss before commissions by the number of contracts still open. Once the position closes, it divides the net profit or loss after commissions by the total number of contracts opened, including any contracts added after entry.</value>
+  </data>
+  <data name="WholeContractProfit.Formula.en" xml:space="preserve">
+    <value>For an open position, the block divides unrealized profit or loss before commissions by the number of contracts still open. Once the position closes, it divides the net profit or loss after commissions by the total number of contracts opened, including any contracts added after entry.</value>
+  </data>
+  <data name="WholeContractProfit.Formula.ru" xml:space="preserve">
+    <value>Пока позиция открыта, блок делит прибыль или убыток по открытой части без учёта комиссий на число оставшихся контрактов. После полного закрытия он делит результат всей позиции с учётом комиссий на общее число контрактов, открытых при входе и при каждом увеличении позиции.</value>
+  </data>
+  <data name="WholeContractProfit.Meaning" xml:space="preserve">
+    <value>The sum is zero before the first trade. After a partial exit, the block includes the realized profit or loss only when the rest of the position closes.</value>
+  </data>
+  <data name="WholeContractProfit.Meaning.en" xml:space="preserve">
+    <value>The sum is zero before the first trade. After a partial exit, the block includes the realized profit or loss only when the rest of the position closes.</value>
+  </data>
+  <data name="WholeContractProfit.Meaning.ru" xml:space="preserve">
+    <value>До первой сделки сумма равна нулю. При частичном выходе блок учитывает результат по закрытой части только после полного закрытия позиции.</value>
+  </data>
+  <data name="WholeContractProfit.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the result in a separate pane.</value>
+  </data>
+  <data name="WholeContractProfit.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the result in a separate pane.</value>
+  </data>
+  <data name="WholeContractProfit.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите результат на отдельный график.</value>
+  </data>
 </root>
