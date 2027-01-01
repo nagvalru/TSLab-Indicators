@@ -32172,4 +32172,49 @@
   <data name="Messanger.Message.Effect.ru" xml:space="preserve">
     <value>При изменении текста условие и выходной сигнал остаются прежними.</value>
   </data>
+  <data name="SaveToScriptResult.Name" xml:space="preserve">
+    <value>Save Script Result</value>
+  </data>
+  <data name="SaveToScriptResult.Name.en" xml:space="preserve">
+    <value>Save Script Result</value>
+  </data>
+  <data name="SaveToScriptResult.Name.ru" xml:space="preserve">
+    <value>Записать результат скрипта</value>
+  </data>
+  <data name="SaveToScriptResult.Description" xml:space="preserve">
+    <value>The block saves the last input value in the script results and passes the entire series through unchanged.</value>
+  </data>
+  <data name="SaveToScriptResult.Description.en" xml:space="preserve">
+    <value>The block saves the last input value in the script results and passes the entire series through unchanged.</value>
+  </data>
+  <data name="SaveToScriptResult.Description.ru" xml:space="preserve">
+    <value>Блок записывает последнее число из входного ряда в результаты скрипта и передаёт весь ряд на выход без изменений.</value>
+  </data>
+  <data name="SaveToScriptResult.Formula" xml:space="preserve">
+    <value>When the block receives the entire series at once, it saves only the last value. When it processes one bar at a time, it saves the current bar’s value. An empty series leaves the result unchanged.</value>
+  </data>
+  <data name="SaveToScriptResult.Formula.en" xml:space="preserve">
+    <value>When the block receives the entire series at once, it saves only the last value. When it processes one bar at a time, it saves the current bar’s value. An empty series leaves the result unchanged.</value>
+  </data>
+  <data name="SaveToScriptResult.Formula.ru" xml:space="preserve">
+    <value>Если блок получает весь ряд сразу, он записывает только последнее значение. При расчёте по одному бару он записывает значение текущего бара. Пустой ряд не меняет результат.</value>
+  </data>
+  <data name="SaveToScriptResult.Meaning" xml:space="preserve">
+    <value>The result has the same name as the block in the script. To keep several results, give each block a different name.</value>
+  </data>
+  <data name="SaveToScriptResult.Meaning.en" xml:space="preserve">
+    <value>The result has the same name as the block in the script. To keep several results, give each block a different name.</value>
+  </data>
+  <data name="SaveToScriptResult.Meaning.ru" xml:space="preserve">
+    <value>Имя результата совпадает с именем блока на схеме. Чтобы сохранить несколько результатов, дайте блокам разные имена.</value>
+  </data>
+  <data name="SaveToScriptResult.Plot" xml:space="preserve">
+    <value>If you connect the output to a chart, you can see the input value on each bar.</value>
+  </data>
+  <data name="SaveToScriptResult.Plot.en" xml:space="preserve">
+    <value>If you connect the output to a chart, you can see the input value on each bar.</value>
+  </data>
+  <data name="SaveToScriptResult.Plot.ru" xml:space="preserve">
+    <value>Если подключить выход блока к графику, вы увидите входное значение на каждом баре.</value>
+  </data>
 </root>
