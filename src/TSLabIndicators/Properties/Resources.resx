@@ -31560,4 +31560,76 @@
   <data name="QDelta.Plot.ru" xml:space="preserve">
     <value>В примере оранжевая линия под графиком цены показывает разность объёмов по одному снимку стакана.</value>
   </data>
+  <data name="FinInfoWriter.Name" xml:space="preserve">
+    <value>Record FinInfo Snapshots</value>
+  </data>
+  <data name="FinInfoWriter.Name.en" xml:space="preserve">
+    <value>Record FinInfo Snapshots</value>
+  </data>
+  <data name="FinInfoWriter.Name.ru" xml:space="preserve">
+    <value>Запись снимков FinInfo</value>
+  </data>
+  <data name="FinInfoWriter.Description" xml:space="preserve">
+    <value>The block saves the instrument’s current FinInfo data and available order book values to a file. It cannot reconstruct past snapshots from candles.</value>
+  </data>
+  <data name="FinInfoWriter.Description.en" xml:space="preserve">
+    <value>The block saves the instrument’s current FinInfo data and available order book values to a file. It cannot reconstruct past snapshots from candles.</value>
+  </data>
+  <data name="FinInfoWriter.Description.ru" xml:space="preserve">
+    <value>Блок сохраняет в файл текущие данные инструмента из FinInfo и доступные значения из биржевого стакана. По свечам он не восстанавливает прошлые снимки.</value>
+  </data>
+  <data name="FinInfoWriter.Formula" xml:space="preserve">
+    <value>Each time the script recalculates, the block compares the current snapshot with the last record in the file. It skips duplicates and older snapshots.</value>
+  </data>
+  <data name="FinInfoWriter.Formula.en" xml:space="preserve">
+    <value>Each time the script recalculates, the block compares the current snapshot with the last record in the file. It skips duplicates and older snapshots.</value>
+  </data>
+  <data name="FinInfoWriter.Formula.ru" xml:space="preserve">
+    <value>При каждом пересчёте блок сравнивает новый снимок с последней записью в файле. Он пропускает повторы и снимки с более ранним временем обновления.</value>
+  </data>
+  <data name="FinInfoWriter.Meaning" xml:space="preserve">
+    <value>The block creates a .fid file for each instrument. If two providers use the same symbol, select a separate folder for each provider.</value>
+  </data>
+  <data name="FinInfoWriter.Meaning.en" xml:space="preserve">
+    <value>The block creates a .fid file for each instrument. If two providers use the same symbol, select a separate folder for each provider.</value>
+  </data>
+  <data name="FinInfoWriter.Meaning.ru" xml:space="preserve">
+    <value>Для каждого инструмента блок создаёт файл с расширением .fid. Если у разных поставщиков совпадают обозначения инструментов, выберите для них разные папки.</value>
+  </data>
+  <data name="FinInfoWriter.Plot" xml:space="preserve">
+    <value>The block has no output, so the example chart shows only candles. The block saves snapshots to a .fid file.</value>
+  </data>
+  <data name="FinInfoWriter.Plot.en" xml:space="preserve">
+    <value>The block has no output, so the example chart shows only candles. The block saves snapshots to a .fid file.</value>
+  </data>
+  <data name="FinInfoWriter.Plot.ru" xml:space="preserve">
+    <value>У блока нет выхода, поэтому на графике примера видны только свечи. Снимки сохраняются в файле .fid.</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Description" xml:space="preserve">
+    <value>Full path to the folder for .fid files. The block creates the folder when it first writes a snapshot.</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Description.en" xml:space="preserve">
+    <value>Full path to the folder for .fid files. The block creates the folder when it first writes a snapshot.</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке для файлов .fid. Если папки нет, блок создаёт её при первой записи.</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Effect" xml:space="preserve">
+    <value>The block saves new snapshots in the selected folder. Existing files stay where they are.</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Effect.en" xml:space="preserve">
+    <value>The block saves new snapshots in the selected folder. Existing files stay where they are.</value>
+  </data>
+  <data name="FinInfoWriter.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок сохраняет новые снимки в выбранной папке. Уже созданные файлы остаются на месте.</value>
+  </data>
 </root>
