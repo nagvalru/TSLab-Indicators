@@ -37329,4 +37329,103 @@
   <data name="EhlersDecycler.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем более длительные колебания сглаживает фильтр.</value>
   </data>
+  <data name="EhlersDecyclerOscillator.Name" xml:space="preserve">
+    <value>Decycler Spread (%)</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Name.en" xml:space="preserve">
+    <value>Decycler Spread (%)</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Name.ru" xml:space="preserve">
+    <value>Разность линий Decycler (%)</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Description" xml:space="preserve">
+    <value>The indicator shows the difference between the fast and slow Decycler lines as a percentage of the current price. Both lines smooth price fluctuations. The fast line responds more quickly because it uses a shorter period.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Description.en" xml:space="preserve">
+    <value>The indicator shows the difference between the fast and slow Decycler lines as a percentage of the current price. Both lines smooth price fluctuations. The fast line responds more quickly because it uses a shorter period.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает разность между быстрой и медленной линиями Decycler в процентах от текущей цены. Обе линии сглаживают колебания цены. Чем короче период линии, тем быстрее она реагирует на изменения цены.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Formula" xml:space="preserve">
+    <value>The block subtracts the slow Decycler line’s value from the fast line’s value, divides the difference by the current input value, and multiplies the result by 100. It treats missing inputs (NaN) as zeros. If the absolute value of the input is at most 10⁻¹², the block returns zero but still updates both lines.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Formula.en" xml:space="preserve">
+    <value>The block subtracts the slow Decycler line’s value from the fast line’s value, divides the difference by the current input value, and multiplies the result by 100. It treats missing inputs (NaN) as zeros. If the absolute value of the input is at most 10⁻¹², the block returns zero but still updates both lines.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Formula.ru" xml:space="preserve">
+    <value>Блок вычитает из значения быстрой линии Decycler значение медленной линии, делит разность на текущее входное значение и умножает результат на 100. Пропуски (NaN) блок заменяет нулями. Если модуль входного значения не превышает 10⁻¹², блок возвращает ноль, но продолжает рассчитывать обе линии.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Meaning" xml:space="preserve">
+    <value>On the first two bars, both lines match the input series, so the difference is zero. Changing the start date of the series can affect later readings.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Meaning.en" xml:space="preserve">
+    <value>On the first two bars, both lines match the input series, so the difference is zero. Changing the start date of the series can affect later readings.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Meaning.ru" xml:space="preserve">
+    <value>На первых двух барах обе линии совпадают с входным рядом, поэтому разность равна нулю. Изменение даты начала истории может повлиять на последующие показания.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the result in a separate pane below the candles.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the result in a separate pane below the candles.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Выведите результат на отдельную панель под свечами.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Name.ru" xml:space="preserve">
+    <value>Быстрый период</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Description" xml:space="preserve">
+    <value>The period of the fast line in bars. Enter an integer of at least 2 and less than the slow period. The default is 30 bars.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Description.en" xml:space="preserve">
+    <value>The period of the fast line in bars. Enter an integer of at least 2 and less than the slow period. The default is 30 bars.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Description.ru" xml:space="preserve">
+    <value>Период быстрой линии в барах. Укажите целое число не меньше 2 и меньше медленного периода. По умолчанию 30 баров.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Effect" xml:space="preserve">
+    <value>A shorter period makes the fast line respond more quickly to price changes.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Effect.en" xml:space="preserve">
+    <value>A shorter period makes the fast line respond more quickly to price changes.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.FastPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем меньше период, тем быстрее линия реагирует на изменение цены.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Name.ru" xml:space="preserve">
+    <value>Медленный период</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Description" xml:space="preserve">
+    <value>The period of the slow line in bars. Enter an integer greater than the fast period. The default is 60 bars.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Description.en" xml:space="preserve">
+    <value>The period of the slow line in bars. Enter an integer greater than the fast period. The default is 60 bars.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Description.ru" xml:space="preserve">
+    <value>Период медленной линии в барах. Укажите целое число больше быстрого периода. По умолчанию 60 баров.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Effect" xml:space="preserve">
+    <value>Increasing the period makes the slow line smooth out longer price fluctuations.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Effect.en" xml:space="preserve">
+    <value>Increasing the period makes the slow line smooth out longer price fluctuations.</value>
+  </data>
+  <data name="EhlersDecyclerOscillator.SlowPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем более длительные колебания сглаживает медленная линия.</value>
+  </data>
 </root>
