@@ -37086,4 +37086,76 @@
   <data name="EhlersBandpass.Delta.Effect.ru" xml:space="preserve">
     <value>Чем больше коэффициент, тем шире диапазон периодов, которые пропускает фильтр.</value>
   </data>
+  <data name="EhlersCG_Oscillator.Name" xml:space="preserve">
+    <value>Ehlers Center of Gravity Oscillator</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Name.en" xml:space="preserve">
+    <value>Ehlers Center of Gravity Oscillator</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Name.ru" xml:space="preserve">
+    <value>Осциллятор центра тяжести Элерса</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Description" xml:space="preserve">
+    <value>The Ehlers Center of Gravity Oscillator shows where higher prices are concentrated within a window of recent bars. The closer those prices are to the current bar, the higher the oscillator line.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Description.en" xml:space="preserve">
+    <value>The Ehlers Center of Gravity Oscillator shows where higher prices are concentrated within a window of recent bars. The closer those prices are to the current bar, the higher the oscillator line.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Description.ru" xml:space="preserve">
+    <value>Осциллятор центра тяжести Элерса показывает, где в выбранном отрезке графика сосредоточены более высокие цены. Чем ближе они к текущему бару, тем выше линия осциллятора.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Formula" xml:space="preserve">
+    <value>The block multiplies the current value by 1, the previous value by 2 and so on back to the oldest bar in the window. It divides the sum of the products by the sum of the input values and reverses the sign. If the input values sum to zero, the block returns zero. It treats missing inputs (NaN) as zeros.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Formula.en" xml:space="preserve">
+    <value>The block multiplies the current value by 1, the previous value by 2 and so on back to the oldest bar in the window. It divides the sum of the products by the sum of the input values and reverses the sign. If the input values sum to zero, the block returns zero. It treats missing inputs (NaN) as zeros.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Formula.ru" xml:space="preserve">
+    <value>Блок умножает значение на текущем баре на 1, на предыдущем — на 2 и так далее до начала окна. Сумму произведений он делит на сумму исходных значений и меняет знак результата. При нулевой сумме исходных значений результат равен нулю. Пропуски (NaN) блок заменяет нулями.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Meaning" xml:space="preserve">
+    <value>If all ten prices in a ten-bar window are equal and nonzero, the oscillator reads −5.5. No readings appear until the window is full.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Meaning.en" xml:space="preserve">
+    <value>If all ten prices in a ten-bar window are equal and nonzero, the oscillator reads −5.5. No readings appear until the window is full.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Meaning.ru" xml:space="preserve">
+    <value>Если все цены в окне из десяти баров одинаковы и отличны от нуля, осциллятор показывает −5,5. До заполнения окна показаний нет.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the oscillator in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the oscillator in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Выведите линию осциллятора на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Name" xml:space="preserve">
+    <value>Window length</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Name.en" xml:space="preserve">
+    <value>Window length</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Name.ru" xml:space="preserve">
+    <value>Длина окна</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Description" xml:space="preserve">
+    <value>The number of bars in the calculation, including the current bar. Enter an integer of 2 or more. The default is 10 bars.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Description.en" xml:space="preserve">
+    <value>The number of bars in the calculation, including the current bar. Enter an integer of 2 or more. The default is 10 bars.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Description.ru" xml:space="preserve">
+    <value>Количество баров в расчёте, включая текущий. Укажите целое число от 2. По умолчанию блок использует 10 баров.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Effect" xml:space="preserve">
+    <value>A longer window keeps each value in the calculation for more bars.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Effect.en" xml:space="preserve">
+    <value>A longer window keeps each value in the calculation for more bars.</value>
+  </data>
+  <data name="EhlersCG_Oscillator.Length.Effect.ru" xml:space="preserve">
+    <value>Чем длиннее окно, тем дольше каждое значение участвует в расчёте.</value>
+  </data>
 </root>
