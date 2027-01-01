@@ -31875,4 +31875,130 @@
   <data name="ExportEquity.FilePath.Effect.ru" xml:space="preserve">
     <value>Блок создаёт недостающие папки. При повторной записи он заменяет файл целиком. Если заголовок не совпадает с ожидаемым для этого инструмента, блок сообщает об ошибке.</value>
   </data>
+  <data name="ExportEquityEx.Name" xml:space="preserve">
+    <value>Profit Export with Point Value</value>
+  </data>
+  <data name="ExportEquityEx.Name.en" xml:space="preserve">
+    <value>Profit Export with Point Value</value>
+  </data>
+  <data name="ExportEquityEx.Name.ru" xml:space="preserve">
+    <value>Выгрузка дохода с учётом цены пункта</value>
+  </data>
+  <data name="ExportEquityEx.Description" xml:space="preserve">
+    <value>The block exports prices and cumulative profit or loss to a CSV file. It uses the point value at each trade and when valuing open positions.</value>
+  </data>
+  <data name="ExportEquityEx.Description.en" xml:space="preserve">
+    <value>The block exports prices and cumulative profit or loss to a CSV file. It uses the point value at each trade and when valuing open positions.</value>
+  </data>
+  <data name="ExportEquityEx.Description.ru" xml:space="preserve">
+    <value>Блок записывает в CSV цену инструмента и накопленный доход. При расчёте он учитывает цену пункта на момент каждой сделки и на момент оценки открытой позиции.</value>
+  </data>
+  <data name="ExportEquityEx.Formula" xml:space="preserve">
+    <value>The block subtracts the cost of purchases and commissions from sales proceeds. It adds the value of open long positions and subtracts the value of open short positions. It uses the point value on the trade bar for each trade and its commission, and the point value on the valuation bar for open positions.</value>
+  </data>
+  <data name="ExportEquityEx.Formula.en" xml:space="preserve">
+    <value>The block subtracts the cost of purchases and commissions from sales proceeds. It adds the value of open long positions and subtracts the value of open short positions. It uses the point value on the trade bar for each trade and its commission, and the point value on the valuation bar for open positions.</value>
+  </data>
+  <data name="ExportEquityEx.Formula.ru" xml:space="preserve">
+    <value>Из суммы продаж блок вычитает стоимость покупок и комиссии. Затем он прибавляет стоимость открытых длинных позиций и вычитает стоимость открытых коротких позиций. Для каждой сделки и комиссии блок берёт цену пункта на баре сделки, для открытой позиции — на баре оценки.</value>
+  </data>
+  <data name="ExportEquityEx.Meaning" xml:space="preserve">
+    <value>The first data row shows the first bar’s opening price and zero profit. Each subsequent row pairs the start time of a new period with the closing price and cumulative profit or loss on the last bar of the previous period. The total excludes the initial deposit.</value>
+  </data>
+  <data name="ExportEquityEx.Meaning.en" xml:space="preserve">
+    <value>The first data row shows the first bar’s opening price and zero profit. Each subsequent row pairs the start time of a new period with the closing price and cumulative profit or loss on the last bar of the previous period. The total excludes the initial deposit.</value>
+  </data>
+  <data name="ExportEquityEx.Meaning.ru" xml:space="preserve">
+    <value>В первой строке данных указаны цена открытия первого бара и нулевой доход. В каждой следующей строке время указывает на начало нового периода, а цена закрытия и накопленный доход относятся к последнему бару предыдущего периода. Начальный депозит в расчёт не входит.</value>
+  </data>
+  <data name="ExportEquityEx.Plot" xml:space="preserve">
+    <value>A value of 1 on the last bar confirms the export. The block returns 0 on earlier bars, when export is disabled or when there are no positions.</value>
+  </data>
+  <data name="ExportEquityEx.Plot.en" xml:space="preserve">
+    <value>A value of 1 on the last bar confirms the export. The block returns 0 on earlier bars, when export is disabled or when there are no positions.</value>
+  </data>
+  <data name="ExportEquityEx.Plot.ru" xml:space="preserve">
+    <value>Единица на последнем баре подтверждает запись файла. На остальных барах, при отключённой записи или без позиций блок возвращает ноль.</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Name" xml:space="preserve">
+    <value>Compression</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Name.en" xml:space="preserve">
+    <value>Compression</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Name.ru" xml:space="preserve">
+    <value>Сжатие</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Description" xml:space="preserve">
+    <value>Sets the period each row represents.</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Description.en" xml:space="preserve">
+    <value>Sets the period each row represents.</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Description.ru" xml:space="preserve">
+    <value>Определяет, за какой период блок формирует одну строку файла.</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Effect" xml:space="preserve">
+    <value>Day groups bars by day, Hour groups them by hour, and None writes a row for each bar. The timestamp marks the start of the new period.</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Effect.en" xml:space="preserve">
+    <value>Day groups bars by day, Hour groups them by hour, and None writes a row for each bar. The timestamp marks the start of the new period.</value>
+  </data>
+  <data name="ExportEquityEx.Compression.Effect.ru" xml:space="preserve">
+    <value>Day — по дням, Hour — по часам, None — по каждому бару. Время в строке указывает на начало нового периода.</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Name" xml:space="preserve">
+    <value>Enable export</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Name.en" xml:space="preserve">
+    <value>Enable export</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Name.ru" xml:space="preserve">
+    <value>Включить запись</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Description" xml:space="preserve">
+    <value>Allows the block to write the file on the last bar.</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Description.en" xml:space="preserve">
+    <value>Allows the block to write the file on the last bar.</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Description.ru" xml:space="preserve">
+    <value>Разрешает запись файла на последнем баре.</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Effect" xml:space="preserve">
+    <value>If you clear the checkbox, the block leaves the file unchanged and returns 0.</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Effect.en" xml:space="preserve">
+    <value>If you clear the checkbox, the block leaves the file unchanged and returns 0.</value>
+  </data>
+  <data name="ExportEquityEx.Enabled.Effect.ru" xml:space="preserve">
+    <value>Если снять флажок, блок оставит файл без изменений и вернёт ноль.</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Name" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Name.en" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Name.ru" xml:space="preserve">
+    <value>Путь к файлу</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Description" xml:space="preserve">
+    <value>Full path to the CSV file, including the file name.</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Description.en" xml:space="preserve">
+    <value>Full path to the CSV file, including the file name.</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Description.ru" xml:space="preserve">
+    <value>Полный путь к файлу CSV, включая имя файла.</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Effect" xml:space="preserve">
+    <value>The block creates missing folders. If the file header matches the expected header for this instrument, the block replaces the entire file, even if another script created it. If the headers differ, the block reports an error and leaves the file intact.</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Effect.en" xml:space="preserve">
+    <value>The block creates missing folders. If the file header matches the expected header for this instrument, the block replaces the entire file, even if another script created it. If the headers differ, the block reports an error and leaves the file intact.</value>
+  </data>
+  <data name="ExportEquityEx.FilePath.Effect.ru" xml:space="preserve">
+    <value>Блок создаёт недостающие папки. Если заголовок файла совпадает с ожидаемым для этого инструмента, блок заменяет файл целиком, даже если его создал другой скрипт. Если заголовки различаются, блок сообщает об ошибке и оставляет файл без изменений.</value>
+  </data>
 </root>
