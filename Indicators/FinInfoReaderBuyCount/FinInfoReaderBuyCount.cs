@@ -101,7 +101,8 @@ internal static partial class FidArchive
     private delegate T RecordValue<T>(ReadOnlySpan<byte> record) where T : struct;
 
     // Share timestamp selection, tie handling and validation across all field types.
-    private static T[] ReadSeries<T>(ISecurity source, string folder, RecordValue<T> extract) where T : struct
+    private static T[] ReadSeries<T>(ISecurity source, string folder, RecordValue<T> extract,
+        bool includeTradeTime = false) where T : struct
     {
         var bars = source.Bars;
         int n = bars.Count;
@@ -120,7 +121,7 @@ internal static partial class FidArchive
 
         // Like the original reader, capture the current update before replaying history.
         // The writer deduplicates snapshots and never converts another file version.
-        new FinInfoWriter { DataPath = folder }.Execute(source);
+        new FinInfoWriter { DataPath = folder }.Capture(source, includeTradeTime);
         lock (Sync)
         {
             if (new FileInfo(path).LinkTarget != null)

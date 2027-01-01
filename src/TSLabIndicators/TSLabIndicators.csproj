@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.361.0.0</FileVersion>
-    <Version>1.361.0</Version>
+    <FileVersion>1.362.0.0</FileVersion>
+    <Version>1.362.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -122,6 +122,7 @@
     <Compile Include="..\..\Indicators\FinInfoReaderHighBid\FinInfoReaderHighBid.cs" />
     <Compile Include="..\..\Indicators\FinInfoReaderIsTradingEnabled\FinInfoReaderIsTradingEnabled.cs" />
     <Compile Include="..\..\Indicators\FinInfoReaderLastPrice\FinInfoReaderLastPrice.cs" />
+    <Compile Include="..\..\Indicators\FinInfoReaderLastTradeUpdate\FinInfoReaderLastTradeUpdate.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

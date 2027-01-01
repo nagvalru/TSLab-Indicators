@@ -29,7 +29,9 @@ public sealed class FinInfoWriter : IOneSourceHandler, IStreamHandler, ISecurity
     [HandlerParameter(true, @"C:\Data", Name = nameof(DataPath), NotOptimized = true)]
     public string DataPath { get; set; } = @"C:\Data";
 
-    public void Execute(ISecurity source)
+    public void Execute(ISecurity source) => Capture(source, includeTradeTime: false);
+
+    internal void Capture(ISecurity source, bool includeTradeTime)
     {
         ArgumentNullException.ThrowIfNull(source);
         var fi = source.FinInfo;
@@ -53,7 +55,7 @@ public sealed class FinInfoWriter : IOneSourceHandler, IStreamHandler, ISecurity
         ReadSide(source.GetSellQueue(last), fields, 0);
         ReadSide(source.GetBuyQueue(last), fields, 1);
         var record = FidArchive.Encode(fi, fields);
-        FidArchive.Append(DataPath, source.Symbol, record);
+        FidArchive.Append(DataPath, source.Symbol, record, includeTradeTime);
     }
 
     private static void ReadSide(IReadOnlyList<IQueueData>? levels, double[] fields, int side)
@@ -78,6 +80,7 @@ internal static partial class FidArchive
     internal const int RecordSize = 173;
     internal const int BuyCountOffset = 36;
     internal const int SellCountOffset = 109;
+    private const int TradeTimeOffset = 16;
     private const int FlagOffset = 64;
     private const int FirstValue = 24;
     private static readonly object Sync = new();
@@ -92,7 +95,7 @@ internal static partial class FidArchive
         var record = new byte[RecordSize];
         BinaryPrimitives.WriteInt64LittleEndian(record, Stamp(fi.LastUpdate));
         BinaryPrimitives.WriteInt64LittleEndian(record.AsSpan(8), DateTime.UtcNow.ToBinary());
-        BinaryPrimitives.WriteInt64LittleEndian(record.AsSpan(16), Stamp(fi.LastTradeUpdate ?? default));
+        BinaryPrimitives.WriteInt64LittleEndian(record.AsSpan(TradeTimeOffset), Stamp(fi.LastTradeUpdate ?? default));
         record[FlagOffset] = fi.IsTradingEnabled ? (byte)1 : (byte)0;
         int offset = FirstValue;
         foreach (var value in fields)
@@ -133,7 +136,7 @@ internal static partial class FidArchive
         return changed;
     }
 
-    internal static void Append(string folder, string symbol, byte[] record)
+    internal static void Append(string folder, string symbol, byte[] record, bool includeTradeTime = false)
     {
         string path = FileName(folder, symbol);
         lock (Sync)
@@ -157,7 +160,10 @@ internal static partial class FidArchive
                 if (last.Kind != DateTimeKind.Utc || previous[FlagOffset] > 1)
                     throw new InvalidDataException("Invalid .fid record.");
                 DateTime time = DateTime.FromBinary(BinaryPrimitives.ReadInt64LittleEndian(record));
-                if (time < last || !Changed(previous, record)) return;
+                // Only the trade-time reader needs updates with unchanged price, volume and flag.
+                bool tradeTimeChanged = includeTradeTime && !previous.Slice(TradeTimeOffset, sizeof(long))
+                    .SequenceEqual(record.AsSpan(TradeTimeOffset, sizeof(long)));
+                if (time < last || (!Changed(previous, record) && !tradeTimeChanged)) return;
             }
             file.Write(record);
         }
