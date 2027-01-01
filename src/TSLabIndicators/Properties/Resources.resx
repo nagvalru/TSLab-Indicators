@@ -32406,4 +32406,103 @@
   <data name="WholeDayContractProfit.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока и выведите результат на отдельный график.</value>
   </data>
+  <data name="QueueDelta.Name" xml:space="preserve">
+    <value>Order Book Volume Difference History</value>
+  </data>
+  <data name="QueueDelta.Name.en" xml:space="preserve">
+    <value>Order Book Volume Difference History</value>
+  </data>
+  <data name="QueueDelta.Name.ru" xml:space="preserve">
+    <value>История разности объёмов в стакане</value>
+  </data>
+  <data name="QueueDelta.Description" xml:space="preserve">
+    <value>The indicator tracks the difference between ask and bid volumes over time. It compares the same number of price levels on each side of the order book.</value>
+  </data>
+  <data name="QueueDelta.Description.en" xml:space="preserve">
+    <value>The indicator tracks the difference between ask and bid volumes over time. It compares the same number of price levels on each side of the order book.</value>
+  </data>
+  <data name="QueueDelta.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, как меняется разность объёмов заявок на продажу и покупку. Он сравнивает одинаковое число ценовых уровней с каждой стороны стакана.</value>
+  </data>
+  <data name="QueueDelta.Formula" xml:space="preserve">
+    <value>The indicator starts at the highest bid and the lowest ask. It subtracts total bid volume from total ask volume across the selected levels.</value>
+  </data>
+  <data name="QueueDelta.Formula.en" xml:space="preserve">
+    <value>The indicator starts at the highest bid and the lowest ask. It subtracts total bid volume from total ask volume across the selected levels.</value>
+  </data>
+  <data name="QueueDelta.Formula.ru" xml:space="preserve">
+    <value>Индикатор начинает с самой высокой цены покупки и самой низкой цены продажи. На выбранных уровнях он вычитает из суммарного объёма заявок на продажу суммарный объём заявок на покупку.</value>
+  </data>
+  <data name="QueueDelta.Meaning" xml:space="preserve">
+    <value>The difference is positive when ask volume is greater and negative when bid volume is greater. The indicator shows zero until the first reading, then carries the last reading forward across gaps.</value>
+  </data>
+  <data name="QueueDelta.Meaning.en" xml:space="preserve">
+    <value>The difference is positive when ask volume is greater and negative when bid volume is greater. The indicator shows zero until the first reading, then carries the last reading forward across gaps.</value>
+  </data>
+  <data name="QueueDelta.Meaning.ru" xml:space="preserve">
+    <value>Если объём заявок на продажу больше, разность положительная. Если больше объём заявок на покупку, разность отрицательная. До первого измерения индикатор показывает ноль, затем при пропусках сохраняет последнее значение.</value>
+  </data>
+  <data name="QueueDelta.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. On the first run, the block looks for saved readings in a file. New readings require order book data and recalculation on closed bars.</value>
+  </data>
+  <data name="QueueDelta.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. On the first run, the block looks for saved readings in a file. New readings require order book data and recalculation on closed bars.</value>
+  </data>
+  <data name="QueueDelta.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите результат на отдельный график. При первом расчёте блок ищет сохранённые значения в файле. Для новых измерений нужны данные стакана и пересчёт по закрытым барам.</value>
+  </data>
+  <data name="QueueDelta.DirPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="QueueDelta.DirPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="QueueDelta.DirPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="QueueDelta.DirPath.Description" xml:space="preserve">
+    <value>The folder containing the data file for the selected symbol and bar interval.</value>
+  </data>
+  <data name="QueueDelta.DirPath.Description.en" xml:space="preserve">
+    <value>The folder containing the data file for the selected symbol and bar interval.</value>
+  </data>
+  <data name="QueueDelta.DirPath.Description.ru" xml:space="preserve">
+    <value>Папка с файлом измерений для выбранного инструмента и интервала.</value>
+  </data>
+  <data name="QueueDelta.DirPath.Effect" xml:space="preserve">
+    <value>The block looks in the Windows temporary folder by default. Use separate folders if different data sources use the same symbol and bar interval.</value>
+  </data>
+  <data name="QueueDelta.DirPath.Effect.en" xml:space="preserve">
+    <value>The block looks in the Windows temporary folder by default. Use separate folders if different data sources use the same symbol and bar interval.</value>
+  </data>
+  <data name="QueueDelta.DirPath.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок ищет файл во временной папке Windows. Если у разных поставщиков совпадают обозначение инструмента и интервал свечей, укажите разные папки.</value>
+  </data>
+  <data name="QueueDelta.Record.Name" xml:space="preserve">
+    <value>Record</value>
+  </data>
+  <data name="QueueDelta.Record.Name.en" xml:space="preserve">
+    <value>Record</value>
+  </data>
+  <data name="QueueDelta.Record.Name.ru" xml:space="preserve">
+    <value>Запись</value>
+  </data>
+  <data name="QueueDelta.Record.Description" xml:space="preserve">
+    <value>Saves new readings to a text file.</value>
+  </data>
+  <data name="QueueDelta.Record.Description.en" xml:space="preserve">
+    <value>Saves new readings to a text file.</value>
+  </data>
+  <data name="QueueDelta.Record.Description.ru" xml:space="preserve">
+    <value>Сохраняет новые измерения в текстовый файл.</value>
+  </data>
+  <data name="QueueDelta.Record.Effect" xml:space="preserve">
+    <value>Recording is off by default. With recording off, the block reads saved values from the file and keeps new readings in memory only.</value>
+  </data>
+  <data name="QueueDelta.Record.Effect.en" xml:space="preserve">
+    <value>Recording is off by default. With recording off, the block reads saved values from the file and keeps new readings in memory only.</value>
+  </data>
+  <data name="QueueDelta.Record.Effect.ru" xml:space="preserve">
+    <value>По умолчанию запись выключена. В этом режиме блок читает сохранённые значения из файла, а новые хранит только в памяти.</value>
+  </data>
 </root>

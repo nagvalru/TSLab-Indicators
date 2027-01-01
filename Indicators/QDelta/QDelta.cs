@@ -32,15 +32,20 @@ public sealed class QDelta : IBar2DoubleHandler
         int last = count - 1;
         var bids = source.GetBuyQueue(last);
         var asks = source.GetSellQueue(last);
+        double value = Difference(bids, asks);
+        var result = new double[count];
+        Array.Fill(result, value);
+        return result;
+    }
+
+    internal static double Difference(IEnumerable<IQueueData>? bids, IEnumerable<IQueueData>? asks)
+    {
         BigInteger balance = 0;
         int exponent = 0;
         AddSide(bids, -1, ref balance, ref exponent);
         AddSide(asks, 1, ref balance, ref exponent);
-        double value = balance.IsZero ? 0 : double.Parse(
+        return  balance.IsZero ? 0 : double.Parse(
             FormattableString.Invariant($"{balance}E{exponent}"), CultureInfo.InvariantCulture);
-        var result = new double[count];
-        Array.Fill(result, value);
-        return result;
     }
 
     private static void AddSide(IEnumerable<IQueueData>? levels, int sign,
