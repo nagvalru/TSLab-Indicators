@@ -31632,4 +31632,76 @@
   <data name="FinInfoWriter.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок сохраняет новые снимки в выбранной папке. Уже созданные файлы остаются на месте.</value>
   </data>
+  <data name="FinInfoReaderBuyCount.Name" xml:space="preserve">
+    <value>Archived Buy Order Count</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Name.en" xml:space="preserve">
+    <value>Archived Buy Order Count</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Name.ru" xml:space="preserve">
+    <value>Число заявок на покупку из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Description" xml:space="preserve">
+    <value>For each bar, the block uses the latest available FinInfo snapshot to show how many buy orders were in the trading system’s queue.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Description.en" xml:space="preserve">
+    <value>For each bar, the block uses the latest available FinInfo snapshot to show how many buy orders were in the trading system’s queue.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Description.ru" xml:space="preserve">
+    <value>Для каждого бара блок находит последний доступный снимок FinInfo и показывает, сколько заявок на покупку было в очереди торговой системы.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Formula" xml:space="preserve">
+    <value>For time bars, the block uses the last snapshot before the interval ends. A snapshot exactly at the boundary belongs to the next interval. For tick bars, the block uses the latest snapshot at or before the bar’s timestamp.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Formula.en" xml:space="preserve">
+    <value>For time bars, the block uses the last snapshot before the interval ends. A snapshot exactly at the boundary belongs to the next interval. For tick bars, the block uses the latest snapshot at or before the bar’s timestamp.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике блок берёт последний снимок до конца интервала. Снимок ровно на границе относится к следующему интервалу. Для тикового бара блок берёт последний снимок со временем обновления не позднее времени бара.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Meaning" xml:space="preserve">
+    <value>The block returns zero before the first snapshot and carries the last count forward until the next update. It can add current FinInfo data to the archive.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Meaning.en" xml:space="preserve">
+    <value>The block returns zero before the first snapshot and carries the last count forward until the next update. It can add current FinInfo data to the archive.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Meaning.ru" xml:space="preserve">
+    <value>До первого снимка блок возвращает ноль. Если новых снимков нет, он повторяет последнее значение. При наличии текущих данных FinInfo блок может дополнить архив.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Plot" xml:space="preserve">
+    <value>The line shows the order count. It excludes order volume and the number of executed trades.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Plot.en" xml:space="preserve">
+    <value>The line shows the order count. It excludes order volume and the number of executed trades.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.Plot.ru" xml:space="preserve">
+    <value>Линия показывает число заявок. Их объём и число совершённых сделок в расчёт не входят.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Description" xml:space="preserve">
+    <value>Full path to the folder containing version 4 .fid files. The file name is the instrument symbol followed by .fid.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Description.en" xml:space="preserve">
+    <value>Full path to the folder containing version 4 .fid files. The file name is the instrument symbol followed by .fid.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4. Имя файла совпадает с обозначением инструмента.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Effect" xml:space="preserve">
+    <value>The block reads snapshots from this folder and may save new ones there. Changing the folder selects a different archive.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Effect.en" xml:space="preserve">
+    <value>The block reads snapshots from this folder and may save new ones there. Changing the folder selects a different archive.</value>
+  </data>
+  <data name="FinInfoReaderBuyCount.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок читает снимки из выбранной папки и может записывать в неё новые снимки. При смене папки он читает другой архив.</value>
+  </data>
 </root>

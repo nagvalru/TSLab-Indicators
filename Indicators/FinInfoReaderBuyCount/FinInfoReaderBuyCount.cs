@@ -1,0 +1,135 @@
+using System.Buffers.Binary;
+using TSLab.DataSource;
+using TSLab.Script;
+using TSLab.Script.Handlers;
+using TSLab.Script.Handlers.Options;
+
+namespace TSLabIndicators;
+
+[HandlerCategory("Служебные элементы · TT")]
+[LocalizedHandlerName("Archived Buy Order Count", "Число заявок на покупку из архива FinInfo")]
+[HelperName("Archived Buy Order Count", Language = Constants.En)]
+[HelperName("Число заявок на покупку из архива FinInfo", Language = Constants.Ru)]
+[BlockDescription(nameof(FinInfoReaderBuyCount))]
+[BlockHelperDescription(nameof(FinInfoReaderBuyCount), Constants.Ru)]
+[BlockHelperDescription(nameof(FinInfoReaderBuyCount), Constants.En)]
+[TSVerseLink(Constants.Ru)]
+[TSVerseLink(Constants.En)]
+[InputsCount(1)]
+[Input(0, TemplateTypes.SECURITY, false, "Instrument")]
+[OutputsCount(1)]
+[OutputType(TemplateTypes.DOUBLE)]
+public sealed class FinInfoReaderBuyCount : IBar2DoubleHandler
+{
+    [BlockParameterName("FinInfoReaderBuyCount.DataPath")]
+    [HelperName("Folder", Constants.En)]
+    [HelperName("Папка", Constants.Ru)]
+    [BlockDescription("FinInfoReaderBuyCount.DataPath")]
+    [BlockHelperDescription("FinInfoReaderBuyCount.DataPath", Constants.Ru)]
+    [BlockHelperDescription("FinInfoReaderBuyCount.DataPath", Constants.En)]
+    [HandlerParameter(true, @"C:\Data", Name = nameof(DataPath), NotOptimized = true)]
+    public string DataPath { get; set; } = @"C:\Data";
+
+    public IList<double> Execute(ISecurity source)
+    {
+        ArgumentNullException.ThrowIfNull(source);
+        return FidArchive.ReadCounts(source, DataPath, FidArchive.BuyCountOffset);
+    }
+}
+
+internal static partial class FidArchive
+{
+    // FinInfo timestamps and bars use Moscow wall time. Time bars are half-open.
+    // Tick counts do not measure elapsed time. Use only the timestamp supplied by the bar.
+    private static long Cutoff(DateTime date, TimeSpan span)
+    {
+        DateTime end = span == TimeSpan.Zero ? date : date.Add(span).AddTicks(-1);
+        return Stamp(end);
+    }
+
+    private static long ReadStamp(ReadOnlySpan<byte> record)
+    {
+        long binary = BinaryPrimitives.ReadInt64LittleEndian(record);
+        if (DateTime.FromBinary(binary).Kind != DateTimeKind.Utc)
+            throw new InvalidDataException("Expected a UTC timestamp in the .fid file.");
+        return binary;
+    }
+
+    // Seek once to the last snapshot available for the first bar, including ties.
+    private static long StartIndex(FileStream file, long count, long limit)
+    {
+        Span<byte> stamp = stackalloc byte[sizeof(long)];
+        long lo = 0, hi = count;
+        while (lo < hi)
+        {
+            long mid = lo + (hi - lo) / 2;
+            file.Position = 1 + mid * RecordSize;
+            file.ReadExactly(stamp);
+            if (ReadStamp(stamp) <= limit) lo = mid + 1;
+            else hi = mid;
+        }
+        return Math.Max(0, lo - 1);
+    }
+
+    internal static double[] ReadCounts(ISecurity source, string folder, int offset)
+    {
+        var bars = source.Bars;
+        int n = bars.Count;
+        if (n == 0) return [];
+        int interval = source.Interval;
+        var span = source.IntervalBase switch
+        {
+            DataIntervals.SECONDS when interval > 0 => TimeSpan.FromSeconds(interval),
+            DataIntervals.MINUTE when interval > 0 => TimeSpan.FromMinutes(interval),
+            DataIntervals.DAYS when interval > 0 => TimeSpan.FromDays(interval),
+            DataIntervals.TICK => TimeSpan.Zero,
+            _ => throw new ArgumentException("Expected a time or tick interval.", nameof(source))
+        };
+        string path = FileName(folder, source.Symbol);
+        double[] result = new double[n];
+
+        // Like the original reader, capture the current update before replaying history.
+        // The writer deduplicates snapshots and never converts another file version.
+        new FinInfoWriter { DataPath = folder }.Execute(source);
+        lock (Sync)
+        {
+            if (new FileInfo(path).LinkTarget != null)
+                throw new IOException("Cannot read a linked .fid file.");
+            FileStream stream;
+            try { stream = new FileStream(path, FileMode.Open, FileAccess.Read, FileShare.Read); }
+            catch (FileNotFoundException) { return result; }
+            catch (DirectoryNotFoundException) { return result; }
+            using var file = stream;
+            if (file.Length == 0) return result;
+            if (file.ReadByte() != Version || (file.Length - 1) % RecordSize != 0)
+                throw new InvalidDataException("Expected a complete version 4 .fid file.");
+            long count = (file.Length - 1) / RecordSize;
+            if (count == 0) return result;
+
+            long limit = Cutoff(bars[0].Date, span);
+            long index = StartIndex(file, count, limit);
+            file.Position = 1 + index * RecordSize;
+            Span<byte> record = stackalloc byte[RecordSize];
+            file.ReadExactly(record);
+            long next = ReadStamp(record);
+            double value = 0;
+            for (int i = 0; i < n; ++i)
+            {
+                if (i > 0) limit = Cutoff(bars[i].Date, span);
+                while (index < count && next <= limit)
+                {
+                    value = BinaryPrimitives.ReadSingleLittleEndian(record[offset..]);
+                    if (!double.IsFinite(value) || record[FlagOffset] > 1)
+                        throw new InvalidDataException("Invalid .fid record.");
+                    if (++index == count) break;
+                    file.ReadExactly(record);
+                    long stamp = ReadStamp(record);
+                    if (stamp < next) throw new InvalidDataException("Unsorted .fid records.");
+                    next = stamp;
+                }
+                result[i] = value;
+            }
+        }
+        return result;
+    }
+}

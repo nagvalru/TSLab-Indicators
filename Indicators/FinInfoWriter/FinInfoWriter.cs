@@ -72,7 +72,7 @@ public sealed class FinInfoWriter : IOneSourceHandler, IStreamHandler, ISecurity
     }
 }
 
-internal static class FidArchive
+internal static partial class FidArchive
 {
     internal const byte Version = 4;
     internal const int RecordSize = 173;

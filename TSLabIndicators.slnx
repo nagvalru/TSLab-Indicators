@@ -69,6 +69,7 @@
     <Project Path="tests/MaxQueueQty.Tests/MaxQueueQty.Tests.csproj" />
     <Project Path="tests/QDelta.Tests/QDelta.Tests.csproj" />
     <Project Path="tests/FinInfoWriter.Tests/FinInfoWriter.Tests.csproj" />
+    <Project Path="tests/FinInfoReaderBuyCount.Tests/FinInfoReaderBuyCount.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
