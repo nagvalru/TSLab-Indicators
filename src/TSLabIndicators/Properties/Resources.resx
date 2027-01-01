@@ -34071,4 +34071,76 @@
   <data name="FinInfoReaderHighBid.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderIsTradingEnabled.Name" xml:space="preserve">
+    <value>Archived Trading Status</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Name.en" xml:space="preserve">
+    <value>Archived Trading Status</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Name.ru" xml:space="preserve">
+    <value>Статус торгов из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Description" xml:space="preserve">
+    <value>The indicator shows whether trading in the instrument was enabled. For each bar, it uses the latest data available at that time in the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Description.en" xml:space="preserve">
+    <value>The indicator shows whether trading in the instrument was enabled. For each bar, it uses the latest data available at that time in the FinInfo archive.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, были ли разрешены торги по инструменту. Для каждого бара он берёт последние доступные на тот момент данные из архива FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last snapshot strictly before the end of the interval. For a tick bar, it uses the last snapshot at or before the tick time. If several snapshots share a timestamp, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator uses the last snapshot strictly before the end of the interval. For a tick bar, it uses the last snapshot at or before the tick time. If several snapshots share a timestamp, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Formula.ru" xml:space="preserve">
+    <value>На временном графике индикатор выбирает последний снимок, время обновления которого строго меньше времени окончания свечи. Для тикового бара он берёт последний снимок со временем обновления до тика или в момент тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Meaning" xml:space="preserve">
+    <value>The indicator reads IsTradingEnabled. A value of true means the provider reported that trading was enabled. The indicator returns false if trading was disabled or no snapshot is available. It holds the last value between updates. This value may differ from the current trading status.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Meaning.en" xml:space="preserve">
+    <value>The indicator reads IsTradingEnabled. A value of true means the provider reported that trading was enabled. The indicator returns false if trading was disabled or no snapshot is available. It holds the last value between updates. This value may differ from the current trading status.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Meaning.ru" xml:space="preserve">
+    <value>Индикатор читает поле IsTradingEnabled. Если поставщик сообщил, что торги разрешены, индикатор возвращает true. Если торги запрещены или для бара нет снимка, он возвращает false. Между обновлениями индикатор сохраняет последнее значение. Текущий статус торгов может отличаться от сохранённого.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the result in a separate chart pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the result in a separate chart pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите результат на отдельную панель графика. Перед чтением архива блок может сохранить текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderIsTradingEnabled.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>

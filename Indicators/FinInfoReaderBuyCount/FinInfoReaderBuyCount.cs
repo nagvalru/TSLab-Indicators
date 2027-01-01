@@ -74,6 +74,35 @@ internal static partial class FidArchive
     internal static double[] ReadValues(ISecurity source, string folder, int offset, int? addOffset = null,
         int? divisorOffset = null, int? subtractOffset = null)
     {
+        return ReadSeries<double>(source, folder, ReadNumber);
+
+        double ReadNumber(ReadOnlySpan<byte> record)
+        {
+            double value = BinaryPrimitives.ReadSingleLittleEndian(record[offset..]);
+            // Accumulate in double so a small order is not lost to Single rounding.
+            if (addOffset is int other)
+                value += BinaryPrimitives.ReadSingleLittleEndian(record[other..]);
+            if (subtractOffset is int subtrahend)
+                value -= BinaryPrimitives.ReadSingleLittleEndian(record[subtrahend..]);
+            if (divisorOffset is int divisor)
+            {
+                // Select both fields from this record and divide after widening to double.
+                double orders = BinaryPrimitives.ReadSingleLittleEndian(record[divisor..]);
+                if (!double.IsFinite(orders) || !double.IsFinite(value))
+                    throw new InvalidDataException("Invalid .fid ratio.");
+                value = orders == 0 ? 0 : value / orders;
+            }
+            if (!double.IsFinite(value))
+                throw new InvalidDataException("Invalid .fid record.");
+            return value;
+        }
+    }
+
+    private delegate T RecordValue<T>(ReadOnlySpan<byte> record) where T : struct;
+
+    // Share timestamp selection, tie handling and validation across all field types.
+    private static T[] ReadSeries<T>(ISecurity source, string folder, RecordValue<T> extract) where T : struct
+    {
         var bars = source.Bars;
         int n = bars.Count;
         if (n == 0) return [];
@@ -87,7 +116,7 @@ internal static partial class FidArchive
             _ => throw new ArgumentException("Expected a time or tick interval.", nameof(source))
         };
         string path = FileName(folder, source.Symbol);
-        double[] result = new double[n];
+        T[] result = new T[n];
 
         // Like the original reader, capture the current update before replaying history.
         // The writer deduplicates snapshots and never converts another file version.
@@ -109,32 +138,28 @@ internal static partial class FidArchive
 
             long limit = Cutoff(bars[0].Date, span);
             long index = StartIndex(file, count, limit);
-            file.Position = 1 + index * RecordSize;
+            // Check the ordering at the seek boundary as well as during sequential reads.
             Span<byte> record = stackalloc byte[RecordSize];
+            long previous = long.MinValue;
+            if (index > 0)
+            {
+                file.Position = 1 + (index - 1) * RecordSize;
+                file.ReadExactly(record);
+                previous = ReadStamp(record);
+            }
+            else file.Position = 1;
             file.ReadExactly(record);
             long next = ReadStamp(record);
-            double value = 0;
+            if (next < previous) throw new InvalidDataException("Unsorted .fid records.");
+            T value = default;
             for (int i = 0; i < n; ++i)
             {
                 if (i > 0) limit = Cutoff(bars[i].Date, span);
                 while (index < count && next <= limit)
                 {
-                    value = BinaryPrimitives.ReadSingleLittleEndian(record[offset..]);
-                    // Accumulate in double so a small order is not lost to Single rounding.
-                    if (addOffset is int other)
-                        value += BinaryPrimitives.ReadSingleLittleEndian(record[other..]);
-                    if (subtractOffset is int subtrahend)
-                        value -= BinaryPrimitives.ReadSingleLittleEndian(record[subtrahend..]);
-                    if (divisorOffset is int divisor)
-                    {
-                        // Select both fields from this record and divide after widening to double.
-                        double orders = BinaryPrimitives.ReadSingleLittleEndian(record[divisor..]);
-                        if (!double.IsFinite(orders) || !double.IsFinite(value))
-                            throw new InvalidDataException("Invalid .fid ratio.");
-                        value = orders == 0 ? 0 : value / orders;
-                    }
-                    if (!double.IsFinite(value) || record[FlagOffset] > 1)
-                        throw new InvalidDataException("Invalid .fid record.");
+                    if (record[FlagOffset] > 1)
+                        throw new InvalidDataException("Invalid .fid trading flag.");
+                    value = extract(record);
                     if (++index == count) break;
                     file.ReadExactly(record);
                     long stamp = ReadStamp(record);
