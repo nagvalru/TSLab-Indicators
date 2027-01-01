@@ -36528,4 +36528,49 @@
   <data name="FinInfoRtMinDeal.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выберите для линии ту же шкалу цен, что и для свечей. Отключите автомасштабирование линии. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
   </data>
+  <data name="FinInfoRtNoDeal.Name" xml:space="preserve">
+    <value>Current Daily Trade Count</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Name.en" xml:space="preserve">
+    <value>Current Daily Trade Count</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Name.ru" xml:space="preserve">
+    <value>Число сделок по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Description" xml:space="preserve">
+    <value>The indicator shows how many trades have taken place in the instrument since the start of the trading day. It displays the same count from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Description.en" xml:space="preserve">
+    <value>The indicator shows how many trades have taken place in the instrument since the start of the trading day. It displays the same count from the current FinInfo snapshot on every bar.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько сделок прошло по инструменту с начала торгового дня. На каждой свече он выводит одно и то же число из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads the NoDeal field once per calculation. If the snapshot is missing or the provider has not supplied the trade count, the indicator returns zero.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads the NoDeal field once per calculation. If the snapshot is missing or the provider has not supplied the trade count, the indicator returns zero.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть хотя бы одна свеча, индикатор читает поле NoDeal один раз за расчёт. Если снимка нет или поставщик не передал число сделок, индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Meaning" xml:space="preserve">
+    <value>If the trade count changes, recalculation updates the value on closed bars as well. The indicator also uses the current snapshot during backtesting and optimization.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Meaning.en" xml:space="preserve">
+    <value>If the trade count changes, recalculation updates the value on closed bars as well. The indicator also uses the current snapshot during backtesting and optimization.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Meaning.ru" xml:space="preserve">
+    <value>Если число сделок в снимке изменилось, при пересчёте новое значение появится и на закрытых свечах. При тестировании и оптимизации индикатор тоже использует текущий снимок.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line in a separate pane so that price and trade count each have their own scale.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the line in a separate pane so that price and trade count each have their own scale.</value>
+  </data>
+  <data name="FinInfoRtNoDeal.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель графика, чтобы у цены и числа сделок были разные шкалы.</value>
+  </data>
 </root>

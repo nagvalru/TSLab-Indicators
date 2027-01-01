@@ -140,6 +140,7 @@
     <Project Path="tests/FinInfoRtLastUpdate.Tests/FinInfoRtLastUpdate.Tests.csproj" />
     <Project Path="tests/FinInfoRtMaxDeal.Tests/FinInfoRtMaxDeal.Tests.csproj" />
     <Project Path="tests/FinInfoRtMinDeal.Tests/FinInfoRtMinDeal.Tests.csproj" />
+    <Project Path="tests/FinInfoRtNoDeal.Tests/FinInfoRtNoDeal.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />

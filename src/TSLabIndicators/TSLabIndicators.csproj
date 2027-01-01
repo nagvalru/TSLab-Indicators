@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.398.0.0</FileVersion>
-    <Version>1.398.0</Version>
+    <FileVersion>1.399.0.0</FileVersion>
+    <Version>1.399.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -159,6 +159,7 @@
     <Compile Include="..\..\Indicators\FinInfoRtLastUpdate\FinInfoRtLastUpdate.cs" />
     <Compile Include="..\..\Indicators\FinInfoRtMaxDeal\FinInfoRtMaxDeal.cs" />
     <Compile Include="..\..\Indicators\FinInfoRtMinDeal\FinInfoRtMinDeal.cs" />
+    <Compile Include="..\..\Indicators\FinInfoRtNoDeal\FinInfoRtNoDeal.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
