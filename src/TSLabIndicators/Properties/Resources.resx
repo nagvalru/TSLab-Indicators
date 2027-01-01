@@ -32721,4 +32721,76 @@
   <data name="FinInfoReaderAllDomVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderAsk.Name" xml:space="preserve">
+    <value>Archived Best Ask Price</value>
+  </data>
+  <data name="FinInfoReaderAsk.Name.en" xml:space="preserve">
+    <value>Archived Best Ask Price</value>
+  </data>
+  <data name="FinInfoReaderAsk.Name.ru" xml:space="preserve">
+    <value>Лучшая цена продажи из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderAsk.Description" xml:space="preserve">
+    <value>The indicator shows the lowest price sellers quoted for the instrument when the FinInfo snapshot was recorded.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Description.en" xml:space="preserve">
+    <value>The indicator shows the lowest price sellers quoted for the instrument when the FinInfo snapshot was recorded.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает самую низкую цену, по которой продавцы предлагали инструмент в момент записи снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Formula" xml:space="preserve">
+    <value>For a time-based bar, the block reads the ask price from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the block reads the ask price from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике блок берёт цену продажи из последнего снимка, время которого предшествует концу интервала. Для тикового бара он берёт последний снимок с отметкой времени не позднее времени бара.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Meaning" xml:space="preserve">
+    <value>The indicator shows zero before the first snapshot or if the selected snapshot has no ask price. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Meaning.en" xml:space="preserve">
+    <value>The indicator shows zero before the first snapshot or if the selected snapshot has no ask price. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Meaning.ru" xml:space="preserve">
+    <value>Если в снимке нет цены продажи, индикатор показывает ноль. До первого снимка значение тоже равно нулю. Между снимками линия сохраняет последнее значение.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the ask price on the same scale as the price bars. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the ask price on the same scale as the price bars. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAsk.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите цену Ask на одну шкалу со свечами. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Select the folder where you record FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Select the folder where you record FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAsk.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
