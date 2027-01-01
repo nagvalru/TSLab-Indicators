@@ -33297,4 +33297,76 @@
   <data name="FinInfoReaderBuyDeposit.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderBuySqty.Name" xml:space="preserve">
+    <value>Archived Buy Order Volume</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Name.en" xml:space="preserve">
+    <value>Archived Buy Order Volume</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Name.ru" xml:space="preserve">
+    <value>Объём заявок на покупку из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Description" xml:space="preserve">
+    <value>The indicator shows the total volume of buy orders in the trading system’s queue. It reads BuySqty from a FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Description.en" xml:space="preserve">
+    <value>The indicator shows the total volume of buy orders in the trading system’s queue. It reads BuySqty from a FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает суммарный объём заявок на покупку в очереди торговой системы. Он берёт значение из поля BuySqty в снимке FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator reads BuySqty from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator reads BuySqty from the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике индикатор берёт значение BuySqty из последнего снимка до конца интервала. Для тикового бара он выбирает последний снимок, у которого время обновления не позже времени бара.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Meaning" xml:space="preserve">
+    <value>The data provider reports the total buy order volume in BuySqty and the number of buy orders in BuyCount. If the provider omits the volume, the block records zero in BuySqty. The indicator also shows zero before the first snapshot or if the file is missing. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Meaning.en" xml:space="preserve">
+    <value>The data provider reports the total buy order volume in BuySqty and the number of buy orders in BuyCount. If the provider omits the volume, the block records zero in BuySqty. The indicator also shows zero before the first snapshot or if the file is missing. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Meaning.ru" xml:space="preserve">
+    <value>Поставщик данных передаёт объём заявок на покупку в поле BuySqty, а их количество — в поле BuyCount. Если поставщик не передал объём, в поле BuySqty сохраняется ноль. До первого снимка и при отсутствии файла индикатор тоже показывает ноль. Между снимками линия сохраняет последнее значение.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the result in a separate pane. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию индикатора на отдельную панель. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderBuySqty.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
