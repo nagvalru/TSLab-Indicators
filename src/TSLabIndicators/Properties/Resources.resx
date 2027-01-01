@@ -36798,4 +36798,49 @@
   <data name="FinInfoRtSumQty.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Линия горизонтальная, потому что на всех свечах показан один и тот же объём.</value>
   </data>
+  <data name="FinInfoRtSumVolume.Name" xml:space="preserve">
+    <value>Current Trade Turnover</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Name.en" xml:space="preserve">
+    <value>Current Trade Turnover</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Name.ru" xml:space="preserve">
+    <value>Денежный оборот по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Description" xml:space="preserve">
+    <value>The indicator shows trade turnover, the total value of completed trades. It uses the same value from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Description.en" xml:space="preserve">
+    <value>The indicator shows trade turnover, the total value of completed trades. It uses the same value from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает денежный оборот — общую сумму заключённых сделок. Для всех свечей он берёт одно значение из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads SumVolume from the current FinInfo snapshot once per calculation. If the snapshot is missing or the field is unset, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads SumVolume from the current FinInfo snapshot once per calculation. If the snapshot is missing or the field is unset, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть свечи, индикатор один раз за расчёт читает поле SumVolume из текущего снимка FinInfo. Если снимка нет или поставщик не заполнил поле, индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Meaning" xml:space="preserve">
+    <value>Ask your provider which currency and reporting period it uses for turnover. When you recalculate, the new value from the snapshot also appears on closed bars.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Meaning.en" xml:space="preserve">
+    <value>Ask your provider which currency and reporting period it uses for turnover. When you recalculate, the new value from the snapshot also appears on closed bars.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Meaning.ru" xml:space="preserve">
+    <value>Уточните у поставщика данных, в какой валюте и за какой период он передаёт оборот. При пересчёте новое значение из снимка появится и на закрытых свечах.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Plot" xml:space="preserve">
+    <value>Connect the instrument to the input. Plot the line in a separate pane below the price chart. The line is horizontal because every bar shows the same amount.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the input. Plot the line in a separate pane below the price chart. The line is horizontal because every bar shows the same amount.</value>
+  </data>
+  <data name="FinInfoRtSumVolume.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Линия горизонтальная, потому что на всех свечах показана одна и та же сумма.</value>
+  </data>
 </root>
