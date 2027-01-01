@@ -32937,4 +32937,76 @@
   <data name="FinInfoReaderAvgBuy.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderAvgPrice.Name" xml:space="preserve">
+    <value>Archived Average Price</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Name.en" xml:space="preserve">
+    <value>Archived Average Price</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Name.ru" xml:space="preserve">
+    <value>Средняя цена из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Description" xml:space="preserve">
+    <value>The indicator shows the average price your provider reports in the AvgPrice field of a FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Description.en" xml:space="preserve">
+    <value>The indicator shows the average price your provider reports in the AvgPrice field of a FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает среднюю цену, которую поставщик передал в поле AvgPrice снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Formula" xml:space="preserve">
+    <value>For a time bar, the block uses the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Formula.en" xml:space="preserve">
+    <value>For a time bar, the block uses the last snapshot before the end of the interval. For a tick bar, it uses the last snapshot at or before the bar time.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Formula.ru" xml:space="preserve">
+    <value>Для свечи на временном графике блок берёт последний снимок до конца её интервала. Для тикового бара он берёт последний снимок с отметкой времени не позднее времени бара.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Meaning" xml:space="preserve">
+    <value>If the provider omits the average price, the snapshot stores zero. The indicator also returns zero before the first snapshot or if the file is missing. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Meaning.en" xml:space="preserve">
+    <value>If the provider omits the average price, the snapshot stores zero. The indicator also returns zero before the first snapshot or if the file is missing. Between snapshots, the line holds its last value.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Meaning.ru" xml:space="preserve">
+    <value>Если поставщик не передал среднюю цену, в снимке сохраняется ноль. До первого снимка и при отсутствии файла индикатор тоже показывает ноль. Между снимками линия сохраняет последнее значение.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Plot" xml:space="preserve">
+    <value>Connect the instrument and plot the average price on the same scale as the price bars. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Plot.en" xml:space="preserve">
+    <value>Connect the instrument and plot the average price on the same scale as the price bars. The block may save the current FinInfo snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент и выведите среднюю цену на одну шкалу со свечами. Перед чтением архива блок может добавить в него текущий снимок FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Select the folder where you record FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Select the folder where you record FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderAvgPrice.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
