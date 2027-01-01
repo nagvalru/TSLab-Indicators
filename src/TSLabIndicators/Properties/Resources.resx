@@ -36078,4 +36078,49 @@
   <data name="FinInfoRtAvgSell.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока и выведите результат на отдельную панель под графиком цены. Вы увидите горизонтальную линию.</value>
   </data>
+  <data name="FinInfoRtChange.Name" xml:space="preserve">
+    <value>Current Price Change</value>
+  </data>
+  <data name="FinInfoRtChange.Name.en" xml:space="preserve">
+    <value>Current Price Change</value>
+  </data>
+  <data name="FinInfoRtChange.Name.ru" xml:space="preserve">
+    <value>Изменение цены по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtChange.Description" xml:space="preserve">
+    <value>The indicator shows how much the instrument’s price has risen or fallen. The change is expressed in the same units as the quoted price. Every bar shows the same value from the current FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoRtChange.Description.en" xml:space="preserve">
+    <value>The indicator shows how much the instrument’s price has risen or fallen. The change is expressed in the same units as the quoted price. Every bar shows the same value from the current FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoRtChange.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, на сколько выросла или снизилась цена инструмента. Изменение выражено в тех же единицах, что и сама цена. На всех свечах вы видите одно значение из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtChange.Formula" xml:space="preserve">
+    <value>The indicator reads the signed value of Change. It returns zero if the snapshot or the field is missing.</value>
+  </data>
+  <data name="FinInfoRtChange.Formula.en" xml:space="preserve">
+    <value>The indicator reads the signed value of Change. It returns zero if the snapshot or the field is missing.</value>
+  </data>
+  <data name="FinInfoRtChange.Formula.ru" xml:space="preserve">
+    <value>Индикатор читает поле Change и сохраняет знак изменения. Если снимка или поля нет, индикатор показывает ноль.</value>
+  </data>
+  <data name="FinInfoRtChange.Meaning" xml:space="preserve">
+    <value>Recalculation replaces the previous value on every bar, including closed bars. Check with your provider to find out which price it uses as the reference.</value>
+  </data>
+  <data name="FinInfoRtChange.Meaning.en" xml:space="preserve">
+    <value>Recalculation replaces the previous value on every bar, including closed bars. Check with your provider to find out which price it uses as the reference.</value>
+  </data>
+  <data name="FinInfoRtChange.Meaning.ru" xml:space="preserve">
+    <value>При пересчёте новое значение заменяет прежнее на всех свечах, включая закрытые. Уточните у поставщика, от какой цены он отсчитывает изменение.</value>
+  </data>
+  <data name="FinInfoRtChange.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the price change in a separate pane below the price chart.</value>
+  </data>
+  <data name="FinInfoRtChange.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the price change in a separate pane below the price chart.</value>
+  </data>
+  <data name="FinInfoRtChange.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите изменение цены на отдельную панель под свечами.</value>
+  </data>
 </root>
