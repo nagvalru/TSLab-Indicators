@@ -36987,4 +36987,103 @@
   <data name="EhlersAutocorrelationPeriodogram.MaxPeriod.Effect.ru" xml:space="preserve">
     <value>Максимальный период задаёт также длину сравниваемых отрезков. При увеличении периода на один бар первое показание появится на два бара позже.</value>
   </data>
+  <data name="EhlersBandpass.Name" xml:space="preserve">
+    <value>Ehlers Bandpass Filter</value>
+  </data>
+  <data name="EhlersBandpass.Name.en" xml:space="preserve">
+    <value>Ehlers Bandpass Filter</value>
+  </data>
+  <data name="EhlersBandpass.Name.ru" xml:space="preserve">
+    <value>Полосовой фильтр Элерса</value>
+  </data>
+  <data name="EhlersBandpass.Description" xml:space="preserve">
+    <value>The Ehlers Bandpass Filter isolates oscillations near the selected period. It attenuates both slower changes and faster fluctuations in the input series.</value>
+  </data>
+  <data name="EhlersBandpass.Description.en" xml:space="preserve">
+    <value>The Ehlers Bandpass Filter isolates oscillations near the selected period. It attenuates both slower changes and faster fluctuations in the input series.</value>
+  </data>
+  <data name="EhlersBandpass.Description.ru" xml:space="preserve">
+    <value>Полосовой фильтр Элерса выделяет колебания с периодом, близким к заданному. Он ослабляет более медленные изменения и быстрые колебания входного ряда.</value>
+  </data>
+  <data name="EhlersBandpass.Formula" xml:space="preserve">
+    <value>The filter returns zero on the first two bars. It then uses the difference between the current input and the input two bars earlier, along with the two previous filter readings. The weights depend on the period and bandwidth.</value>
+  </data>
+  <data name="EhlersBandpass.Formula.en" xml:space="preserve">
+    <value>The filter returns zero on the first two bars. It then uses the difference between the current input and the input two bars earlier, along with the two previous filter readings. The weights depend on the period and bandwidth.</value>
+  </data>
+  <data name="EhlersBandpass.Formula.ru" xml:space="preserve">
+    <value>На первых двух барах результат равен нулю. Затем фильтр использует разность текущего значения и значения два бара назад, а также два предыдущих показания фильтра. Веса зависят от периода и ширины полосы.</value>
+  </data>
+  <data name="EhlersBandpass.Meaning" xml:space="preserve">
+    <value>A narrower band reduces the effect of oscillations with periods far from the selected period.</value>
+  </data>
+  <data name="EhlersBandpass.Meaning.en" xml:space="preserve">
+    <value>A narrower band reduces the effect of oscillations with periods far from the selected period.</value>
+  </data>
+  <data name="EhlersBandpass.Meaning.ru" xml:space="preserve">
+    <value>Чем уже полоса, тем слабее на показания фильтра влияют колебания с периодами, далёкими от заданного.</value>
+  </data>
+  <data name="EhlersBandpass.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the filter in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersBandpass.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the filter in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersBandpass.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Выведите линию фильтра на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersBandpass.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersBandpass.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersBandpass.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersBandpass.Period.Description" xml:space="preserve">
+    <value>Sets the target cycle length in bars. Enter an integer of at least three.</value>
+  </data>
+  <data name="EhlersBandpass.Period.Description.en" xml:space="preserve">
+    <value>Sets the target cycle length in bars. Enter an integer of at least three.</value>
+  </data>
+  <data name="EhlersBandpass.Period.Description.ru" xml:space="preserve">
+    <value>Задаёт длину цикла в барах. Укажите целое число не меньше трёх.</value>
+  </data>
+  <data name="EhlersBandpass.Period.Effect" xml:space="preserve">
+    <value>A longer period targets slower oscillations.</value>
+  </data>
+  <data name="EhlersBandpass.Period.Effect.en" xml:space="preserve">
+    <value>A longer period targets slower oscillations.</value>
+  </data>
+  <data name="EhlersBandpass.Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода фильтр выделяет более медленные колебания.</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Name" xml:space="preserve">
+    <value>Bandwidth</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Name.en" xml:space="preserve">
+    <value>Bandwidth</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Name.ru" xml:space="preserve">
+    <value>Ширина полосы</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Description" xml:space="preserve">
+    <value>A coefficient that controls the width of the passband. It must be positive and no greater than one eighth of the period.</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Description.en" xml:space="preserve">
+    <value>A coefficient that controls the width of the passband. It must be positive and no greater than one eighth of the period.</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Description.ru" xml:space="preserve">
+    <value>Коэффициент, который задаёт ширину полосы пропускания. Он должен быть больше нуля и не больше одной восьмой периода.</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Effect" xml:space="preserve">
+    <value>Increasing this coefficient broadens the range of periods that pass through the filter.</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Effect.en" xml:space="preserve">
+    <value>Increasing this coefficient broadens the range of periods that pass through the filter.</value>
+  </data>
+  <data name="EhlersBandpass.Delta.Effect.ru" xml:space="preserve">
+    <value>Чем больше коэффициент, тем шире диапазон периодов, которые пропускает фильтр.</value>
+  </data>
 </root>
