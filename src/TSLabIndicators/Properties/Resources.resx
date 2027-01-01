@@ -36213,4 +36213,49 @@
   <data name="FinInfoRtClosePrice.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. Выведите линию на шкалу свечей и отключите для неё автомасштабирование. Тогда при отсутствии данных нулевое значение не изменит масштаб свечей.</value>
   </data>
+  <data name="FinInfoRtDeltaCount.Name" xml:space="preserve">
+    <value>Current Order Count Delta</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Name.en" xml:space="preserve">
+    <value>Current Order Count Delta</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Name.ru" xml:space="preserve">
+    <value>Дельта заявок по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Description" xml:space="preserve">
+    <value>The indicator subtracts the number of sell orders from the number of buy orders in the trading system’s queue. It reads both counts from the current FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Description.en" xml:space="preserve">
+    <value>The indicator subtracts the number of sell orders from the number of buy orders in the trading system’s queue. It reads both counts from the current FinInfo snapshot.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Description.ru" xml:space="preserve">
+    <value>Индикатор вычитает число заявок на продажу из числа заявок на покупку в очереди торговой системы. Он берёт оба значения из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Formula" xml:space="preserve">
+    <value>Order count delta = BuyCount − SellCount. The indicator uses zero for each missing count. If the snapshot is missing, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Formula.en" xml:space="preserve">
+    <value>Order count delta = BuyCount − SellCount. The indicator uses zero for each missing count. If the snapshot is missing, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Formula.ru" xml:space="preserve">
+    <value>Дельта заявок = BuyCount − SellCount. Вместо каждого отсутствующего значения индикатор подставляет ноль. Если снимка нет, результат равен нулю.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Meaning" xml:space="preserve">
+    <value>When both counts are available, a positive delta means there are more buy orders. A negative delta means there are more sell orders. Recalculating with a new snapshot can change the result on every closed bar.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Meaning.en" xml:space="preserve">
+    <value>When both counts are available, a positive delta means there are more buy orders. A negative delta means there are more sell orders. Recalculating with a new snapshot can change the result on every closed bar.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Meaning.ru" xml:space="preserve">
+    <value>Если известны оба значения, положительная дельта означает, что заявок на покупку больше, а отрицательная — что больше заявок на продажу. При пересчёте новый снимок может изменить результат на всех закрытых свечах.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the delta in a separate pane below the price chart. The line is horizontal because the indicator shows the same difference on every bar.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block. Plot the delta in a separate pane below the price chart. The line is horizontal because the indicator shows the same difference on every bar.</value>
+  </data>
+  <data name="FinInfoRtDeltaCount.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите дельту на отдельную панель под свечами. Линия горизонтальная, потому что на всех свечах индикатор показывает одну и ту же разность.</value>
+  </data>
 </root>
