@@ -34359,4 +34359,76 @@
   <data name="FinInfoReaderLastUpdate.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderLocalDate.Name" xml:space="preserve">
+    <value>FinInfo Snapshot Recording Time</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Name.en" xml:space="preserve">
+    <value>FinInfo Snapshot Recording Time</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Name.ru" xml:space="preserve">
+    <value>Время записи снимка FinInfo</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Description" xml:space="preserve">
+    <value>The indicator shows when the computer recorded the FinInfo snapshot selected for each bar.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Description.en" xml:space="preserve">
+    <value>The indicator shows when the computer recorded the FinInfo snapshot selected for each bar.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, когда компьютер записал в архив снимок FinInfo, выбранный для каждой свечи.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Formula" xml:space="preserve">
+    <value>For a time-based bar, the indicator selects the last snapshot with an update time (LastUpdate) strictly before the end of the bar. For a tick bar, it selects the last snapshot with an update time at or before the tick. If several snapshots share an update time, the indicator uses the last of those records in the file.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Formula.en" xml:space="preserve">
+    <value>For a time-based bar, the indicator selects the last snapshot with an update time (LastUpdate) strictly before the end of the bar. For a tick bar, it selects the last snapshot with an update time at or before the tick. If several snapshots share an update time, the indicator uses the last of those records in the file.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Formula.ru" xml:space="preserve">
+    <value>На графике с временным интервалом индикатор выбирает последний снимок, у которого время обновления (LastUpdate) строго меньше времени окончания свечи. Для тикового бара он выбирает последний снимок, у которого LastUpdate не позже времени тика. Если у нескольких снимков одинаковое время обновления, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Meaning" xml:space="preserve">
+    <value>The indicator converts the recording time (LocalDate) from UTC to Moscow time and returns the number of seconds since midnight on January 1, 0001. The indicator returns zero if the file is missing, no snapshot matches the bar, or LocalDate is zero.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Meaning.en" xml:space="preserve">
+    <value>The indicator converts the recording time (LocalDate) from UTC to Moscow time and returns the number of seconds since midnight on January 1, 0001. The indicator returns zero if the file is missing, no snapshot matches the bar, or LocalDate is zero.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Meaning.ru" xml:space="preserve">
+    <value>Индикатор переводит время записи (LocalDate) из UTC в московское время и возвращает число секунд с полуночи 1 января 0001 года. Индикатор возвращает ноль, если при чтении нет файла или подходящего снимка либо в поле LocalDate записан ноль.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Plot" xml:space="preserve">
+    <value>Plot the result in a separate chart pane. If the provider updated the data before the bar closed and the computer recorded the snapshot afterward, recalculating with the updated archive may change the value on that bar.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Plot.en" xml:space="preserve">
+    <value>Plot the result in a separate chart pane. If the provider updated the data before the bar closed and the computer recorded the snapshot afterward, recalculating with the updated archive may change the value on that bar.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.Plot.ru" xml:space="preserve">
+    <value>Выведите результат на отдельную панель графика. Если поставщик обновил данные до закрытия свечи, а компьютер записал снимок позже, при пересчёте с дополненным архивом показание на этой свече может измениться.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderLocalDate.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
