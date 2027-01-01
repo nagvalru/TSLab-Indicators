@@ -71,6 +71,7 @@
     <Project Path="tests/FinInfoWriter.Tests/FinInfoWriter.Tests.csproj" />
     <Project Path="tests/FinInfoReaderBuyCount.Tests/FinInfoReaderBuyCount.Tests.csproj" />
     <Project Path="tests/FinInfoReaderSellCount.Tests/FinInfoReaderSellCount.Tests.csproj" />
+    <Project Path="tests/ExportEquity.Tests/ExportEquity.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />

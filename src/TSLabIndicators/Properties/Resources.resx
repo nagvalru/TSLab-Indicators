@@ -31776,4 +31776,103 @@
   <data name="FinInfoReaderSellCount.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок читает снимки из выбранной папки и может записывать в неё новые снимки. При смене папки он читает другой архив.</value>
   </data>
+  <data name="ExportEquity.Name" xml:space="preserve">
+    <value>Hourly Profit Export</value>
+  </data>
+  <data name="ExportEquity.Name.en" xml:space="preserve">
+    <value>Hourly Profit Export</value>
+  </data>
+  <data name="ExportEquity.Name.ru" xml:space="preserve">
+    <value>Выгрузка дохода по часам</value>
+  </data>
+  <data name="ExportEquity.Description" xml:space="preserve">
+    <value>On the last bar, the block creates a CSV file with hourly prices and cumulative profit or loss for the selected instrument.</value>
+  </data>
+  <data name="ExportEquity.Description.en" xml:space="preserve">
+    <value>On the last bar, the block creates a CSV file with hourly prices and cumulative profit or loss for the selected instrument.</value>
+  </data>
+  <data name="ExportEquity.Description.ru" xml:space="preserve">
+    <value>На последнем баре блок записывает в файл CSV цену инструмента и накопленный доход по позициям скрипта с разбивкой по часам.</value>
+  </data>
+  <data name="ExportEquity.Formula" xml:space="preserve">
+    <value>The first data row shows the first bar’s timestamp and opening price. Profit starts at zero. Each subsequent row shows the timestamp of the first bar in a new hour. The closing price and cumulative profit or loss come from the previous bar. The block skips hours with no bars.</value>
+  </data>
+  <data name="ExportEquity.Formula.en" xml:space="preserve">
+    <value>The first data row shows the first bar’s timestamp and opening price. Profit starts at zero. Each subsequent row shows the timestamp of the first bar in a new hour. The closing price and cumulative profit or loss come from the previous bar. The block skips hours with no bars.</value>
+  </data>
+  <data name="ExportEquity.Formula.ru" xml:space="preserve">
+    <value>В первой строке данных указаны время и цена открытия первого бара. Доход равен нулю. В каждой следующей строке указано время первого бара нового часа, а цена закрытия и накопленный доход относятся к предыдущему бару. Часы без баров блок пропускает.</value>
+  </data>
+  <data name="ExportEquity.Meaning" xml:space="preserve">
+    <value>The Equity column shows the sum of realized and unrealized gains and losses after commissions. It excludes the initial deposit.</value>
+  </data>
+  <data name="ExportEquity.Meaning.en" xml:space="preserve">
+    <value>The Equity column shows the sum of realized and unrealized gains and losses after commissions. It excludes the initial deposit.</value>
+  </data>
+  <data name="ExportEquity.Meaning.ru" xml:space="preserve">
+    <value>В столбце Equity блок суммирует доход по закрытым позициям и текущий доход по открытым позициям с учётом комиссий. Начальный депозит в сумму не входит.</value>
+  </data>
+  <data name="ExportEquity.Plot" xml:space="preserve">
+    <value>A value of 1 on the last bar confirms that the block wrote the file. The block returns 0 on earlier bars, when export is disabled or when the script has no positions in this instrument.</value>
+  </data>
+  <data name="ExportEquity.Plot.en" xml:space="preserve">
+    <value>A value of 1 on the last bar confirms that the block wrote the file. The block returns 0 on earlier bars, when export is disabled or when the script has no positions in this instrument.</value>
+  </data>
+  <data name="ExportEquity.Plot.ru" xml:space="preserve">
+    <value>Значение 1 на последнем баре подтверждает запись файла. На предыдущих барах, при отключённой записи или при отсутствии позиций по инструменту блок возвращает 0.</value>
+  </data>
+  <data name="ExportEquity.Enabled.Name" xml:space="preserve">
+    <value>Enable export</value>
+  </data>
+  <data name="ExportEquity.Enabled.Name.en" xml:space="preserve">
+    <value>Enable export</value>
+  </data>
+  <data name="ExportEquity.Enabled.Name.ru" xml:space="preserve">
+    <value>Включить запись</value>
+  </data>
+  <data name="ExportEquity.Enabled.Description" xml:space="preserve">
+    <value>Allows the block to write the file on the last bar.</value>
+  </data>
+  <data name="ExportEquity.Enabled.Description.en" xml:space="preserve">
+    <value>Allows the block to write the file on the last bar.</value>
+  </data>
+  <data name="ExportEquity.Enabled.Description.ru" xml:space="preserve">
+    <value>Разрешает запись файла на последнем баре.</value>
+  </data>
+  <data name="ExportEquity.Enabled.Effect" xml:space="preserve">
+    <value>If you clear the checkbox, the block leaves the file unchanged and returns 0.</value>
+  </data>
+  <data name="ExportEquity.Enabled.Effect.en" xml:space="preserve">
+    <value>If you clear the checkbox, the block leaves the file unchanged and returns 0.</value>
+  </data>
+  <data name="ExportEquity.Enabled.Effect.ru" xml:space="preserve">
+    <value>Если снять флажок, блок оставит файл без изменений и вернёт ноль.</value>
+  </data>
+  <data name="ExportEquity.FilePath.Name" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="ExportEquity.FilePath.Name.en" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="ExportEquity.FilePath.Name.ru" xml:space="preserve">
+    <value>Путь к файлу</value>
+  </data>
+  <data name="ExportEquity.FilePath.Description" xml:space="preserve">
+    <value>Full path to the CSV file, including the file name.</value>
+  </data>
+  <data name="ExportEquity.FilePath.Description.en" xml:space="preserve">
+    <value>Full path to the CSV file, including the file name.</value>
+  </data>
+  <data name="ExportEquity.FilePath.Description.ru" xml:space="preserve">
+    <value>Полный путь к файлу CSV, включая имя файла.</value>
+  </data>
+  <data name="ExportEquity.FilePath.Effect" xml:space="preserve">
+    <value>The block creates missing folders and replaces the entire file on each export. If the header does not match the expected header for this instrument, the block reports an error.</value>
+  </data>
+  <data name="ExportEquity.FilePath.Effect.en" xml:space="preserve">
+    <value>The block creates missing folders and replaces the entire file on each export. If the header does not match the expected header for this instrument, the block reports an error.</value>
+  </data>
+  <data name="ExportEquity.FilePath.Effect.ru" xml:space="preserve">
+    <value>Блок создаёт недостающие папки. При повторной записи он заменяет файл целиком. Если заголовок не совпадает с ожидаемым для этого инструмента, блок сообщает об ошибке.</value>
+  </data>
 </root>
