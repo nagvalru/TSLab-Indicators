@@ -154,6 +154,7 @@
     <Project Path="tests/EhlersCyberCycle.Tests/EhlersCyberCycle.Tests.csproj" />
     <Project Path="tests/EhlersDecycler.Tests/EhlersDecycler.Tests.csproj" />
     <Project Path="tests/EhlersDecyclerOscillator.Tests/EhlersDecyclerOscillator.Tests.csproj" />
+    <Project Path="tests/EhlersDominantCyclePeriod.Tests/EhlersDominantCyclePeriod.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />

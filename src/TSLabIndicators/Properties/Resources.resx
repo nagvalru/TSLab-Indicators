@@ -37428,4 +37428,49 @@
   <data name="EhlersDecyclerOscillator.SlowPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем более длительные колебания сглаживает медленная линия.</value>
   </data>
+  <data name="EhlersDominantCyclePeriod.Name" xml:space="preserve">
+    <value>Ehlers Dominant Cycle Period</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Name.en" xml:space="preserve">
+    <value>Ehlers Dominant Cycle Period</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Name.ru" xml:space="preserve">
+    <value>Период преобладающего цикла Элерса</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Description" xml:space="preserve">
+    <value>The indicator estimates how many bars it takes for the price to complete one cycle. A higher reading means a longer estimated cycle.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Description.en" xml:space="preserve">
+    <value>The indicator estimates how many bars it takes for the price to complete one cycle. A higher reading means a longer estimated cycle.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Description.ru" xml:space="preserve">
+    <value>Индикатор оценивает, сколько баров занимает один полный цикл колебаний цены. Чем выше линия, тем длиннее цикл по оценке индикатора.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Formula" xml:space="preserve">
+    <value>The indicator smooths differences between input values and uses the Hilbert transform to estimate how much of a cycle elapses in one bar. It uses this estimate to calculate the period and smooths the result. Readings range from 6 to 50 bars. The block treats missing values (NaN) as zeros.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Formula.en" xml:space="preserve">
+    <value>The indicator smooths differences between input values and uses the Hilbert transform to estimate how much of a cycle elapses in one bar. It uses this estimate to calculate the period and smooths the result. Readings range from 6 to 50 bars. The block treats missing values (NaN) as zeros.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Formula.ru" xml:space="preserve">
+    <value>Индикатор сглаживает разности значений входного ряда и с помощью преобразования Гильберта оценивает, какую часть цикла цена проходит за бар. По этой оценке он рассчитывает период и сглаживает результат. Показания лежат в пределах от 6 до 50 баров. Пропуски (NaN) блок заменяет нулями.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Meaning" xml:space="preserve">
+    <value>The initial estimate is 10 bars. It stays at 10 if the price is constant from the start of the series. The indicator can substantially overestimate cycles that take about 6 bars.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Meaning.en" xml:space="preserve">
+    <value>The initial estimate is 10 bars. It stays at 10 if the price is constant from the start of the series. The indicator can substantially overestimate cycles that take about 6 bars.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Meaning.ru" xml:space="preserve">
+    <value>Начальная оценка равна 10 барам. Если цена не меняется с начала истории, это значение сохраняется. При колебаниях с периодом около 6 баров оценка может оказаться сильно завышенной.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Plot" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the cycle period in a separate pane below the candles.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series such as closing prices. Plot the cycle period in a separate pane below the candles.</value>
+  </data>
+  <data name="EhlersDominantCyclePeriod.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например цены закрытия. Выведите период цикла на отдельную панель под свечами.</value>
+  </data>
 </root>
