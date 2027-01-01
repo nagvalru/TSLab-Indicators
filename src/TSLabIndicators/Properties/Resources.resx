@@ -35871,4 +35871,76 @@
   <data name="FinInfoReaderVolumeOfHiAskVolume.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Name" xml:space="preserve">
+    <value>Archived Largest Bid Size</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Name.en" xml:space="preserve">
+    <value>Archived Largest Bid Size</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Name.ru" xml:space="preserve">
+    <value>Наибольший объём заявок на покупку из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Description" xml:space="preserve">
+    <value>The indicator shows the largest quantity buyers bid for at any one price in the order book. It reads this value from the FinInfo archive for each bar.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Description.en" xml:space="preserve">
+    <value>The indicator shows the largest quantity buyers bid for at any one price in the order book. It reads this value from the FinInfo archive for each bar.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает наибольший объём заявок на покупку на одном ценовом уровне стакана. Для каждой свечи он читает это значение из архива FinInfo.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Formula" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Formula.en" xml:space="preserve">
+    <value>The indicator selects FinInfo snapshots by the provider’s update time (LastUpdate). For a time-based bar, it uses the last update strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Formula.ru" xml:space="preserve">
+    <value>Индикатор отбирает снимки FinInfo по времени обновления данных у поставщика (LastUpdate). Для свечи на временном графике он выбирает последнее обновление строго до конца интервала, для тикового бара — до тика или в момент тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Meaning" xml:space="preserve">
+    <value>When saving a snapshot, the block compares the quantities at all bid levels reported by the provider. It stores the largest quantity in VolumeOfHiBidVolume. If several levels share the maximum, the block counts that quantity only once. The indicator returns zero before the first snapshot. It also returns zero if the file is missing or empty when the block reads it or if the selected snapshot contains no buy orders.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Meaning.en" xml:space="preserve">
+    <value>When saving a snapshot, the block compares the quantities at all bid levels reported by the provider. It stores the largest quantity in VolumeOfHiBidVolume. If several levels share the maximum, the block counts that quantity only once. The indicator returns zero before the first snapshot. It also returns zero if the file is missing or empty when the block reads it or if the selected snapshot contains no buy orders.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Meaning.ru" xml:space="preserve">
+    <value>При записи снимка блок сравнивает объёмы заявок на покупку на всех ценовых уровнях, которые передал поставщик. В поле VolumeOfHiBidVolume он сохраняет наибольший объём. Если такой объём есть на нескольких уровнях, блок учитывает его один раз. До первого снимка индикатор показывает ноль. Он также показывает ноль, если к моменту чтения файл отсутствует или пуст либо в выбранном снимке нет заявок на покупку.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Plot" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the block and plot the line in a separate pane below the price chart. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока и выведите линию на отдельную панель под графиком цены. Если доступны текущие данные FinInfo, блок может сохранить снимок перед чтением архива.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderVolumeOfHiBidVolume.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
