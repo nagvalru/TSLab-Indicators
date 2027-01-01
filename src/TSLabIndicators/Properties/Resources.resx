@@ -37473,4 +37473,130 @@
   <data name="EhlersDominantCyclePeriod.Plot.ru" xml:space="preserve">
     <value>Подайте на вход числовой ряд, например цены закрытия. Выведите период цикла на отдельную панель под свечами.</value>
   </data>
+  <data name="EhlersFisherTransform.Name" xml:space="preserve">
+    <value>Ehlers Fisher Transform</value>
+  </data>
+  <data name="EhlersFisherTransform.Name.en" xml:space="preserve">
+    <value>Ehlers Fisher Transform</value>
+  </data>
+  <data name="EhlersFisherTransform.Name.ru" xml:space="preserve">
+    <value>Преобразование Фишера Элерса</value>
+  </data>
+  <data name="EhlersFisherTransform.Description" xml:space="preserve">
+    <value>The indicator tracks how the current value moves within the range of the input series over the selected period. It smooths the value’s position in that range and applies the Fisher transform to highlight changes near the extremes.</value>
+  </data>
+  <data name="EhlersFisherTransform.Description.en" xml:space="preserve">
+    <value>The indicator tracks how the current value moves within the range of the input series over the selected period. It smooths the value’s position in that range and applies the Fisher transform to highlight changes near the extremes.</value>
+  </data>
+  <data name="EhlersFisherTransform.Description.ru" xml:space="preserve">
+    <value>Индикатор отслеживает, как меняется положение текущего значения ряда между минимумом и максимумом за выбранный период. Он сглаживает эти колебания и с помощью преобразования Фишера делает их заметнее у границ диапазона.</value>
+  </data>
+  <data name="EhlersFisherTransform.Formula" xml:space="preserve">
+    <value>The block maps the current value to a scale from −1 to 1, smooths it with a weight of 0.33 for the new value, and limits the result x to the range from −0.999 to 0.999. The main line equals 0.5 × ln((1 + x) / (1 − x)) plus half the previous reading. Enabling Alternate coefficients changes the weight to 0.5 and the coefficient of the logarithm to 0.25.</value>
+  </data>
+  <data name="EhlersFisherTransform.Formula.en" xml:space="preserve">
+    <value>The block maps the current value to a scale from −1 to 1, smooths it with a weight of 0.33 for the new value, and limits the result x to the range from −0.999 to 0.999. The main line equals 0.5 × ln((1 + x) / (1 − x)) plus half the previous reading. Enabling Alternate coefficients changes the weight to 0.5 and the coefficient of the logarithm to 0.25.</value>
+  </data>
+  <data name="EhlersFisherTransform.Formula.ru" xml:space="preserve">
+    <value>Блок переводит текущее значение на шкалу от −1 до 1 и сглаживает его с весом 0,33 для нового значения. Затем блок ограничивает результат x диапазоном от −0,999 до 0,999. Основная линия равна 0,5 × ln((1 + x) / (1 − x)) плюс половина предыдущего показания. Если включить «Другие коэффициенты», вес нового значения составит 0,5, а коэффициент при логарифме — 0,25.</value>
+  </data>
+  <data name="EhlersFisherTransform.Meaning" xml:space="preserve">
+    <value>If all values over the period are equal, the block uses zero as the new value in the smoothing calculation. The signal line repeats the main line’s values one bar later.</value>
+  </data>
+  <data name="EhlersFisherTransform.Meaning.en" xml:space="preserve">
+    <value>If all values over the period are equal, the block uses zero as the new value in the smoothing calculation. The signal line repeats the main line’s values one bar later.</value>
+  </data>
+  <data name="EhlersFisherTransform.Meaning.ru" xml:space="preserve">
+    <value>Если все значения за период одинаковы, блок подставляет ноль перед сглаживанием. Сигнальная линия повторяет основную с задержкой на один бар.</value>
+  </data>
+  <data name="EhlersFisherTransform.Plot" xml:space="preserve">
+    <value>Connect a numeric series, such as bar midpoints, and plot the result in a separate pane below the candles.</value>
+  </data>
+  <data name="EhlersFisherTransform.Plot.en" xml:space="preserve">
+    <value>Connect a numeric series, such as bar midpoints, and plot the result in a separate pane below the candles.</value>
+  </data>
+  <data name="EhlersFisherTransform.Plot.ru" xml:space="preserve">
+    <value>Подайте на вход числовой ряд, например середины свечей. Выведите результат на отдельную панель под свечами.</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Description" xml:space="preserve">
+    <value>Number of bars used to find the lowest and highest values, including the current bar. The default is 10. Enter an integer of 2 or more.</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Description.en" xml:space="preserve">
+    <value>Number of bars used to find the lowest and highest values, including the current bar. The default is 10. Enter an integer of 2 or more.</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для поиска минимума и максимума, включая текущий бар. По умолчанию 10. Укажите целое число не меньше 2.</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Effect" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can affect the range for more bars.</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Effect.en" xml:space="preserve">
+    <value>With a longer period, earlier highs and lows can affect the range for more bars.</value>
+  </data>
+  <data name="EhlersFisherTransform.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем дольше прежние минимумы и максимумы могут влиять на границы диапазона.</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Name" xml:space="preserve">
+    <value>Alternate coefficients</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Name.en" xml:space="preserve">
+    <value>Alternate coefficients</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Name.ru" xml:space="preserve">
+    <value>Другие коэффициенты</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Description" xml:space="preserve">
+    <value>Off by default. When enabled, the weight of the current value changes from 0.33 to 0.5 and the coefficient of the logarithm changes from 0.5 to 0.25.</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Description.en" xml:space="preserve">
+    <value>Off by default. When enabled, the weight of the current value changes from 0.33 to 0.5 and the coefficient of the logarithm changes from 0.5 to 0.25.</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Description.ru" xml:space="preserve">
+    <value>По умолчанию выключено. При включении вес нового значения меняется с 0,33 на 0,5, коэффициент при логарифме — с 0,5 на 0,25.</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Effect" xml:space="preserve">
+    <value>By default, the first value of the main line appears on the last bar of the first full period. If you enable this setting, the block returns zeros for the entire first period and starts calculating on the next bar.</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Effect.en" xml:space="preserve">
+    <value>By default, the first value of the main line appears on the last bar of the first full period. If you enable this setting, the block returns zeros for the entire first period and starts calculating on the next bar.</value>
+  </data>
+  <data name="EhlersFisherTransform.Alternate.Effect.ru" xml:space="preserve">
+    <value>По умолчанию первое значение основной линии появляется на последнем баре первого полного периода. Если включить настройку, блок выдаёт нули за весь первый период и начинает расчёт со следующего бара.</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Description" xml:space="preserve">
+    <value>The block plots the main line by default. Enable this setting to plot the signal line.</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Description.en" xml:space="preserve">
+    <value>The block plots the main line by default. Enable this setting to plot the signal line.</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит основную линию. Включите настройку для вывода сигнальной линии.</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Effect" xml:space="preserve">
+    <value>Each bar shows the main line’s value from the previous bar.</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Effect.en" xml:space="preserve">
+    <value>Each bar shows the main line’s value from the previous bar.</value>
+  </data>
+  <data name="EhlersFisherTransform.TriggerLine.Effect.ru" xml:space="preserve">
+    <value>На каждом баре вы получаете значение основной линии за предыдущий бар.</value>
+  </data>
 </root>
