@@ -91,19 +91,23 @@ internal static class EquityCsv
 {
     internal static void Write(string filePath, string symbol, Action<TextWriter> writeSeries)
     {
+        WriteWithHeader(filePath, ";" + Escape(symbol) + ";Equity", writeSeries);
+    }
+
+    internal static void WriteWithHeader(string filePath, string header, Action<TextWriter> writeSeries)
+    {
         string path = Environment.ExpandEnvironmentVariables(filePath);
         if (!Path.IsPathFullyQualified(path))
             throw new ArgumentException("Specify a full file path.", nameof(filePath));
         path = Path.GetFullPath(path);
         string directory = Path.GetDirectoryName(path)!;
         Directory.CreateDirectory(directory);
-        string header = ";" + Escape(symbol) + ";Equity";
         bool replace = File.Exists(path);
         if (replace)
         {
             using var reader = File.OpenText(path);
             if (reader.ReadLine() != header)
-                throw new IOException($"Expected a profit export for {symbol}: {path}");
+                throw new IOException($"Unexpected CSV header in {path}.");
         }
 
         // Publish a complete snapshot only. A failed calculation must leave the previous export intact.

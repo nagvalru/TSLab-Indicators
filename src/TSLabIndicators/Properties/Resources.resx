@@ -32001,4 +32001,103 @@
   <data name="ExportEquityEx.FilePath.Effect.ru" xml:space="preserve">
     <value>Блок создаёт недостающие папки. Если заголовок файла совпадает с ожидаемым для этого инструмента, блок заменяет файл целиком, даже если его создал другой скрипт. Если заголовки различаются, блок сообщает об ошибке и оставляет файл без изменений.</value>
   </data>
+  <data name="ExportTrades.Name" xml:space="preserve">
+    <value>Closed Position Export</value>
+  </data>
+  <data name="ExportTrades.Name.en" xml:space="preserve">
+    <value>Closed Position Export</value>
+  </data>
+  <data name="ExportTrades.Name.ru" xml:space="preserve">
+    <value>Выгрузка закрытых позиций</value>
+  </data>
+  <data name="ExportTrades.Description" xml:space="preserve">
+    <value>The block writes one row per closed position to a CSV file. Each row includes the entry and exit times, prices, and signals, along with the position size and the profit or loss.</value>
+  </data>
+  <data name="ExportTrades.Description.en" xml:space="preserve">
+    <value>The block writes one row per closed position to a CSV file. Each row includes the entry and exit times, prices, and signals, along with the position size and the profit or loss.</value>
+  </data>
+  <data name="ExportTrades.Description.ru" xml:space="preserve">
+    <value>Блок записывает в файл CSV по одной строке на каждую закрытую позицию. В строке указаны время, цены и сигналы входа и выхода, объём позиции и прибыль или убыток.</value>
+  </data>
+  <data name="ExportTrades.Formula" xml:space="preserve">
+    <value>On the last bar, the block finds all closed positions for the selected instrument and writes 12 fields per position, separated by semicolons.</value>
+  </data>
+  <data name="ExportTrades.Formula.en" xml:space="preserve">
+    <value>On the last bar, the block finds all closed positions for the selected instrument and writes 12 fields per position, separated by semicolons.</value>
+  </data>
+  <data name="ExportTrades.Formula.ru" xml:space="preserve">
+    <value>На последнем баре блок выбирает закрытые позиции по подключённому инструменту и записывает по 12 полей для каждой позиции. Поля разделены точкой с запятой.</value>
+  </data>
+  <data name="ExportTrades.Meaning" xml:space="preserve">
+    <value>The block reads the values from TSLab’s position records. Profit shows the profit or loss after commissions. If all positions are still open, the file contains only the header.</value>
+  </data>
+  <data name="ExportTrades.Meaning.en" xml:space="preserve">
+    <value>The block reads the values from TSLab’s position records. Profit shows the profit or loss after commissions. If all positions are still open, the file contains only the header.</value>
+  </data>
+  <data name="ExportTrades.Meaning.ru" xml:space="preserve">
+    <value>Блок берёт данные о каждой позиции из TSLab. В поле Profit указана прибыль или убыток с учётом комиссии. Если все позиции ещё открыты, блок записывает только строку заголовков.</value>
+  </data>
+  <data name="ExportTrades.Plot" xml:space="preserve">
+    <value>A value of 1 on the last bar confirms the export. The block returns 0 on earlier bars, when export is disabled or when there are no positions.</value>
+  </data>
+  <data name="ExportTrades.Plot.en" xml:space="preserve">
+    <value>A value of 1 on the last bar confirms the export. The block returns 0 on earlier bars, when export is disabled or when there are no positions.</value>
+  </data>
+  <data name="ExportTrades.Plot.ru" xml:space="preserve">
+    <value>Единица на последнем баре подтверждает запись файла. На предыдущих барах блок возвращает ноль. Если запись отключена или по инструменту нет ни открытых, ни закрытых позиций, блок возвращает ноль и на последнем баре.</value>
+  </data>
+  <data name="ExportTrades.Enabled.Name" xml:space="preserve">
+    <value>Enable export</value>
+  </data>
+  <data name="ExportTrades.Enabled.Name.en" xml:space="preserve">
+    <value>Enable export</value>
+  </data>
+  <data name="ExportTrades.Enabled.Name.ru" xml:space="preserve">
+    <value>Включить запись</value>
+  </data>
+  <data name="ExportTrades.Enabled.Description" xml:space="preserve">
+    <value>Allows the block to write the file on the last bar.</value>
+  </data>
+  <data name="ExportTrades.Enabled.Description.en" xml:space="preserve">
+    <value>Allows the block to write the file on the last bar.</value>
+  </data>
+  <data name="ExportTrades.Enabled.Description.ru" xml:space="preserve">
+    <value>Разрешает запись файла на последнем баре.</value>
+  </data>
+  <data name="ExportTrades.Enabled.Effect" xml:space="preserve">
+    <value>If you clear the checkbox, the block leaves the file unchanged and returns 0.</value>
+  </data>
+  <data name="ExportTrades.Enabled.Effect.en" xml:space="preserve">
+    <value>If you clear the checkbox, the block leaves the file unchanged and returns 0.</value>
+  </data>
+  <data name="ExportTrades.Enabled.Effect.ru" xml:space="preserve">
+    <value>Если снять флажок, блок оставит файл без изменений и вернёт ноль.</value>
+  </data>
+  <data name="ExportTrades.FilePath.Name" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="ExportTrades.FilePath.Name.en" xml:space="preserve">
+    <value>File path</value>
+  </data>
+  <data name="ExportTrades.FilePath.Name.ru" xml:space="preserve">
+    <value>Путь к файлу</value>
+  </data>
+  <data name="ExportTrades.FilePath.Description" xml:space="preserve">
+    <value>Full path to the CSV file, including the file name.</value>
+  </data>
+  <data name="ExportTrades.FilePath.Description.en" xml:space="preserve">
+    <value>Full path to the CSV file, including the file name.</value>
+  </data>
+  <data name="ExportTrades.FilePath.Description.ru" xml:space="preserve">
+    <value>Полный путь к файлу CSV, включая имя файла.</value>
+  </data>
+  <data name="ExportTrades.FilePath.Effect" xml:space="preserve">
+    <value>Use a separate file for each script. The block creates missing folders. If the header matches, the block replaces the entire file. If the header differs, it reports an error and leaves the file intact.</value>
+  </data>
+  <data name="ExportTrades.FilePath.Effect.en" xml:space="preserve">
+    <value>Use a separate file for each script. The block creates missing folders. If the header matches, the block replaces the entire file. If the header differs, it reports an error and leaves the file intact.</value>
+  </data>
+  <data name="ExportTrades.FilePath.Effect.ru" xml:space="preserve">
+    <value>Используйте отдельный файл для каждого скрипта. Блок создаёт недостающие папки. Если заголовки столбцов в существующем файле совпадают с заголовками выгрузки, блок заменяет файл целиком. Если они различаются, блок сообщает об ошибке и оставляет файл без изменений.</value>
+  </data>
 </root>
