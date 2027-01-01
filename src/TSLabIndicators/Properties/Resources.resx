@@ -36753,4 +36753,49 @@
   <data name="FinInfoRtReaderIsTradingEnabled.Plot.ru" xml:space="preserve">
     <value>Подключите инструмент ко входу блока. На отдельной панели под свечами линия проходит на уровне 1 при true и на уровне 0 при false.</value>
   </data>
+  <data name="FinInfoRtSumQty.Name" xml:space="preserve">
+    <value>Current Trade Volume</value>
+  </data>
+  <data name="FinInfoRtSumQty.Name.en" xml:space="preserve">
+    <value>Current Trade Volume</value>
+  </data>
+  <data name="FinInfoRtSumQty.Name.ru" xml:space="preserve">
+    <value>Объём сделок по текущему снимку FinInfo</value>
+  </data>
+  <data name="FinInfoRtSumQty.Description" xml:space="preserve">
+    <value>The indicator shows trade volume in units of the instrument. It uses the same value from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Description.en" xml:space="preserve">
+    <value>The indicator shows trade volume in units of the instrument. It uses the same value from the current FinInfo snapshot for every bar.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает объём сделок в единицах инструмента. Для всех свечей он берёт одно значение из текущего снимка FinInfo.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Formula" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads SumQty from the current FinInfo snapshot once per calculation. If the snapshot is missing or the field is unset, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Formula.en" xml:space="preserve">
+    <value>If there is at least one bar, the indicator reads SumQty from the current FinInfo snapshot once per calculation. If the snapshot is missing or the field is unset, it returns zero.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Formula.ru" xml:space="preserve">
+    <value>Если в истории есть свечи, индикатор один раз за расчёт читает поле SumQty из текущего снимка FinInfo. Если снимка нет или поставщик не заполнил поле, индикатор возвращает ноль.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Meaning" xml:space="preserve">
+    <value>The indicator uses the volume reported by the provider. It does not add up bar volumes. If the provider changes the value, the next calculation updates the volume even on closed bars.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Meaning.en" xml:space="preserve">
+    <value>The indicator uses the volume reported by the provider. It does not add up bar volumes. If the provider changes the value, the next calculation updates the volume even on closed bars.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Meaning.ru" xml:space="preserve">
+    <value>Индикатор берёт объём у поставщика данных и не складывает объёмы свечей. Если поставщик изменит значение, после пересчёта вы увидите новый объём и на закрытых свечах.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Plot" xml:space="preserve">
+    <value>Connect the instrument to the input. Plot the line in a separate pane below the price chart. The line is horizontal because every bar shows the same volume.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Plot.en" xml:space="preserve">
+    <value>Connect the instrument to the input. Plot the line in a separate pane below the price chart. The line is horizontal because every bar shows the same volume.</value>
+  </data>
+  <data name="FinInfoRtSumQty.Plot.ru" xml:space="preserve">
+    <value>Подключите инструмент ко входу блока. Выведите линию на отдельную панель под свечами. Линия горизонтальная, потому что на всех свечах показан один и тот же объём.</value>
+  </data>
 </root>
