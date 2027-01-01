@@ -35727,4 +35727,76 @@
   <data name="FinInfoReaderTheoreticPrice.DataPath.Effect.ru" xml:space="preserve">
     <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
   </data>
+  <data name="FinInfoReaderVolatility.Name" xml:space="preserve">
+    <value>Archived Volatility</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Name.en" xml:space="preserve">
+    <value>Archived Volatility</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Name.ru" xml:space="preserve">
+    <value>Волатильность из архива FinInfo</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Description" xml:space="preserve">
+    <value>The indicator shows the instrument’s volatility as a decimal. For each bar, it reads the Volatility field from the FinInfo archive. For example, 0.375 means 37.5%.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Description.en" xml:space="preserve">
+    <value>The indicator shows the instrument’s volatility as a decimal. For each bar, it reads the Volatility field from the FinInfo archive. For example, 0.375 means 37.5%.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает волатильность инструмента в долях единицы. Для каждой свечи он читает поле Volatility из архива FinInfo. Например, значение 0,375 соответствует 37,5 %.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Formula" xml:space="preserve">
+    <value>Each FinInfo archive record is a snapshot of the instrument’s data. For a time-based bar, the indicator selects the snapshot with the latest provider update time (LastUpdate) strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Formula.en" xml:space="preserve">
+    <value>Each FinInfo archive record is a snapshot of the instrument’s data. For a time-based bar, the indicator selects the snapshot with the latest provider update time (LastUpdate) strictly before the end of the bar. For a tick bar, it uses the last update at or before the tick time. If several snapshots share an update time, it uses the last of those snapshots in the file.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Formula.ru" xml:space="preserve">
+    <value>Каждая запись в архиве FinInfo — это снимок данных об инструменте. Индикатор выбирает снимок по времени обновления данных у поставщика (LastUpdate). Для свечи на временном графике он берёт последнее обновление строго до конца интервала. Для тикового бара он выбирает последнее обновление до тика или в момент тика. Если время обновления у нескольких снимков совпадает, индикатор берёт последний из них в файле.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Meaning" xml:space="preserve">
+    <value>The indicator uses the provider’s volatility value without converting it to a percentage. If the provider omits Volatility, the block stores zero in that field when it saves the snapshot. The indicator also returns zero before the first snapshot or if the file is missing at the time of reading.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Meaning.en" xml:space="preserve">
+    <value>The indicator uses the provider’s volatility value without converting it to a percentage. If the provider omits Volatility, the block stores zero in that field when it saves the snapshot. The indicator also returns zero before the first snapshot or if the file is missing at the time of reading.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Meaning.ru" xml:space="preserve">
+    <value>Индикатор выводит значение волатильности из архива без пересчёта в проценты. Если поставщик не передал значение Volatility, при сохранении снимка блок записывает в это поле ноль. До первого снимка и при отсутствии файла на момент чтения индикатор тоже возвращает ноль.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Plot" xml:space="preserve">
+    <value>Connect the option’s data source to the block’s input and plot the line in a separate chart pane. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Plot.en" xml:space="preserve">
+    <value>Connect the option’s data source to the block’s input and plot the line in a separate chart pane. If current FinInfo data is available, the block may save a snapshot before reading the archive.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.Plot.ru" xml:space="preserve">
+    <value>Подключите ко входу блока источник данных об опционе и выведите линию на отдельную панель графика. Если доступны текущие данные FinInfo, блок может сохранить снимок перед чтением архива.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Name" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Name.en" xml:space="preserve">
+    <value>Folder</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Name.ru" xml:space="preserve">
+    <value>Папка</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Description" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Description.en" xml:space="preserve">
+    <value>The full path to the folder containing version 4 .fid files.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Description.ru" xml:space="preserve">
+    <value>Полный путь к папке с файлами .fid версии 4.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Effect" xml:space="preserve">
+    <value>The block looks for a file named after the instrument’s symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Effect.en" xml:space="preserve">
+    <value>The block looks for a file named after the instrument’s symbol. Enter the path to the folder where you save FinInfo snapshots.</value>
+  </data>
+  <data name="FinInfoReaderVolatility.DataPath.Effect.ru" xml:space="preserve">
+    <value>Блок ищет файл по обозначению инструмента. Укажите ту же папку, в которую вы записываете снимки FinInfo.</value>
+  </data>
 </root>
