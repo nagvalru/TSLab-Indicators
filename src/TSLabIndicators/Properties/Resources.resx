@@ -38220,4 +38220,49 @@
   <data name="EhlersLaguerreRSI.HoldPrevious.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок берёт середину шкалы. Если включить эту настройку, блок повторяет предыдущее показание RSI до сглаживания выхода. До первой ненулевой разности блок возвращает ноль.</value>
   </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Name" xml:space="preserve">
+    <value>Ehlers Modified Optimum Elliptic Filter</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Name.en" xml:space="preserve">
+    <value>Ehlers Modified Optimum Elliptic Filter</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Name.ru" xml:space="preserve">
+    <value>Модифицированный эллиптический фильтр Элерса</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Description" xml:space="preserve">
+    <value>The indicator smooths a numeric series. To reduce lag, it adds the change over one bar to each value before smoothing.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Description.en" xml:space="preserve">
+    <value>The indicator smooths a numeric series. To reduce lag, it adds the change over one bar to each value before smoothing.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Description.ru" xml:space="preserve">
+    <value>Индикатор сглаживает числовой ряд. Чтобы уменьшить запаздывание линии, перед сглаживанием он прибавляет к каждому значению его изменение за один бар.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Formula" xml:space="preserve">
+    <value>The filter passes the first six values through unchanged. From the seventh bar on, it uses three adjusted input values and the two previous filter outputs.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Formula.en" xml:space="preserve">
+    <value>The filter passes the first six values through unchanged. From the seventh bar on, it uses three adjusted input values and the two previous filter outputs.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Formula.ru" xml:space="preserve">
+    <value>Первые шесть значений фильтр передаёт без изменений. С седьмого бара он учитывает три входных значения с поправкой на изменение за бар и два предыдущих значения фильтра.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Meaning" xml:space="preserve">
+    <value>If the input is NaN or infinite, the filter returns NaN and restarts at the next finite value. Changing the start of the series can affect readings for the same bars.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Meaning.en" xml:space="preserve">
+    <value>If the input is NaN or infinite, the filter returns NaN and restarts at the next finite value. Changing the start of the series can affect readings for the same bars.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Meaning.ru" xml:space="preserve">
+    <value>Если на входе NaN или бесконечность, фильтр возвращает NaN и начинает расчёт заново со следующего конечного числа. При смене начала истории показания на одних и тех же барах могут различаться.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Plot" xml:space="preserve">
+    <value>For a price input, plot the filter line on the price chart.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Plot.en" xml:space="preserve">
+    <value>For a price input, plot the filter line on the price chart.</value>
+  </data>
+  <data name="EhlersModifiedOptimumEllipticFilter.Plot.ru" xml:space="preserve">
+    <value>Если на вход подана цена, выведите линию фильтра на график цены.</value>
+  </data>
 </root>
