@@ -39120,4 +39120,76 @@
   <data name="AdaptiveHorizVolumes.UseDayNotBars.Effect.ru" xml:space="preserve">
     <value>При подсчёте в барах смена даты не прерывает период.</value>
   </data>
+  <data name="AMaxHorizVolumes.Name" xml:space="preserve">
+    <value>Maximum Volume Cluster Price</value>
+  </data>
+  <data name="AMaxHorizVolumes.Name.en" xml:space="preserve">
+    <value>Maximum Volume Cluster Price</value>
+  </data>
+  <data name="AMaxHorizVolumes.Name.ru" xml:space="preserve">
+    <value>Цена кластера с максимальным объёмом</value>
+  </data>
+  <data name="AMaxHorizVolumes.Description" xml:space="preserve">
+    <value>The indicator divides the price scale into equal ranges called clusters. It accumulates the volume traded in each cluster and shows the lower boundary of the cluster with the highest volume.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Description.en" xml:space="preserve">
+    <value>The indicator divides the price scale into equal ranges called clusters. It accumulates the volume traded in each cluster and shows the lower boundary of the cluster with the highest volume.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Description.ru" xml:space="preserve">
+    <value>Индикатор делит шкалу цен на равные диапазоны — кластеры. Он накапливает объём сделок в каждом кластере и показывает нижнюю границу кластера с наибольшим объёмом.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Formula" xml:space="preserve">
+    <value>Connect the instrument and a series of cluster widths in ticks. At the start of each period, the indicator clears the accumulated volumes and reads the width from the first bar of that period. The minimum width is one tick.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Formula.en" xml:space="preserve">
+    <value>Connect the instrument and a series of cluster widths in ticks. At the start of each period, the indicator clears the accumulated volumes and reads the width from the first bar of that period. The minimum width is one tick.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Formula.ru" xml:space="preserve">
+    <value>Подключите инструмент и ряд значений ширины кластера в шагах цены. В начале каждого периода индикатор обнуляет объёмы и берёт ширину с первого бара этого периода. Минимальная ширина — один шаг цены.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Meaning" xml:space="preserve">
+    <value>The indicator processes trades in sequence. If several clusters tie for the highest volume, the indicator shows the lower boundary of the cluster that reached that volume first.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Meaning.en" xml:space="preserve">
+    <value>The indicator processes trades in sequence. If several clusters tie for the highest volume, the indicator shows the lower boundary of the cluster that reached that volume first.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Meaning.ru" xml:space="preserve">
+    <value>Индикатор учитывает сделки в порядке их поступления. Если несколько кластеров набрали одинаковый максимальный объём, индикатор показывает нижнюю границу кластера, который первым достиг этого объёма.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Plot" xml:space="preserve">
+    <value>Plot the line on the price chart. The indicator requires individual trade data. Calculation starts at the first 10:00 bar on intraday charts and at the first bar on daily charts.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Plot.en" xml:space="preserve">
+    <value>Plot the line on the price chart. The indicator requires individual trade data. Calculation starts at the first 10:00 bar on intraday charts and at the first bar on daily charts.</value>
+  </data>
+  <data name="AMaxHorizVolumes.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на график цены. Для расчёта нужна история отдельных сделок. На внутридневном графике расчёт начинается с первого бара с отметкой 10:00, на дневном — с первого бара.</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Name" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Name.en" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Name.ru" xml:space="preserve">
+    <value>Период сброса</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Description" xml:space="preserve">
+    <value>Number of days over which volume accumulates. The range is 1 to 100 days. The default is one day.</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Description.en" xml:space="preserve">
+    <value>Number of days over which volume accumulates. The range is 1 to 100 days. The default is one day.</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Description.ru" xml:space="preserve">
+    <value>Число дней, за которые индикатор накапливает объём. Можно задать от 1 до 100 дней. По умолчанию период равен одному дню.</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Effect" xml:space="preserve">
+    <value>The indicator counts only days with at least one bar. Each time it resets the volumes, it reads the cluster width again.</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Effect.en" xml:space="preserve">
+    <value>The indicator counts only days with at least one bar. Each time it resets the volumes, it reads the cluster width again.</value>
+  </data>
+  <data name="AMaxHorizVolumes.ResetPeriod.Effect.ru" xml:space="preserve">
+    <value>Индикатор учитывает только дни, за которые есть бары. После сброса объёмов он заново определяет ширину кластеров.</value>
+  </data>
 </root>
