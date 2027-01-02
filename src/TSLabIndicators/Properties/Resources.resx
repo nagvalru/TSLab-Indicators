@@ -38949,4 +38949,76 @@
   <data name="EhlersTrendflex.Period.Effect.ru" xml:space="preserve">
     <value>Для сглаживания входного ряда блок использует половину заданного периода без округления. При периоде N первое показание появляется на баре N + 1.</value>
   </data>
+  <data name="EhlersUltimateSmoother.Name" xml:space="preserve">
+    <value>Ehlers Ultimate Smoother</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Name.en" xml:space="preserve">
+    <value>Ehlers Ultimate Smoother</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Name.ru" xml:space="preserve">
+    <value>Фильтр Элерса Ultimate Smoother</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Description" xml:space="preserve">
+    <value>Ehlers Ultimate Smoother reduces short-term fluctuations in price or another numeric series. The output uses the same units as the input.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Description.en" xml:space="preserve">
+    <value>Ehlers Ultimate Smoother reduces short-term fluctuations in price or another numeric series. The output uses the same units as the input.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Description.ru" xml:space="preserve">
+    <value>Фильтр Элерса Ultimate Smoother сглаживает кратковременные колебания цены или другого числового ряда. Результат выражен в тех же единицах, что и входные данные.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Formula" xml:space="preserve">
+    <value>The filter copies the first two input values. Starting with the third bar, it uses the current input value, the two previous input values, and the two previous outputs.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Formula.en" xml:space="preserve">
+    <value>The filter copies the first two input values. Starting with the third bar, it uses the current input value, the two previous input values, and the two previous outputs.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Formula.ru" xml:space="preserve">
+    <value>На первых двух барах фильтр возвращает входные значения без изменений. С третьего бара он учитывает текущее и два предыдущих входных значения, а также два предыдущих результата сглаживания.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Meaning" xml:space="preserve">
+    <value>If the input rises or falls by the same amount on every bar from the start of the series, the filter follows the input exactly.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Meaning.en" xml:space="preserve">
+    <value>If the input rises or falls by the same amount on every bar from the start of the series, the filter follows the input exactly.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Meaning.ru" xml:space="preserve">
+    <value>Если входной ряд растёт или падает на одну и ту же величину на каждом баре с начала истории, фильтр повторяет этот ряд.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Plot" xml:space="preserve">
+    <value>If the input is a series of closing prices, plot the filter on the price chart.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Plot.en" xml:space="preserve">
+    <value>If the input is a series of closing prices, plot the filter on the price chart.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Plot.ru" xml:space="preserve">
+    <value>Если на вход поданы цены закрытия, выведите линию фильтра на график цены.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Description" xml:space="preserve">
+    <value>Filter period in bars. Enter a whole number of 2 or more. The default is 20.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Description.en" xml:space="preserve">
+    <value>Filter period in bars. Enter a whole number of 2 or more. The default is 20.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Description.ru" xml:space="preserve">
+    <value>Период фильтра в барах. Укажите целое число от 2. По умолчанию период равен 20.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Effect" xml:space="preserve">
+    <value>The period determines the filter coefficients. A longer period smooths out more of the rapid fluctuations.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Effect.en" xml:space="preserve">
+    <value>The period determines the filter coefficients. A longer period smooths out more of the rapid fluctuations.</value>
+  </data>
+  <data name="EhlersUltimateSmoother.Period.Effect.ru" xml:space="preserve">
+    <value>Период определяет коэффициенты фильтра. Чем он больше, тем сильнее фильтр сглаживает быстрые колебания.</value>
+  </data>
 </root>
