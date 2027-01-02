@@ -40137,4 +40137,157 @@
   <data name="MaxAccumulatedQuantDeltaQuantHnd.UseDayNotBars.Effect.ru" xml:space="preserve">
     <value>Отключите настройку, чтобы задать период в барах. В начале каждого периода блок обнуляет объёмы во всех кластерах.</value>
   </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Name" xml:space="preserve">
+    <value>Trade Volume in the Peak Cluster</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Name.en" xml:space="preserve">
+    <value>Trade Volume in the Peak Cluster</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Name.ru" xml:space="preserve">
+    <value>Объём сделок в выбранном кластере</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Description" xml:space="preserve">
+    <value>The indicator finds the price range (cluster) with the highest buy, sell, or total volume since the start of the period. You choose which volume to compare across clusters and which to display for the selected cluster.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Description.en" xml:space="preserve">
+    <value>The indicator finds the price range (cluster) with the highest buy, sell, or total volume since the start of the period. You choose which volume to compare across clusters and which to display for the selected cluster.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Description.ru" xml:space="preserve">
+    <value>Индикатор находит ценовой диапазон (кластер) с наибольшим объёмом покупок, продаж или всех сделок с начала периода. Вы сами выбираете, какой из этих трёх объёмов сравнивать и какой показать для найденного кластера.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Formula" xml:space="preserve">
+    <value>On each bar, the block sums trade volumes in each cluster from the start of the period through the current bar. Total volume includes buys, sells, and trades with no reported direction.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Formula.en" xml:space="preserve">
+    <value>On each bar, the block sums trade volumes in each cluster from the start of the period through the current bar. Total volume includes buys, sells, and trades with no reported direction.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок суммирует объёмы сделок в каждом кластере с начала периода по текущий бар включительно. В общий объём входят покупки, продажи и сделки без указанного направления.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Meaning" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input. Use the same cluster width in ticks on the second input and set the reset period on the third. The block uses only the first value of each numeric series.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input. Use the same cluster width in ticks on the second input and set the reset period on the third. The block uses only the first value of each numeric series.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Meaning.ru" xml:space="preserve">
+    <value>К первому входу подключите инструмент с рассчитанными кластерами. На второй вход подайте ту же ширину в шагах цены, что и при расчёте кластеров, на третий — период сброса. Из каждого числового ряда блок берёт только первое значение.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Plot" xml:space="preserve">
+    <value>If the volume used to rank clusters is zero in every cluster, the result is zero. If several clusters share the highest positive volume, the block selects the lowest price range.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Plot.en" xml:space="preserve">
+    <value>If the volume used to rank clusters is zero in every cluster, the result is zero. If several clusters share the highest positive volume, the block selects the lowest price range.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.Plot.ru" xml:space="preserve">
+    <value>Если выбранный в InDirection объём во всех кластерах равен нулю, результат тоже равен нулю. Если наибольший объём одинаков в нескольких кластерах и больше нуля, блок выбирает из них кластер с самой низкой ценой.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Name" xml:space="preserve">
+    <value>Reset on a new day</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Name.en" xml:space="preserve">
+    <value>Reset on a new day</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Name.ru" xml:space="preserve">
+    <value>Сброс в начале дня</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Description" xml:space="preserve">
+    <value>When counting bars, the block starts a new period on the first bar of each date by default, even if the previous period was incomplete.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Description.en" xml:space="preserve">
+    <value>When counting bars, the block starts a new period on the first bar of each date by default, even if the previous period was incomplete.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Description.ru" xml:space="preserve">
+    <value>При счёте в барах блок по умолчанию начинает новый период на первом баре каждой даты, даже если предыдущий период ещё не закончился.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Effect" xml:space="preserve">
+    <value>Turn this setting off to continue counting bars across dates. It has no effect when counting days.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Effect.en" xml:space="preserve">
+    <value>Turn this setting off to continue counting bars across dates. It has no effect when counting days.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.NewDayReset.Effect.ru" xml:space="preserve">
+    <value>Отключите сброс, чтобы продолжать отсчёт баров при смене даты. При счёте в днях эта настройка не влияет на результат.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Name" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Name.en" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Name.ru" xml:space="preserve">
+    <value>Считать в днях</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Description" xml:space="preserve">
+    <value>The default unit is days. Only dates with bars count toward the period.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Description.en" xml:space="preserve">
+    <value>The default unit is days. Only dates with bars count toward the period.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Description.ru" xml:space="preserve">
+    <value>По умолчанию период измеряется в днях. Блок считает только даты, за которые есть бары.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Effect" xml:space="preserve">
+    <value>Turn this setting off to count bars. At the start of each period, the block clears all accumulated volumes.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Effect.en" xml:space="preserve">
+    <value>Turn this setting off to count bars. At the start of each period, the block clears all accumulated volumes.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.UseDayNotBars.Effect.ru" xml:space="preserve">
+    <value>Отключите настройку, чтобы задать период в барах. В начале каждого периода блок обнуляет объёмы во всех кластерах.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Name" xml:space="preserve">
+    <value>Select cluster by</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Name.en" xml:space="preserve">
+    <value>Select cluster by</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Name.ru" xml:space="preserve">
+    <value>Выбирать кластер по объёму</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Description" xml:space="preserve">
+    <value>The block selects the cluster with the highest total volume (Unknown, the default), buy volume (Buy) or sell volume (Sell).</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Description.en" xml:space="preserve">
+    <value>The block selects the cluster with the highest total volume (Unknown, the default), buy volume (Buy) or sell volume (Sell).</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Description.ru" xml:space="preserve">
+    <value>Блок выбирает кластер с наибольшим объёмом всех сделок (Unknown), покупок («К») или продаж («П»). По умолчанию учитывает все сделки.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Effect" xml:space="preserve">
+    <value>If the volume used to rank clusters is zero in every cluster, the result is zero. If several clusters share the highest positive volume, the block selects the lowest price range.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Effect.en" xml:space="preserve">
+    <value>If the volume used to rank clusters is zero in every cluster, the result is zero. If several clusters share the highest positive volume, the block selects the lowest price range.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.InDirection.Effect.ru" xml:space="preserve">
+    <value>Если выбранный в InDirection объём во всех кластерах равен нулю, результат тоже равен нулю. Если наибольший объём одинаков в нескольких кластерах и больше нуля, блок выбирает из них кластер с самой низкой ценой.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Name" xml:space="preserve">
+    <value>Volume to return</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Name.en" xml:space="preserve">
+    <value>Volume to return</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Name.ru" xml:space="preserve">
+    <value>Показывать объём</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Description" xml:space="preserve">
+    <value>For the selected cluster, the block shows total volume (Unknown, the default), buy volume (Buy) or sell volume (Sell) in lots.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Description.en" xml:space="preserve">
+    <value>For the selected cluster, the block shows total volume (Unknown, the default), buy volume (Buy) or sell volume (Sell) in lots.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Description.ru" xml:space="preserve">
+    <value>Для выбранного кластера блок показывает в лотах общий объём (Unknown, по умолчанию), объём покупок («К») или продаж («П»).</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Effect" xml:space="preserve">
+    <value>For example, if you set InDirection to Buy and OutDirection to Sell, the block shows the sell volume in the cluster with the highest buy volume.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Effect.en" xml:space="preserve">
+    <value>For example, if you set InDirection to Buy and OutDirection to Sell, the block shows the sell volume in the cluster with the highest buy volume.</value>
+  </data>
+  <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Effect.ru" xml:space="preserve">
+    <value>Например, если в поле InDirection выбрать «К», а в поле OutDirection — «П», блок покажет объём продаж в кластере с наибольшим объёмом покупок.</value>
+  </data>
 </root>
