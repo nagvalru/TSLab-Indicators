@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.449.0.0</FileVersion>
-    <Version>1.449.0</Version>
+    <FileVersion>1.450.0.0</FileVersion>
+    <Version>1.450.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -210,6 +210,7 @@
     <Compile Include="..\..\Indicators\AvgTradeSize\AvgTradeSize.cs" />
     <Compile Include="..\..\Indicators\BarBuySellQuantityCompressedCumSumHnd\BarBuySellQuantityCompressedCumSumHnd.cs" />
     <Compile Include="..\..\Indicators\BarBuySellQuantityCompressedHnd\BarBuySellQuantityCompressedHnd.cs" />
+    <Compile Include="..\..\Indicators\BarBuySellQuantityHnd\BarBuySellQuantityHnd.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />

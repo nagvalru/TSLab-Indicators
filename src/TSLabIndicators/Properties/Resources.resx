@@ -40650,4 +40650,76 @@
   <data name="BarBuySellQuantityCompressedHnd.Direction.Effect.ru" xml:space="preserve">
     <value>Выберите К для покупок или П для продаж. По умолчанию выбрано Unknown. В этом режиме индикатор учитывает только сделки без указанного направления. Если у всех сделок направление известно, результат равен нулю.</value>
   </data>
+  <data name="BarBuySellQuantityHnd.Name" xml:space="preserve">
+    <value>Trade Volume per Bar</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Name.en" xml:space="preserve">
+    <value>Trade Volume per Bar</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Name.ru" xml:space="preserve">
+    <value>Объём сделок за бар</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Description" xml:space="preserve">
+    <value>The indicator shows the volume of trades in the selected direction in lots per bar. For example, on a one-minute chart you can see buy volume for each minute.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Description.en" xml:space="preserve">
+    <value>The indicator shows the volume of trades in the selected direction in lots per bar. For example, on a one-minute chart you can see buy volume for each minute.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает объём сделок выбранного направления в лотах за каждый бар. Например, на минутном графике вы можете увидеть объём покупок за каждую минуту.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Formula" xml:space="preserve">
+    <value>For each bar, the indicator adds up trade volume in the selected direction across all prices. If no trades match, the result is zero.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Formula.en" xml:space="preserve">
+    <value>For each bar, the indicator adds up trade volume in the selected direction across all prices. If no trades match, the result is zero.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Formula.ru" xml:space="preserve">
+    <value>Для каждого бара индикатор складывает объёмы сделок выбранного направления по всем ценам. Если таких сделок нет, результат равен нулю.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Meaning" xml:space="preserve">
+    <value>Connect the instrument to Buy and Sell Volume Cache by Price, then connect its output to this indicator.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the instrument to Buy and Sell Volume Cache by Price, then connect its output to this indicator.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Meaning.ru" xml:space="preserve">
+    <value>Подключите инструмент к блоку «Объём покупок и продаж по ценам в кеше», а его выход соедините со входом индикатора.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Plot" xml:space="preserve">
+    <value>Each point on the line shows the volume for a single bar. If the trade feed has no records for that bar, the indicator shows zero even if the candle shows nonzero volume.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Plot.en" xml:space="preserve">
+    <value>Each point on the line shows the volume for a single bar. If the trade feed has no records for that bar, the indicator shows zero even if the candle shows nonzero volume.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Plot.ru" xml:space="preserve">
+    <value>Каждая точка линии показывает объём за один бар. Если в ленте нет записей за этот бар, индикатор покажет ноль, даже если у свечи указан ненулевой объём.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Name" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Name.en" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Name.ru" xml:space="preserve">
+    <value>Направление</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Description" xml:space="preserve">
+    <value>The indicator selects trades by the direction reported in the trade feed.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Description.en" xml:space="preserve">
+    <value>The indicator selects trades by the direction reported in the trade feed.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Description.ru" xml:space="preserve">
+    <value>Индикатор отбирает сделки по направлению, указанному в ленте сделок.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Effect" xml:space="preserve">
+    <value>Choose Buy to include purchases or Sell to include sales. The default setting, Unknown, includes only trades with no reported direction. If all trades have a known direction, the result is zero.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Effect.en" xml:space="preserve">
+    <value>Choose Buy to include purchases or Sell to include sales. The default setting, Unknown, includes only trades with no reported direction. If all trades have a known direction, the result is zero.</value>
+  </data>
+  <data name="BarBuySellQuantityHnd.Direction.Effect.ru" xml:space="preserve">
+    <value>Выберите К для покупок или П для продаж. По умолчанию выбрано Unknown. В этом режиме индикатор учитывает только сделки без указанного направления. Если у всех сделок направление известно, результат равен нулю.</value>
+  </data>
 </root>
