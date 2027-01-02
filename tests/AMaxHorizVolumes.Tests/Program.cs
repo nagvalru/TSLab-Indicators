@@ -169,6 +169,49 @@ for (int p = 1; p <= 100; p++)
         Check(expected == actual[i], $"Bar {i}, period {p}");
     }
 }
+// MaxHorizVolumes with a fixed cluster width is the constant-input case.
+// The date before the first 10:00 bar must not shorten the first period.
+h.ResetPeriod = 2;
+Match(h.Execute(Source(1, 1, [start.AddDays(-1), start, start.AddDays(1), start.AddDays(2)],
+    [[Fill(130, 9)], [Fill(101, 2)], [Fill(106, 1)], [Fill(111, 1)]]), [5, 5, 5, 5]), 130, 130, 105, 105);
+Match(h.Execute(Source(1, 1, [start.AddDays(-1).Date, start, start.AddDays(1), start.AddDays(2)],
+    [[Fill(130, 9)], [Fill(101, 2)], [Fill(106, 1)], [Fill(111, 1)]]), [5, 5, 5, 5]), 0, 100, 100, 110);
+Match(h.Execute(Source(1, 1, [start], [[Fill(-2, 1)]]), [5]), -5);
+Match(h.Execute(Source(1, 1, [start], [[Fill(104, 3), Fill(105, 3)]]), [5]), 100);
+Match(h.Execute(Source(1, 1, [start], [[Fill(105, 3), Fill(104, 3)]]), [5]), 105);
+
+// Dividing 47500.2 by 0.1 in binary can yield 475001.99999999994.
+// Moving that trade to the preceding bucket would change the peak.
+Match(h.Execute(Source(0.1, 1, [start],
+    [[Fill(47438.4, 13.168), Fill(47499.9, 12.976), Fill(47500.2, 2.947)]]), [3]), 47438.4);
+
+// All 10 widths and all 100 periods. Rebuild the profile from scratch for each bar.
+// At equal totals the group whose last trade occurred first reached the peak first.
+for (int width = 1; width <= 10; width++)
+{
+    var constant = Enumerable.Repeat((double)width, timeline.Length).ToArray();
+    for (int period = 1; period <= 100; period++)
+    {
+        h.ResetPeriod = period;
+        var actual = h.Execute(instrument, constant);
+        Check(actual.Count == timeline.Length, "Fixed width series length");
+        for (int i = 0; i < timeline.Length; i++)
+        {
+            int begin = i / (period * 3) * period * 3;
+            var profile = new Dictionary<int, (int total, int last)>();
+            int order = 0;
+            for (int b = begin; b <= i; b++)
+                foreach (var x in tape[b])
+                {
+                    int lower = x.price / width * width;
+                    profile[lower] = (profile.GetValueOrDefault(lower).total + x.qty, order++);
+                }
+            int expected = profile.OrderByDescending(x => x.Value.total).ThenBy(x => x.Value.last)
+                .Select(x => x.Key).FirstOrDefault();
+            Check(expected == actual[i], $"Bar {i}, width {width}, period {period}");
+        }
+    }
+}
 Console.WriteLine($"AMaxHorizVolumes.Tests {checks} checks passed.");
 
 public class MarketData : DispatchProxy
