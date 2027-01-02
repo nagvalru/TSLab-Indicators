@@ -39498,4 +39498,130 @@
   <data name="ClasterVolume.Plot.ru" xml:space="preserve">
     <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите ClasterVolume.Read. Метод возвращает список словарей, по одному на каждый бар. В каждом словаре ключ — нижняя граница кластера, а значение — суммарный объём сделок в лотах.</value>
   </data>
+  <data name="MaxHorizVolumesDelta.Name" xml:space="preserve">
+    <value>Maximum Volume Cluster Delta</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Name.en" xml:space="preserve">
+    <value>Maximum Volume Cluster Delta</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Name.ru" xml:space="preserve">
+    <value>Дельта кластера с максимальным объёмом</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Description" xml:space="preserve">
+    <value>The indicator groups prices into ranges called clusters. It finds the cluster with the highest trading volume for the period and shows its delta. By default, delta is buy volume minus sell volume, measured in lots.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Description.en" xml:space="preserve">
+    <value>The indicator groups prices into ranges called clusters. It finds the cluster with the highest trading volume for the period and shows its delta. By default, delta is buy volume minus sell volume, measured in lots.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Description.ru" xml:space="preserve">
+    <value>Индикатор делит шкалу цен на диапазоны — кластеры. Он находит кластер с наибольшим объёмом сделок за период и показывает его дельту. По умолчанию индикатор вычитает из объёма покупок объём продаж и показывает результат в лотах.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data. On intraday charts, calculation begins at the first bar stamped 10:00 in the data source’s time zone. On daily charts, it begins at the first bar. The result is zero until calculation starts.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data. On intraday charts, calculation begins at the first bar stamped 10:00 in the data source’s time zone. On daily charts, it begins at the first bar. The result is zero until calculation starts.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Formula.ru" xml:space="preserve">
+    <value>Подключите к блоку инструмент с историей отдельных сделок. На внутридневном графике расчёт начинается с первого бара с отметкой 10:00 по времени источника, на дневном — с первого бара. До начала расчёта результат равен нулю.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Meaning" xml:space="preserve">
+    <value>The block ranks clusters by total volume even when you calculate delta by trade count. In a tie, it selects the cluster that reached that volume first. Trades with an unknown direction contribute only to total volume.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Meaning.en" xml:space="preserve">
+    <value>The block ranks clusters by total volume even when you calculate delta by trade count. In a tie, it selects the cluster that reached that volume first. Trades with an unknown direction contribute only to total volume.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Meaning.ru" xml:space="preserve">
+    <value>Даже если вы считаете дельту по числу сделок, блок выбирает кластер по общему объёму. При равенстве объёмов он выбирает кластер, который первым набрал максимальный объём. Сделки с неизвестным направлением учитываются только в общем объёме.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Plot" xml:space="preserve">
+    <value>Positive delta means buys outweigh sells in the selected cluster. Negative delta means sells outweigh buys. When another cluster takes the lead, the indicator shows its delta since the start of the period.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Plot.en" xml:space="preserve">
+    <value>Positive delta means buys outweigh sells in the selected cluster. Negative delta means sells outweigh buys. When another cluster takes the lead, the indicator shows its delta since the start of the period.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.Plot.ru" xml:space="preserve">
+    <value>Положительная дельта означает, что в выбранном кластере преобладают покупки, отрицательная — продажи. Если на первое место по объёму выходит другой кластер, индикатор показывает его дельту с начала периода.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Name" xml:space="preserve">
+    <value>Cluster width</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Name.en" xml:space="preserve">
+    <value>Cluster width</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Name.ru" xml:space="preserve">
+    <value>Ширина кластера</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Description" xml:space="preserve">
+    <value>The number of ticks per cluster, from 1 to 10. The default is 1.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Description.en" xml:space="preserve">
+    <value>The number of ticks per cluster, from 1 to 10. The default is 1.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Description.ru" xml:space="preserve">
+    <value>Число шагов цены в одном кластере, от 1 до 10. По умолчанию — 1.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Effect" xml:space="preserve">
+    <value>With a width of one tick, the block tracks volume at each price. Wider clusters combine adjacent prices.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Effect.en" xml:space="preserve">
+    <value>With a width of one tick, the block tracks volume at each price. Wider clusters combine adjacent prices.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ClasterWidth.Effect.ru" xml:space="preserve">
+    <value>При ширине в один шаг блок считает объёмы по каждой цене. При большей ширине он объединяет соседние цены.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Name" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Name.en" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Name.ru" xml:space="preserve">
+    <value>Период сброса</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Description" xml:space="preserve">
+    <value>The number of days over which the block accumulates volume and delta, from 1 to 100. The default is 1.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Description.en" xml:space="preserve">
+    <value>The number of days over which the block accumulates volume and delta, from 1 to 100. The default is 1.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Description.ru" xml:space="preserve">
+    <value>Число дней, за которые блок накапливает объём и дельту, от 1 до 100. По умолчанию — 1.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Effect" xml:space="preserve">
+    <value>Only days with bars count toward the period. At the start of each period, the block resets volume and delta in every cluster to zero.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Effect.en" xml:space="preserve">
+    <value>Only days with bars count toward the period. At the start of each period, the block resets volume and delta in every cluster to zero.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.ResetPeriod.Effect.ru" xml:space="preserve">
+    <value>Блок учитывает только дни с барами. В начале каждого периода он обнуляет объём и дельту во всех кластерах.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Name" xml:space="preserve">
+    <value>Count trades</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Name.en" xml:space="preserve">
+    <value>Count trades</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Name.ru" xml:space="preserve">
+    <value>Считать сделки</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Description" xml:space="preserve">
+    <value>By default, the block measures delta in lots. Enable this setting to calculate delta by trade count.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Description.en" xml:space="preserve">
+    <value>By default, the block measures delta in lots. Enable this setting to calculate delta by trade count.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок считает дельту в лотах. Включите настройку, чтобы считать её по числу сделок.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Effect" xml:space="preserve">
+    <value>The block subtracts the number of sell trades from the number of buy trades. Each trade with a known direction counts once, regardless of its size.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Effect.en" xml:space="preserve">
+    <value>The block subtracts the number of sell trades from the number of buy trades. Each trade with a known direction counts once, regardless of its size.</value>
+  </data>
+  <data name="MaxHorizVolumesDelta.UseTradesCount.Effect.ru" xml:space="preserve">
+    <value>Блок вычитает число продаж из числа покупок. Каждую сделку с известным направлением он учитывает один раз независимо от её объёма.</value>
+  </data>
 </root>
