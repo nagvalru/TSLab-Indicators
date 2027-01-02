@@ -37842,4 +37842,103 @@
   <data name="EhlersInstantaneousTrendline.Trigger.Effect.ru" xml:space="preserve">
     <value>На первом баре обе линии совпадают. На втором баре блок прибавляет к текущему значению линии тренда её изменение за один бар. С третьего бара он прибавляет изменение за два бара.</value>
   </data>
+  <data name="EhlersInverseFisherRSI.Name" xml:space="preserve">
+    <value>Inverse Fisher Transform of Wilder's RSI</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Name.en" xml:space="preserve">
+    <value>Inverse Fisher Transform of Wilder's RSI</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Name.ru" xml:space="preserve">
+    <value>Обратное преобразование Фишера для RSI Уайлдера</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Description" xml:space="preserve">
+    <value>The block calculates Wilder’s relative strength index (RSI), smooths it, and transforms the result into a value between −1 and +1. The indicator is positive when the smoothed RSI is above 50, negative below 50, and zero at 50.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Description.en" xml:space="preserve">
+    <value>The block calculates Wilder’s relative strength index (RSI), smooths it, and transforms the result into a value between −1 and +1. The indicator is positive when the smoothed RSI is above 50, negative below 50, and zero at 50.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Description.ru" xml:space="preserve">
+    <value>Блок рассчитывает индекс относительной силы (RSI) по методу Уайлдера, сглаживает его и преобразует результат в число от −1 до +1. Если сглаженный RSI выше 50, значение индикатора положительное, если ниже 50 — отрицательное. При 50 индикатор показывает ноль.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Formula" xml:space="preserve">
+    <value>The block subtracts 50 from the RSI and divides the difference by 10. It then calculates a weighted moving average (WMA) of this series and applies the hyperbolic tangent. With an RSI period of 5, the first value appears on bar 6.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Formula.en" xml:space="preserve">
+    <value>The block subtracts 50 from the RSI and divides the difference by 10. It then calculates a weighted moving average (WMA) of this series and applies the hyperbolic tangent. With an RSI period of 5, the first value appears on bar 6.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Formula.ru" xml:space="preserve">
+    <value>Из RSI блок вычитает 50 и делит разность на 10. Затем он вычисляет взвешенную скользящую среднюю (WMA) этого ряда и применяет к ней гиперболический тангенс. При периоде RSI, равном 5, первое значение появляется на шестом баре.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Meaning" xml:space="preserve">
+    <value>The farther the smoothed RSI is from 50, the closer the line is to −1 or +1. If the price has been flat since the start of the series, the indicator reads zero.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Meaning.en" xml:space="preserve">
+    <value>The farther the smoothed RSI is from 50, the closer the line is to −1 or +1. If the price has been flat since the start of the series, the indicator reads zero.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Meaning.ru" xml:space="preserve">
+    <value>Чем дальше сглаженный RSI от 50, тем ближе линия индикатора к −1 или +1. Если цена не менялась с начала истории, индикатор показывает ноль.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Plot" xml:space="preserve">
+    <value>Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Name" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Name.en" xml:space="preserve">
+    <value>RSI period</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Name.ru" xml:space="preserve">
+    <value>Период RSI</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Description" xml:space="preserve">
+    <value>The number of changes in the input series used to calculate the first RSI value. The default is 5 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Description.en" xml:space="preserve">
+    <value>The number of changes in the input series used to calculate the first RSI value. The default is 5 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Description.ru" xml:space="preserve">
+    <value>Число изменений входного ряда, по которым блок рассчитывает первое значение RSI. По умолчанию 5, минимум 2.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Effect" xml:space="preserve">
+    <value>A longer period delays the first reading and gives less weight to each new price change.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period delays the first reading and gives less weight to each new price change.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.RsiPeriod.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода первое значение появляется позже, а каждое следующее изменение цены получает меньший вес.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Name" xml:space="preserve">
+    <value>WMA period</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Name.en" xml:space="preserve">
+    <value>WMA period</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Name.ru" xml:space="preserve">
+    <value>Период WMA</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Description" xml:space="preserve">
+    <value>The number of recent values used in the weighted moving average. The default is 9 and the minimum is 1. Until the window fills, the block uses all available values.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Description.en" xml:space="preserve">
+    <value>The number of recent values used in the weighted moving average. The default is 9 and the minimum is 1. Until the window fills, the block uses all available values.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Description.ru" xml:space="preserve">
+    <value>Максимальное число последних значений, по которым блок рассчитывает взвешенную скользящую среднюю. По умолчанию 9, минимум 1. В начале расчёта блок использует все доступные значения, пока их число не достигнет заданного периода.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Effect" xml:space="preserve">
+    <value>A longer period smooths the line more. A period of 1 turns off this additional smoothing.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period smooths the line more. A period of 1 turns off this additional smoothing.</value>
+  </data>
+  <data name="EhlersInverseFisherRSI.WmaPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем плавнее меняется линия. При периоде 1 дополнительного сглаживания нет.</value>
+  </data>
 </root>
