@@ -38337,4 +38337,103 @@
   <data name="EhlersReflex.Period.Effect.ru" xml:space="preserve">
     <value>Период задаёт расстояние между концами прямой. Для сглаживания входного ряда блок использует половину периода.</value>
   </data>
+  <data name="EhlersRoofingFilter.Name" xml:space="preserve">
+    <value>Ehlers Roofing Filter</value>
+  </data>
+  <data name="EhlersRoofingFilter.Name.en" xml:space="preserve">
+    <value>Ehlers Roofing Filter</value>
+  </data>
+  <data name="EhlersRoofingFilter.Name.ru" xml:space="preserve">
+    <value>Фильтр Элерса (Roofing Filter)</value>
+  </data>
+  <data name="EhlersRoofingFilter.Description" xml:space="preserve">
+    <value>The Ehlers Roofing Filter isolates price swings over a selected range of cycle lengths. It reduces the effect of slow trends and smooths out rapid fluctuations.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Description.en" xml:space="preserve">
+    <value>The Ehlers Roofing Filter isolates price swings over a selected range of cycle lengths. It reduces the effect of slow trends and smooths out rapid fluctuations.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Description.ru" xml:space="preserve">
+    <value>Фильтр Элерса выделяет ценовые колебания в заданном диапазоне периодов. Он ослабляет влияние медленного тренда и сглаживает быстрые колебания цены.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Formula" xml:space="preserve">
+    <value>A high-pass filter attenuates slow changes in the input series. The SuperSmoother then smooths the result. The first two readings are zero.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Formula.en" xml:space="preserve">
+    <value>A high-pass filter attenuates slow changes in the input series. The SuperSmoother then smooths the result. The first two readings are zero.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Formula.ru" xml:space="preserve">
+    <value>Фильтр верхних частот ослабляет медленные изменения входного ряда. Затем фильтр SuperSmoother сглаживает полученный ряд. На первых двух барах результат равен нулю.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Meaning" xml:space="preserve">
+    <value>The line oscillates around zero. Readings are in the same units as the input series.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Meaning.en" xml:space="preserve">
+    <value>The line oscillates around zero. Readings are in the same units as the input series.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Meaning.ru" xml:space="preserve">
+    <value>Линия колеблется вокруг нуля. Значения выражены в тех же единицах, что и входной ряд.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Plot" xml:space="preserve">
+    <value>Plot the filter in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Plot.en" xml:space="preserve">
+    <value>Plot the filter in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersRoofingFilter.Plot.ru" xml:space="preserve">
+    <value>Выведите линию фильтра на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Name" xml:space="preserve">
+    <value>High-pass period</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Name.en" xml:space="preserve">
+    <value>High-pass period</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Name.ru" xml:space="preserve">
+    <value>Период ВЧ-фильтра</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Description" xml:space="preserve">
+    <value>High-pass filter period in bars. The default is 48 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Description.en" xml:space="preserve">
+    <value>High-pass filter period in bars. The default is 48 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Description.ru" xml:space="preserve">
+    <value>Период фильтра верхних частот в барах. По умолчанию 48, минимум 2.</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Effect" xml:space="preserve">
+    <value>A longer period lets slower price swings pass through with less attenuation.</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period lets slower price swings pass through with less attenuation.</value>
+  </data>
+  <data name="EhlersRoofingFilter.HPPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее фильтр подавляет медленные колебания.</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Description" xml:space="preserve">
+    <value>SuperSmoother period in bars. The default is 10 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Description.en" xml:space="preserve">
+    <value>SuperSmoother period in bars. The default is 10 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Description.ru" xml:space="preserve">
+    <value>Период фильтра SuperSmoother в барах. По умолчанию 10, минимум 2.</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Effect" xml:space="preserve">
+    <value>A longer period smooths out more of the rapid fluctuations.</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period smooths out more of the rapid fluctuations.</value>
+  </data>
+  <data name="EhlersRoofingFilter.SSPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем сильнее фильтр сглаживает быстрые колебания.</value>
+  </data>
 </root>
