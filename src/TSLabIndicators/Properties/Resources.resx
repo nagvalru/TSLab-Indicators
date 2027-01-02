@@ -39192,4 +39192,103 @@
   <data name="AMaxHorizVolumes.ResetPeriod.Effect.ru" xml:space="preserve">
     <value>Индикатор учитывает только дни, за которые есть бары. После сброса объёмов он заново определяет ширину кластеров.</value>
   </data>
+  <data name="AvgClasterVolume.Name" xml:space="preserve">
+    <value>Average Cluster Volume</value>
+  </data>
+  <data name="AvgClasterVolume.Name.en" xml:space="preserve">
+    <value>Average Cluster Volume</value>
+  </data>
+  <data name="AvgClasterVolume.Name.ru" xml:space="preserve">
+    <value>Средний объём кластера</value>
+  </data>
+  <data name="AvgClasterVolume.Description" xml:space="preserve">
+    <value>The indicator shows the average trading volume in lots per cluster. A cluster groups trades within one price range on a single bar. Only clusters that meet the minimum volume requirement count toward the average.</value>
+  </data>
+  <data name="AvgClasterVolume.Description.en" xml:space="preserve">
+    <value>The indicator shows the average trading volume in lots per cluster. A cluster groups trades within one price range on a single bar. Only clusters that meet the minimum volume requirement count toward the average.</value>
+  </data>
+  <data name="AvgClasterVolume.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает средний объём торгов в лотах на один кластер. Кластер объединяет сделки в одном диапазоне цен за один бар. В расчёт входят только кластеры с объёмом не меньше заданного минимума.</value>
+  </data>
+  <data name="AvgClasterVolume.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input. Supply the cluster width in ticks to the second input and the minimum volume in lots to the third. The indicator reads only the first value of each numeric series.</value>
+  </data>
+  <data name="AvgClasterVolume.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input. Supply the cluster width in ticks to the second input and the minimum volume in lots to the third. The indicator reads only the first value of each numeric series.</value>
+  </data>
+  <data name="AvgClasterVolume.Formula.ru" xml:space="preserve">
+    <value>Подключите инструмент с историей отдельных сделок к первому входу блока. На второй вход подайте ширину кластера в шагах цены, на третий — минимальный объём в лотах. Из каждого числового ряда индикатор берёт только первое значение.</value>
+  </data>
+  <data name="AvgClasterVolume.Meaning" xml:space="preserve">
+    <value>Starting with the first bar, the indicator adds the volume of each qualifying cluster to the initial volume and increments the cluster count by one. It divides the total volume by the total cluster count. The calculation continues across trading days.</value>
+  </data>
+  <data name="AvgClasterVolume.Meaning.en" xml:space="preserve">
+    <value>Starting with the first bar, the indicator adds the volume of each qualifying cluster to the initial volume and increments the cluster count by one. It divides the total volume by the total cluster count. The calculation continues across trading days.</value>
+  </data>
+  <data name="AvgClasterVolume.Meaning.ru" xml:space="preserve">
+    <value>Начиная с первого бара, индикатор прибавляет объёмы отобранных кластеров к начальному объёму, а их количество — к начальному числу кластеров. Затем он делит общий объём на общее число кластеров. При смене дня расчёт продолжается.</value>
+  </data>
+  <data name="AvgClasterVolume.Plot" xml:space="preserve">
+    <value>Plot the line in a separate chart pane. If no cluster qualifies on a bar, the line stays at its previous value.</value>
+  </data>
+  <data name="AvgClasterVolume.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate chart pane. If no cluster qualifies on a bar, the line stays at its previous value.</value>
+  </data>
+  <data name="AvgClasterVolume.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель графика. Если на очередном баре нет подходящих кластеров, линия сохраняет прежнее значение.</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Name" xml:space="preserve">
+    <value>Initial volume in lots</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Name.en" xml:space="preserve">
+    <value>Initial volume in lots</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Name.ru" xml:space="preserve">
+    <value>Начальный объём в лотах</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Description" xml:space="preserve">
+    <value>Total volume of the clusters you want to include from the period before the first bar. The default is zero.</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Description.en" xml:space="preserve">
+    <value>Total volume of the clusters you want to include from the period before the first bar. The default is zero.</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Description.ru" xml:space="preserve">
+    <value>Суммарный объём кластеров за период до начала графика. По умолчанию равен нулю.</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Effect" xml:space="preserve">
+    <value>The indicator adds the volume of each qualifying cluster on the chart to this initial total.</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Effect.en" xml:space="preserve">
+    <value>The indicator adds the volume of each qualifying cluster on the chart to this initial total.</value>
+  </data>
+  <data name="AvgClasterVolume.InitAvgVolume.Effect.ru" xml:space="preserve">
+    <value>Индикатор прибавляет к этой сумме объёмы подходящих кластеров на графике.</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Name" xml:space="preserve">
+    <value>Initial cluster count</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Name.en" xml:space="preserve">
+    <value>Initial cluster count</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Name.ru" xml:space="preserve">
+    <value>Начальное число кластеров</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Description" xml:space="preserve">
+    <value>Number of clusters represented by the initial volume. The default is zero.</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Description.en" xml:space="preserve">
+    <value>Number of clusters represented by the initial volume. The default is zero.</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Description.ru" xml:space="preserve">
+    <value>Количество кластеров, которым соответствует начальный объём. По умолчанию равно нулю.</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Effect" xml:space="preserve">
+    <value>The indicator adds the number of qualifying clusters on the chart to this initial count. It returns zero while the total count is zero.</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Effect.en" xml:space="preserve">
+    <value>The indicator adds the number of qualifying clusters on the chart to this initial count. It returns zero while the total count is zero.</value>
+  </data>
+  <data name="AvgClasterVolume.InitClasterCnt.Effect.ru" xml:space="preserve">
+    <value>Индикатор прибавляет к этому числу количество отобранных кластеров на графике. Пока общее число кластеров равно нулю, индикатор возвращает ноль.</value>
+  </data>
 </root>
