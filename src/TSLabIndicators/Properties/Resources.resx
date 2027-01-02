@@ -37671,4 +37671,76 @@
   <data name="EhlersFRAMA.Period.Effect.ru" xml:space="preserve">
     <value>Блок округляет нечётный период вверх до ближайшего чётного числа и делит период пополам.</value>
   </data>
+  <data name="EhlersHighPass.Name" xml:space="preserve">
+    <value>Ehlers High-Pass Filter</value>
+  </data>
+  <data name="EhlersHighPass.Name.en" xml:space="preserve">
+    <value>Ehlers High-Pass Filter</value>
+  </data>
+  <data name="EhlersHighPass.Name.ru" xml:space="preserve">
+    <value>Фильтр верхних частот Элерса</value>
+  </data>
+  <data name="EhlersHighPass.Description" xml:space="preserve">
+    <value>The Ehlers High-Pass Filter highlights rapid fluctuations in the input series. The slower the fluctuations, the more the filter reduces their amplitude. If you use closing prices as the input, the output is in the same units as the price.</value>
+  </data>
+  <data name="EhlersHighPass.Description.en" xml:space="preserve">
+    <value>The Ehlers High-Pass Filter highlights rapid fluctuations in the input series. The slower the fluctuations, the more the filter reduces their amplitude. If you use closing prices as the input, the output is in the same units as the price.</value>
+  </data>
+  <data name="EhlersHighPass.Description.ru" xml:space="preserve">
+    <value>Фильтр верхних частот Элерса выделяет быстрые колебания входного ряда. Чем медленнее колебания, тем сильнее фильтр их ослабляет. Если подать на вход цены закрытия, результат выражается в тех же единицах, что и цена.</value>
+  </data>
+  <data name="EhlersHighPass.Formula" xml:space="preserve">
+    <value>The first two values are zero. From the third bar on, the block subtracts the previous change in the input from the current change. It applies period-dependent coefficients to this difference and the two previous filter values.</value>
+  </data>
+  <data name="EhlersHighPass.Formula.en" xml:space="preserve">
+    <value>The first two values are zero. From the third bar on, the block subtracts the previous change in the input from the current change. It applies period-dependent coefficients to this difference and the two previous filter values.</value>
+  </data>
+  <data name="EhlersHighPass.Formula.ru" xml:space="preserve">
+    <value>Первые два значения равны нулю. Начиная с третьего бара блок вычисляет разность между текущим и предыдущим изменениями входного ряда. К этой разности и двум предыдущим значениям фильтра он применяет коэффициенты, которые зависят от периода.</value>
+  </data>
+  <data name="EhlersHighPass.Meaning" xml:space="preserve">
+    <value>If the series changes by the same amount on every bar from the start, the filter returns zero.</value>
+  </data>
+  <data name="EhlersHighPass.Meaning.en" xml:space="preserve">
+    <value>If the series changes by the same amount on every bar from the start, the filter returns zero.</value>
+  </data>
+  <data name="EhlersHighPass.Meaning.ru" xml:space="preserve">
+    <value>Если ряд с самого начала изменяется на одну и ту же величину за бар, фильтр возвращает ноль.</value>
+  </data>
+  <data name="EhlersHighPass.Plot" xml:space="preserve">
+    <value>Plot the filter on a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersHighPass.Plot.en" xml:space="preserve">
+    <value>Plot the filter on a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersHighPass.Plot.ru" xml:space="preserve">
+    <value>Выведите линию фильтра на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersHighPass.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersHighPass.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersHighPass.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersHighPass.Period.Description" xml:space="preserve">
+    <value>The period specifies the cycle length in bars that the filter uses to distinguish fast fluctuations from slow ones. The default is 48 bars and the minimum is 2.</value>
+  </data>
+  <data name="EhlersHighPass.Period.Description.en" xml:space="preserve">
+    <value>The period specifies the cycle length in bars that the filter uses to distinguish fast fluctuations from slow ones. The default is 48 bars and the minimum is 2.</value>
+  </data>
+  <data name="EhlersHighPass.Period.Description.ru" xml:space="preserve">
+    <value>Период задаёт в барах длительность цикла, по которой фильтр различает быстрые и медленные колебания. По умолчанию период равен 48 барам, минимум — 2 бара.</value>
+  </data>
+  <data name="EhlersHighPass.Period.Effect" xml:space="preserve">
+    <value>A longer period lets more of the slower fluctuations through.</value>
+  </data>
+  <data name="EhlersHighPass.Period.Effect.en" xml:space="preserve">
+    <value>A longer period lets more of the slower fluctuations through.</value>
+  </data>
+  <data name="EhlersHighPass.Period.Effect.ru" xml:space="preserve">
+    <value>Чем больше период, тем слабее фильтр подавляет медленные колебания.</value>
+  </data>
 </root>
