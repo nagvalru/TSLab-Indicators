@@ -39885,4 +39885,130 @@
   <data name="MaxAccumulatedQuantBuySellPriceHnd.UseDayNotBars.Effect.ru" xml:space="preserve">
     <value>Отключите настройку, чтобы задать период в барах. В начале каждого периода блок обнуляет объёмы во всех кластерах.</value>
   </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Name" xml:space="preserve">
+    <value>Peak Accumulated Cluster Volume</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Name.en" xml:space="preserve">
+    <value>Peak Accumulated Cluster Volume</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Name.ru" xml:space="preserve">
+    <value>Максимальный накопленный объём в кластере</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Description" xml:space="preserve">
+    <value>On each bar, the block shows the highest volume accumulated in any one price range (cluster) since the start of the period. It counts only trades in the selected direction and returns the volume in lots.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Description.en" xml:space="preserve">
+    <value>On each bar, the block shows the highest volume accumulated in any one price range (cluster) since the start of the period. It counts only trades in the selected direction and returns the volume in lots.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Description.ru" xml:space="preserve">
+    <value>С начала периода блок накапливает объём сделок выбранного направления отдельно для каждого ценового диапазона (кластера). На каждом баре он показывает наибольший из этих объёмов в лотах.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Formula" xml:space="preserve">
+    <value>For each cluster, the block sums the volume of matching trades from the start of the period through the current bar. It returns the largest sum. If several clusters tie for the highest volume at 6 lots each, the result is 6.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Formula.en" xml:space="preserve">
+    <value>For each cluster, the block sums the volume of matching trades from the start of the period through the current bar. It returns the largest sum. If several clusters tie for the highest volume at 6 lots each, the result is 6.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Formula.ru" xml:space="preserve">
+    <value>Блок суммирует объём сделок выбранного направления отдельно для каждого кластера с начала периода по текущий бар включительно. Из этих сумм он выбирает наибольшую. Если несколько кластеров набрали по 6 лотов и это максимум, результат равен 6.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Meaning" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input. Use the same cluster width in ticks on the second input and set the reset period on the third. The block uses only the first value of each numeric series.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input. Use the same cluster width in ticks on the second input and set the reset period on the third. The block uses only the first value of each numeric series.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Meaning.ru" xml:space="preserve">
+    <value>К первому входу подключите инструмент с рассчитанными кластерами. На второй вход подайте ту же ширину в шагах цены, что и при расчёте кластеров, на третий — период сброса. Из каждого числового ряда блок берёт только первое значение.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Plot" xml:space="preserve">
+    <value>The block returns zero until the first matching trade in each period. Within a period, the value can only rise or stay the same. When a new period begins, the block starts counting again from its first bar.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Plot.en" xml:space="preserve">
+    <value>The block returns zero until the first matching trade in each period. Within a period, the value can only rise or stay the same. When a new period begins, the block starts counting again from its first bar.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Plot.ru" xml:space="preserve">
+    <value>До первой сделки выбранного направления в каждом периоде блок возвращает ноль. В пределах периода показание растёт или остаётся прежним. В начале нового периода блок заново считает объёмы с первого бара.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Name" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Name.en" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Name.ru" xml:space="preserve">
+    <value>Направление</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Description" xml:space="preserve">
+    <value>Select Buy to track buy volume or Sell to track sell volume. The default is Unknown.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Description.en" xml:space="preserve">
+    <value>Select Buy to track buy volume or Sell to track sell volume. The default is Unknown.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Description.ru" xml:space="preserve">
+    <value>Выберите «К» для покупок или «П» для продаж. По умолчанию выбрано Unknown.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Effect" xml:space="preserve">
+    <value>Unknown includes only trades with no reported direction. If all trades have a known direction, the result is zero.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Effect.en" xml:space="preserve">
+    <value>Unknown includes only trades with no reported direction. If all trades have a known direction, the result is zero.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.Direction.Effect.ru" xml:space="preserve">
+    <value>В режиме Unknown блок учитывает только сделки без указанного направления. Если направление известно у всех сделок, результат равен нулю.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Name" xml:space="preserve">
+    <value>Reset on a new day</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Name.en" xml:space="preserve">
+    <value>Reset on a new day</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Name.ru" xml:space="preserve">
+    <value>Сброс в начале дня</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Description" xml:space="preserve">
+    <value>When counting bars, the block starts a new period on the first bar of each date by default, even if the previous period was incomplete.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Description.en" xml:space="preserve">
+    <value>When counting bars, the block starts a new period on the first bar of each date by default, even if the previous period was incomplete.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Description.ru" xml:space="preserve">
+    <value>При счёте в барах блок по умолчанию начинает новый период на первом баре каждой даты, даже если предыдущий период ещё не закончился.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Effect" xml:space="preserve">
+    <value>Turn this setting off to continue counting bars across dates. It has no effect when counting days.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Effect.en" xml:space="preserve">
+    <value>Turn this setting off to continue counting bars across dates. It has no effect when counting days.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.NewDayReset.Effect.ru" xml:space="preserve">
+    <value>Отключите сброс, чтобы продолжать отсчёт баров при смене даты. При счёте в днях эта настройка не влияет на результат.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Name" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Name.en" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Name.ru" xml:space="preserve">
+    <value>Считать в днях</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Description" xml:space="preserve">
+    <value>The default unit is days. Only dates with bars count toward the period.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Description.en" xml:space="preserve">
+    <value>The default unit is days. Only dates with bars count toward the period.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Description.ru" xml:space="preserve">
+    <value>По умолчанию период измеряется в днях. Блок считает только даты, за которые есть бары.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Effect" xml:space="preserve">
+    <value>Turn this setting off to count bars. At the start of each period, the block clears all accumulated volumes.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Effect.en" xml:space="preserve">
+    <value>Turn this setting off to count bars. At the start of each period, the block clears all accumulated volumes.</value>
+  </data>
+  <data name="MaxAccumulatedQuantBuySellQuantHnd.UseDayNotBars.Effect.ru" xml:space="preserve">
+    <value>Отключите настройку, чтобы задать период в барах. В начале каждого периода блок обнуляет объёмы во всех кластерах.</value>
+  </data>
 </root>

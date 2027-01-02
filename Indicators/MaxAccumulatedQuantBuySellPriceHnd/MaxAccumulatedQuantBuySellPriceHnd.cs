@@ -49,15 +49,26 @@ public sealed class MaxAccumulatedQuantBuySellPriceHnd : IStreamHandler, IContex
     public bool UseDayNotBars { get; set; } = true;
 
     public IList<double> Execute(ISecurity source, IList<double> widths, IList<double> resetPeriods)
+        => AccumulatedClusterPeak.Calculate(Context, source, widths, resetPeriods, Direction,
+            UseDayNotBars, NewDayReset, AccumulatedClusterPeak.Output.Price);
+}
+
+// Both blocks must select the same cluster on the same bar. Compute only
+// the requested series and keep all mutable state local to this invocation.
+internal static class AccumulatedClusterPeak
+{
+    internal enum Output { Price, Lots }
+
+    internal static IList<double> Calculate(IContext context, ISecurity source,
+        IList<double> widths, IList<double> resetPeriods, TradeDirection side,
+        bool days, bool resetAtMidnight, Output output)
     {
         ArgumentNullException.ThrowIfNull(source);
         ArgumentNullException.ThrowIfNull(widths);
         ArgumentNullException.ThrowIfNull(resetPeriods);
-        ArgumentNullException.ThrowIfNull(Context);
-        var side = Direction;
-        bool days = UseDayNotBars, resetAtMidnight = NewDayReset;
+        ArgumentNullException.ThrowIfNull(context);
         if (side is not (TradeDirection.Unknown or TradeDirection.Buy or TradeDirection.Sell))
-            throw new ArgumentOutOfRangeException(nameof(Direction));
+            throw new ArgumentOutOfRangeException(nameof(side));
 
         // Both keys are fixed for the full input. Use the same width rounding as the
         // upstream handler so a fractional width cannot look up a different table.
@@ -65,16 +76,16 @@ public sealed class MaxAccumulatedQuantBuySellPriceHnd : IStreamHandler, IContex
         if (!double.IsFinite(length) || Math.Round(length, MidpointRounding.ToEven) > int.MaxValue)
             throw new ArgumentOutOfRangeException(nameof(resetPeriods));
         int period = length <= 1 ? 1 : (int)Math.Round(length, MidpointRounding.ToEven);
-        var rows = ClasteredBarsHnd.Read(Context, source, widths.Count == 0 ? 1 : widths[0]);
+        var rows = ClasteredBarsHnd.Read(context, source, widths.Count == 0 ? 1 : widths[0]);
         var bars = source.Bars;
         if (rows == null || rows.Count != bars.Count)
             throw new InvalidOperationException("Calculate cluster volumes for this instrument and width first.");
 
-        var prices = new double[rows.Count];
+        var result = new double[rows.Count];
         var totals = new Dictionary<decimal, decimal>();
         int used = 0;
         decimal peak = 0, price = 0;
-        for (int i = 0; i < prices.Length; i++)
+        for (int i = 0; i < result.Length; i++)
         {
             var row = rows[i];
             if (row.Date != bars[i].Date)
@@ -112,8 +123,9 @@ public sealed class MaxAccumulatedQuantBuySellPriceHnd : IStreamHandler, IContex
                     price = level;
                 }
             }
-            prices[i] = peak == 0 ? double.NaN : (double)price;
+            // No matching lots means zero volume and no corresponding price.
+            result[i] = output == Output.Lots ? (double)peak : peak == 0 ? double.NaN : (double)price;
         }
-        return prices;
+        return result;
     }
 }
