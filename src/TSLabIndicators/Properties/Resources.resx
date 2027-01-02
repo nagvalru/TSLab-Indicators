@@ -40722,4 +40722,76 @@
   <data name="BarBuySellQuantityHnd.Direction.Effect.ru" xml:space="preserve">
     <value>Выберите К для покупок или П для продаж. По умолчанию выбрано Unknown. В этом режиме индикатор учитывает только сделки без указанного направления. Если у всех сделок направление известно, результат равен нулю.</value>
   </data>
+  <data name="Beeper.Name" xml:space="preserve">
+    <value>Last Closed Bar Sound Alert</value>
+  </data>
+  <data name="Beeper.Name.en" xml:space="preserve">
+    <value>Last Closed Bar Sound Alert</value>
+  </data>
+  <data name="Beeper.Name.ru" xml:space="preserve">
+    <value>Звуковой сигнал на последнем закрытом баре</value>
+  </data>
+  <data name="Beeper.Description" xml:space="preserve">
+    <value>The block plays a system sound if the condition is true on the last closed bar. On every bar, it passes the input signal through unchanged.</value>
+  </data>
+  <data name="Beeper.Description.en" xml:space="preserve">
+    <value>The block plays a system sound if the condition is true on the last closed bar. On every bar, it passes the input signal through unchanged.</value>
+  </data>
+  <data name="Beeper.Description.ru" xml:space="preserve">
+    <value>Блок подаёт системный звуковой сигнал, если на последнем закрытом баре выполнено заданное условие. На каждом баре он передаёт входной сигнал на выход без изменений.</value>
+  </data>
+  <data name="Beeper.Formula" xml:space="preserve">
+    <value>If the last bar has closed, the block checks the condition on that bar. If it is still forming, the block checks the previous bar. No sound plays until at least one bar has closed.</value>
+  </data>
+  <data name="Beeper.Formula.en" xml:space="preserve">
+    <value>If the last bar has closed, the block checks the condition on that bar. If it is still forming, the block checks the previous bar. No sound plays until at least one bar has closed.</value>
+  </data>
+  <data name="Beeper.Formula.ru" xml:space="preserve">
+    <value>Если последняя свеча закрыта, блок проверяет условие на ней. Если она ещё формируется, он проверяет предыдущую свечу. Пока нет закрытых свечей, блок не подаёт звуковой сигнал.</value>
+  </data>
+  <data name="Beeper.Meaning" xml:space="preserve">
+    <value>Connect a logical condition to the block’s input. Recalculating the same closed bar can trigger the sound again.</value>
+  </data>
+  <data name="Beeper.Meaning.en" xml:space="preserve">
+    <value>Connect a logical condition to the block’s input. Recalculating the same closed bar can trigger the sound again.</value>
+  </data>
+  <data name="Beeper.Meaning.ru" xml:space="preserve">
+    <value>Подайте на вход результат проверки условия. При повторном расчёте той же закрытой свечи сигнал может прозвучать снова.</value>
+  </data>
+  <data name="Beeper.Plot" xml:space="preserve">
+    <value>On the chart, 1 means the condition is true and 0 means it is false. The line does not show when a sound played.</value>
+  </data>
+  <data name="Beeper.Plot.en" xml:space="preserve">
+    <value>On the chart, 1 means the condition is true and 0 means it is false. The line does not show when a sound played.</value>
+  </data>
+  <data name="Beeper.Plot.ru" xml:space="preserve">
+    <value>На графике единица означает, что условие выполнено, а ноль — что оно не выполнено. По этой линии нельзя определить, когда прозвучал сигнал.</value>
+  </data>
+  <data name="Beeper.SoundName.Name" xml:space="preserve">
+    <value>Sound name</value>
+  </data>
+  <data name="Beeper.SoundName.Name.en" xml:space="preserve">
+    <value>Sound name</value>
+  </data>
+  <data name="Beeper.SoundName.Name.ru" xml:space="preserve">
+    <value>Имя звука</value>
+  </data>
+  <data name="Beeper.SoundName.Description" xml:space="preserve">
+    <value>Choose a Windows system sound. The default is beep.</value>
+  </data>
+  <data name="Beeper.SoundName.Description.en" xml:space="preserve">
+    <value>Choose a Windows system sound. The default is beep.</value>
+  </data>
+  <data name="Beeper.SoundName.Description.ru" xml:space="preserve">
+    <value>Здесь вы выбираете системный звук Windows. По умолчанию используется beep.</value>
+  </data>
+  <data name="Beeper.SoundName.Effect" xml:space="preserve">
+    <value>Enter one of five names — beep, asterisk, exclamation, hand, or question. The sound depends on your Windows settings.</value>
+  </data>
+  <data name="Beeper.SoundName.Effect.en" xml:space="preserve">
+    <value>Enter one of five names — beep, asterisk, exclamation, hand, or question. The sound depends on your Windows settings.</value>
+  </data>
+  <data name="Beeper.SoundName.Effect.ru" xml:space="preserve">
+    <value>Укажите одно из пяти имён — beep, asterisk, exclamation, hand или question. Звучание зависит от настроек Windows.</value>
+  </data>
 </root>

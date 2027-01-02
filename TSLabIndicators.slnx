@@ -192,6 +192,7 @@
     <Project Path="tests/BarBuySellQuantityCompressedCumSumHnd.Tests/BarBuySellQuantityCompressedCumSumHnd.Tests.csproj" />
     <Project Path="tests/BarBuySellQuantityCompressedHnd.Tests/BarBuySellQuantityCompressedHnd.Tests.csproj" />
     <Project Path="tests/BarBuySellQuantityHnd.Tests/BarBuySellQuantityHnd.Tests.csproj" />
+    <Project Path="tests/Beeper.Tests/Beeper.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
