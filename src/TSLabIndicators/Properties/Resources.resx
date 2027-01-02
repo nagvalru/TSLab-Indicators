@@ -39291,4 +39291,76 @@
   <data name="AvgClasterVolume.InitClasterCnt.Effect.ru" xml:space="preserve">
     <value>Индикатор прибавляет к этому числу количество отобранных кластеров на графике. Пока общее число кластеров равно нулю, индикатор возвращает ноль.</value>
   </data>
+  <data name="ClasterBuySellDelta.Name" xml:space="preserve">
+    <value>Cluster Delta Cache</value>
+  </data>
+  <data name="ClasterBuySellDelta.Name.en" xml:space="preserve">
+    <value>Cluster Delta Cache</value>
+  </data>
+  <data name="ClasterBuySellDelta.Name.ru" xml:space="preserve">
+    <value>Дельта по кластерам в кеше</value>
+  </data>
+  <data name="ClasterBuySellDelta.Description" xml:space="preserve">
+    <value>On each bar, the block groups trades by price range into clusters. For each cluster, it stores the difference between buys and sells (delta) in the script’s local cache, either in lots or as a trade count. The output is the original instrument, unchanged.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Description.en" xml:space="preserve">
+    <value>On each bar, the block groups trades by price range into clusters. For each cluster, it stores the difference between buys and sells (delta) in the script’s local cache, either in lots or as a trade count. The output is the original instrument, unchanged.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Description.ru" xml:space="preserve">
+    <value>На каждом баре блок объединяет сделки из одного диапазона цен в кластер. Для каждого кластера он сохраняет в локальном кеше скрипта дельту — разницу между покупками и продажами в лотах или по числу сделок. На выход блок передаёт исходный инструмент без изменений.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input and a series of cluster widths in ticks to the second. The block uses the first value for all bars. If the series is empty or the first value is less than one, the block uses one tick.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input and a series of cluster widths in ticks to the second. The block uses the first value for all bars. If the series is empty or the first value is less than one, the block uses one tick.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Formula.ru" xml:space="preserve">
+    <value>Подключите к первому входу инструмент с историей отдельных сделок, ко второму — ряд значений ширины кластера в шагах цены. Блок использует первое значение для всех баров. Если ряд пуст или первое значение меньше единицы, ширина равна одному шагу цены.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Meaning" xml:space="preserve">
+    <value>By default, the block subtracts sell volume from buy volume and divides the difference by the lot size. Trades with an unknown direction do not affect delta.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Meaning.en" xml:space="preserve">
+    <value>By default, the block subtracts sell volume from buy volume and divides the difference by the lot size. Trades with an unknown direction do not affect delta.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Meaning.ru" xml:space="preserve">
+    <value>По умолчанию блок вычитает из объёма покупок объём продаж и делит разность на размер лота. Сделки с неизвестным направлением не меняют дельту.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Plot" xml:space="preserve">
+    <value>The block does not plot a line. To read delta, call ClasterBuySellDelta.Read from another C# handler in the same script. The method returns a dictionary for each bar that maps each cluster’s lower price boundary to its delta.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Plot.en" xml:space="preserve">
+    <value>The block does not plot a line. To read delta, call ClasterBuySellDelta.Read from another C# handler in the same script. The method returns a dictionary for each bar that maps each cluster’s lower price boundary to its delta.</value>
+  </data>
+  <data name="ClasterBuySellDelta.Plot.ru" xml:space="preserve">
+    <value>Блок не рисует линию. Чтобы прочитать дельту, вызовите ClasterBuySellDelta.Read из другого обработчика C# в том же скрипте. Метод возвращает для каждого бара словарь, где ключ — нижняя граница кластера, а значение — дельта.</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Name" xml:space="preserve">
+    <value>Count trades</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Name.en" xml:space="preserve">
+    <value>Count trades</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Name.ru" xml:space="preserve">
+    <value>Считать сделки</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Description" xml:space="preserve">
+    <value>Enable this option to subtract the number of sell trades from the number of buy trades. It is off by default.</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Description.en" xml:space="preserve">
+    <value>Enable this option to subtract the number of sell trades from the number of buy trades. It is off by default.</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Description.ru" xml:space="preserve">
+    <value>Если включить этот параметр, блок вычитает число сделок на продажу из числа сделок на покупку. По умолчанию параметр выключен.</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Effect" xml:space="preserve">
+    <value>In trade count mode, each buy adds one and each sell subtracts one, regardless of trade size. The block stores results for the two modes separately.</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Effect.en" xml:space="preserve">
+    <value>In trade count mode, each buy adds one and each sell subtracts one, regardless of trade size. The block stores results for the two modes separately.</value>
+  </data>
+  <data name="ClasterBuySellDelta.UseTradesCount.Effect.ru" xml:space="preserve">
+    <value>При подсчёте сделок каждая покупка добавляет единицу, каждая продажа вычитает единицу независимо от объёма сделки. Блок хранит результаты двух режимов отдельно.</value>
+  </data>
 </root>
