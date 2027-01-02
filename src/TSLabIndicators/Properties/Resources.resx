@@ -38778,4 +38778,103 @@
   <data name="EhlersSuperPassbandFilter.SlowPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше этот период, тем меньше вес текущей цены при медленном сглаживании.</value>
   </data>
+  <data name="EhlersSuperSmoother.Name" xml:space="preserve">
+    <value>Ehlers Two-Pole SuperSmoother</value>
+  </data>
+  <data name="EhlersSuperSmoother.Name.en" xml:space="preserve">
+    <value>Ehlers Two-Pole SuperSmoother</value>
+  </data>
+  <data name="EhlersSuperSmoother.Name.ru" xml:space="preserve">
+    <value>Двухполюсный фильтр Элерса (SuperSmoother)</value>
+  </data>
+  <data name="EhlersSuperSmoother.Description" xml:space="preserve">
+    <value>The Ehlers Two-Pole SuperSmoother smooths a numeric series. When you use prices as input, the filter reduces short-term fluctuations so you can see the overall direction of price movement more clearly.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Description.en" xml:space="preserve">
+    <value>The Ehlers Two-Pole SuperSmoother smooths a numeric series. When you use prices as input, the filter reduces short-term fluctuations so you can see the overall direction of price movement more clearly.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Description.ru" xml:space="preserve">
+    <value>Двухполюсный фильтр Элерса (SuperSmoother) сглаживает числовой ряд. Если подать на вход цены, фильтр сгладит кратковременные колебания, и на графике будет легче увидеть общее направление движения цены.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Formula" xml:space="preserve">
+    <value>The filter uses its two previous outputs. By default, it averages the current and previous inputs. Enable Current value only to use the current input without averaging.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Formula.en" xml:space="preserve">
+    <value>The filter uses its two previous outputs. By default, it averages the current and previous inputs. Enable Current value only to use the current input without averaging.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Formula.ru" xml:space="preserve">
+    <value>Блок использует два предыдущих результата. По умолчанию он усредняет текущее и предыдущее значения входного ряда. Если включить «Только текущее значение», блок использует текущее входное значение без предварительного усреднения.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Meaning" xml:space="preserve">
+    <value>The output has the same units as the input. Changing the start of the series can affect later readings.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Meaning.en" xml:space="preserve">
+    <value>The output has the same units as the input. Changing the start of the series can affect later readings.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Meaning.ru" xml:space="preserve">
+    <value>Результат выражен в тех же единицах, что и исходный ряд. При смене начала истории показания могут измениться.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Plot" xml:space="preserve">
+    <value>For a price input, plot the filter on the price chart.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Plot.en" xml:space="preserve">
+    <value>For a price input, plot the filter on the price chart.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Plot.ru" xml:space="preserve">
+    <value>Если на вход блока поступают цены, выведите линию фильтра на ценовой график.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Description" xml:space="preserve">
+    <value>The filter period in bars. The default is 10. The minimum is 2, or 1 with Current value only enabled.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Description.en" xml:space="preserve">
+    <value>The filter period in bars. The default is 10. The minimum is 2, or 1 with Current value only enabled.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Description.ru" xml:space="preserve">
+    <value>Период фильтра в барах. По умолчанию 10. Минимум 2, а в режиме «Только текущее значение» можно задать 1.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Effect" xml:space="preserve">
+    <value>A longer period smooths short-term fluctuations more and slows the response to price changes.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Effect.en" xml:space="preserve">
+    <value>A longer period smooths short-term fluctuations more and slows the response to price changes.</value>
+  </data>
+  <data name="EhlersSuperSmoother.Period.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода фильтр сильнее сглаживает короткие колебания и медленнее реагирует на изменение цены.</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Name" xml:space="preserve">
+    <value>Current value only</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Name.en" xml:space="preserve">
+    <value>Current value only</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Name.ru" xml:space="preserve">
+    <value>Только текущее значение</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Description" xml:space="preserve">
+    <value>Skips the average of two consecutive inputs. This setting is off by default.</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Description.en" xml:space="preserve">
+    <value>Skips the average of two consecutive inputs. This setting is off by default.</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Description.ru" xml:space="preserve">
+    <value>Отключает усреднение двух соседних значений. По умолчанию настройка выключена.</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Effect" xml:space="preserve">
+    <value>By default, the block copies the first two inputs and treats NaN as zero. With this setting enabled, it copies the first four inputs. If an input is missing, the block returns NaN and copies the next four inputs before resuming smoothing.</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Effect.en" xml:space="preserve">
+    <value>By default, the block copies the first two inputs and treats NaN as zero. With this setting enabled, it copies the first four inputs. If an input is missing, the block returns NaN and copies the next four inputs before resuming smoothing.</value>
+  </data>
+  <data name="EhlersSuperSmoother.CurrentOnly.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок копирует первые два входных значения и заменяет NaN нулём. При включённой настройке блок копирует первые четыре значения. При пропуске он возвращает NaN и снова копирует четыре следующих значения.</value>
+  </data>
 </root>
