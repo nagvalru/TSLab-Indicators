@@ -38040,4 +38040,184 @@
   <data name="EhlersInverseFisherTransform.Scale.Effect.ru" xml:space="preserve">
     <value>Чем больше модуль коэффициента, тем ближе ненулевые показания к −1 или +1. Отрицательный коэффициент меняет знак результата. При нулевом коэффициенте блок возвращает ноль.</value>
   </data>
+  <data name="EhlersLaguerreRSI.Name" xml:space="preserve">
+    <value>Laguerre RSI with Two Smoothing Stages</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Name.en" xml:space="preserve">
+    <value>Laguerre RSI with Two Smoothing Stages</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Name.ru" xml:space="preserve">
+    <value>RSI Лагерра с двумя этапами сглаживания</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Description" xml:space="preserve">
+    <value>On each bar, the Laguerre filter calculates four values called stages. The indicator subtracts the second stage from the first, the third from the second and the fourth from the third. With the default settings, the RSI is above 0.5 when the positive differences outweigh the negative ones and below 0.5 when the reverse is true. You can smooth the input series and the RSI line separately.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Description.en" xml:space="preserve">
+    <value>On each bar, the Laguerre filter calculates four values called stages. The indicator subtracts the second stage from the first, the third from the second and the fourth from the third. With the default settings, the RSI is above 0.5 when the positive differences outweigh the negative ones and below 0.5 when the reverse is true. You can smooth the input series and the RSI line separately.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Description.ru" xml:space="preserve">
+    <value>На каждом баре фильтр Лагерра вычисляет четыре значения — ступени фильтра. Из значения каждой из первых трёх ступеней индикатор вычитает значение следующей. При исходных настройках RSI выше 0,5, если сумма положительных разностей больше суммы модулей отрицательных, и ниже 0,5, если меньше. Вы можете отдельно сгладить входной ряд и линию RSI.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Formula" xml:space="preserve">
+    <value>The indicator subtracts each stage from the one before it. It divides the sum of the positive differences by the sum of the absolute values of all three differences.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Formula.en" xml:space="preserve">
+    <value>The indicator subtracts each stage from the one before it. It divides the sum of the positive differences by the sum of the absolute values of all three differences.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Formula.ru" xml:space="preserve">
+    <value>Из значения каждой из первых трёх ступеней индикатор вычитает значение следующей. Сумму положительных разностей он делит на сумму модулей всех трёх разностей.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Meaning" xml:space="preserve">
+    <value>When all four stages are equal, the block returns the midpoint of the scale or keeps the previous reading before output smoothing.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Meaning.en" xml:space="preserve">
+    <value>When all four stages are equal, the block returns the midpoint of the scale or keeps the previous reading before output smoothing.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Meaning.ru" xml:space="preserve">
+    <value>Если все четыре значения равны, блок возвращает середину шкалы или сохраняет предыдущее показание до сглаживания выхода.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Plot" xml:space="preserve">
+    <value>Plot the RSI in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Plot.en" xml:space="preserve">
+    <value>Plot the RSI in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Plot.ru" xml:space="preserve">
+    <value>Выведите RSI на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Name" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Name.en" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Name.ru" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Description" xml:space="preserve">
+    <value>Filter coefficient from 0 to 1. The default is 0.8.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Description.en" xml:space="preserve">
+    <value>Filter coefficient from 0 to 1. The default is 0.8.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Description.ru" xml:space="preserve">
+    <value>Коэффициент фильтра от 0 до 1. По умолчанию 0,8.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Effect" xml:space="preserve">
+    <value>When gamma is 0, the indicator compares values on consecutive bars. When gamma is 1, all stages retain their initial value.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Effect.en" xml:space="preserve">
+    <value>When gamma is 0, the indicator compares values on consecutive bars. When gamma is 1, all stages retain their initial value.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Gamma.Effect.ru" xml:space="preserve">
+    <value>При гамме 0 индикатор сравнивает значения на соседних барах. При гамме 1 все ступени сохраняют начальное значение.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Name" xml:space="preserve">
+    <value>Input smoothing</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Name.en" xml:space="preserve">
+    <value>Input smoothing</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание входа</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Description" xml:space="preserve">
+    <value>Period of the Jurik Moving Average (JMA) applied before the Laguerre filter. The range is 0 to 20 bars. The default is 0.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Description.en" xml:space="preserve">
+    <value>Period of the Jurik Moving Average (JMA) applied before the Laguerre filter. The range is 0 to 20 bars. The default is 0.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Description.ru" xml:space="preserve">
+    <value>Период скользящей средней JMA перед фильтром Лагерра, от 0 до 20 баров. По умолчанию 0.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Effect" xml:space="preserve">
+    <value>At zero the filter receives the original series. A positive period smooths the input first.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Effect.en" xml:space="preserve">
+    <value>At zero the filter receives the original series. A positive period smooths the input first.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PreSmooth.Effect.ru" xml:space="preserve">
+    <value>При нуле фильтр получает исходный ряд. При положительном периоде блок сначала сглаживает входной ряд.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Name" xml:space="preserve">
+    <value>Output smoothing</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Name.en" xml:space="preserve">
+    <value>Output smoothing</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Name.ru" xml:space="preserve">
+    <value>Сглаживание выхода</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Description" xml:space="preserve">
+    <value>JMA period after the RSI calculation, from 0 to 20 bars. The default is 0.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Description.en" xml:space="preserve">
+    <value>JMA period after the RSI calculation, from 0 to 20 bars. The default is 0.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Description.ru" xml:space="preserve">
+    <value>Период JMA после расчёта RSI, от 0 до 20 баров. По умолчанию 0.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Effect" xml:space="preserve">
+    <value>At zero the block plots the raw RSI. With smoothing on, the line can move outside the scale.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Effect.en" xml:space="preserve">
+    <value>At zero the block plots the raw RSI. With smoothing on, the line can move outside the scale.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.PostSmooth.Effect.ru" xml:space="preserve">
+    <value>При нуле блок выводит рассчитанный RSI. Если включить сглаживание, линия может выйти за границы шкалы.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Name" xml:space="preserve">
+    <value>Scale from 0 to 100</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Name.en" xml:space="preserve">
+    <value>Scale from 0 to 100</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Name.ru" xml:space="preserve">
+    <value>Шкала от 0 до 100</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Description" xml:space="preserve">
+    <value>The default scale runs from 0 to 1.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Description.en" xml:space="preserve">
+    <value>The default scale runs from 0 to 1.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Description.ru" xml:space="preserve">
+    <value>По умолчанию шкала от 0 до 1.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Effect" xml:space="preserve">
+    <value>Turn this setting on to multiply the RSI by 100 before output smoothing.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Effect.en" xml:space="preserve">
+    <value>Turn this setting on to multiply the RSI by 100 before output smoothing.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.Percent.Effect.ru" xml:space="preserve">
+    <value>Если включить эту настройку, блок умножит RSI на 100 перед сглаживанием выхода.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Name" xml:space="preserve">
+    <value>Keep previous value</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Name.en" xml:space="preserve">
+    <value>Keep previous value</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Name.ru" xml:space="preserve">
+    <value>Сохранять предыдущее значение</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Description" xml:space="preserve">
+    <value>Controls the reading when all four stages are equal. Off by default.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Description.en" xml:space="preserve">
+    <value>Controls the reading when all four stages are equal. Off by default.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Description.ru" xml:space="preserve">
+    <value>Определяет результат при равенстве всех четырёх ступеней. По умолчанию настройка выключена.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Effect" xml:space="preserve">
+    <value>By default, the block uses the midpoint of the scale. With this setting on, it repeats the previous RSI value before output smoothing. It uses zero until the first nonzero difference.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Effect.en" xml:space="preserve">
+    <value>By default, the block uses the midpoint of the scale. With this setting on, it repeats the previous RSI value before output smoothing. It uses zero until the first nonzero difference.</value>
+  </data>
+  <data name="EhlersLaguerreRSI.HoldPrevious.Effect.ru" xml:space="preserve">
+    <value>По умолчанию блок берёт середину шкалы. Если включить эту настройку, блок повторяет предыдущее показание RSI до сглаживания выхода. До первой ненулевой разности блок возвращает ноль.</value>
+  </data>
 </root>
