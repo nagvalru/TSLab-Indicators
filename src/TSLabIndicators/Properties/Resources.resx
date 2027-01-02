@@ -38580,4 +38580,103 @@
   <data name="EhlersLeadSine.Plot.ru" xml:space="preserve">
     <value>Выведите Sine и LeadSine на общую панель под графиком цены.</value>
   </data>
+  <data name="EhlersStochasticCG.Name" xml:space="preserve">
+    <value>Ehlers Stochastic CG</value>
+  </data>
+  <data name="EhlersStochasticCG.Name.en" xml:space="preserve">
+    <value>Ehlers Stochastic CG</value>
+  </data>
+  <data name="EhlersStochasticCG.Name.ru" xml:space="preserve">
+    <value>Стохастик центра тяжести Элерса</value>
+  </data>
+  <data name="EhlersStochasticCG.Description" xml:space="preserve">
+    <value>Ehlers Stochastic CG shows where the current reading of the Center of Gravity oscillator falls between its lowest and highest readings over a selected period. The scale runs from 0 to 100.</value>
+  </data>
+  <data name="EhlersStochasticCG.Description.en" xml:space="preserve">
+    <value>Ehlers Stochastic CG shows where the current reading of the Center of Gravity oscillator falls between its lowest and highest readings over a selected period. The scale runs from 0 to 100.</value>
+  </data>
+  <data name="EhlersStochasticCG.Description.ru" xml:space="preserve">
+    <value>Стохастик центра тяжести Элерса показывает, где находится текущее значение осциллятора центра тяжести между его минимумом и максимумом за выбранный период. Шкала индикатора — от 0 до 100.</value>
+  </data>
+  <data name="EhlersStochasticCG.Formula" xml:space="preserve">
+    <value>The block calculates the Center of Gravity from the input series. It subtracts the lowest reading over the stochastic period from the current reading, divides the difference by the range and multiplies by 100.</value>
+  </data>
+  <data name="EhlersStochasticCG.Formula.en" xml:space="preserve">
+    <value>The block calculates the Center of Gravity from the input series. It subtracts the lowest reading over the stochastic period from the current reading, divides the difference by the range and multiplies by 100.</value>
+  </data>
+  <data name="EhlersStochasticCG.Formula.ru" xml:space="preserve">
+    <value>Сначала блок рассчитывает центр тяжести по входному ряду. Из текущего значения он вычитает минимум за период стохастика, делит разность на ширину диапазона и умножает результат на 100.</value>
+  </data>
+  <data name="EhlersStochasticCG.Meaning" xml:space="preserve">
+    <value>When the range is nonzero, 0 marks the low and 100 marks the high. If the high and low are equal, the block returns 50.</value>
+  </data>
+  <data name="EhlersStochasticCG.Meaning.en" xml:space="preserve">
+    <value>When the range is nonzero, 0 marks the low and 100 marks the high. If the high and low are equal, the block returns 50.</value>
+  </data>
+  <data name="EhlersStochasticCG.Meaning.ru" xml:space="preserve">
+    <value>При разных границах диапазона 0 соответствует минимуму, 100 — максимуму. Когда границы совпадают, блок возвращает 50.</value>
+  </data>
+  <data name="EhlersStochasticCG.Plot" xml:space="preserve">
+    <value>Plot the stochastic line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersStochasticCG.Plot.en" xml:space="preserve">
+    <value>Plot the stochastic line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersStochasticCG.Plot.ru" xml:space="preserve">
+    <value>Выведите линию стохастика на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Name" xml:space="preserve">
+    <value>CG period</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Name.en" xml:space="preserve">
+    <value>CG period</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Name.ru" xml:space="preserve">
+    <value>Период центра тяжести</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Description" xml:space="preserve">
+    <value>Number of bars used to calculate the Center of Gravity. The default is 10 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Description.en" xml:space="preserve">
+    <value>Number of bars used to calculate the Center of Gravity. The default is 10 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта центра тяжести. По умолчанию 10, минимум 2.</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Effect" xml:space="preserve">
+    <value>A longer period includes earlier prices in each Center of Gravity reading.</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Effect.en" xml:space="preserve">
+    <value>A longer period includes earlier prices in each Center of Gravity reading.</value>
+  </data>
+  <data name="EhlersStochasticCG.CGLength.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода в расчёт каждого значения центра тяжести входят более ранние цены.</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Name" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Name.en" xml:space="preserve">
+    <value>Stochastic period</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Name.ru" xml:space="preserve">
+    <value>Период стохастика</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Description" xml:space="preserve">
+    <value>Number of Center of Gravity readings used to find the low and high. The default is 8 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Description.en" xml:space="preserve">
+    <value>Number of Center of Gravity readings used to find the low and high. The default is 8 and the minimum is 2.</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Description.ru" xml:space="preserve">
+    <value>Число значений центра тяжести для поиска минимума и максимума. По умолчанию 8, минимум 2.</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Effect" xml:space="preserve">
+    <value>Increasing the period can widen the range on a given bar or leave it unchanged.</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Effect.en" xml:space="preserve">
+    <value>Increasing the period can widen the range on a given bar or leave it unchanged.</value>
+  </data>
+  <data name="EhlersStochasticCG.StochLength.Effect.ru" xml:space="preserve">
+    <value>При увеличении периода диапазон на одном и том же баре может расшириться или остаться прежним.</value>
+  </data>
 </root>

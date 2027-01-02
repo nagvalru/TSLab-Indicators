@@ -5,8 +5,8 @@
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
     <AssemblyName>TSLabIndicators</AssemblyName>
-    <FileVersion>1.424.0.0</FileVersion>
-    <Version>1.424.0</Version>
+    <FileVersion>1.425.0.0</FileVersion>
+    <Version>1.425.0</Version>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <RootNamespace>TSLabIndicators</RootNamespace>
     <OutputPath>..\..\dist\</OutputPath>
@@ -185,6 +185,7 @@
     <Compile Include="..\..\Indicators\EhlersReflex\EhlersReflex.cs" />
     <Compile Include="..\..\Indicators\EhlersRoofingFilter\EhlersRoofingFilter.cs" />
     <Compile Include="..\..\Indicators\EhlersSinewave\EhlersSinewave.cs" />
+    <Compile Include="..\..\Indicators\EhlersStochasticCG\EhlersStochasticCG.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\LocalizedDescriptionAttribute.cs" />
     <Compile Include="..\..\Indicators\KaufmanLinearRegressionLine\KaufmanLinearRegressionLine.cs" />
     <Compile Include="..\..\Indicators\LinearRegressionEndpoint\LocalizedDescriptionAttribute.cs" />
