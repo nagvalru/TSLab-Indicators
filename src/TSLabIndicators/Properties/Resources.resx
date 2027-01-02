@@ -39408,4 +39408,49 @@
   <data name="Clasterizator.Plot.ru" xml:space="preserve">
     <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите Clasterizator.Read. Для каждого бара метод возвращает словарь, где ключ — нижняя граница кластера, а значение — список сделок.</value>
   </data>
+  <data name="ClastersCount.Name" xml:space="preserve">
+    <value>Cluster Count</value>
+  </data>
+  <data name="ClastersCount.Name.en" xml:space="preserve">
+    <value>Cluster Count</value>
+  </data>
+  <data name="ClastersCount.Name.ru" xml:space="preserve">
+    <value>Число кластеров</value>
+  </data>
+  <data name="ClastersCount.Description" xml:space="preserve">
+    <value>The indicator groups trades into price ranges called clusters. For each bar, it counts the clusters where trading volume meets or exceeds the specified minimum. When clusters are one tick wide, the indicator counts individual price levels.</value>
+  </data>
+  <data name="ClastersCount.Description.en" xml:space="preserve">
+    <value>The indicator groups trades into price ranges called clusters. For each bar, it counts the clusters where trading volume meets or exceeds the specified minimum. When clusters are one tick wide, the indicator counts individual price levels.</value>
+  </data>
+  <data name="ClastersCount.Description.ru" xml:space="preserve">
+    <value>Индикатор группирует сделки по ценовым диапазонам — кластерам. Для каждого бара он показывает, в скольких кластерах объём сделок равен заданному минимуму или превышает его. При ширине кластера в один шаг цены индикатор считает отдельные ценовые уровни.</value>
+  </data>
+  <data name="ClastersCount.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input, the cluster width in ticks to the second and the minimum volume in lots to the third. The indicator uses the first value of each numeric series for all bars. If a series is empty, the indicator uses 1 for that input.</value>
+  </data>
+  <data name="ClastersCount.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input, the cluster width in ticks to the second and the minimum volume in lots to the third. The indicator uses the first value of each numeric series for all bars. If a series is empty, the indicator uses 1 for that input.</value>
+  </data>
+  <data name="ClastersCount.Formula.ru" xml:space="preserve">
+    <value>Подключите к первому входу инструмент с историей отдельных сделок, ко второму — ширину кластера в шагах цены, к третьему — минимальный объём в лотах. Из каждого числового ряда индикатор берёт первое значение для всех баров. Если ряд пуст, индикатор подставляет единицу.</value>
+  </data>
+  <data name="ClastersCount.Meaning" xml:space="preserve">
+    <value>On each bar, the indicator adds up the volume of all trades in each cluster. It counts a cluster once if its volume equals or exceeds the minimum.</value>
+  </data>
+  <data name="ClastersCount.Meaning.en" xml:space="preserve">
+    <value>On each bar, the indicator adds up the volume of all trades in each cluster. It counts a cluster once if its volume equals or exceeds the minimum.</value>
+  </data>
+  <data name="ClastersCount.Meaning.ru" xml:space="preserve">
+    <value>На каждом баре индикатор складывает объёмы всех сделок внутри каждого кластера. Если сумма равна минимуму или превышает его, индикатор учитывает этот кластер один раз.</value>
+  </data>
+  <data name="ClastersCount.Plot" xml:space="preserve">
+    <value>The output is the number of qualifying clusters on each bar. A bar with no trades or no clusters meeting the minimum returns zero.</value>
+  </data>
+  <data name="ClastersCount.Plot.en" xml:space="preserve">
+    <value>The output is the number of qualifying clusters on each bar. A bar with no trades or no clusters meeting the minimum returns zero.</value>
+  </data>
+  <data name="ClastersCount.Plot.ru" xml:space="preserve">
+    <value>На выходе вы получаете число подходящих кластеров на каждом баре. Если на баре нет сделок или ни один кластер не набрал нужного объёма, результат равен нулю.</value>
+  </data>
 </root>
