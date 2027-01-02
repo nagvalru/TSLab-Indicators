@@ -39624,4 +39624,49 @@
   <data name="MaxHorizVolumesDelta.UseTradesCount.Effect.ru" xml:space="preserve">
     <value>Блок вычитает число продаж из числа покупок. Каждую сделку с известным направлением он учитывает один раз независимо от её объёма.</value>
   </data>
+  <data name="BaseClasterizatorHnd.Name" xml:space="preserve">
+    <value>Buy and Sell Volume Cache by Price</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Name.en" xml:space="preserve">
+    <value>Buy and Sell Volume Cache by Price</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Name.ru" xml:space="preserve">
+    <value>Объём покупок и продаж по ценам в кеше</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Description" xml:space="preserve">
+    <value>For each bar, the block totals buy and sell volume by price level. It stores the results in the script’s local cache for other C# handlers in the same script to read. The block passes the original instrument through unchanged.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Description.en" xml:space="preserve">
+    <value>For each bar, the block totals buy and sell volume by price level. It stores the results in the script’s local cache for other C# handlers in the same script to read. The block passes the original instrument through unchanged.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Description.ru" xml:space="preserve">
+    <value>Для каждого бара блок подсчитывает объёмы покупок и продаж по ценовым уровням и сохраняет результаты в локальном кеше скрипта. Другой обработчик C# в том же скрипте может прочитать эти данные. На выход блок передаёт исходный инструмент без изменений.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data. Each price range is one tick wide. It includes its lower bound and excludes its upper bound.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data. Each price range is one tick wide. It includes its lower bound and excludes its upper bound.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Formula.ru" xml:space="preserve">
+    <value>Подключите инструмент с историей отдельных сделок. Ширина каждого ценового диапазона равна одному шагу цены. Нижняя граница входит в диапазон, верхняя относится к следующему.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Meaning" xml:space="preserve">
+    <value>At each level, the block calculates separate volume totals for buys, sells, and trades with no known direction. It divides each total by the lot size to express the volume in lots. If a bar has no trades, its volume table is empty.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Meaning.en" xml:space="preserve">
+    <value>At each level, the block calculates separate volume totals for buys, sells, and trades with no known direction. It divides each total by the lot size to express the volume in lots. If a bar has no trades, its volume table is empty.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Meaning.ru" xml:space="preserve">
+    <value>На каждом уровне блок отдельно суммирует объёмы покупок, продаж и сделок с неизвестным направлением. Чтобы получить объёмы в лотах, блок делит каждую сумму на размер лота. Если на баре нет сделок, таблица объёмов для этого бара пуста.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Plot" xml:space="preserve">
+    <value>The block does not plot a chart. In another C# handler in the same script, call BaseClasterizatorHnd.Read(context, source) with the script context and the instrument from this block’s output.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Plot.en" xml:space="preserve">
+    <value>The block does not plot a chart. In another C# handler in the same script, call BaseClasterizatorHnd.Read(context, source) with the script context and the instrument from this block’s output.</value>
+  </data>
+  <data name="BaseClasterizatorHnd.Plot.ru" xml:space="preserve">
+    <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите BaseClasterizatorHnd.Read(context, source), передав контекст и инструмент с выхода блока.</value>
+  </data>
 </root>
