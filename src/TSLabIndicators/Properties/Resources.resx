@@ -38436,4 +38436,148 @@
   <data name="EhlersRoofingFilter.SSPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем сильнее фильтр сглаживает быстрые колебания.</value>
   </data>
+  <data name="EhlersSinewave.Name" xml:space="preserve">
+    <value>Ehlers Sinewave</value>
+  </data>
+  <data name="EhlersSinewave.Name.en" xml:space="preserve">
+    <value>Ehlers Sinewave</value>
+  </data>
+  <data name="EhlersSinewave.Name.ru" xml:space="preserve">
+    <value>Синусоида Элерса</value>
+  </data>
+  <data name="EhlersSinewave.Description" xml:space="preserve">
+    <value>Ehlers Sinewave estimates the phase of a price oscillation. The phase is an angle that indicates where the price is in the cycle. Sine plots the sine of that angle. LeadSine adds 45° to the angle before taking the sine.</value>
+  </data>
+  <data name="EhlersSinewave.Description.en" xml:space="preserve">
+    <value>Ehlers Sinewave estimates the phase of a price oscillation. The phase is an angle that indicates where the price is in the cycle. Sine plots the sine of that angle. LeadSine adds 45° to the angle before taking the sine.</value>
+  </data>
+  <data name="EhlersSinewave.Description.ru" xml:space="preserve">
+    <value>Синусоида Элерса оценивает фазу колебания цены — угол, который показывает, на каком этапе цикла находится цена. Линия Sine показывает синус этого угла. Для расчёта LeadSine индикатор сначала прибавляет к углу 45°, затем вычисляет синус.</value>
+  </data>
+  <data name="EhlersSinewave.Formula" xml:space="preserve">
+    <value>The block smooths the input series and applies a Hilbert filter to calculate two components of the oscillation. It derives the phase angle from them and returns its sine.</value>
+  </data>
+  <data name="EhlersSinewave.Formula.en" xml:space="preserve">
+    <value>The block smooths the input series and applies a Hilbert filter to calculate two components of the oscillation. It derives the phase angle from them and returns its sine.</value>
+  </data>
+  <data name="EhlersSinewave.Formula.ru" xml:space="preserve">
+    <value>Блок сглаживает входной ряд и с помощью фильтра Гильберта вычисляет две составляющие колебания. По ним он определяет фазу и возвращает её синус.</value>
+  </data>
+  <data name="EhlersSinewave.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersSinewave.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersSinewave.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersSinewave.Period.Description" xml:space="preserve">
+    <value>Use the same period for both lines. Enter a whole number of bars, with a minimum of 2 and a default of 10.</value>
+  </data>
+  <data name="EhlersSinewave.Period.Description.en" xml:space="preserve">
+    <value>Use the same period for both lines. Enter a whole number of bars, with a minimum of 2 and a default of 10.</value>
+  </data>
+  <data name="EhlersSinewave.Period.Description.ru" xml:space="preserve">
+    <value>Задайте для обеих линий одинаковый период в барах. Используйте целое число от 2. По умолчанию период равен 10 барам.</value>
+  </data>
+  <data name="EhlersSinewave.Period.Effect" xml:space="preserve">
+    <value>The period sets the Hilbert filter coefficient. The block uses the same coefficient on every bar.</value>
+  </data>
+  <data name="EhlersSinewave.Period.Effect.en" xml:space="preserve">
+    <value>The period sets the Hilbert filter coefficient. The block uses the same coefficient on every bar.</value>
+  </data>
+  <data name="EhlersSinewave.Period.Effect.ru" xml:space="preserve">
+    <value>Период задаёт коэффициент фильтра Гильберта. Блок использует один и тот же коэффициент на всех барах.</value>
+  </data>
+  <data name="EhlersSinewave.Meaning" xml:space="preserve">
+    <value>Values range from −1 to 1. If both components are zero, the phase is undefined and the block returns NaN.</value>
+  </data>
+  <data name="EhlersSinewave.Meaning.en" xml:space="preserve">
+    <value>Values range from −1 to 1. If both components are zero, the phase is undefined and the block returns NaN.</value>
+  </data>
+  <data name="EhlersSinewave.Meaning.ru" xml:space="preserve">
+    <value>Значения лежат в диапазоне от −1 до 1. Если обе составляющие колебания равны нулю, фаза не определена и блок возвращает NaN.</value>
+  </data>
+  <data name="EhlersSinewave.Plot" xml:space="preserve">
+    <value>Plot Sine and LeadSine together in a pane below the price chart.</value>
+  </data>
+  <data name="EhlersSinewave.Plot.en" xml:space="preserve">
+    <value>Plot Sine and LeadSine together in a pane below the price chart.</value>
+  </data>
+  <data name="EhlersSinewave.Plot.ru" xml:space="preserve">
+    <value>Выведите Sine и LeadSine на общую панель под графиком цены.</value>
+  </data>
+  <data name="EhlersLeadSine.Name" xml:space="preserve">
+    <value>Ehlers LeadSine</value>
+  </data>
+  <data name="EhlersLeadSine.Name.en" xml:space="preserve">
+    <value>Ehlers LeadSine</value>
+  </data>
+  <data name="EhlersLeadSine.Name.ru" xml:space="preserve">
+    <value>Линия LeadSine Элерса</value>
+  </data>
+  <data name="EhlersLeadSine.Description" xml:space="preserve">
+    <value>When both blocks use the same input and period, Ehlers LeadSine leads Sine by 45° in phase. Both lines use only data up to and including the current bar.</value>
+  </data>
+  <data name="EhlersLeadSine.Description.en" xml:space="preserve">
+    <value>When both blocks use the same input and period, Ehlers LeadSine leads Sine by 45° in phase. Both lines use only data up to and including the current bar.</value>
+  </data>
+  <data name="EhlersLeadSine.Description.ru" xml:space="preserve">
+    <value>Линия LeadSine Элерса опережает линию Sine по фазе на 45° при одинаковых входных данных и периоде. Обе линии используют данные только до текущего бара включительно.</value>
+  </data>
+  <data name="EhlersLeadSine.Formula" xml:space="preserve">
+    <value>The block calculates the phase angle in the same way as Ehlers Sinewave. It then adds 45° to the angle and returns the sine of the result.</value>
+  </data>
+  <data name="EhlersLeadSine.Formula.en" xml:space="preserve">
+    <value>The block calculates the phase angle in the same way as Ehlers Sinewave. It then adds 45° to the angle and returns the sine of the result.</value>
+  </data>
+  <data name="EhlersLeadSine.Formula.ru" xml:space="preserve">
+    <value>Блок рассчитывает фазу колебания так же, как блок «Синусоида Элерса». Затем он прибавляет к полученному углу 45° и вычисляет синус.</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Description" xml:space="preserve">
+    <value>Use the same period for both lines. Enter a whole number of bars, with a minimum of 2 and a default of 10.</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Description.en" xml:space="preserve">
+    <value>Use the same period for both lines. Enter a whole number of bars, with a minimum of 2 and a default of 10.</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Description.ru" xml:space="preserve">
+    <value>Задайте для обеих линий одинаковый период в барах. Используйте целое число от 2. По умолчанию период равен 10 барам.</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Effect" xml:space="preserve">
+    <value>The period sets the Hilbert filter coefficient. The block uses the same coefficient on every bar.</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Effect.en" xml:space="preserve">
+    <value>The period sets the Hilbert filter coefficient. The block uses the same coefficient on every bar.</value>
+  </data>
+  <data name="EhlersLeadSine.Period.Effect.ru" xml:space="preserve">
+    <value>Период задаёт коэффициент фильтра Гильберта. Блок использует один и тот же коэффициент на всех барах.</value>
+  </data>
+  <data name="EhlersLeadSine.Meaning" xml:space="preserve">
+    <value>Values range from −1 to 1. If both components are zero, the phase is undefined and the block returns NaN.</value>
+  </data>
+  <data name="EhlersLeadSine.Meaning.en" xml:space="preserve">
+    <value>Values range from −1 to 1. If both components are zero, the phase is undefined and the block returns NaN.</value>
+  </data>
+  <data name="EhlersLeadSine.Meaning.ru" xml:space="preserve">
+    <value>Значения лежат в диапазоне от −1 до 1. Если обе составляющие колебания равны нулю, фаза не определена и блок возвращает NaN.</value>
+  </data>
+  <data name="EhlersLeadSine.Plot" xml:space="preserve">
+    <value>Plot Sine and LeadSine together in a pane below the price chart.</value>
+  </data>
+  <data name="EhlersLeadSine.Plot.en" xml:space="preserve">
+    <value>Plot Sine and LeadSine together in a pane below the price chart.</value>
+  </data>
+  <data name="EhlersLeadSine.Plot.ru" xml:space="preserve">
+    <value>Выведите Sine и LeadSine на общую панель под графиком цены.</value>
+  </data>
 </root>
