@@ -40290,4 +40290,76 @@
   <data name="MaxAccumulatedQuantUniversalQuantHnd.OutDirection.Effect.ru" xml:space="preserve">
     <value>Например, если в поле InDirection выбрать «К», а в поле OutDirection — «П», блок покажет объём продаж в кластере с наибольшим объёмом покупок.</value>
   </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Name" xml:space="preserve">
+    <value>Price of the Extreme Delta Cluster per Bar</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Name.en" xml:space="preserve">
+    <value>Price of the Extreme Delta Cluster per Bar</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Name.ru" xml:space="preserve">
+    <value>Цена кластера с экстремальной дельтой на баре</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Description" xml:space="preserve">
+    <value>On each bar, the indicator compares buy and sell volumes within each price range (cluster). Buy volume minus sell volume is called delta. By default, the line shows the lower boundary of the cluster with the largest absolute delta.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Description.en" xml:space="preserve">
+    <value>On each bar, the indicator compares buy and sell volumes within each price range (cluster). Buy volume minus sell volume is called delta. By default, the line shows the lower boundary of the cluster with the largest absolute delta.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Description.ru" xml:space="preserve">
+    <value>На каждом баре индикатор сравнивает объёмы покупок и продаж по ценовым диапазонам (кластерам). Разность между объёмом покупок и объёмом продаж называют дельтой. По умолчанию линия показывает нижнюю границу кластера с наибольшей по модулю дельтой.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Formula" xml:space="preserve">
+    <value>For each cluster, the block subtracts sell volume from buy volume in lots. It uses only trades on the current bar and skips trades with no reported direction.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Formula.en" xml:space="preserve">
+    <value>For each cluster, the block subtracts sell volume from buy volume in lots. It uses only trades on the current bar and skips trades with no reported direction.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Formula.ru" xml:space="preserve">
+    <value>Для каждого кластера блок вычитает из объёма покупок объём продаж в лотах. Сделки без указанного направления в расчёт не входят. Блок учитывает только сделки текущего бара.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Meaning" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input and the same cluster width series in ticks to the second. The block uses the first width value for the entire history.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input and the same cluster width series in ticks to the second. The block uses the first width value for the entire history.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Meaning.ru" xml:space="preserve">
+    <value>На первый вход подайте инструмент с рассчитанными кластерами, на второй — тот же ряд, который задаёт их ширину в шагах цены. Блок использует первое значение ширины для всей истории.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Plot" xml:space="preserve">
+    <value>In all modes, the block returns the price at the lower boundary of the selected cluster. If several clusters have the selected delta, the block returns the lowest of those prices. If no nonzero delta meets the condition, the block returns NaN and the line has no point on that bar.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Plot.en" xml:space="preserve">
+    <value>In all modes, the block returns the price at the lower boundary of the selected cluster. If several clusters have the selected delta, the block returns the lowest of those prices. If no nonzero delta meets the condition, the block returns NaN and the line has no point on that bar.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Plot.ru" xml:space="preserve">
+    <value>Во всех режимах блок возвращает цену нижней границы выбранного кластера. Если выбранная дельта одинакова в нескольких кластерах, блок возвращает наименьшую из этих цен. Если подходящей ненулевой дельты нет, блок возвращает NaN. На таком баре у линии нет точки.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Name" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Name.en" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Name.ru" xml:space="preserve">
+    <value>Направление</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Description" xml:space="preserve">
+    <value>With Unknown (the default), the block compares absolute deltas. If opposite deltas tie for the largest absolute value, the positive delta takes precedence.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Description.en" xml:space="preserve">
+    <value>With Unknown (the default), the block compares absolute deltas. If opposite deltas tie for the largest absolute value, the positive delta takes precedence.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Description.ru" xml:space="preserve">
+    <value>При значении Unknown (по умолчанию) блок сравнивает дельты по модулю. Если наибольший модуль одинаков у положительной и отрицательной дельты, блок выбирает положительную.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Effect" xml:space="preserve">
+    <value>Buy selects the largest positive delta. Sell selects the most negative delta. Both modes return the price at the lower boundary of the selected cluster.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Effect.en" xml:space="preserve">
+    <value>Buy selects the largest positive delta. Sell selects the most negative delta. Both modes return the price at the lower boundary of the selected cluster.</value>
+  </data>
+  <data name="MaxBarQuantDeltaPriceHnd.Direction.Effect.ru" xml:space="preserve">
+    <value>При выборе «К» блок ищет наибольшую положительную дельту, при выборе «П» — отрицательную дельту с наибольшим модулем. В обоих случаях на выходе вы получаете цену нижней границы кластера.</value>
+  </data>
 </root>
