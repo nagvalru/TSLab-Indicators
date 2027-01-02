@@ -37743,4 +37743,103 @@
   <data name="EhlersHighPass.Period.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем слабее фильтр подавляет медленные колебания.</value>
   </data>
+  <data name="EhlersInstantaneousTrendline.Name" xml:space="preserve">
+    <value>Ehlers Instantaneous Trendline</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Name.en" xml:space="preserve">
+    <value>Ehlers Instantaneous Trendline</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Name.ru" xml:space="preserve">
+    <value>Мгновенная линия тренда Элерса</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Description" xml:space="preserve">
+    <value>The Ehlers Instantaneous Trendline smooths the input series. When the trendline is higher than it was two bars ago, the signal line lies above it. When the trendline is lower than it was two bars ago, the signal line lies below it.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Description.en" xml:space="preserve">
+    <value>The Ehlers Instantaneous Trendline smooths the input series. When the trendline is higher than it was two bars ago, the signal line lies above it. When the trendline is lower than it was two bars ago, the signal line lies below it.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Description.ru" xml:space="preserve">
+    <value>Мгновенная линия тренда Элерса сглаживает входной ряд. Если значение линии тренда выше, чем два бара назад, сигнальная линия проходит над ней. Если значение ниже, сигнальная линия проходит под ней.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Formula" xml:space="preserve">
+    <value>On the first two bars, the trendline matches the input. On bars 3 through 8, the block averages the three most recent input values with weights of 1, 2, and 1. Starting on bar 9, it also uses the filter coefficient and the two previous trendline values.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Formula.en" xml:space="preserve">
+    <value>On the first two bars, the trendline matches the input. On bars 3 through 8, the block averages the three most recent input values with weights of 1, 2, and 1. Starting on bar 9, it also uses the filter coefficient and the two previous trendline values.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Formula.ru" xml:space="preserve">
+    <value>На первых двух барах линия тренда повторяет входные значения. С третьего по восьмой бар блок усредняет три последних входных значения с весами 1, 2 и 1. С девятого бара он учитывает также коэффициент фильтра и два предыдущих значения линии тренда.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Meaning" xml:space="preserve">
+    <value>Starting on bar 3, the distance between the lines equals the absolute change in the trendline over two bars. The lines coincide when the trendline has the same value as two bars ago.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Meaning.en" xml:space="preserve">
+    <value>Starting on bar 3, the distance between the lines equals the absolute change in the trendline over two bars. The lines coincide when the trendline has the same value as two bars ago.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Meaning.ru" xml:space="preserve">
+    <value>Начиная с третьего бара расстояние между линиями равно модулю изменения линии тренда за два бара. Если значение линии тренда такое же, как два бара назад, линии совпадают.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Plot" xml:space="preserve">
+    <value>To plot both lines on the price chart, connect two instances of the block to the same series. Use the same filter coefficient for both and enable Signal line only on the second instance.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Plot.en" xml:space="preserve">
+    <value>To plot both lines on the price chart, connect two instances of the block to the same series. Use the same filter coefficient for both and enable Signal line only on the second instance.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Plot.ru" xml:space="preserve">
+    <value>Чтобы увидеть обе линии на графике цены, подключите два экземпляра блока к одному ряду. Задайте одинаковый коэффициент фильтра и включите настройку «Сигнальная линия» только во втором экземпляре.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Name" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Name.en" xml:space="preserve">
+    <value>Filter coefficient</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Name.ru" xml:space="preserve">
+    <value>Коэффициент фильтра</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Description" xml:space="preserve">
+    <value>The coefficient controls how quickly the influence of earlier trendline values fades. The default is 0.07. The value must be greater than zero and at most one.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Description.en" xml:space="preserve">
+    <value>The coefficient controls how quickly the influence of earlier trendline values fades. The default is 0.07. The value must be greater than zero and at most one.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Description.ru" xml:space="preserve">
+    <value>Коэффициент определяет, как быстро ослабевает влияние прошлых значений линии тренда. По умолчанию он равен 0,07. Допустимы значения больше нуля и не больше единицы.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Effect" xml:space="preserve">
+    <value>A larger coefficient makes the trendline respond faster to changes in the input.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Effect.en" xml:space="preserve">
+    <value>A larger coefficient makes the trendline respond faster to changes in the input.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Alpha.Effect.ru" xml:space="preserve">
+    <value>Чем больше коэффициент, тем быстрее линия реагирует на изменение входного ряда.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Name" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Name.en" xml:space="preserve">
+    <value>Signal line</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Name.ru" xml:space="preserve">
+    <value>Сигнальная линия</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Description" xml:space="preserve">
+    <value>The block outputs the trendline by default. Enable this setting to output the signal line.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Description.en" xml:space="preserve">
+    <value>The block outputs the trendline by default. Enable this setting to output the signal line.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Description.ru" xml:space="preserve">
+    <value>По умолчанию блок выводит линию тренда. Включите настройку, чтобы получить сигнальную линию.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Effect" xml:space="preserve">
+    <value>The block adds the two-bar change in the trendline to its current value. The lines coincide on the first bar. On the second bar, the block uses the one-bar change.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Effect.en" xml:space="preserve">
+    <value>The block adds the two-bar change in the trendline to its current value. The lines coincide on the first bar. On the second bar, the block uses the one-bar change.</value>
+  </data>
+  <data name="EhlersInstantaneousTrendline.Trigger.Effect.ru" xml:space="preserve">
+    <value>На первом баре обе линии совпадают. На втором баре блок прибавляет к текущему значению линии тренда её изменение за один бар. С третьего бара он прибавляет изменение за два бара.</value>
+  </data>
 </root>
