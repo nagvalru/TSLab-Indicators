@@ -39453,4 +39453,49 @@
   <data name="ClastersCount.Plot.ru" xml:space="preserve">
     <value>На выходе вы получаете число подходящих кластеров на каждом баре. Если на баре нет сделок или ни один кластер не набрал нужного объёма, результат равен нулю.</value>
   </data>
+  <data name="ClasterVolume.Name" xml:space="preserve">
+    <value>Cluster Volume Cache</value>
+  </data>
+  <data name="ClasterVolume.Name.en" xml:space="preserve">
+    <value>Cluster Volume Cache</value>
+  </data>
+  <data name="ClasterVolume.Name.ru" xml:space="preserve">
+    <value>Объём по кластерам в кеше</value>
+  </data>
+  <data name="ClasterVolume.Description" xml:space="preserve">
+    <value>For each bar, the block groups trades into price ranges called clusters. The block calculates the total volume in lots for each cluster and stores it in the script’s local cache. Another C# handler in the same script can read these totals. The block passes the original instrument through unchanged.</value>
+  </data>
+  <data name="ClasterVolume.Description.en" xml:space="preserve">
+    <value>For each bar, the block groups trades into price ranges called clusters. The block calculates the total volume in lots for each cluster and stores it in the script’s local cache. Another C# handler in the same script can read these totals. The block passes the original instrument through unchanged.</value>
+  </data>
+  <data name="ClasterVolume.Description.ru" xml:space="preserve">
+    <value>Для каждого бара блок группирует сделки по ценовым диапазонам — кластерам. В локальном кеше скрипта он сохраняет объём сделок в лотах для каждого кластера. Другой обработчик C# в этом же скрипте может прочитать эти значения. На выход блок передаёт исходный инструмент без изменений.</value>
+  </data>
+  <data name="ClasterVolume.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input and a series of cluster widths in ticks to the second. The block uses the first value for all bars. If the series is empty or the first value is less than one, the block uses one tick.</value>
+  </data>
+  <data name="ClasterVolume.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input and a series of cluster widths in ticks to the second. The block uses the first value for all bars. If the series is empty or the first value is less than one, the block uses one tick.</value>
+  </data>
+  <data name="ClasterVolume.Formula.ru" xml:space="preserve">
+    <value>Подключите к первому входу инструмент с историей отдельных сделок, ко второму — ряд значений ширины кластера в шагах цены. Блок использует первое значение для всех баров. Если ряд пуст или первое значение меньше единицы, блок берёт один шаг цены.</value>
+  </data>
+  <data name="ClasterVolume.Meaning" xml:space="preserve">
+    <value>The block includes buys, sells, and trades with an unknown direction. Each cluster includes trades at its lower boundary. Trades at its upper boundary go into the next cluster. For each cluster, the block divides the total number of units traded by the number of units per lot. It calculates each bar’s totals independently.</value>
+  </data>
+  <data name="ClasterVolume.Meaning.en" xml:space="preserve">
+    <value>The block includes buys, sells, and trades with an unknown direction. Each cluster includes trades at its lower boundary. Trades at its upper boundary go into the next cluster. For each cluster, the block divides the total number of units traded by the number of units per lot. It calculates each bar’s totals independently.</value>
+  </data>
+  <data name="ClasterVolume.Meaning.ru" xml:space="preserve">
+    <value>Блок учитывает покупки, продажи и сделки с неизвестным направлением. Сделка на нижней границе диапазона входит в этот кластер, а на верхней — в следующий. Для каждого кластера блок суммирует объёмы сделок в единицах инструмента и делит сумму на размер лота. На каждом баре расчёт начинается заново.</value>
+  </data>
+  <data name="ClasterVolume.Plot" xml:space="preserve">
+    <value>The block does not plot a chart. Call ClasterVolume.Read from another C# handler in the same script. The method returns a list of dictionaries, one per bar. Each dictionary maps each cluster’s lower price boundary to its total trading volume in lots.</value>
+  </data>
+  <data name="ClasterVolume.Plot.en" xml:space="preserve">
+    <value>The block does not plot a chart. Call ClasterVolume.Read from another C# handler in the same script. The method returns a list of dictionaries, one per bar. Each dictionary maps each cluster’s lower price boundary to its total trading volume in lots.</value>
+  </data>
+  <data name="ClasterVolume.Plot.ru" xml:space="preserve">
+    <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите ClasterVolume.Read. Метод возвращает список словарей, по одному на каждый бар. В каждом словаре ключ — нижняя граница кластера, а значение — суммарный объём сделок в лотах.</value>
+  </data>
 </root>
