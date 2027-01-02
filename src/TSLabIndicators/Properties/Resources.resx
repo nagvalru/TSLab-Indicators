@@ -38679,4 +38679,103 @@
   <data name="EhlersStochasticCG.StochLength.Effect.ru" xml:space="preserve">
     <value>При увеличении периода диапазон на одном и том же баре может расшириться или остаться прежним.</value>
   </data>
+  <data name="EhlersSuperPassbandFilter.Name" xml:space="preserve">
+    <value>Ehlers Super Passband Filter</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Name.en" xml:space="preserve">
+    <value>Ehlers Super Passband Filter</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Name.ru" xml:space="preserve">
+    <value>Фильтр Элерса (Super Passband)</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Description" xml:space="preserve">
+    <value>The Ehlers Super Passband Filter isolates price swings. It smooths prices over two different periods and plots the difference between the two results.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Description.en" xml:space="preserve">
+    <value>The Ehlers Super Passband Filter isolates price swings. It smooths prices over two different periods and plots the difference between the two results.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Description.ru" xml:space="preserve">
+    <value>Фильтр Элерса (Super Passband) выделяет колебания цены. Он сглаживает цены за два разных периода и показывает разность между полученными значениями.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Formula" xml:space="preserve">
+    <value>The block smooths the input series independently for each period. Each smoothing factor equals 5 divided by its period. The block subtracts the slow smoothed value from the fast smoothed value. The first reading is zero.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Formula.en" xml:space="preserve">
+    <value>The block smooths the input series independently for each period. Each smoothing factor equals 5 divided by its period. The block subtracts the slow smoothed value from the fast smoothed value. The first reading is zero.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Formula.ru" xml:space="preserve">
+    <value>Блок сглаживает входной ряд отдельно для каждого периода. Чтобы получить коэффициент сглаживания, блок делит 5 на число баров в периоде. Из значения за короткий период блок вычитает значение за длинный период. На первом баре результат равен нулю.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Meaning" xml:space="preserve">
+    <value>A positive reading means the fast smoothed price is above the slow smoothed price. A negative reading means it is below.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Meaning.en" xml:space="preserve">
+    <value>A positive reading means the fast smoothed price is above the slow smoothed price. A negative reading means it is below.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает, что цена, сглаженная за короткий период, выше цены, сглаженной за длинный период. При отрицательном значении она ниже.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Plot" xml:space="preserve">
+    <value>Plot the filter in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Plot.en" xml:space="preserve">
+    <value>Plot the filter in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.Plot.ru" xml:space="preserve">
+    <value>Выведите линию фильтра на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Name" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Name.en" xml:space="preserve">
+    <value>Fast period</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Name.ru" xml:space="preserve">
+    <value>Короткий период</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Description" xml:space="preserve">
+    <value>Fast smoothing period in bars. The minimum is 3 and the default is 20. It must be shorter than the slow period.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Description.en" xml:space="preserve">
+    <value>Fast smoothing period in bars. The minimum is 3 and the default is 20. It must be shorter than the slow period.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Description.ru" xml:space="preserve">
+    <value>Период быстрого сглаживания в барах. Минимум 3, по умолчанию 20. Он должен быть меньше длинного периода.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Effect" xml:space="preserve">
+    <value>Shortening this period increases the weight of the current price. At 3 or 4 bars, this weight exceeds 1.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Effect.en" xml:space="preserve">
+    <value>Shortening this period increases the weight of the current price. At 3 or 4 bars, this weight exceeds 1.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.FastPeriod.Effect.ru" xml:space="preserve">
+    <value>При уменьшении периода возрастает вес текущей цены. При периодах 3 и 4 этот вес больше единицы.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Name" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Name.en" xml:space="preserve">
+    <value>Slow period</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Name.ru" xml:space="preserve">
+    <value>Длинный период</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Description" xml:space="preserve">
+    <value>Slow smoothing period in bars. The default is 40. It must be longer than the fast period.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Description.en" xml:space="preserve">
+    <value>Slow smoothing period in bars. The default is 40. It must be longer than the fast period.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Description.ru" xml:space="preserve">
+    <value>Период медленного сглаживания в барах. По умолчанию 40. Он должен быть больше короткого периода.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Effect" xml:space="preserve">
+    <value>A longer period gives the current price less weight in the slow calculation.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Effect.en" xml:space="preserve">
+    <value>A longer period gives the current price less weight in the slow calculation.</value>
+  </data>
+  <data name="EhlersSuperPassbandFilter.SlowPeriod.Effect.ru" xml:space="preserve">
+    <value>Чем больше этот период, тем меньше вес текущей цены при медленном сглаживании.</value>
+  </data>
 </root>
