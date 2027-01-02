@@ -33,11 +33,11 @@ public sealed class ClasteredBarsHnd : IStreamHandler, IContextUses, ISecurityRe
         public readonly ConditionalWeakTable<ISecurity, Snapshot> Items = new();
     }
 
-    private sealed record Snapshot(IReadOnlyList<BaseBar> Input, IReadOnlyList<BaseBar> Rows);
+    private sealed record Snapshot(IReadOnlyList<BaseBar> Input, IReadOnlyList<BaseBar> Rows, ISecurity? Parent);
     public IContext Context { private get; set; } = null!;
 
     // Apply the same rule to the calculation and to lookups by downstream handlers.
-    private static int Steps(double width)
+    internal static int Steps(double width)
     {
         if (!double.IsFinite(width)) throw new ArgumentOutOfRangeException(nameof(width));
         if (width <= 1) return 1;
@@ -49,15 +49,27 @@ public sealed class ClasteredBarsHnd : IStreamHandler, IContextUses, ISecurityRe
     private static string Key(int steps) => Prefix + steps.ToString(CultureInfo.InvariantCulture);
 
     /// <summary>Reads the grouped rows for this stream and width, or null until the
-    /// current set of one-tick rows has been grouped at this width.</summary>
+    /// current upstream tables have been grouped or compressed at this width.</summary>
     public static IReadOnlyList<BaseBar>? Read(IContext context, ISecurity source, double width)
     {
         ArgumentNullException.ThrowIfNull(context);
         ArgumentNullException.ThrowIfNull(source);
-        return context.LoadObject(Key(Steps(width))) is Streams streams
-            && streams.Items.TryGetValue(source, out var item)
-            && ReferenceEquals(item.Input, BaseClasterizatorHnd.Read(context, source))
-            ? item.Rows : null;
+        if (context.LoadObject(Key(Steps(width))) is not Streams streams ||
+            !streams.Items.TryGetValue(source, out var item))
+            return null;
+
+        // Follow the chain of smaller intervals. A new upstream snapshot invalidates
+        // all of its descendants, including any result compressed more than once.
+        var result = item.Rows;
+        while (item.Parent is { } parent)
+        {
+            if (!streams.Items.TryGetValue(parent, out var origin) ||
+                !ReferenceEquals(item.Input, origin.Rows))
+                return null;
+            source = parent;
+            item = origin;
+        }
+        return ReferenceEquals(item.Input, BaseClasterizatorHnd.Read(context, source)) ? result : null;
     }
 
     public ISecurity Execute(ISecurity source, IList<double> widths)
@@ -73,17 +85,23 @@ public sealed class ClasteredBarsHnd : IStreamHandler, IContextUses, ISecurityRe
         // One-tick rows already contain volumes in lots. Do not fetch trades or
         // divide by lot size again. At width one the original rows can be shared.
         var result = steps == 1 ? input : Group(input, source.Tick, steps);
+        Store(Context, source, steps, input, result, null);
+        return source;
+    }
+
+    internal static void Store(IContext context, ISecurity source, int steps, IReadOnlyList<BaseBar> input,
+        IReadOnlyList<BaseBar> result, ISecurity? parent)
+    {
         string key = Key(steps);
         lock (CacheLock)
         {
-            if (Context.LoadObject(key) is not Streams cache)
+            if (context.LoadObject(key) is not Streams cache)
             {
                 cache = new Streams();
-                Context.StoreObject(key, cache, false);
+                context.StoreObject(key, cache, false);
             }
-            cache.Items.AddOrUpdate(source, new Snapshot(input, result));
+            cache.Items.AddOrUpdate(source, new Snapshot(input, result, parent));
         }
-        return source;
     }
 
     private static IReadOnlyList<BaseBar> Group(IReadOnlyList<BaseBar> input, double tick, int steps)

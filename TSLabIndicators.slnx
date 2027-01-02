@@ -181,6 +181,7 @@
     <Project Path="tests/MaxHorizVolumesDelta.Tests/MaxHorizVolumesDelta.Tests.csproj" />
     <Project Path="tests/BaseClasterizatorHnd.Tests/BaseClasterizatorHnd.Tests.csproj" />
     <Project Path="tests/ClasteredBarsHnd.Tests/ClasteredBarsHnd.Tests.csproj" />
+    <Project Path="tests/CompressClasteredBarsHnd.Tests/CompressClasteredBarsHnd.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />

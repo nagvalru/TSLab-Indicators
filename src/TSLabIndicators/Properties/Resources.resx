@@ -39714,4 +39714,49 @@
   <data name="ClasteredBarsHnd.Plot.ru" xml:space="preserve">
     <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите ClasteredBarsHnd.Read(context, source, width). Для каждого бара метод возвращает таблицу объёмов в лотах по кластерам.</value>
   </data>
+  <data name="CompressClasteredBarsHnd.Name" xml:space="preserve">
+    <value>Compress Cached Cluster Volumes</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Name.en" xml:space="preserve">
+    <value>Compress Cached Cluster Volumes</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Name.ru" xml:space="preserve">
+    <value>Сжатие объёмов по кластерам в кеше</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Description" xml:space="preserve">
+    <value>For each compressed bar, the block totals trade volume by price range (cluster). It keeps separate totals for buys, sells and trades of unknown direction in each cluster. The block stores the totals in the script’s local cache and returns the compressed instrument from the second input.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Description.en" xml:space="preserve">
+    <value>For each compressed bar, the block totals trade volume by price range (cluster). It keeps separate totals for buys, sells and trades of unknown direction in each cluster. The block stores the totals in the script’s local cache and returns the compressed instrument from the second input.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Description.ru" xml:space="preserve">
+    <value>Для каждого сжатого бара блок суммирует объёмы сделок по ценовым диапазонам (кластерам). В каждом кластере он отдельно учитывает покупки, продажи и сделки с неизвестным направлением. Блок сохраняет суммы в локальном кеше скрипта и передаёт на выход сжатый инструмент со второго входа.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Formula" xml:space="preserve">
+    <value>For each compressed bar, the block adds up volumes in lots across its constituent bars, matching clusters by their lower price bounds. Cluster width stays the same.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Formula.en" xml:space="preserve">
+    <value>For each compressed bar, the block adds up volumes in lots across its constituent bars, matching clusters by their lower price bounds. Cluster width stays the same.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Formula.ru" xml:space="preserve">
+    <value>Блок находит все исходные бары, которые вошли в сжатый бар. Он объединяет кластеры с одинаковой нижней ценовой границей и складывает объёмы в лотах. Ширина кластера не меняется.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Meaning" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input and the same instrument after compression to the second. Connect the series that sets the original cluster width in ticks to the third input. The block uses the first value in the series.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input and the same instrument after compression to the second. Connect the series that sets the original cluster width in ticks to the third input. The block uses the first value in the series.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Meaning.ru" xml:space="preserve">
+    <value>На первый вход подайте инструмент с рассчитанными кластерами, на второй — тот же инструмент после сжатия. К третьему входу подключите тот же ряд, который задаёт ширину исходных кластеров в шагах цены. Блок использует первое значение ряда.</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Plot" xml:space="preserve">
+    <value>The chart shows the compressed bars. To read cluster volumes from another C# handler, pass the output instrument to ClasteredBarsHnd.Read(context, compressed, width).</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Plot.en" xml:space="preserve">
+    <value>The chart shows the compressed bars. To read cluster volumes from another C# handler, pass the output instrument to ClasteredBarsHnd.Read(context, compressed, width).</value>
+  </data>
+  <data name="CompressClasteredBarsHnd.Plot.ru" xml:space="preserve">
+    <value>График показывает сжатые бары. Чтобы получить объёмы по кластерам в другом обработчике C#, передайте инструмент с выхода блока в ClasteredBarsHnd.Read(context, compressed, width).</value>
+  </data>
 </root>
