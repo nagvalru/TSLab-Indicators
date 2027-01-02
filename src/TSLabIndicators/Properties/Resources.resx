@@ -40362,4 +40362,103 @@
   <data name="MaxBarQuantDeltaPriceHnd.Direction.Effect.ru" xml:space="preserve">
     <value>При выборе «К» блок ищет наибольшую положительную дельту, при выборе «П» — отрицательную дельту с наибольшим модулем. В обоих случаях на выходе вы получаете цену нижней границы кластера.</value>
   </data>
+  <data name="VoPHnd.Name" xml:space="preserve">
+    <value>Volume Value Area Boundary per Bar</value>
+  </data>
+  <data name="VoPHnd.Name.en" xml:space="preserve">
+    <value>Volume Value Area Boundary per Bar</value>
+  </data>
+  <data name="VoPHnd.Name.ru" xml:space="preserve">
+    <value>Граница области объёма на баре</value>
+  </data>
+  <data name="VoPHnd.Description" xml:space="preserve">
+    <value>On each bar, the indicator finds a price range that accounts for at least the specified share of trading volume. By default, the share is 80% and the line marks the upper boundary of the range.</value>
+  </data>
+  <data name="VoPHnd.Description.en" xml:space="preserve">
+    <value>On each bar, the indicator finds a price range that accounts for at least the specified share of trading volume. By default, the share is 80% and the line marks the upper boundary of the range.</value>
+  </data>
+  <data name="VoPHnd.Description.ru" xml:space="preserve">
+    <value>На каждом баре индикатор находит диапазон цен, на который приходится не меньше заданной доли объёма торгов. По умолчанию эта доля равна 80 %, а линия показывает верхнюю границу диапазона.</value>
+  </data>
+  <data name="VoPHnd.Formula" xml:space="preserve">
+    <value>The indicator starts with the price range (cluster) with the most trading volume. If the area falls short of the target, the indicator compares the nearest nonempty clusters above and below it. It adds the one with more volume or both if they tie. This continues until the area contains at least the specified share of the bar’s volume.</value>
+  </data>
+  <data name="VoPHnd.Formula.en" xml:space="preserve">
+    <value>The indicator starts with the price range (cluster) with the most trading volume. If the area falls short of the target, the indicator compares the nearest nonempty clusters above and below it. It adds the one with more volume or both if they tie. This continues until the area contains at least the specified share of the bar’s volume.</value>
+  </data>
+  <data name="VoPHnd.Formula.ru" xml:space="preserve">
+    <value>Индикатор сначала выбирает ценовой диапазон (кластер), в котором объём торгов максимален. Если объёма недостаточно, он сравнивает ближайшие непустые кластеры выше и ниже области. Индикатор добавляет кластер, в котором объём больше, а при равенстве — оба. Так область расширяется, пока в неё не попадёт как минимум заданная доля объёма бара.</value>
+  </data>
+  <data name="VoPHnd.Meaning" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input and the same cluster width series in ticks to the second. The block uses the first width value for the entire history.</value>
+  </data>
+  <data name="VoPHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the instrument with cached clusters to the first input and the same cluster width series in ticks to the second. The block uses the first width value for the entire history.</value>
+  </data>
+  <data name="VoPHnd.Meaning.ru" xml:space="preserve">
+    <value>На первый вход подайте инструмент с рассчитанными кластерами, на второй — тот же ряд, который задаёт ширину кластера в шагах цены. Блок использует первое значение ширины для всей истории.</value>
+  </data>
+  <data name="VoPHnd.Plot" xml:space="preserve">
+    <value>The line marks the highest or lowest price in the area, even if no trade occurred at that price. If the bar has no volume, the block returns NaN and plots no point on that bar.</value>
+  </data>
+  <data name="VoPHnd.Plot.en" xml:space="preserve">
+    <value>The line marks the highest or lowest price in the area, even if no trade occurred at that price. If the bar has no volume, the block returns NaN and plots no point on that bar.</value>
+  </data>
+  <data name="VoPHnd.Plot.ru" xml:space="preserve">
+    <value>Линия показывает самую высокую или самую низкую цену в области. По этой цене могло не быть сделок. Если объём бара равен нулю, блок возвращает NaN и на этом баре у линии нет точки.</value>
+  </data>
+  <data name="VoPHnd.CorePct.Name" xml:space="preserve">
+    <value>Volume share, %</value>
+  </data>
+  <data name="VoPHnd.CorePct.Name.en" xml:space="preserve">
+    <value>Volume share, %</value>
+  </data>
+  <data name="VoPHnd.CorePct.Name.ru" xml:space="preserve">
+    <value>Доля объёма, %</value>
+  </data>
+  <data name="VoPHnd.CorePct.Description" xml:space="preserve">
+    <value>The minimum share of the bar’s volume to include in the area. You can set it from 30% to 100%. The default is 80%.</value>
+  </data>
+  <data name="VoPHnd.CorePct.Description.en" xml:space="preserve">
+    <value>The minimum share of the bar’s volume to include in the area. You can set it from 30% to 100%. The default is 80%.</value>
+  </data>
+  <data name="VoPHnd.CorePct.Description.ru" xml:space="preserve">
+    <value>Минимальная доля объёма бара, которая должна попасть в область. Допустимы значения от 30 до 100 %, по умолчанию — 80 %.</value>
+  </data>
+  <data name="VoPHnd.CorePct.Effect" xml:space="preserve">
+    <value>The indicator includes entire clusters. Raising the percentage leaves the boundaries unchanged if the area already contains enough volume.</value>
+  </data>
+  <data name="VoPHnd.CorePct.Effect.en" xml:space="preserve">
+    <value>The indicator includes entire clusters. Raising the percentage leaves the boundaries unchanged if the area already contains enough volume.</value>
+  </data>
+  <data name="VoPHnd.CorePct.Effect.ru" xml:space="preserve">
+    <value>Индикатор добавляет кластеры целиком. Если в области уже достаточно объёма, при увеличении доли границы останутся на месте.</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Name" xml:space="preserve">
+    <value>Upper boundary</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Name.en" xml:space="preserve">
+    <value>Upper boundary</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Name.ru" xml:space="preserve">
+    <value>Верхняя граница</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Description" xml:space="preserve">
+    <value>Select which boundary to plot. The checkbox is selected by default.</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Description.en" xml:space="preserve">
+    <value>Select which boundary to plot. The checkbox is selected by default.</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Description.ru" xml:space="preserve">
+    <value>Выберите, какую границу области показывать на графике. По умолчанию флажок установлен.</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Effect" xml:space="preserve">
+    <value>With the checkbox selected, the block returns the highest price in the top cluster. Clear the checkbox to get the lowest price in the bottom cluster.</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Effect.en" xml:space="preserve">
+    <value>With the checkbox selected, the block returns the highest price in the top cluster. Clear the checkbox to get the lowest price in the bottom cluster.</value>
+  </data>
+  <data name="VoPHnd.UpBorder.Effect.ru" xml:space="preserve">
+    <value>Если флажок установлен, блок возвращает самую высокую цену верхнего кластера. Если снять флажок, блок вернёт самую низкую цену нижнего кластера.</value>
+  </data>
 </root>

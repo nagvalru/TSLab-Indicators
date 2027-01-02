@@ -133,7 +133,7 @@ public sealed class ClasteredBarsHnd : IStreamHandler, IContextUses, ISecurityRe
         return Array.AsReadOnly(rows);
     }
 
-    private static decimal AsDecimal(double value)
+    internal static decimal AsDecimal(double value)
     {
         decimal compact = (decimal)value;
         return (double)compact == value
