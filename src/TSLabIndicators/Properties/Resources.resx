@@ -38265,4 +38265,76 @@
   <data name="EhlersModifiedOptimumEllipticFilter.Plot.ru" xml:space="preserve">
     <value>Если на вход подана цена, выведите линию фильтра на график цены.</value>
   </data>
+  <data name="EhlersReflex.Name" xml:space="preserve">
+    <value>Ehlers Reflex</value>
+  </data>
+  <data name="EhlersReflex.Name.en" xml:space="preserve">
+    <value>Ehlers Reflex</value>
+  </data>
+  <data name="EhlersReflex.Name.ru" xml:space="preserve">
+    <value>Индикатор Reflex Элерса</value>
+  </data>
+  <data name="EhlersReflex.Description" xml:space="preserve">
+    <value>Reflex helps identify price cycles. Its sign tells you whether the smoothed series lies, on average, above or below the straight line joining its endpoints over the selected period.</value>
+  </data>
+  <data name="EhlersReflex.Description.en" xml:space="preserve">
+    <value>Reflex helps identify price cycles. Its sign tells you whether the smoothed series lies, on average, above or below the straight line joining its endpoints over the selected period.</value>
+  </data>
+  <data name="EhlersReflex.Description.ru" xml:space="preserve">
+    <value>Reflex помогает находить ценовые циклы. По знаку индикатора видно, где в среднем проходит сглаженная линия — выше или ниже прямой, соединяющей её точки в начале и конце выбранного периода.</value>
+  </data>
+  <data name="EhlersReflex.Formula" xml:space="preserve">
+    <value>The block subtracts each smoothed value from the corresponding value on the straight line. It averages the differences over the period and divides the average by its exponentially weighted root mean square.</value>
+  </data>
+  <data name="EhlersReflex.Formula.en" xml:space="preserve">
+    <value>The block subtracts each smoothed value from the corresponding value on the straight line. It averages the differences over the period and divides the average by its exponentially weighted root mean square.</value>
+  </data>
+  <data name="EhlersReflex.Formula.ru" xml:space="preserve">
+    <value>На каждом баре блок вычитает из значения прямой значение сглаженного ряда. Он усредняет разности за период и делит среднее на его среднеквадратическое значение с экспоненциальными весами.</value>
+  </data>
+  <data name="EhlersReflex.Meaning" xml:space="preserve">
+    <value>A positive reading means the smoothed line lies below the straight line on average. A negative reading means it lies above.</value>
+  </data>
+  <data name="EhlersReflex.Meaning.en" xml:space="preserve">
+    <value>A positive reading means the smoothed line lies below the straight line on average. A negative reading means it lies above.</value>
+  </data>
+  <data name="EhlersReflex.Meaning.ru" xml:space="preserve">
+    <value>Положительное значение означает, что сглаженная линия в среднем проходит ниже прямой. При отрицательном значении она проходит выше.</value>
+  </data>
+  <data name="EhlersReflex.Plot" xml:space="preserve">
+    <value>Plot Reflex in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersReflex.Plot.en" xml:space="preserve">
+    <value>Plot Reflex in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersReflex.Plot.ru" xml:space="preserve">
+    <value>Выведите Reflex на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersReflex.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersReflex.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersReflex.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersReflex.Period.Description" xml:space="preserve">
+    <value>Estimated cycle length in bars. The minimum is 2 and the default is 20.</value>
+  </data>
+  <data name="EhlersReflex.Period.Description.en" xml:space="preserve">
+    <value>Estimated cycle length in bars. The minimum is 2 and the default is 20.</value>
+  </data>
+  <data name="EhlersReflex.Period.Description.ru" xml:space="preserve">
+    <value>Предполагаемая длина цикла в барах. Минимум 2, по умолчанию 20.</value>
+  </data>
+  <data name="EhlersReflex.Period.Effect" xml:space="preserve">
+    <value>The period sets the distance between the endpoints of the straight line. The block uses half this period to smooth the input.</value>
+  </data>
+  <data name="EhlersReflex.Period.Effect.en" xml:space="preserve">
+    <value>The period sets the distance between the endpoints of the straight line. The block uses half this period to smooth the input.</value>
+  </data>
+  <data name="EhlersReflex.Period.Effect.ru" xml:space="preserve">
+    <value>Период задаёт расстояние между концами прямой. Для сглаживания входного ряда блок использует половину периода.</value>
+  </data>
 </root>
