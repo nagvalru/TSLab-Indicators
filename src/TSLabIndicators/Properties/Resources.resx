@@ -39363,4 +39363,49 @@
   <data name="ClasterBuySellDelta.UseTradesCount.Effect.ru" xml:space="preserve">
     <value>При подсчёте сделок каждая покупка добавляет единицу, каждая продажа вычитает единицу независимо от объёма сделки. Блок хранит результаты двух режимов отдельно.</value>
   </data>
+  <data name="Clasterizator.Name" xml:space="preserve">
+    <value>Cluster Trade Cache</value>
+  </data>
+  <data name="Clasterizator.Name.en" xml:space="preserve">
+    <value>Cluster Trade Cache</value>
+  </data>
+  <data name="Clasterizator.Name.ru" xml:space="preserve">
+    <value>Сделки по кластерам в кеше</value>
+  </data>
+  <data name="Clasterizator.Description" xml:space="preserve">
+    <value>On each bar, the block groups trades by price range. It stores the trades for each range, or cluster, in the script’s local cache so that another C# handler can read them. The block passes the original instrument through unchanged.</value>
+  </data>
+  <data name="Clasterizator.Description.en" xml:space="preserve">
+    <value>On each bar, the block groups trades by price range. It stores the trades for each range, or cluster, in the script’s local cache so that another C# handler can read them. The block passes the original instrument through unchanged.</value>
+  </data>
+  <data name="Clasterizator.Description.ru" xml:space="preserve">
+    <value>На каждом баре блок группирует сделки по диапазонам цен. Для каждого диапазона, или кластера, он сохраняет список сделок в локальном кеше скрипта. Другой обработчик C# может прочитать эти списки. На выход блок передаёт исходный инструмент без изменений.</value>
+  </data>
+  <data name="Clasterizator.Formula" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input and a series of cluster widths in ticks to the second. The block uses the first value for all bars. If the series is empty or the first value is less than one, the block uses one tick.</value>
+  </data>
+  <data name="Clasterizator.Formula.en" xml:space="preserve">
+    <value>Connect an instrument with individual trade data to the first input and a series of cluster widths in ticks to the second. The block uses the first value for all bars. If the series is empty or the first value is less than one, the block uses one tick.</value>
+  </data>
+  <data name="Clasterizator.Formula.ru" xml:space="preserve">
+    <value>Подключите к первому входу инструмент с историей отдельных сделок, ко второму — ряд значений ширины кластера в шагах цены. Блок использует первое значение для всех баров. Если ряд пуст или первое значение меньше единицы, блок берёт один шаг цены.</value>
+  </data>
+  <data name="Clasterizator.Meaning" xml:space="preserve">
+    <value>Each cluster includes trades at its lower price boundary and inside the range. Trades at the upper boundary go into the next cluster. Trades in each list retain their original order.</value>
+  </data>
+  <data name="Clasterizator.Meaning.en" xml:space="preserve">
+    <value>Each cluster includes trades at its lower price boundary and inside the range. Trades at the upper boundary go into the next cluster. Trades in each list retain their original order.</value>
+  </data>
+  <data name="Clasterizator.Meaning.ru" xml:space="preserve">
+    <value>В кластер входят сделки на нижней границе ценового диапазона и внутри него. Сделки на верхней границе попадают в следующий кластер. В каждом списке сохраняется исходный порядок сделок.</value>
+  </data>
+  <data name="Clasterizator.Plot" xml:space="preserve">
+    <value>The block does not plot a chart. Call Clasterizator.Read from another C# handler in the same script. For each bar, the method returns a dictionary that maps each cluster’s lower price boundary to its list of trades.</value>
+  </data>
+  <data name="Clasterizator.Plot.en" xml:space="preserve">
+    <value>The block does not plot a chart. Call Clasterizator.Read from another C# handler in the same script. For each bar, the method returns a dictionary that maps each cluster’s lower price boundary to its list of trades.</value>
+  </data>
+  <data name="Clasterizator.Plot.ru" xml:space="preserve">
+    <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите Clasterizator.Read. Для каждого бара метод возвращает словарь, где ключ — нижняя граница кластера, а значение — список сделок.</value>
+  </data>
 </root>
