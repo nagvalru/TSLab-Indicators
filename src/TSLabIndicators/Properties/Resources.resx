@@ -38877,4 +38877,76 @@
   <data name="EhlersSuperSmoother.CurrentOnly.Effect.ru" xml:space="preserve">
     <value>По умолчанию блок копирует первые два входных значения и заменяет NaN нулём. При включённой настройке блок копирует первые четыре значения. При пропуске он возвращает NaN и снова копирует четыре следующих значения.</value>
   </data>
+  <data name="EhlersTrendflex.Name" xml:space="preserve">
+    <value>Ehlers Trendflex</value>
+  </data>
+  <data name="EhlersTrendflex.Name.en" xml:space="preserve">
+    <value>Ehlers Trendflex</value>
+  </data>
+  <data name="EhlersTrendflex.Name.ru" xml:space="preserve">
+    <value>Индикатор Trendflex Элерса</value>
+  </data>
+  <data name="EhlersTrendflex.Description" xml:space="preserve">
+    <value>Trendflex compares the current smoothed value with the average of previous smoothed values. Trendflex is positive when the current value is above the average and negative when it is below.</value>
+  </data>
+  <data name="EhlersTrendflex.Description.en" xml:space="preserve">
+    <value>Trendflex compares the current smoothed value with the average of previous smoothed values. Trendflex is positive when the current value is above the average and negative when it is below.</value>
+  </data>
+  <data name="EhlersTrendflex.Description.ru" xml:space="preserve">
+    <value>Trendflex сравнивает текущее значение сглаженного ряда со средним за предыдущие бары. Если текущее значение выше среднего, Trendflex положителен, а если ниже — отрицателен.</value>
+  </data>
+  <data name="EhlersTrendflex.Formula" xml:space="preserve">
+    <value>The block subtracts the average of the previous N smoothed values from the current smoothed value. It divides the difference by its exponentially weighted root mean square.</value>
+  </data>
+  <data name="EhlersTrendflex.Formula.en" xml:space="preserve">
+    <value>The block subtracts the average of the previous N smoothed values from the current smoothed value. It divides the difference by its exponentially weighted root mean square.</value>
+  </data>
+  <data name="EhlersTrendflex.Formula.ru" xml:space="preserve">
+    <value>Из текущего сглаженного значения блок вычитает среднее предыдущих N сглаженных значений. Затем он делит разность на её среднеквадратическое значение с экспоненциальными весами.</value>
+  </data>
+  <data name="EhlersTrendflex.Meaning" xml:space="preserve">
+    <value>Trendflex is zero when the difference is zero. Its first nonzero reading is +5 or −5.</value>
+  </data>
+  <data name="EhlersTrendflex.Meaning.en" xml:space="preserve">
+    <value>Trendflex is zero when the difference is zero. Its first nonzero reading is +5 or −5.</value>
+  </data>
+  <data name="EhlersTrendflex.Meaning.ru" xml:space="preserve">
+    <value>При нулевом отклонении Trendflex равен нулю. Первое ненулевое показание равно +5 или −5.</value>
+  </data>
+  <data name="EhlersTrendflex.Plot" xml:space="preserve">
+    <value>Plot Trendflex in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersTrendflex.Plot.en" xml:space="preserve">
+    <value>Plot Trendflex in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersTrendflex.Plot.ru" xml:space="preserve">
+    <value>Выведите Trendflex на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Name" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Name.en" xml:space="preserve">
+    <value>Period</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Name.ru" xml:space="preserve">
+    <value>Период</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Description" xml:space="preserve">
+    <value>Number of preceding bars used to calculate the average. Enter a whole number of 2 or more. The default is 20.</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Description.en" xml:space="preserve">
+    <value>Number of preceding bars used to calculate the average. Enter a whole number of 2 or more. The default is 20.</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Description.ru" xml:space="preserve">
+    <value>Число предыдущих баров, по которым блок вычисляет среднее. Укажите целое число от 2. По умолчанию блок берёт 20 баров.</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Effect" xml:space="preserve">
+    <value>The block smooths the input using half the period without rounding. For a period of N bars, the first reading appears on bar N + 1.</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Effect.en" xml:space="preserve">
+    <value>The block smooths the input using half the period without rounding. For a period of N bars, the first reading appears on bar N + 1.</value>
+  </data>
+  <data name="EhlersTrendflex.Period.Effect.ru" xml:space="preserve">
+    <value>Для сглаживания входного ряда блок использует половину заданного периода без округления. При периоде N первое показание появляется на баре N + 1.</value>
+  </data>
 </root>
