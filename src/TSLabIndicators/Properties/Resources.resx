@@ -40506,4 +40506,76 @@
   <data name="AvgTradeSize.Plot.ru" xml:space="preserve">
     <value>До первой учтённой сделки блок возвращает NaN. На пропущенных барах после неё линия сохраняет последнее значение. В начале нового дня расчёт продолжается. Если изменить начало истории, среднее может измениться.</value>
   </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Name" xml:space="preserve">
+    <value>Cumulative Trade Volume Within a Compressed Bar</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Name.en" xml:space="preserve">
+    <value>Cumulative Trade Volume Within a Compressed Bar</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Name.ru" xml:space="preserve">
+    <value>Объём сделок с начала сжатого бара</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Description" xml:space="preserve">
+    <value>The indicator shows how many lots have traded in the selected direction since the current compressed bar began. It updates the total on each source bar and resets it at the start of the next compressed bar.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Description.en" xml:space="preserve">
+    <value>The indicator shows how many lots have traded in the selected direction since the current compressed bar began. It updates the total on each source bar and resets it at the start of the next compressed bar.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько лотов прошло в сделках выбранного направления с начала сжатого бара. Он обновляет сумму на каждом исходном баре. Для каждого нового сжатого бара он ведёт отдельный подсчёт.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Formula" xml:space="preserve">
+    <value>On each source bar, the indicator sums trade volume in the selected direction across all prices. That sum is the first value of the interval. On each subsequent bar in the same interval, the indicator adds that bar’s sum to the running total.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Formula.en" xml:space="preserve">
+    <value>On each source bar, the indicator sums trade volume in the selected direction across all prices. That sum is the first value of the interval. On each subsequent bar in the same interval, the indicator adds that bar’s sum to the running total.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Formula.ru" xml:space="preserve">
+    <value>На каждом исходном баре индикатор складывает объёмы сделок выбранного направления по всем ценам. На первом баре интервала эта сумма и есть результат. На каждом следующем баре того же интервала индикатор прибавляет к предыдущему результату сумму за текущий бар.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Meaning" xml:space="preserve">
+    <value>Connect the output of Buy and Sell Volume Cache by Price to the first input. Connect the same instrument to the second input through Compress. In Compress, choose a longer interval.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Meaning.en" xml:space="preserve">
+    <value>Connect the output of Buy and Sell Volume Cache by Price to the first input. Connect the same instrument to the second input through Compress. In Compress, choose a longer interval.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Meaning.ru" xml:space="preserve">
+    <value>К первому входу подключите выход блока «Объём покупок и продаж по ценам в кеше». Ко второму входу подключите тот же инструмент через блок «Сжать» и задайте в нём более крупный интервал.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Plot" xml:space="preserve">
+    <value>If the first bar of the interval has no matching trades, the indicator shows zero. On later bars with no matching trades, it keeps the previous value. Only trades available in the feed count toward the total.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Plot.en" xml:space="preserve">
+    <value>If the first bar of the interval has no matching trades, the indicator shows zero. On later bars with no matching trades, it keeps the previous value. Only trades available in the feed count toward the total.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Plot.ru" xml:space="preserve">
+    <value>Если на первом баре интервала нет сделок выбранного направления, индикатор показывает ноль. На следующих барах без таких сделок он сохраняет предыдущее значение. Индикатор учитывает только доступные записи ленты.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Name" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Name.en" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Name.ru" xml:space="preserve">
+    <value>Направление</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Description" xml:space="preserve">
+    <value>Selects trades by the direction reported in the trade feed.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Description.en" xml:space="preserve">
+    <value>Selects trades by the direction reported in the trade feed.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Description.ru" xml:space="preserve">
+    <value>Индикатор отбирает сделки по направлению, указанному в ленте сделок.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Effect" xml:space="preserve">
+    <value>Choose Buy for trades marked as buys or Sell for trades marked as sells. The default, Unknown, includes only trades with no reported direction. If all trades have a known direction, the result is zero.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Effect.en" xml:space="preserve">
+    <value>Choose Buy for trades marked as buys or Sell for trades marked as sells. The default, Unknown, includes only trades with no reported direction. If all trades have a known direction, the result is zero.</value>
+  </data>
+  <data name="BarBuySellQuantityCompressedCumSumHnd.Direction.Effect.ru" xml:space="preserve">
+    <value>Выберите К для покупок или П для продаж. По умолчанию выбрано Unknown. В этом режиме индикатор учитывает только сделки без указанного направления. Если у всех сделок направление известно, результат равен нулю.</value>
+  </data>
 </root>
