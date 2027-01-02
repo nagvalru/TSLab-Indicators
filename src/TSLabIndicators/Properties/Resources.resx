@@ -39669,4 +39669,49 @@
   <data name="BaseClasterizatorHnd.Plot.ru" xml:space="preserve">
     <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите BaseClasterizatorHnd.Read(context, source), передав контекст и инструмент с выхода блока.</value>
   </data>
+  <data name="ClasteredBarsHnd.Name" xml:space="preserve">
+    <value>Buy and Sell Volume Cache by Cluster</value>
+  </data>
+  <data name="ClasteredBarsHnd.Name.en" xml:space="preserve">
+    <value>Buy and Sell Volume Cache by Cluster</value>
+  </data>
+  <data name="ClasteredBarsHnd.Name.ru" xml:space="preserve">
+    <value>Объём покупок и продаж по кластерам в кеше</value>
+  </data>
+  <data name="ClasteredBarsHnd.Description" xml:space="preserve">
+    <value>On each bar, the block groups adjacent price levels into ranges called clusters. For each cluster, it separately totals buy volume, sell volume and volume from trades with unknown direction. It stores the results in the script’s local cache and passes the original instrument through unchanged.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Description.en" xml:space="preserve">
+    <value>On each bar, the block groups adjacent price levels into ranges called clusters. For each cluster, it separately totals buy volume, sell volume and volume from trades with unknown direction. It stores the results in the script’s local cache and passes the original instrument through unchanged.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Description.ru" xml:space="preserve">
+    <value>На каждом баре блок объединяет соседние ценовые уровни в диапазоны — кластеры. Для каждого кластера он отдельно суммирует объёмы покупок, продаж и сделок с неизвестным направлением. Результат сохраняется в локальном кеше скрипта. На выход блок передаёт исходный инструмент без изменений.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Formula" xml:space="preserve">
+    <value>Connect the output of Buy and Sell Volume Cache by Price to the first input. Connect a series of cluster widths in ticks to the second input. The first value sets the width for all bars.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Formula.en" xml:space="preserve">
+    <value>Connect the output of Buy and Sell Volume Cache by Price to the first input. Connect a series of cluster widths in ticks to the second input. The first value sets the width for all bars.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Formula.ru" xml:space="preserve">
+    <value>Подключите к первому входу выход блока «Объём покупок и продаж по ценам в кеше», ко второму — ряд значений ширины кластера в шагах цены. Блок использует первое значение для всех баров.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Meaning" xml:space="preserve">
+    <value>The first value must be finite. If the series is empty or the first value is less than one, the block uses one tick. Otherwise, it rounds the width to the nearest whole tick, choosing the even number in a tie.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Meaning.en" xml:space="preserve">
+    <value>The first value must be finite. If the series is empty or the first value is less than one, the block uses one tick. Otherwise, it rounds the width to the nearest whole tick, choosing the even number in a tie.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Meaning.ru" xml:space="preserve">
+    <value>Первое значение должно быть конечным числом. Если ряд пуст или первое значение меньше единицы, блок берёт один шаг цены. В остальных случаях он округляет ширину до ближайшего целого числа шагов. Из двух равноудалённых целых чисел блок выбирает чётное.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Plot" xml:space="preserve">
+    <value>The block does not plot a chart. Call ClasteredBarsHnd.Read(context, source, width) from another C# handler in the same script. It returns a table of volumes in lots by cluster for each bar.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Plot.en" xml:space="preserve">
+    <value>The block does not plot a chart. Call ClasteredBarsHnd.Read(context, source, width) from another C# handler in the same script. It returns a table of volumes in lots by cluster for each bar.</value>
+  </data>
+  <data name="ClasteredBarsHnd.Plot.ru" xml:space="preserve">
+    <value>Блок не строит график. В другом обработчике C# того же скрипта вызовите ClasteredBarsHnd.Read(context, source, width). Для каждого бара метод возвращает таблицу объёмов в лотах по кластерам.</value>
+  </data>
 </root>
