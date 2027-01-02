@@ -40461,4 +40461,49 @@
   <data name="VoPHnd.UpBorder.Effect.ru" xml:space="preserve">
     <value>Если флажок установлен, блок возвращает самую высокую цену верхнего кластера. Если снять флажок, блок вернёт самую низкую цену нижнего кластера.</value>
   </data>
+  <data name="AvgTradeSize.Name" xml:space="preserve">
+    <value>Cumulative Average Trade Size</value>
+  </data>
+  <data name="AvgTradeSize.Name.en" xml:space="preserve">
+    <value>Cumulative Average Trade Size</value>
+  </data>
+  <data name="AvgTradeSize.Name.ru" xml:space="preserve">
+    <value>Средний размер сделки с начала расчёта</value>
+  </data>
+  <data name="AvgTradeSize.Description" xml:space="preserve">
+    <value>The indicator shows the average number of lots per trade from the start of the loaded history through the current bar.</value>
+  </data>
+  <data name="AvgTradeSize.Description.en" xml:space="preserve">
+    <value>The indicator shows the average number of lots per trade from the start of the loaded history through the current bar.</value>
+  </data>
+  <data name="AvgTradeSize.Description.ru" xml:space="preserve">
+    <value>Индикатор показывает, сколько лотов в среднем приходится на одну сделку с начала загруженной истории до текущего бара включительно.</value>
+  </data>
+  <data name="AvgTradeSize.Formula" xml:space="preserve">
+    <value>The indicator divides total volume in lots by the number of trades counted. If a bar reports a positive trade count, the indicator uses the volume and trade count from that bar. Otherwise, it counts the entries in the trade list for that bar and adds up their volumes.</value>
+  </data>
+  <data name="AvgTradeSize.Formula.en" xml:space="preserve">
+    <value>The indicator divides total volume in lots by the number of trades counted. If a bar reports a positive trade count, the indicator uses the volume and trade count from that bar. Otherwise, it counts the entries in the trade list for that bar and adds up their volumes.</value>
+  </data>
+  <data name="AvgTradeSize.Formula.ru" xml:space="preserve">
+    <value>Индикатор делит общий объём в лотах на число учтённых сделок. Если число сделок в баре больше нуля, индикатор берёт оба значения из данных бара. Иначе он считает записи в ленте сделок за этот бар и складывает их объёмы.</value>
+  </data>
+  <data name="AvgTradeSize.Meaning" xml:space="preserve">
+    <value>Connect an instrument. If the trade count is zero or negative and the trade list is empty, the indicator skips the bar and excludes its volume. When using the trade list, the indicator counts only the available entries.</value>
+  </data>
+  <data name="AvgTradeSize.Meaning.en" xml:space="preserve">
+    <value>Connect an instrument. If the trade count is zero or negative and the trade list is empty, the indicator skips the bar and excludes its volume. When using the trade list, the indicator counts only the available entries.</value>
+  </data>
+  <data name="AvgTradeSize.Meaning.ru" xml:space="preserve">
+    <value>Подключите инструмент. Если число сделок в баре равно нулю или отрицательно, а лента сделок пуста, индикатор пропускает бар вместе с его объёмом. При расчёте по ленте индикатор учитывает только доступные записи.</value>
+  </data>
+  <data name="AvgTradeSize.Plot" xml:space="preserve">
+    <value>The block returns NaN until it can count the first trade. After that, the line keeps its last value on skipped bars. The calculation continues across trading days. Changing the start of the history can change the average.</value>
+  </data>
+  <data name="AvgTradeSize.Plot.en" xml:space="preserve">
+    <value>The block returns NaN until it can count the first trade. After that, the line keeps its last value on skipped bars. The calculation continues across trading days. Changing the start of the history can change the average.</value>
+  </data>
+  <data name="AvgTradeSize.Plot.ru" xml:space="preserve">
+    <value>До первой учтённой сделки блок возвращает NaN. На пропущенных барах после неё линия сохраняет последнее значение. В начале нового дня расчёт продолжается. Если изменить начало истории, среднее может измениться.</value>
+  </data>
 </root>
