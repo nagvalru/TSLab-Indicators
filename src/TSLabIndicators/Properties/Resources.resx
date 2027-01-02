@@ -39021,4 +39021,103 @@
   <data name="EhlersUltimateSmoother.Period.Effect.ru" xml:space="preserve">
     <value>Период определяет коэффициенты фильтра. Чем он больше, тем сильнее фильтр сглаживает быстрые колебания.</value>
   </data>
+  <data name="AdaptiveHorizVolumes.Name" xml:space="preserve">
+    <value>Variable Volume Threshold Price</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Name.en" xml:space="preserve">
+    <value>Variable Volume Threshold Price</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Name.ru" xml:space="preserve">
+    <value>Цена кластера с переменным порогом объёма</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Description" xml:space="preserve">
+    <value>The indicator divides the price scale into equal ranges called clusters. It shows the lower boundary of one cluster whose cumulative trading volume meets or exceeds the threshold. The threshold can change on each bar.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Description.en" xml:space="preserve">
+    <value>The indicator divides the price scale into equal ranges called clusters. It shows the lower boundary of one cluster whose cumulative trading volume meets or exceeds the threshold. The threshold can change on each bar.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Description.ru" xml:space="preserve">
+    <value>Индикатор делит шкалу цен на равные диапазоны — кластеры. Он показывает нижнюю границу одного из кластеров, где накопленный объём сделок достиг порога или превысил его. Порог можно менять на каждом баре.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Formula" xml:space="preserve">
+    <value>Connect the instrument, the cluster width in ticks, and the volume threshold in lots. The first value on the second input sets the width. On each bar, the indicator compares the volume accumulated in each cluster during the current period with that bar’s threshold.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Formula.en" xml:space="preserve">
+    <value>Connect the instrument, the cluster width in ticks, and the volume threshold in lots. The first value on the second input sets the width. On each bar, the indicator compares the volume accumulated in each cluster during the current period with that bar’s threshold.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Formula.ru" xml:space="preserve">
+    <value>Подключите инструмент, ширину кластера в шагах цены и порог в лотах. Ширину задаёт первое значение второго входа. На каждом баре блок сравнивает объём каждого кластера за текущий период с текущим порогом.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Meaning" xml:space="preserve">
+    <value>For each qualifying cluster, the indicator checks the ID of the last trade on the current bar. It selects the cluster with the highest positive numeric trade ID. If several clusters share that ID, it selects the lowest of those clusters. If there are no positive numeric IDs, it selects the lowest qualifying cluster. If no cluster qualifies, it returns zero.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Meaning.en" xml:space="preserve">
+    <value>For each qualifying cluster, the indicator checks the ID of the last trade on the current bar. It selects the cluster with the highest positive numeric trade ID. If several clusters share that ID, it selects the lowest of those clusters. If there are no positive numeric IDs, it selects the lowest qualifying cluster. If no cluster qualifies, it returns zero.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Meaning.ru" xml:space="preserve">
+    <value>В каждом подходящем кластере индикатор проверяет номер последней сделки на текущем баре. Он выбирает кластер с наибольшим положительным числовым номером сделки. Если этот номер совпадает у нескольких кластеров, индикатор выбирает из них самый нижний кластер. Если таких номеров нет, он выбирает самый нижний подходящий кластер. Если ни один кластер не подходит, результат равен нулю.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Plot" xml:space="preserve">
+    <value>Plot the line on the price chart and hide zero values. The indicator requires individual trades. Calculation starts at the first 10:00 bar on intraday charts and at the first bar on daily charts.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Plot.en" xml:space="preserve">
+    <value>Plot the line on the price chart and hide zero values. The indicator requires individual trades. Calculation starts at the first 10:00 bar on intraday charts and at the first bar on daily charts.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на график цены и скройте нули. Нужна история отдельных сделок. Внутри дня расчёт начинается с первого бара с отметкой 10:00, на дневном графике — с первого бара.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Name" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Name.en" xml:space="preserve">
+    <value>Reset period</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Name.ru" xml:space="preserve">
+    <value>Период сброса</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Description" xml:space="preserve">
+    <value>Number of bars or days over which volume accumulates. The range is 1 to 100. The default is 6.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Description.en" xml:space="preserve">
+    <value>Number of bars or days over which volume accumulates. The range is 1 to 100. The default is 6.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Description.ru" xml:space="preserve">
+    <value>Число баров или дней, за которые индикатор накапливает объём. От 1 до 100, по умолчанию 6.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Effect" xml:space="preserve">
+    <value>The indicator clears all cluster volumes at the start of each period.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Effect.en" xml:space="preserve">
+    <value>The indicator clears all cluster volumes at the start of each period.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.ResetPeriod.Effect.ru" xml:space="preserve">
+    <value>В начале каждого периода индикатор обнуляет объёмы всех кластеров.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Name" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Name.en" xml:space="preserve">
+    <value>Count in days</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Name.ru" xml:space="preserve">
+    <value>Считать в днях</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Description" xml:space="preserve">
+    <value>By default, the indicator counts bars. Enable this setting to count days that have at least one bar.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Description.en" xml:space="preserve">
+    <value>By default, the indicator counts bars. Enable this setting to count days that have at least one bar.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Description.ru" xml:space="preserve">
+    <value>По умолчанию индикатор отсчитывает период в барах. Включите эту настройку, чтобы считать дни, за которые есть бары.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Effect" xml:space="preserve">
+    <value>When the indicator counts bars, the period continues across date changes.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Effect.en" xml:space="preserve">
+    <value>When the indicator counts bars, the period continues across date changes.</value>
+  </data>
+  <data name="AdaptiveHorizVolumes.UseDayNotBars.Effect.ru" xml:space="preserve">
+    <value>При подсчёте в барах смена даты не прерывает период.</value>
+  </data>
 </root>

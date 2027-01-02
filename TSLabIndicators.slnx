@@ -171,6 +171,7 @@
     <Project Path="tests/EhlersSuperSmoother.Tests/EhlersSuperSmoother.Tests.csproj" />
     <Project Path="tests/EhlersTrendflex.Tests/EhlersTrendflex.Tests.csproj" />
     <Project Path="tests/EhlersUltimateSmoother.Tests/EhlersUltimateSmoother.Tests.csproj" />
+    <Project Path="tests/AdaptiveHorizVolumes.Tests/AdaptiveHorizVolumes.Tests.csproj" />
     <Project Path="tests/DailyLossStreak.Tests/DailyLossStreak.Tests.csproj" />
     <Project Path="tests/TSMADOscillator.Tests/TSMADOscillator.Tests.csproj" />
     <Project Path="tests/KaufmanEfficiencyRatio.Tests/KaufmanEfficiencyRatio.Tests.csproj" />
