@@ -37941,4 +37941,103 @@
   <data name="EhlersInverseFisherRSI.WmaPeriod.Effect.ru" xml:space="preserve">
     <value>Чем больше период, тем плавнее меняется линия. При периоде 1 дополнительного сглаживания нет.</value>
   </data>
+  <data name="EhlersInverseFisherTransform.Name" xml:space="preserve">
+    <value>Ehlers Inverse Fisher Transform</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Name.en" xml:space="preserve">
+    <value>Ehlers Inverse Fisher Transform</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Name.ru" xml:space="preserve">
+    <value>Обратное преобразование Фишера Элерса</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Description" xml:space="preserve">
+    <value>The block smooths a numeric series and maps the smoothed values to the range from −1 to +1. With the default settings, the result has the same sign as the smoothed value. The farther that value is from zero, the closer the result is to −1 or +1.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Description.en" xml:space="preserve">
+    <value>The block smooths a numeric series and maps the smoothed values to the range from −1 to +1. With the default settings, the result has the same sign as the smoothed value. The farther that value is from zero, the closer the result is to −1 or +1.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Description.ru" xml:space="preserve">
+    <value>Блок сглаживает числовой ряд и преобразует сглаженные значения в числа от −1 до +1. При исходных настройках результат сохраняет знак сглаженного значения. Чем дальше это значение от нуля, тем ближе результат к −1 или +1.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Formula" xml:space="preserve">
+    <value>The block multiplies the weighted moving average by the scale factor and takes the hyperbolic tangent of the product. On the first bar with a numeric input, the average equals that input.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Formula.en" xml:space="preserve">
+    <value>The block multiplies the weighted moving average by the scale factor and takes the hyperbolic tangent of the product. On the first bar with a numeric input, the average equals that input.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Formula.ru" xml:space="preserve">
+    <value>Блок умножает взвешенную скользящую среднюю на коэффициент масштаба и вычисляет гиперболический тангенс произведения. На первом баре с числовым значением средняя равна этому значению.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Meaning" xml:space="preserve">
+    <value>The block skips missing values and their weights. If the window contains no numeric values, the output is zero.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Meaning.en" xml:space="preserve">
+    <value>The block skips missing values and their weights. If the window contains no numeric values, the output is zero.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Meaning.ru" xml:space="preserve">
+    <value>Блок пропускает отсутствующие значения вместе с их весами. Если в окне нет ни одного числового значения, результат равен нулю.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Plot" xml:space="preserve">
+    <value>Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Plot.en" xml:space="preserve">
+    <value>Plot the line in a separate pane below the price chart.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Plot.ru" xml:space="preserve">
+    <value>Выведите линию на отдельную панель под графиком цены.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Name" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Name.en" xml:space="preserve">
+    <value>Smoothing period</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Name.ru" xml:space="preserve">
+    <value>Период сглаживания</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Description" xml:space="preserve">
+    <value>The number of bars in the weighted moving average. The default is 9 and the minimum is 1. Until the window fills, the block uses the available bars.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Description.en" xml:space="preserve">
+    <value>The number of bars in the weighted moving average. The default is 9 and the minimum is 1. Until the window fills, the block uses the available bars.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Description.ru" xml:space="preserve">
+    <value>Число баров для расчёта взвешенной скользящей средней. По умолчанию 9, минимум 1. Пока баров меньше, блок использует доступную часть ряда.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Effect" xml:space="preserve">
+    <value>With a period of 1, the block transforms the current value without smoothing. Longer periods also include earlier values.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Effect.en" xml:space="preserve">
+    <value>With a period of 1, the block transforms the current value without smoothing. Longer periods also include earlier values.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Period.Effect.ru" xml:space="preserve">
+    <value>При периоде 1 блок преобразует текущее значение без сглаживания. При большем периоде на результат влияют и предыдущие значения.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Name" xml:space="preserve">
+    <value>Scale</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Name.en" xml:space="preserve">
+    <value>Scale</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Name.ru" xml:space="preserve">
+    <value>Масштаб</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Description" xml:space="preserve">
+    <value>The block multiplies the average by this factor before applying the transform. The default is 0.1.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Description.en" xml:space="preserve">
+    <value>The block multiplies the average by this factor before applying the transform. The default is 0.1.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Description.ru" xml:space="preserve">
+    <value>На этот коэффициент блок умножает среднюю перед преобразованием. По умолчанию коэффициент равен 0,1.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Effect" xml:space="preserve">
+    <value>Increasing the absolute value of the factor moves nonzero readings closer to −1 or +1. A negative factor reverses the sign. A factor of zero keeps the line at zero.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Effect.en" xml:space="preserve">
+    <value>Increasing the absolute value of the factor moves nonzero readings closer to −1 or +1. A negative factor reverses the sign. A factor of zero keeps the line at zero.</value>
+  </data>
+  <data name="EhlersInverseFisherTransform.Scale.Effect.ru" xml:space="preserve">
+    <value>Чем больше модуль коэффициента, тем ближе ненулевые показания к −1 или +1. Отрицательный коэффициент меняет знак результата. При нулевом коэффициенте блок возвращает ноль.</value>
+  </data>
 </root>
